@@ -9,6 +9,13 @@
       "url": "https://www.dealnews.com/Walmart-Black-Friday-Movies-Music-Books-Deals-Up-to-60-off-free-shipping-w-35/22430440.html"
     },
     {
+      "title": "A Christmas Story (1983)",
+      "store": "Walmart",
+      "detail": "$9.99, 4K Ultra HD + Blu-ray. Dealnews also lists it at Walmart for $9.99 as part of Walmart's Black Friday deals, which end Nov. 29.",
+      "ends": "2026-11-29",
+      "url": "https://slickdeals.net/f/20376516-a-christmas-story-4k-ultra-hd-blu-ray-9-99-walmart-com"
+    },
+    {
       "title": "Arrow Video Black Friday sale: up to 50% off 4K and Blu-ray",
       "store": "Arrow Video",
       "detail": "Arrow's US store advertises up to 50% off hundreds of 4K UHDs and Blu-rays plus a free gift on orders of $70 or more. AndersonVision's Black Friday 2026 guide counts about 394 sale titles and an extra 10% off baskets over $90; Arrow's own post says the offer ends Monday (Nov. 30).",
@@ -23,11 +30,25 @@
       "url": "https://slickdeals.net/f/20403093-gruv-s-black-friday-4k-movie-collection-new-customers-offer-fast-furious-10-movie-collection-44-19-superman-5-film-collection-42-50-batman-4-film-collection-26-35-more"
     },
     {
-      "title": "Back to the Future: The Ultimate Trilogy",
-      "store": "Gruv",
-      "detail": "$25.50 & More, 4K Film Collections",
+      "title": "Cult Epics Black Friday: 50% off everything (4K UHD included)",
+      "store": "Cult Epics",
+      "detail": "Half off the whole catalog, including 4K UHD, Blu-ray, DVD and box sets, with free US shipping, from 9 a.m. PT Nov. 27 through midnight PT Nov. 30, per AndersonVision's Black Friday 2026 guide. No per-disc prices given.",
       "ends": "2026-11-30",
-      "url": "https://slickdeals.net/f/20403093-new-gruv-customers-4k-film-collections-back-to-the-future-the-ultimate-trilogy-25-50-more-free-s-h"
+      "url": "https://andersonvision.com/andersonvision-does-black-friday-2026-holiday-guide"
+    },
+    {
+      "title": "Celluloid Dreams Black Friday: Short Night of Glass Dolls 4K UHD 40% off",
+      "store": "Celluloid Dreams",
+      "detail": "40% off the 4K UHD of Short Night of Glass Dolls (and the Blu-ray of A Hyena in the Safe) on the label's web shop, Nov. 27 to 30, per Physical Media News.",
+      "ends": "2026-11-30",
+      "url": "https://physicalmedia.news/news/black-friday-sale-4k-uhd-blu-ray-celluloid-dreams/"
+    },
+    {
+      "title": "The Beyond: 6-Disc Deluxe Edition (4K UHD)",
+      "store": "Amazon",
+      "detail": "$52.77 (list $90), per Dealnews; listing expires Nov. 30.",
+      "ends": "2026-11-30",
+      "url": "https://www.dealnews.com/s313/Amazon/22331003.html"
     },
     {
       "title": "Vinegar Syndrome Black Friday sale (4K UHD included)",
@@ -35,6 +56,13 @@
       "detail": "Started today at 12:01 a.m. ET and runs through Dec. 1 at 11:59 p.m. ET, per the label's official FAQ: 50 to 70% off the list price of all VS, sub-label and partner-label titles released before May 2026, which covers its back catalog of 4K UHD restorations. Titles released from May 2026 on aren't discounted. The FAQ doesn't list per-disc prices.",
       "ends": "2026-12-01",
       "url": "https://support.vinegarsyndrome.com/en-US/vinegar-syndrome-does-america-black-friday-sale-2026---faq-9270245"
+    },
+    {
+      "title": "Severin Films Black Friday sale (4K UHD included)",
+      "store": "Severin Films",
+      "detail": "Per AndersonVision's Black Friday 2026 guide: runs 12:01 a.m. ET Nov. 27 to 12:01 a.m. PT Dec. 1, with most catalog titles 50% off and select titles 75% off. Today (Nov. 28) is Box Set Saturday, with select collections up to 50% off. The guide doesn't list per-disc 4K prices.",
+      "ends": "2026-12-01",
+      "url": "https://andersonvision.com/andersonvision-does-black-friday-2026-holiday-guide"
     },
     {
       "title": "Barnes & Noble 50% off Criterion Collection sale (4K UHD included)",
@@ -79,35 +107,42 @@
       "url": "https://www.dealnews.com/s313/Amazon/22389318.html"
     },
     {
+      "title": "Passengers (4K UHD + Digital)",
+      "store": "Amazon",
+      "detail": "$13.29, per Dealnews; listing expires Dec. 15.",
+      "ends": "2026-12-15",
+      "url": "https://www.dealnews.com/s313/Amazon/22398824.html"
+    },
+    {
       "title": "Blow Out (Criterion 4K UHD + Blu-ray)",
       "store": "Amazon",
-      "detail": "$26.36 per a Dealnews listing from Nov. 23, which shows the deal expiring Dec. 23.",
+      "detail": "$26.36 per a Dealnews listing from Nov. 23, which shows the deal expiring Dec. 23. Dealnews flags the listing as a UK-region edition, so check the Blu-ray disc's region before buying.",
       "ends": "2026-12-23",
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
     },
     {
-      "title": "Speed Racer",
+      "title": "Speed Racer (4K UHD)",
       "store": "Amazon",
       "detail": "$11.99 (4K UHD + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20425884-11-99-speed-racer-4k-uhd-digital-at-amazon"
     },
     {
-      "title": "Cinderella (1950)",
+      "title": "Cinderella (1950) (4K UHD)",
       "store": "Amazon",
       "detail": "$13.14 (4K UHD + Blu-Ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20407548-prime-cinderella-1950-4k-uhd-blu-ray-digital-13-14-free-shipping"
     },
     {
-      "title": "Obsession: Collector's Edition",
-      "store": "",
+      "title": "Obsession: Collector's Edition (4K UHD)",
+      "store": "Amazon",
       "detail": "$11 (4K Ultra HD + Blu-ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20391558-obsession-collector-s-edition-4k-ultra-hd-blu-ray-digital-4k-10-99-amazon"
     },
     {
-      "title": "Blade Runner: Final Cut",
+      "title": "Blade Runner: Final Cut (4K UHD)",
       "store": "Amazon",
       "detail": "$12.99 (4K UHD + Blu-ray)",
       "ends": null,
@@ -156,13 +191,6 @@
       "url": "https://slickdeals.net/f/20376525-national-lampoon-s-christmas-vacation-1989-4k-ultra-hd-blu-ray-10-free-s-h"
     },
     {
-      "title": "A Christmas Story (1983)",
-      "store": "Walmart",
-      "detail": "$10, 4K Ultra HD + Blu-Ray",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20376516-a-christmas-story-4k-ultra-hd-blu-ray-9-99-walmart-com"
-    },
-    {
       "title": "Dungeons & Dragons Honor Among Thieves (2023)",
       "store": "Amazon",
       "detail": "$9.99, 4K Ultra HD + Digital",
@@ -170,6 +198,12 @@
       "url": "https://slickdeals.net/f/20374752-9-99-dungeons-dragons-honor-among-thieves-4k-ultra-hd-digital-at-amazon"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "title": "Severin UHD Upgrade Sunday",
+      "detail": "Sunday, Nov. 29, as part of Severin's Black Friday sale, per AndersonVision's Black Friday 2026 guide; it doesn't give the terms.",
+      "url": "https://andersonvision.com/andersonvision-does-black-friday-2026-holiday-guide"
+    }
+  ],
   "more_url": "https://slickdeals.net/deals/bluray-movies/"
 }

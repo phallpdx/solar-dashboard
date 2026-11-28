@@ -1,153 +1,84 @@
-{
-  "updated": "2026-11-28",
-  "updated_at": "2026-11-28T12:20:52Z",
-  "teams": {
-    "blazers": {
-      "mood": "optimistic and energized",
-      "pulse": "Fans are excited by a 12-6 start and NBA Cup success. They feel confident despite Damian Lillard's calf tightness.",
-      "storylines": [
-        "Won Group C of Western Conference NBA Cup",
-        "Beat Warriors 116-94 on Nov 27, 2026",
-        "Damian Lillard has right calf tightness",
-        "Face Memphis Grizzlies Dec 5th"
-      ],
-      "sources": [
-        {
-          "name": "OPB",
-          "url": "https://www.opb.org/article/2026/11/24/portland-trail-blazers-deni-avdija-31-points-beat-philadelphia-76ers/"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910037"
-        },
-        {
-          "name": "Blazer's Edge",
-          "url": "https://www.blazersedge.com/trail-blazers-news/118864/portland-trail-blazers-philadelphia-76ers-recap-interviews-micah-nori-deni-avdija-donovan-clingan-scoot-henderson-road-trip"
-        },
-        {
-          "name": "Blazer's Edge",
-          "url": "https://www.blazersedge.com/trail-blazers-injury-report/118872/portland-trail-blazers-san-antonio-spurs-nba-injury-report-ja-morant-victor-wembanyama-dylan-harper-deaaron-fox-nba-news"
-        }
-      ]
-    },
-    "timbers": {
-      "mood": "High stakes anticipation",
-      "pulse": "Fans are focused on the must-win playoff battle. There is excitement for Game 2 in Rose City.",
-      "storylines": [
-        "Must-win Game 2 against FC Dallas",
-        "MLS Cup Playoffs series opportunity",
-        "Timbers2 lost to Ventura County FC"
-      ],
-      "sources": [
-        {
-          "name": "FC Dallas",
-          "url": "https://www.fcdallas.com/news/fc-dallas-opens-audi-2026-mls-cup-playoffs-with-commanding-3-0-home-win-over-the-portland-timbers"
-        },
-        {
-          "name": "Timbers",
-          "url": "https://www.timbers.com/news/timbers-set-to-host-fc-dallas-in-game-2-of-best-of-3-series-at-providence-park-on-nov-28"
-        },
-        {
-          "name": "FC Dallas",
-          "url": "https://www.fcdallas.com/news/fc-dallas-kickoff-times-and-dates-set-for-audi-2026-mls-cup-playoffs-round-one-best-of-3-series-against-the-portland-timbers"
-        }
-      ]
-    },
-    "f1": {
-      "mood": "Uncertain and questioning",
-      "pulse": "Mercedes dominated Friday practice sessions in Qatar. Red Bull and Ferrari struggle with car balance and pace.",
-      "storylines": [
-        "Mercedes led both Friday practice sessions.",
-        "Red Bull struggled with car balance.",
-        "Racing Bulls led the midfield pack.",
-        "Audi's appeal regarding Tsunoda was dismissed."
-      ],
-      "sources": [
-        {
-          "name": "Formula1.com",
-          "url": "https://www.formula1.com/en/latest/article/las-vegas-lowdown-all-the-key-moments-as-verstappen-wins-remarkable-race-and-ferraris-drivers-collide-again.62D9SeuQXSboAspMm7N0pN"
-        },
-        {
-          "name": "Silverstone",
-          "url": "https://www.silverstone.co.uk/news/f1-2026-las-vegas-grand-prix-results-verstappen-wins-after-race-long-battle-russell"
-        },
-        {
-          "name": "Sharp Magazine",
-          "url": "https://sharpmagazine.com/2026/11/24/2026-las-vegas-grand-prix-recap-verstappen-wins/"
-        },
-        {
-          "name": "Formula1.com",
-          "url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH"
-        },
-        {
-          "name": "AutoRacing1",
-          "url": "https://www.autoracing1.com/pl/510816/formula-1-news-2026-qatar-grand-prix-preview"
-        }
-      ]
-    },
-    "ducks": {
-      "mood": "Anticipatory rivalry focus",
-      "pulse": "Fans are focused on the upcoming Washington game and playoff implications. Husky Hate week is here.",
-      "storylines": [
-        "Second-half comeback loss against No. 5 Texas Tech",
-        "Ranked 12th on CFP bubble",
-        "Upcoming rivalry game against Washington",
-        "Javian Jones-Priest commits to Oregon"
-      ],
-      "sources": [
-        {
-          "name": "GoDucks",
-          "url": "https://goducks.com/news/2026/11/21/football-oregon-vs-washington-set-for-4-30-pm"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/college-football/game/_/gameId/401858529/oregon-michigan-st"
-        },
-        {
-          "name": "Lookout Eugene-Springfield",
-          "url": "https://lookouteugene-springfield.com/story/ducks/2026/11/20/four-different-ducks-score-as-no-13-oregon-steamrolls-michigan-state-45-7/"
-        },
-        {
-          "name": "Sports Illustrated",
-          "url": "https://www.si.com/college/oregon/football/oregon-ducks-big-ten-championship-clinching-scenarios-washington-huskies"
-        },
-        {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/articles/oregon-conference-title-game-playoff-191727055.html"
-        }
-      ]
-    },
-    "niners": {
-      "mood": "Anxious and uncertain",
-      "pulse": "Fans worry about Brock Purdy's ankle injury. Mac Jones is set to start against Seattle.",
-      "storylines": [
-        "Brock Purdy ruled out with an ankle injury",
-        "Mac Jones starting vs Seahawks",
-        "Rams poached tight end Jack Stoll",
-        "NFC playoff picture shifting"
-      ],
-      "sources": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873077"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50571034/49ers-brock-purdy-beats-vikings-blitz-hears-mvp-chants-mexico-city"
-        },
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/brock-purdy-49ers-dismantle-vikings-with-35-10-rout-in-mexico-city/"
-        },
-        {
-          "name": "49ers.com",
-          "url": "https://www.49ers.com/news/ways-to-watch-and-listen-seahawks-vs-49ers-week-12"
-        },
-        {
-          "name": "Seahawks.com",
-          "url": "https://www.seahawks.com/game-day/2026/reg-week12/seahawks-at-49ers/how-to-watch"
-        }
-      ]
-    }
+{"updated": "2026-11-28", "updated_at": "2026-11-28T13:11:57Z", "teams": {
+  "blazers": {
+    "mood": "Fired up",
+    "pulse": "Portland blew out Golden State 116-94 on Friday to win its NBA Cup group and move on to the quarterfinals. Deni Avdija led the way again, and the team did it without Damian Lillard, so the vibe is about as good as it gets in November.",
+    "storylines": [
+      "Beat the Warriors 116-94 Friday; Avdija had 26 points and Toumani Camara added 20",
+      "Clinched NBA Cup West Group C and advanced to the quarterfinals",
+      "Damian Lillard sat out with a calf injury, and six Blazers still scored in double figures",
+      "Earlier this week: a 128-111 road win in Philadelphia on Nov. 23"
+    ],
+    "sources": [
+      {"name": "ESPN", "url": "https://www.espn.com/nba/recap?gameId=401909336"},
+      {"name": "Daily Independent (AP)", "url": "https://www.yourvalley.net/stories/trail-blazers-beat-the-warriors-116-94-to-advance-to-the-nba-cup-quarterfinals,744809"},
+      {"name": "Yardbarker", "url": "https://www.yardbarker.com/nba/articles/blazers_top_warriors_as_deni_avdija_scores_26_at_moda_center/s1_17908_44630047"},
+      {"name": "ESPN", "url": "https://www.espn.com/nba/recap?gameId=401910037"}
+    ]
+  },
+  "timbers": {
+    "mood": "Nervous",
+    "pulse": "The Timbers got shut out 3-0 in Dallas in Game 1, so tonight at Providence Park is win or go home. Players are calling it a must-win and want an early goal, since Dallas gets comfortable when it stays 0-0.",
+    "storylines": [
+      "Lost Game 1 3-0 in Frisco on Nov. 21; Joaquin Valiente scored twice",
+      "Game 2 tonight (Sat) at Providence Park, 7:30 PM PT on Apple TV (also FS1)",
+      "A win forces a deciding Game 3 in Texas on Dec. 2",
+      "Winger Ariel Lassiter is day to day with a thigh injury from Game 1"
+    ],
+    "sources": [
+      {"name": "ABC News (AP)", "url": "https://abcnews.com/Sports/wireStory/joaqun-valiente-scores-2-goals-dallas-beats-timbers-138350680"},
+      {"name": "Stumptown Footy", "url": "https://stumptown-footy.ghost.io/mls-cup-playoffs-round-one-game-1-recap-highlights-portland-timbers-at-fc-dallas/"},
+      {"name": "MLSsoccer.com", "url": "https://www.mlssoccer.com/playoffs/2026/news/portland-timbers-face-must-win-game-2-vs-fc-dallas"},
+      {"name": "Timbers", "url": "https://www.timbers.com/news/recap-timbers-lose-3-0-to-fc-dallas-in-game-1-of-round-one"}
+    ]
+  },
+  "f1": {
+    "mood": "Mercedes again",
+    "pulse": "With Kimi Antonelli already crowned champion, the Qatar weekend is about bragging rights, and he topped both Friday practices for Mercedes. Vegas last weekend went to Max Verstappen, and Ferrari fans are still fuming that Leclerc spun his own teammate Hamilton.",
+    "storylines": [
+      "Verstappen won the Las Vegas GP; Leclerc hit Hamilton and got a 10-second penalty",
+      "Antonelli, the youngest-ever F1 champion, led a Mercedes one-two in Qatar FP1 and topped FP2",
+      "FP2 was extended after two red flags",
+      "Qatar qualifying today 10 AM PT; race Sunday 8 AM PT"
+    ],
+    "sources": [
+      {"name": "RaceFans", "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-race-result-and-championship-points/"},
+      {"name": "The Race", "url": "https://www.the-race.com/formula-1/f1-2026-las-vegas-grand-prix-race-result/"},
+      {"name": "Sky Sports", "url": "https://www.skysports.com/f1/news/13617140/qatar-gp-kimi-antonelli-completes-friday-practice-double-as-mercedes-dominate-despite-red-flag-interruptions"},
+      {"name": "GrandPrix.com", "url": "https://www.grandprix.com/races/qatar-gp-2026-practice-1-report.html"},
+      {"name": "Motorsport.com", "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-2026-start-time-schedule-how-to-watch/10877085/"}
+    ]
+  },
+  "ducks": {
+    "mood": "Husky week",
+    "pulse": "No. 12 Oregon (8-3) rolled Michigan State 45-7 last week and hosts Washington today on Senior Day. A Big Ten title game trip is on the line, and the Ducks are about two-touchdown favorites.",
+    "storylines": [
+      "Next game: TODAY (Sat Nov 28) vs. Washington at Autzen, 4:30 PM PT on NBC (Peacock)",
+      "Beat Michigan State 45-7 on Nov. 20, holding the Spartans to 200 yards",
+      "Big Ten Championship Game trip on the line, with playoff impact",
+      "Oregon is about a 14-point favorite; Washington is 7-4 and ranked No. 24"
+    ],
+    "sources": [
+      {"name": "GoDucks", "url": "https://goducks.com/news/2026/11/21/football-oregon-vs-washington-set-for-4-30-pm"},
+      {"name": "GoDucks", "url": "https://goducks.com/news/2026/11/23/football-rivalry-showdown-in-autzen-on-saturday"},
+      {"name": "Lookout Eugene-Springfield", "url": "https://lookouteugene-springfield.com/story/ducks/2026/11/20/four-different-ducks-score-as-no-13-oregon-steamrolls-michigan-state-45-7/"},
+      {"name": "Predictem", "url": "https://www.predictem.com/college-football/washington-at-oregon-odds-pick-preview-rivalry-week-2026/"}
+    ]
+  },
+  "niners": {
+    "mood": "Uneasy",
+    "pulse": "The 49ers are 9-1 after a 35-10 rout of Minnesota in Mexico City, but Brock Purdy hurt his ankle in that game and is out against Seattle. Mac Jones makes his first start of the season with the division lead at stake.",
+    "storylines": [
+      "Next game: Sun Nov 29 vs. Seattle at Levi's Stadium, 1:25 PM PT on FOX",
+      "Purdy out with an ankle sprain; no surgery needed, and Shanahan is confident he can play in Week 13 vs. the Giants",
+      "Mac Jones starts at QB; WR Mike Evans is questionable",
+      "Seattle (6-4) is chasing in the NFC West and expects Sam Darnold back"
+    ],
+    "sources": [
+      {"name": "Seahawks.com", "url": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-at-49ers-in-week-12-on-sunday-november-29"},
+      {"name": "ABC News (AP)", "url": "https://abcnews.com/Sports/wireStory/qb-brock-purdy-miss-49ers-game-seahawks-mac-138489742"},
+      {"name": "Yahoo Sports", "url": "https://sports.yahoo.com/nfl/articles/49ers-week-12-injury-report-225357613.html"},
+      {"name": "49ers.com", "url": "https://www.49ers.com/news/5-things-to-know-49ers-week-12-matchup-vs-seahawks-mcmc"},
+      {"name": "Seahawks.com", "url": "https://www.seahawks.com/news/picks-and-predictions-for-week-12-vs-the-san-francisco-49ers-x8936"}
+    ]
   }
-}
+}}

@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-29",
-  "updated_at": "2026-11-29T12:19:18Z",
+  "updated_at": "2026-11-29T13:15:45Z",
   "analysis": {
     "headline": "Dow rebounded while S&P 500 and Nasdaq fell amid investor concerns.",
     "summary": "The Dow rose after a dramatic late-day comeback. Stocks faced pressure from AI doubts, tariffs, and inflation fears. Gold and Bitcoin prices moved significantly despite broader market volatility. Oil saw modest gains while Treasury yields declined.",
@@ -24,6 +24,14 @@
       {
         "name": "NewsNation: Is the stock market open on Thanksgiving and Black Friday 2026?",
         "url": "https://www.newsnationnow.com/business/your-money/stock-market-thanksgiving-hours/"
+      },
+      {
+        "name": "FXEmpire: The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
+        "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
+      },
+      {
+        "name": "IndiaIPO: US markets week ahead: jobs data, manufacturing and services reports, Salesforce and Marvell earnings",
+        "url": "https://www.indiaipo.in/news/detail/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-in-focus"
       }
     ],
     "by": "local model",
@@ -33,8 +41,10 @@
       "Tariff threats and inflation concerns"
     ],
     "watch": [
-      "Thursday, Nov 26: U.S. stock and bond markets are closed for Thanksgiving (TradeStation, Newsweek).",
-      "Friday, Nov 27: stocks close early at 1 p.m. ET (10 a.m. Pacific); the bond market closes at 2 p.m. ET under SIFMA's recommendation, and thin holiday volume is typical."
+      "Tuesday, Dec 1: ISM manufacturing index and October JOLTS job openings at 10 a.m. ET (7 a.m. Pacific); Marvell reports quarterly results after the close (FXEmpire, IndiaIPO).",
+      "Wednesday, Dec 2: ADP private payrolls; Salesforce reports after the close (IndiaIPO).",
+      "Thursday, Dec 3: ISM services index (IndiaIPO).",
+      "Friday, Dec 4: November jobs report at 8:30 a.m. ET (5:30 a.m. Pacific), the last payrolls report before the Fed's Dec 8-9 meeting (FXEmpire)."
     ]
   },
   "helium": {
@@ -119,6 +129,18 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2ktZ0k5X3RMQ3drTzVjcnJxc1diazJsRjZiTmd4cUZuNzBPUGFXcmRibFVCRFFHeENkN2t2aEs1LWxzTTlkbGZCakc1YzVlU1cwYTdMWl81NDloVi1kVXNfNmZhUXVNNmd3YmJYbEtvR0ZGMUVSYkQtZ2FjRFpfdnNoemNWUkwzYmdDR1h2b2JENUt2Z0HSAZsBQVVfeXFMTWNqWHBIM0FRbGVtamI4eUJiUmN4bnVFMFAxMW9QLVE0bHRLMUFfSzJSbmRzOHRtdzlGV3JvRVp0c0FmSVhTdlQ0QmxJTlAtbUJJcXUzQ0ExdHZjejQybmdJbmN2OERlT1pLbjdBdWh3NUFUdU9BRWtRSkdCYkZNYXJ5RWZpdS1rclNPRDZVS2tUZThCRy1TVjl0VFE?oc=5"
+      },
+      {
+        "name": "Norada Real Estate: Portland Housing Market Sees Sales Plunge 21.5%",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
+      },
+      {
+        "name": "Redfin: Portland Housing Market",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "name": "US Real Estate Investor: Mortgage Rates Dip to 7.21%",
+        "url": "https://www.unitedstatesrealestateinvestor.com/freddie-mac-mortgage-rates-november-25-2026-7-21-percent/"
       }
     ],
     "by": "local model",
@@ -156,18 +178,46 @@
     ],
     "stats": [
       {
-        "label": "Closed sales (Portland, November)",
-        "value": "Plunge 21.5%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+        "label": "Median sale price (Portland metro, October, RMLS)",
+        "value": "$545,000",
+        "change": "+0.9% vs a year ago",
+        "source": "Norada Real Estate, citing RMLS Market Action",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
       },
       {
-        "label": "Mortgage rate (US, November)",
+        "label": "Closed sales (Portland metro, October, RMLS)",
+        "value": "1,622",
+        "change": "-21.5% vs a year ago (2,066)",
+        "source": "Norada Real Estate, citing RMLS Market Action",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
+      },
+      {
+        "label": "Inventory (Portland metro, October, RMLS)",
+        "value": "4.3 months",
+        "change": "Market time 67 days, vs 68",
+        "source": "Norada Real Estate, citing RMLS Market Action",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
+      },
+      {
+        "label": "Median sale price (City of Portland, October, Redfin)",
+        "value": "$524,635",
+        "change": "+0.9% vs a year ago",
+        "source": "Redfin",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "label": "Homes sold (City of Portland, October, Redfin)",
+        "value": "1,801",
+        "change": "vs 2,079 a year ago; 26 days on market vs 29",
+        "source": "Redfin",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "label": "30-year fixed mortgage rate (US, week ending Nov 25)",
         "value": "7.21%",
-        "change": "not far from 2026 high",
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOUVPZndpcF82SF9qeGtnbGwxOEZhSlQzTVFBSGlZV2ZWZVBDdlZaLVFkNy1TVWhrczh3Vm13WFJKN2MxSjBxcWFGU3ZOdjB5VG53d1VUV3Y3MUhoWW1iekFSYVlQVW52WnMyS0hqSjR5QnFiSTJVc2owN3JobTBROXVrRi1RbE5uZWtNQ2ZzYXZnTEo0MWlZTnRCTzE3TE00bjJUUHJfeXpoWXhNaFNFdA?oc=5"
+        "change": "-0.07 pt vs prior week; 6.23% a year ago",
+        "source": "Freddie Mac PMMS, via US Real Estate Investor",
+        "url": "https://www.unitedstatesrealestateinvestor.com/freddie-mac-mortgage-rates-november-25-2026-7-21-percent/"
       }
     ]
   }

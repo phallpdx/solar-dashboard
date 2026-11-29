@@ -1,15 +1,14 @@
 {
   "updated": "2026-11-29",
-  "updated_at": "2026-11-29T08:33:55Z",
+  "updated_at": "2026-11-29T10:24:11Z",
   "teams": {
     "blazers": {
-      "mood": "Optimistic and excited",
-      "pulse": "Fans are riding high after a strong 13-6 start. The team's unexpected success is exceeding analyst expectations.",
+      "mood": "optimistic and surging",
+      "pulse": "Fans are excited as the team holds a strong 13-6 record. Success in the NBA Cup has boosted morale.",
       "storylines": [
-        "Won Group C of the NBA Cup",
-        "Face Memphis Grizzlies on 2026-12-05",
-        "Ja Morant questionable with hamstring strain",
-        "Yang Hansen receiving national attention"
+        "Won Group C of NBA Cup",
+        "Face Memphis Grizzlies on Dec 5th",
+        "Ja Morant is questionable (hamstring)"
       ],
       "sources": [
         {
@@ -35,8 +34,9 @@
       "pulse": "Fans are processing a tough playoff exit after losing to FC Dallas on penalties. There is pride in the team's resiliency.",
       "storylines": [
         "Lost to FC Dallas in shootout on 2026-11-28",
-        "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to 2026 MLS NEXT All-Star Game roster"
+        "#5 Eric Izoita signed first-team contract",
+        "#7 Timbers2 lost 1-0 to Ventura County in playoffs",
+        "#9 Kellen Tamblyn named to MLS NEXT All-Star Game"
       ],
       "sources": [
         {
@@ -58,13 +58,13 @@
       ]
     },
     "f1": {
-      "mood": "tense and uncertain",
-      "pulse": "Fans are focused on Mercedes' dominance and Red Bull's lack of pace. There is debate regarding team strategies and driver performance.",
+      "mood": "Analytical and anticipatory",
+      "pulse": "Fans are focused on technical strategy and driver performances ahead of the race. There is excitement regarding young talent and tactical debates.",
       "storylines": [
-        "George Russell takes pole position for Mercedes.",
-        "Red Bull starts third row with Verstappen and Hadjar.",
-        "Arvid Lindblad outpaces Ferrari in P8.",
-        "Kimi Antonelli questions Mercedes' qualifying run plan."
+        "George Russell took pole position for Mercedes.",
+        "Ollie Bearman qualified P11 for Haas.",
+        "Arvid Lindblad outpaced a Ferrari in qualifying.",
+        "Kimi Antonelli questioned Mercedes' qualifying run plan."
       ],
       "sources": [
         {
@@ -91,11 +91,11 @@
     },
     "ducks": {
       "mood": "frustrated but resilient",
-      "pulse": "Fans are reeling from an overtime loss to Washington. Despite recent struggles, there is hope following a second-half comeback against Texas Tech.",
+      "pulse": "Fans are reeling from an overtime loss to Washington. Despite the defeat, there is pride in the team's fighting spirit.",
       "storylines": [
-        "Lost 33-27 in OT to #24 Washington on 2026-11-28.",
-        "#12 Oregon was on the CFP bubble.",
-        "Must win scenarios for playoff chances."
+        "Lost 33-27 to Washington in OT on 2026-11-28",
+        "#12 Oregon was ranked on the CFP bubble",
+        "Must win games for playoff chances"
       ],
       "sources": [
         {
@@ -118,11 +118,11 @@
     },
     "niners": {
       "mood": "Anxious and uncertain",
-      "pulse": "Fans worry about Brock Purdy's ankle injury. Mac Jones is set to start against Seattle.",
+      "pulse": "Fans are worried about Brock Purdy's ankle injury. There is uncertainty regarding the backup quarterback situation for Sunday.",
       "storylines": [
-        "Brock Purdy ruled out with an ankle injury",
-        "Mac Jones set to start vs Seahawks",
-        "Rams poached tight end Jack Stoll from practice squad"
+        "Mac Jones to start against Seattle due to Purdy's injury",
+        "Austen Pleasants activated; Tatum Bethune waived",
+        "Jack Stoll poached by Rams from practice squad"
       ],
       "sources": [
         {

@@ -51,11 +51,25 @@
       "url": "https://www.dealnews.com/s313/Amazon/22331003.html"
     },
     {
-      "title": "Back to the Future: The Ultimate Trilogy",
-      "store": "Gruv",
-      "detail": "$25.50 4K Film Collections",
+      "title": "Severin Films Black Friday '26 (4K UHD premieres, today is UHD Upgrade Sunday)",
+      "store": "Severin Films",
+      "detail": "Severin's Black Friday sale runs from Nov. 27 through 12:01 a.m. PST Tuesday, Dec. 1, at SeverinFilms.com, with most of the catalog up to 50% off and select titles up to 75% off, per HorrorFix. Today (Sunday) is UHD Upgrade Sunday: worldwide 4K UHD premieres of Don't Go in the House (plus its TV version), Eyes of Fire, and a new uncut restoration of Bloody Moon. No single-disc sale prices given.",
       "ends": "2026-11-30",
-      "url": "https://slickdeals.net/f/20403093-new-gruv-customers-4k-film-collections-back-to-the-future-the-ultimate-trilogy-25-50-more-free-s-h"
+      "url": "https://horror-fix.com/severins-black-friday-2026-delivers-a-holiday-blast-of-12-worldwide-uhd-u-s-blu-ray-disc-premiere-s/"
+    },
+    {
+      "title": "Daniel Craig 5-Film James Bond Collection (4K UHD)",
+      "store": "Amazon",
+      "detail": "$40.99 for Cyber Monday, 39% off the typical $66.88, per HD Report (Nov. 28). It's the newer edition with no slipcover or digital copy. Amazon's Cyber Monday deals run through Mon., Nov. 30.",
+      "ends": "2026-11-30",
+      "url": "https://hd-report.com/2026/11/28/daniel-craig-5-film-james-bond-4k-blu-ray-collection-is-40-99-for-cyber-monday/"
+    },
+    {
+      "title": "The Lord of the Rings Motion Picture Trilogy (4K UHD) and Harry Potter 8-Film Collection (4K UHD)",
+      "store": "Amazon",
+      "detail": "HD Report's Cyber Monday box-set roundup (Nov. 28) lists the Lord of the Rings 4K trilogy (no slipcover) at $49.99, 44% off $89.99, and the Harry Potter 8-Film 4K Collection at $68.49. New Gruv customers can get the Extended Edition Lord of the Rings 4K for $42.50 (see the Gruv entry).",
+      "ends": "2026-11-30",
+      "url": "https://hd-report.com/2026/11/28/cyber-monday-deals-on-4k-blu-ray-box-set-movies-tv-series/"
     },
     {
       "title": "Vinegar Syndrome Black Friday sale (4K UHD included)",
@@ -151,7 +165,7 @@
     {
       "title": "The Super Mario Galaxy Movie: Collector's Edition",
       "store": "Amazon",
-      "detail": "$10.99, 4K Ultra HD + Blu-ray + Digital",
+      "detail": "$10.99 at Amazon for Black Friday (4K Ultra HD + Blu-ray + Digital), per a Nov. 24 Slickdeals post.",
       "ends": null,
       "url": "https://slickdeals.net/f/20389947-the-super-mario-galaxy-movie-collector-s-edition-blu-ray-digital-9"
     },
@@ -168,14 +182,29 @@
       "detail": "$9.99, 4K Ultra HD + Blu-ray",
       "ends": null,
       "url": "https://slickdeals.net/f/20384616-gremlins-4k-ultra-hd-blu-ray-9-99-free-s-h-w-prime-or-35"
-    }
-  ],
-  "upcoming": [
+    },
     {
-      "title": "Severin UHD Upgrade Sunday",
-      "detail": "Sunday, Nov. 29, as part of Severin's Black Friday sale, per AndersonVision's Black Friday 2026 guide; it doesn't give the terms.",
-      "url": "https://andersonvision.com/andersonvision-does-black-friday-2026-holiday-guide"
+      "title": "Batman 4-Film Collection (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$30.99, 66% off the $89.99 list price, limited quantities, per HD Report (Nov. 25).",
+      "ends": null,
+      "url": "https://hd-report.com/2026/11/25/black-friday-deal-batman-4-film-4k-uhd-blu-ray-collection-only-30-99-66-off/"
+    },
+    {
+      "title": "Steven Spielberg: The Spotlight Collection (4K SteelBook case)",
+      "store": "Amazon",
+      "detail": "$169.99 (list $199.99) during Amazon's Black Friday deals, per HD Report (Nov. 27).",
+      "ends": null,
+      "url": "https://hd-report.com/2026/11/27/the-steven-spielberg-spotlight-4k-steelbook-case-black-friday/"
+    },
+    {
+      "title": "The Hunt for Red October (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$16.99 in Amazon's Black Friday sale, down from about $26, per SlashFilm's under-$20 4K picks.",
+      "ends": null,
+      "url": "https://www.slashfilm.com/2322792/best-4k-blu-ray-black-friday-deals-under-20-dollars/"
     }
   ],
+  "upcoming": [],
   "more_url": "https://slickdeals.net/deals/bluray-movies/"
 }

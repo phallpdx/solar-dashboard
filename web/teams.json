@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-29",
-  "updated_at": "2026-11-29T10:24:11Z",
+  "updated_at": "2026-11-29T12:17:01Z",
   "teams": {
     "blazers": {
       "mood": "optimistic and surging",
@@ -8,7 +8,7 @@
       "storylines": [
         "Won Group C of NBA Cup",
         "Face Memphis Grizzlies on Dec 5th",
-        "Ja Morant is questionable (hamstring)"
+        "Ja Morant questionable with hamstring strain"
       ],
       "sources": [
         {
@@ -34,9 +34,8 @@
       "pulse": "Fans are processing a tough playoff exit after losing to FC Dallas on penalties. There is pride in the team's resiliency.",
       "storylines": [
         "Lost to FC Dallas in shootout on 2026-11-28",
-        "#5 Eric Izoita signed first-team contract",
-        "#7 Timbers2 lost 1-0 to Ventura County in playoffs",
-        "#9 Kellen Tamblyn named to MLS NEXT All-Star Game"
+        "Eric Izoita signed first-team contract",
+        "Timbers2 lost 1-0 to Ventura County FC"
       ],
       "sources": [
         {
@@ -58,13 +57,13 @@
       ]
     },
     "f1": {
-      "mood": "Analytical and anticipatory",
-      "pulse": "Fans are focused on technical strategy and driver performances ahead of the race. There is excitement regarding young talent and tactical debates.",
+      "mood": "Anticipatory and intense",
+      "pulse": "Fans are focused on the upcoming Qatar Grand Prix. Excitement builds around qualifying results and driver performances.",
       "storylines": [
-        "George Russell took pole position for Mercedes.",
+        "George Russell secured pole for Mercedes.",
         "Ollie Bearman qualified P11 for Haas.",
-        "Arvid Lindblad outpaced a Ferrari in qualifying.",
-        "Kimi Antonelli questioned Mercedes' qualifying run plan."
+        "Arvid Lindblad outpaced a Ferrari to take P8.",
+        "Kimi Antonelli questioned Mercedes' qualifying strategy."
       ],
       "sources": [
         {
@@ -90,12 +89,13 @@
       ]
     },
     "ducks": {
-      "mood": "frustrated but resilient",
-      "pulse": "Fans are reeling from an overtime loss to Washington. Despite the defeat, there is pride in the team's fighting spirit.",
+      "mood": "Frustrated but resilient",
+      "pulse": "Fans are reeling from an overtime loss to Washington. Despite recent struggles, there is hope following strong second-half performances.",
       "storylines": [
-        "Lost 33-27 to Washington in OT on 2026-11-28",
-        "#12 Oregon was ranked on the CFP bubble",
-        "Must win games for playoff chances"
+        "Lost 33-27 in OT to #24 Washington on 2026-11-28.",
+        "#12 Oregon was on the CFP bubble.",
+        "Javian Jones-Priest committed as a 4-star RB.",
+        "Four games matter for Oregon's CFP chances."
       ],
       "sources": [
         {

@@ -1,22 +1,6 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "shows": [
-    {
-      "artist": "Charlie Brown III and Friends",
-      "kind": "Local",
-      "date": "2026-11-28",
-      "time": null,
-      "venue": "The 1905",
-      "price": "$30",
-      "what": "Portland-born keyboardist, producer and musical director Charlie Brown III, who leads the group Greaterkind and tours internationally, plays with friends; all ages.",
-      "tickets": "https://the1905.turntabletickets.com/shows/13238/2026-11-28",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/shows/13238/2026-11-28"
-        }
-      ]
-    },
     {
       "artist": "Mel Brown B3 Organ Group",
       "kind": "Local",
@@ -494,6 +478,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/kahil-elzabar-ethnic-jack-london-revue-tickets/14397904?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
+      "artist": "MEL BROWN B3 ORGAN GROUP",
+      "kind": "Local",
+      "date": "2027-02-11",
+      "time": "7:00 pm",
+      "venue": "Jazz Titan Thursdays",
+      "price": null,
+      "what": "A jazz organ group performance.",
+      "tickets": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066763?pl=jacklondon&REFID=clientsitewp",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066763?pl=jacklondon&REFID=clientsitewp"
         }
       ]
     }

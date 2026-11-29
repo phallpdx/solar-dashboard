@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "deals": [
     {
       "title": "Walmart Black Friday movie deals (4K included)",
@@ -51,18 +51,18 @@
       "url": "https://www.dealnews.com/s313/Amazon/22331003.html"
     },
     {
+      "title": "Back to the Future: The Ultimate Trilogy",
+      "store": "Gruv",
+      "detail": "$25.50 4K Film Collections",
+      "ends": "2026-11-30",
+      "url": "https://slickdeals.net/f/20403093-new-gruv-customers-4k-film-collections-back-to-the-future-the-ultimate-trilogy-25-50-more-free-s-h"
+    },
+    {
       "title": "Vinegar Syndrome Black Friday sale (4K UHD included)",
       "store": "Vinegar Syndrome",
       "detail": "Started today at 12:01 a.m. ET and runs through Dec. 1 at 11:59 p.m. ET, per the label's official FAQ: 50 to 70% off the list price of all VS, sub-label and partner-label titles released before May 2026, which covers its back catalog of 4K UHD restorations. Titles released from May 2026 on aren't discounted. The FAQ doesn't list per-disc prices.",
       "ends": "2026-12-01",
       "url": "https://support.vinegarsyndrome.com/en-US/vinegar-syndrome-does-america-black-friday-sale-2026---faq-9270245"
-    },
-    {
-      "title": "Severin Films Black Friday sale (4K UHD included)",
-      "store": "Severin Films",
-      "detail": "Per AndersonVision's Black Friday 2026 guide: runs 12:01 a.m. ET Nov. 27 to 12:01 a.m. PT Dec. 1, with most catalog titles 50% off and select titles 75% off. Today (Nov. 28) is Box Set Saturday, with select collections up to 50% off. The guide doesn't list per-disc 4K prices.",
-      "ends": "2026-12-01",
-      "url": "https://andersonvision.com/andersonvision-does-black-friday-2026-holiday-guide"
     },
     {
       "title": "Barnes & Noble 50% off Criterion Collection sale (4K UHD included)",
@@ -121,30 +121,30 @@
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
     },
     {
-      "title": "Speed Racer (4K UHD)",
+      "title": "Speed Racer",
       "store": "Amazon",
       "detail": "$11.99 (4K UHD + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20425884-11-99-speed-racer-4k-uhd-digital-at-amazon"
     },
     {
-      "title": "Cinderella (1950) (4K UHD)",
+      "title": "Cinderella (1950)",
       "store": "Amazon",
       "detail": "$13.14 (4K UHD + Blu-Ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20407548-prime-cinderella-1950-4k-uhd-blu-ray-digital-13-14-free-shipping"
     },
     {
-      "title": "Obsession: Collector's Edition (4K UHD)",
+      "title": "Obsession: Collector's Edition",
       "store": "Amazon",
-      "detail": "$11 (4K Ultra HD + Blu-ray + Digital)",
+      "detail": "$11, 4K Ultra HD + Blu-ray + Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20391558-obsession-collector-s-edition-4k-ultra-hd-blu-ray-digital-4k-10-99-amazon"
     },
     {
-      "title": "Blade Runner: Final Cut (4K UHD)",
+      "title": "Blade Runner: Final Cut",
       "store": "Amazon",
-      "detail": "$12.99 (4K UHD + Blu-ray)",
+      "detail": "$12.99, 4K UHD + Blu-ray",
       "ends": null,
       "url": "https://slickdeals.net/f/20390931-blade-runner-final-cut-4k-uhd-bd-4-disc-set-for-12-99-at-amazon"
     },
@@ -170,32 +170,11 @@
       "url": "https://slickdeals.net/f/20384616-gremlins-4k-ultra-hd-blu-ray-9-99-free-s-h-w-prime-or-35"
     },
     {
-      "title": "The Lord of the Rings: Motion Picture Trilogy",
-      "store": "Amazon",
-      "detail": "$50, 4K UHD Blu-ray, Extended/Theatrical",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20382057-the-lord-of-the-rings-the-motion-picture-trilogy-extended-theatrical-4k-ultra-hd-49-amazon-com"
-    },
-    {
       "title": "The Polar Express (2004)",
       "store": "Walmart",
       "detail": "$10, 4K Ultra HD + Blu-Ray",
       "ends": null,
       "url": "https://slickdeals.net/f/20376540-the-polar-express-4k-ultra-hd-blu-ray-9-99-walmart-com"
-    },
-    {
-      "title": "National Lampoon's: Christmas Vacation (1989)",
-      "store": "Walmart",
-      "detail": "$10, 4K Ultra HD + Blu-Ray",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20376525-national-lampoon-s-christmas-vacation-1989-4k-ultra-hd-blu-ray-10-free-s-h"
-    },
-    {
-      "title": "Dungeons & Dragons Honor Among Thieves (2023)",
-      "store": "Amazon",
-      "detail": "$9.99, 4K Ultra HD + Digital",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20374752-9-99-dungeons-dragons-honor-among-thieves-4k-ultra-hd-digital-at-amazon"
     }
   ],
   "upcoming": [

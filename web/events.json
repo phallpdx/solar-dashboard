@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -12,28 +12,6 @@
         {
           "name": "Oregon Zoo",
           "url": "https://www.oregonzoo.org/lights"
-        }
-      ]
-    },
-    {
-      "title": "OSAA football state championships",
-      "date": "2026-11-27",
-      "ends": "2026-11-28",
-      "venue": "Hillsboro Stadium, Hillsboro",
-      "kind": "High school football",
-      "why": "OSAA brackets set the 6A final for 1 p.m. and the 5A final for 5:30 p.m. Friday, Nov. 27 at Hillsboro Stadium, with the smaller classes crowned Saturday, so expect packed lots around the Hillsboro Hops' stadium over Thanksgiving weekend.",
-      "sources": [
-        {
-          "name": "OSAA 6A bracket",
-          "url": "https://www.osaa.org/activities/fbl/brackets"
-        },
-        {
-          "name": "OSAA 5A bracket",
-          "url": "https://www.osaa.org/activities/fbl/brackets?div=5A"
-        },
-        {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/articles/updated-oregon-high-school-football-003637399.html"
         }
       ]
     },
@@ -52,46 +30,6 @@
         {
           "name": "Travel Portland",
           "url": "https://travelportland.com/event/806447"
-        }
-      ]
-    },
-    {
-      "title": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
-      "date": "2026-11-28",
-      "ends": null,
-      "venue": "Moda Center, Rose Quarter",
-      "kind": "Concert",
-      "why": "Two shows (3:30 and 8 p.m.) on the 30th anniversary tour the Saturday after Thanksgiving, so the Rose Quarter is busy most of the day.",
-      "sources": [
-        {
-          "name": "Loudwire",
-          "url": "https://loudwire.com/trans-siberian-orchestra-30th-anniversary-tour-2026/"
-        },
-        {
-          "name": "Live Nation",
-          "url": "https://www.livenation.com/event/vvG1HZ_8RKn5r8/trans-siberian-orchestra-the-ghosts-of-christmas-eve"
-        }
-      ]
-    },
-    {
-      "title": "Timbers vs. FC Dallas, MLS Cup Playoffs Round One Game 2",
-      "date": "2026-11-28",
-      "ends": null,
-      "venue": "Providence Park, Goose Hollow",
-      "kind": "Soccer playoffs",
-      "why": "Must-win home match, 7:30 p.m. Saturday on FS1, after FC Dallas won Game 1 3-0 in Frisco on Nov. 21; a Portland win forces Game 3 in Texas, so expect a sellout plus Goose Hollow traffic and MAX crowds.",
-      "sources": [
-        {
-          "name": "Portland Timbers Game 1 recap",
-          "url": "https://www.timbers.com/news/recap-timbers-lose-3-0-to-fc-dallas-in-game-1-of-round-one"
-        },
-        {
-          "name": "Portland Timbers",
-          "url": "https://www.timbers.com/news/timbers-set-to-host-fc-dallas-in-game-2-of-best-of-3-series-at-providence-park-on-nov-28"
-        },
-        {
-          "name": "FC Dallas",
-          "url": "https://www.fcdallas.com/news/fc-dallas-kickoff-times-and-dates-set-for-audi-2026-mls-cup-playoffs-round-one-best-of-3-series-against-the-portland-timbers"
         }
       ]
     },

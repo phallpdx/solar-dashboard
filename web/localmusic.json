@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "releases": [
+    {
+      "artist": "Kisser",
+      "title": "double single",
+      "type": "Single",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Release double single and sign to labels.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQakNWVldHMzk0THpVM0oyV1FYTHptYjNlSnV2bnE3SnpWenVqWXR0RlowSGk1RnV6WFdkMURKd0tJOWRhS1ljclpTZlhMTmwyX0JDZEZnc04wM2lLOUw4RTFObV9uUGRWblV3OHFmWjk2RGkwcEdsTkNVSXpZc1JvVU5YV3Z2SUZRLVlad29uUGVubmZhd0xReVNBZmpCZW1OYWdj?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Cptn Over",
       "title": "album release",
@@ -390,26 +406,6 @@
         {
           "name": "Interview",
           "url": "https://www.thelineofbestfit.com/features/interviews/the-team-dresch-encore-we-didnt-know-we-needed"
-        }
-      ]
-    },
-    {
-      "artist": "The Thermals",
-      "title": "Under Crushing Rain",
-      "type": "Album",
-      "local": true,
-      "genre": "Indie rock / punk",
-      "label": "Static Catsup Aspic",
-      "date": "2026-09-04",
-      "why": "Hutch Harris's first Thermals album in a decade, a lo-fi throwback to the early records; announced via BrooklynVegan with lead single \"Spirit Collectors\".",
-      "links": [
-        {
-          "name": "BrooklynVegan",
-          "url": "https://www.brooklynvegan.com/the-thermals-announce-first-album-in-10-years-share-spirit-collectors/"
-        },
-        {
-          "name": "Review",
-          "url": "https://theindyreview.com/2026/09/02/album-review-the-thermals-under-crushing-rain/"
         }
       ]
     }

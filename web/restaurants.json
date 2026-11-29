@@ -1,6 +1,74 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "restaurants": [
+    {
+      "name": "Oak Union Brewing Timber Hall",
+      "neighborhood": "Milwaukie",
+      "cuisine": "",
+      "price": "",
+      "opened": "empty",
+      "summary": "Opens Timber Hall in Milwaukie.",
+      "reviews": [
+        {
+          "outlet": "OregonLive.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN0UyYUNnd3Z0ei1XUTNjZUFULUtIVTZDeTR4eDJHbDVabTRqVXJtMFJMeDZzLUlvWjkzUDczMUhiX3ZPZ1NrZXpoMGtfaVk4UWh1Y0tYMS1YdC1nSVVvOHVDbzdHQWNxbHJyQVNTTUdPcGxEVzlvR2xQb3hYTDEtcEhDR0Q5MkZaOEdiVUtkUU10UkxTUzVCdGRjbWdlcEFOYWdJblg3eVNvU2RzZXc?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Krampus",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "empty",
+      "summary": "",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-20",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWI5QUMtQUVMY3hvVzdlNy1CbXdCdnBHWTJJQVJpTHQ2aGU0MzRTM3kzNXphejhtM2NZOVpWdEZZVEh2aTdhTjJIUWh2SExTVVlzaUpwU1Mxb0ZxZ1pFRGRqRVBVMjNoVFViS0lDZWRmWTlJUkxWZnRVdGRzWDJMcnA2dnZ0NXBMNEF3LXMyZjZjVDQ5aTBjbmY1RVV5SHdSTlByWG5TaHFBcGtHMWlfNjJB?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Milwaukie Cafe and Bottle Shop",
+      "neighborhood": "Milwaukie",
+      "cuisine": "",
+      "price": "",
+      "opened": "empty",
+      "summary": "",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-20",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWI5QUMtQUVMY3hvVzdlNy1CbXdCdnBHWTJJQVJpTHQ2aGU0MzRTM3kzNXphejhtM2NZOVpWdEZZVEh2aTdhTjJIUWh2SExTVVlzaUpwU1Mxb0ZxZ1pFRGRqRVBVMjNoVFViS0lDZWRmWTlJUkxWZnRVdGRzWDJMcnA2dnZ0NXBMNEF3LXMyZjZjVDQ5aTBjbmY1RVV5SHdSTlByWG5TaHFBcGtHMWlfNjJB?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Portland Spirit restaurant",
+      "neighborhood": "Waterfront",
+      "cuisine": "",
+      "price": "",
+      "opened": "empty",
+      "summary": "On track to become a restaurant in the Rose Building.",
+      "reviews": [
+        {
+          "outlet": "OregonLive.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-19",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYTZRdGpQY21wT2dKTUxLNU5hMzRoa25xeDN3MDN5RHNDUkVKOW1iNkRCaXFxb0V6Q1V3R3FrM0JiaEV1aWVrVlVKZ0tRSmN0RWFOMnNXSlhwSXpXOG1vbU9TbUJBMFh5TG92cXcxb1lrT3Z6d0JlRDRJZ0N5WklqVThFWEVxZVUyRTJhcGJ2eDhOcWV0ZUdVT1RHQWNvb0ZuNTVkcUtPY29oMjNBT09LWHdndTNhNnNkNDdzcS1QUVRISHpTOVZBdHdYWnhDNGRXZ0ZoQ2Rhdw?oc=5"
+        }
+      ]
+    },
     {
       "name": "The Balboa",
       "neighborhood": "Pearl",
@@ -359,88 +427,6 @@
           "verdict": "",
           "date": "2026-11-22",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRFVkcDJyTjN0UFczLTNObXdnYTNsa05sTHdYRWZvNks5cWtLdmlseFFRQXFYdndpWUZhU08yazVXazVpX2VrSjNBd25iaXV3QS1KUUd3MmNSVEFaY0lTRkEyRDNJV3F3UFM2Uw?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Louie on Lombard",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "about to open",
-      "summary": "Opening in the Old Garrison Bar Space.",
-      "reviews": [
-        {
-          "outlet": "WhatNow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGdETGh6NlB0RTZUemNGTm01eHBJWHVwbS1GT3MzTmJvbS1QeS1GTHJINjhuNm5JTS11OEpST3dCOEo3RVZCQnJmNktyaTctczdfQ1ppeGpzVF9RMDhzMHVBb1c4OHpwWkRXOXhMV2o4SVlXVzFmTy1BdzQwZ3l0dU1BZkE2NWlNLXZzWlhELXdzb2lIdVo3NlZB?oc=5"
-        },
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-12",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMEhuMGliQ1ZOZWtaV29OMEdoSElYNDdhbXNiRk5DaUJpNGsxR0tFX2lBNTJqOWZ3MFpHeWFCS3c3aDlralJMbFR3LTB5Yng3RVVqSWxldjlEVklDems2ZWVSQkh4NkYzWXJ2N1dhS0NHWUJtNnU2bDQ0YUgyc1pia0dxM0ZKaWdUMkV6QjI3MDRxZHFsazNCUktwRTEwLVkzUDBTOUY0MTN1MS1CQ0stSVRXekJyb3MtYWVV?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "YUI",
-      "neighborhood": "Portland",
-      "cuisine": "Thai dishes",
-      "price": "",
-      "opened": "",
-      "summary": "A new location on SE Belmont offering familiar and less-familiar Thai dishes.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "",
-          "url": "https://bridgetownbites.com/2025/12/30/restaurants-opening-in-portland-in-2026-looking-forward-oregon"
-        }
-      ]
-    },
-    {
-      "name": "OK Chicken & Khao Soi",
-      "neighborhood": "Portland",
-      "cuisine": "Northern Thai food",
-      "price": "",
-      "opened": "2026-01-07",
-      "summary": "A new restaurant bringing Northern Thai flavors to the city.",
-      "reviews": [
-        {
-          "outlet": "Wisevoter",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlRzejZxQ1YzLTRjNUtXWlBxRkprWXBzZ3F3S0ZFbG53dWYyeEtSaWF1M3EtQVA3Y3V1QlM5Zy1xWlhxSEx0OGRqRUkzMlhreGFFTTRtVWVuZ3h1a1o3TjgwbDZ1Z3pyUXV2WVI2eVdxa1VvN2s3a1FXTEF4N1hHa3ZTRDlDZmVCRUlfR0pxWksxNjdSbGs0ZUc1cU01andE?oc=5"
-        },
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "",
-          "url": "https://bridgetownbites.com/2025/12/30/restaurants-opening-in-portland-in-2026-looking-forward-oregon"
-        }
-      ]
-    },
-    {
-      "name": "ModHaus",
-      "neighborhood": "Portland",
-      "cuisine": "Filipino American, sandwiches, seafood, pasta, paninis, wing",
-      "price": "",
-      "opened": "2026-09-20",
-      "summary": "A stylish new coffee, bar, and indoor dining space featuring various local food carts.",
-      "reviews": [
-        {
-          "outlet": "Eater Portland",
-          "critic": "",
-          "verdict": "",
-          "date": "",
-          "url": "https://pdx.eater.com/maps/new-restaurant-openings-portland-oregon"
         }
       ]
     }

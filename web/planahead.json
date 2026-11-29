@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -20,28 +20,6 @@
         {
           "name": "Mt. Hood NF Christmas trees",
           "url": "https://www.fs.usda.gov/r06/mthood/permits/christmas-trees"
-        }
-      ]
-    },
-    {
-      "title": "Topaz Farm Christmas trees and holiday market, Sauvie Island",
-      "kind": "Buy",
-      "action": "Event listings show the holiday market and Christmas trees open this weekend, with free Santa visits Nov 28-29, Dec 5-6 and Dec 12-13; confirm hours and prices with the farm before driving out.",
-      "starts": "2026-11-28",
-      "by": "2026-12-13",
-      "why": "Listings disagree on the exact opening day and 2026 tree prices weren't found; last year trees were $13 per foot.",
-      "sources": [
-        {
-          "name": "Travel Portland: Christmas Trees, Holiday Market and Santa Sundays",
-          "url": "https://www.travelportland.com/event/691e8dbf6cac1c9c99c83ba8"
-        },
-        {
-          "name": "Topaz Farm Holiday Market + Christmas Trees listing (Nov 28)",
-          "url": "https://ma.to/event/holiday-market-christmas-trees-2026-11-28"
-        },
-        {
-          "name": "Santa visits at Topaz Farm listing (Dec 5)",
-          "url": "https://ma.to/event/santa-visits-at-topaz-farm-05-dec-2026"
         }
       ]
     },
@@ -96,28 +74,24 @@
       ]
     },
     {
-      "title": "Timbers vs. FC Dallas, must-win playoff Game 2 (Nov 28)",
-      "kind": "Tickets",
-      "action": "Get tickets on timbers.com for Sat Nov 28 at Providence Park; Portland lost Game 1 3-0 in Frisco, so a win forces Game 3 in Frisco on Dec 2.",
-      "starts": null,
-      "by": "2026-11-28",
-      "why": "Portland's only home game of the best-of-three series, and its season is on the line; KPTV reported season ticket holders got first access before the general public sale.",
+      "title": "Topaz Farm Christmas trees and holiday market, Sauvie Island",
+      "kind": "Buy",
+      "action": "Event listings show the holiday market and Christmas trees open this weekend, with free Santa visits Nov 28-29, Dec 5-6 and Dec 12-13; confirm hours and prices with the farm before driving out.",
+      "starts": "2026-11-28",
+      "by": "2026-12-13",
+      "why": "Listings disagree on the exact opening day and 2026 tree prices weren't found; last year trees were $13 per foot.",
       "sources": [
         {
-          "name": "Timbers: Game 1 recap",
-          "url": "https://www.timbers.com/news/recap-timbers-lose-3-0-to-fc-dallas-in-game-1-of-round-one"
+          "name": "Travel Portland: Christmas Trees, Holiday Market and Santa Sundays",
+          "url": "https://www.travelportland.com/event/691e8dbf6cac1c9c99c83ba8"
         },
         {
-          "name": "FC Dallas: Game 1 recap",
-          "url": "https://www.fcdallas.com/news/fc-dallas-opens-audi-2026-mls-cup-playoffs-with-commanding-3-0-home-win-over-the-portland-timbers"
+          "name": "Topaz Farm Holiday Market + Christmas Trees listing (Nov 28)",
+          "url": "https://ma.to/event/holiday-market-christmas-trees-2026-11-28"
         },
         {
-          "name": "OurSports Central (Timbers release)",
-          "url": "https://www.oursportscentral.com/services/releases/timbers-fall-to-fc-dallas-in-game-1-of-audi-2026-mls-cup-playoffs-round-one/n-6426527"
-        },
-        {
-          "name": "KPTV",
-          "url": "https://www.kptv.com/2026/11/08/timbers-mls-cup-playoffs-schedule-released-portland-host-game-2/"
+          "name": "Santa visits at Topaz Farm listing (Dec 5)",
+          "url": "https://ma.to/event/santa-visits-at-topaz-farm-05-dec-2026"
         }
       ]
     },

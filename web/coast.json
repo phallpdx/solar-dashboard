@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -8,30 +8,6 @@
       "town": "Cannon Beach",
       "summary": "Holiday events in Cannon Beach.",
       "url": "https://www.cannonbeach.org/haystackholidays/"
-    },
-    {
-      "name": "Holiday Festival & Market",
-      "date": "2026-11-27",
-      "end": "2026-11-28",
-      "town": "Seaside",
-      "summary": "Shop for handmade gifts and enjoy family activities. 11:00 am - 5:00 pm.",
-      "url": "https://www.seasideor.com/event/holiday-festival-market/"
-    },
-    {
-      "name": "Charki’s Sagittarius Birthday Karaoke Party",
-      "date": "2026-11-28",
-      "end": "2026-11-28",
-      "town": "Seaside",
-      "summary": "TV and movie theme song karaoke party starting at 6 pm.",
-      "url": "https://www.seasideor.com/event/charkis-sagittarius-birthday-karaoke-party-at-the-lyons-den/"
-    },
-    {
-      "name": "Holiday events",
-      "date": "2026-11-28",
-      "end": null,
-      "town": "Astoria",
-      "summary": "Upcoming Oregon holiday events happening Thanksgiving weekend.",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORk4tbnRvOGx5YmF5YURYZ3J5Vmp3Ql9nRG5kOGpKMGtIYWtOUlByanc1SVBKcFZ0MlFnMkM4eVE3WEp1aGd4cGF0N2xZMzVocXMyNjEwcmJwa09rTHNkeEw0UWhjblRiRnFsbTc5ajVtU3hiLTU1R0pSY0hlWGx6TkFlZVRtWm5ZQTFLSTRrSWREUjhZazhYZGNHSTh5dE5sRkpRTXJOMTNuMHFqRUpTWkpHREpvNm92VXZFcXNsbElwQ3NyZ3lYWWNlOGF3b29sdTVoOTFXbFNCdlc2dDYtRQ?oc=5"
     },
     {
       "name": "Haystack Holidays",
@@ -98,6 +74,14 @@
       "url": "https://www.seasideor.com/event/christmas-bazaar-cafe-2/"
     },
     {
+      "name": "Film Screening – Top Hat",
+      "date": "2026-12-05",
+      "end": "2026-12-05",
+      "town": "Seaside",
+      "summary": "Film screening at 2:00 pm; free.",
+      "url": "https://www.seasideor.com/event/film-screening-top-hat/"
+    },
+    {
       "name": "Seaside vs Away Boys Junior Varsity Basketball",
       "date": "2026-12-09",
       "end": null,
@@ -130,6 +114,14 @@
       "url": "https://www.seasideor.com/event/army-vs-navy-football-game/"
     },
     {
+      "name": "Boys Varsity Basketball",
+      "date": "2026-12-14",
+      "end": null,
+      "town": "Seaside",
+      "summary": "Seaside vs Trinity Chr. boys varsity basketball match.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTEVHUTRPYURyU21kRVctbU1VZ1paTkVpejcyeEtPLVk4VS1lQkZrRDY2N0NRaXp6T2RVeE9DNE5uSERkVW9RYzNxVDdIODFDTEpndmxTYUlvVnMwS2lVbzlnajF5MWNPajZVbW1UZE9tRS1xcHY4eWNIeUxZRmtqLWVJY0ZKZw?oc=5"
+    },
+    {
       "name": "Seaside vs Baker Boys Varsity Basketball",
       "date": "2026-12-17",
       "end": null,
@@ -160,6 +152,14 @@
       "town": "Seaside",
       "summary": "Monthly volunteer beach cleanup effort.",
       "url": "https://www.seasideor.com/event/treasure-the-beach-community-beach-cleanup/2027-01-02/"
+    },
+    {
+      "name": "Boys Junior Varsity Basketball",
+      "date": "2027-01-12",
+      "end": null,
+      "town": "Seaside",
+      "summary": "Seaside vs Warrenton boys junior varsity basketball match.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR21wU0RNUndQNExkQVVkUk1wM2p4WUZPajdkWXFMNHNadllORjF1Ry1oMkxpblkybDRfMFBxVEJHWGpKQmxHTmZOYUFUWVZvRHY1ZW9hcmw1ZlBxazNJMEh6MjBhS2M3dVA1bENXWkc3NGhlUlR4M01VY1hCaUNVNEJXd291QQ?oc=5"
     }
   ]
 }

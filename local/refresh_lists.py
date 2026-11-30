@@ -1520,7 +1520,7 @@ ALFRED_LINES = {
     "solar_best": ("sentence", "after the solar panels' best day in a while", "Splendid."),
     "apod": ("sentence", "after NASA's picture of the day", "Worth a look on a big screen."),
     "science_lead": ("lead", "introduces a science finding", "A finding worth your coffee"),
-    "news_lead": ("lead", "introduces the big news story", "The talk of the morning"),
+    "news_lead": ("lead", "introduces the top news story, which may be grim, serious or political; keep it calm and neutral, never urgent, excited, cheerful or gossipy", "In the news this morning"),
     "read_lead": ("lead", "introduces a long read", "For a long sit with your tea"),
     "larder_lead": ("lead", "introduces a new local food product", "For the larder"),
     "markets_lead": ("lead", "introduces the market summary", "On the markets"),
@@ -1528,6 +1528,11 @@ ALFRED_LINES = {
     "win_lead": ("lead", "introduces a Blazers or Timbers win", "Good news"),
     "loss_lead": ("lead", "introduces a Blazers or Timbers loss", "I regret to report"),
 }
+
+
+# The news line introduces whatever the top story is, often grim: no cheer, alarm or gossip in front of it.
+NEWS_LEAD_TONE = re.compile(r"\b(urgent\w*|alarm\w*|stirr\w*|excit\w*|thrill\w*|delight\w*|good|glad|happy|cheer\w*|"
+                            r"splendid|wonderful|juicy|scandal\w*|gossip\w*|whisper\w*|intrigu\w*|curious|fascinat\w*)\b", re.I)
 
 
 def refresh_alfred(data, sources):
@@ -1560,7 +1565,8 @@ def refresh_alfred(data, sources):
                 if (not line or len(line.split()) > 16 or re.search(r"[\d<>{}\[\]]", line) or line in recent or line in good
                         or (kind == "lead" and re.search(r"[.:!?]$", line))
                         or (kind == "sentence" and not re.search(r"[.!?]$", line))
-                        or (kind == "signoff" and not re.search(r"[,.]\s*Alfred$", line))):
+                        or (kind == "signoff" and not re.search(r"[,.]\s*Alfred$", line))
+                        or (k == "news_lead" and NEWS_LEAD_TONE.search(line))):
                     continue
                 good.append(line)
             if len(good) >= 2:

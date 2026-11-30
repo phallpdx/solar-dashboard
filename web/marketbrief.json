@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-30",
-  "updated_at": "2026-11-30T12:21:03Z",
+  "updated_at": "2026-11-30T13:19:09Z",
   "analysis": {
     "headline": "Global stocks rose as the AI trade extended its comeback.",
     "summary": "Major indices climbed while 10-year Treasury yields rose. Oil prices increased and gold gained value. Bitcoin declined despite broader market gains.",
@@ -88,7 +88,7 @@
   },
   "realestate": {
     "headline": "Portland housing sales have plunged while prices show mixed trends.",
-    "summary": "Sales plummeted 21.5% recently and pending sales fell 17.9% year-over-year. Median sale prices fluctuated between $488,000 and $545,000. Inventory levels reached record lows and saw recent increases. Mortgage rates have trended around 7%.",
+    "summary": "Portland metro closed sales fell 21.5% from a year earlier in October to 1,622, and pending sales dropped 20.2%, per RMLS figures reported by Cano Real Estate. The median sale price held at $545,000, up 0.9% from a year ago, while supply rose to 4.3 months of inventory from 3.1 a year earlier. Freddie Mac's 30-year fixed rate averaged 7.28% in the week of November 19, up from 6.26% a year earlier.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -99,8 +99,12 @@
         "url": "https://lovejoyrealestate.com/portland-metro-market-update-september-2026"
       },
       {
-        "name": "Web search: Portland housing data",
-        "url": "https://www.oregonlive.com/realestate/2021/04/portlands-median-home-price-jumps-8900-in-a-month-as-rock-bottom-inventory-remains.html"
+        "name": "Cano Real Estate: Portland Metro Real Estate Market Report (October 2026, RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "name": "Freddie Mac PMMS via GlobeNewswire: Mortgage Rates Average 7.28%",
+        "url": "https://www.streetinsider.com/Globe+Newswire/Mortgage+Rates+Average+7.28%25/27375239.html"
       }
     ],
     "by": "local model",
@@ -138,32 +142,39 @@
     ],
     "stats": [
       {
-        "label": "Median sale price (Portland metro, July)",
-        "value": "$522,000",
-        "change": "+$1,000 or 0.2% from June",
-        "source": "www.oregonlive.com",
-        "url": "https://www.oregonlive.com/realestate/2021/08/portland-area-homes-for-sale-the-market-appears-to-be-leveling-out-as-prices-jump-1000-in-a-month.html"
-      },
-      {
-        "label": "Closed sales (Portland metro, September)",
-        "value": "1,752",
-        "change": "-4.0%",
-        "source": "lovejoyrealestate.com",
-        "url": "https://lovejoyrealestate.com/portland-metro-market-update-september-2026"
-      },
-      {
-        "label": "Median sale price (Portland metro, September)",
+        "label": "Median sale price (Portland metro, October)",
         "value": "$545,000",
-        "change": "unchanged from a year ago",
-        "source": "lovejoyrealestate.com",
-        "url": "https://lovejoyrealestate.com/portland-metro-market-update-september-2026"
+        "change": "+0.9% vs a year ago",
+        "source": "RMLS via Cano Real Estate",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "Median sale price (Portland metro, March)",
-        "value": "$488,000",
-        "change": "+$8,900 in a month",
-        "source": "www.oregonlive.com",
-        "url": "https://www.oregonlive.com/realestate/2021/04/portlands-median-home-price-jumps-8900-in-a-month-as-rock-bottom-inventory-remains.html"
+        "label": "Closed sales (Portland metro, October)",
+        "value": "1,622",
+        "change": "-21.5% vs a year ago",
+        "source": "RMLS via Cano Real Estate",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Pending sales (Portland metro, October)",
+        "value": "1,587",
+        "change": "-20.2% vs a year ago",
+        "source": "RMLS via Cano Real Estate",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Months of inventory (Portland metro, October)",
+        "value": "4.3 months",
+        "change": "up from 3.1 a year ago",
+        "source": "RMLS via Cano Real Estate",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "30-year fixed mortgage rate (U.S., week of Nov 19)",
+        "value": "7.28%",
+        "change": "up from 6.26% a year ago",
+        "source": "Freddie Mac PMMS",
+        "url": "https://www.streetinsider.com/Globe+Newswire/Mortgage+Rates+Average+7.28%25/27375239.html"
       }
     ]
   }

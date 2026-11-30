@@ -276,7 +276,12 @@ GOOD_SOURCES = [
     ("Reasons to be Cheerful", ["https://reasonstobecheerful.world/feed/"]),
 ]
 GLOOM = re.compile(r"\b(kill|killed|dies|died|dead|death|shoot|shooting|shot|crash|arrest|charged|lawsuit|sued|"
-                   r"fire|fraud|abuse|missing|attack|war|murder|stabb|injur|victim|overdose|scam|trump|election)", re.I)
+                   r"fire|fraud|abuse|missing|attack|war|murder|stabb|injur|victim|overdose|scam|trump|election|"
+                   r"thie[fv]|theft|steal|stole|robb|burglar|vandal|loot|police|suspect|assault|lawsuit|evict|closing|closure|"
+                   r"layoff|cancel)", re.I)
+# Game results and recaps are the sports pages' business, not good news (an Oregon loss reads as "Oregon" news too).
+SPORTY = re.compile(r"\b(wins?|won|loss|loses|lost|beats?|defeats?|observations|takeaways|recap|score[sd]?|vs\.?|"
+                    r"game|playoffs?|quarterback|coach|ducks|beavers|huskies|husky|blazers|timbers|thorns)\b", re.I)
 LOCAL = re.compile(r"\b(portland|oregon|pdx|multnomah|sauvie|columbia river|gorge|astoria|seaside|beaverton|gresham)\b", re.I)
 
 
@@ -289,7 +294,7 @@ def good_news(n=3):
         if it["source"] == "Oregon" and " - " in title:
             title, _, outlet = title.rpartition(" - ")
             it = {**it, "title": title, "outlet": outlet}
-        if GLOOM.search(title + " " + it.get("summary", "")):
+        if GLOOM.search(title + " " + it.get("summary", "")) or SPORTY.search(title):
             continue
         it["local"] = bool(LOCAL.search(title + " " + it.get("summary", "")))
         if it["source"] == "Oregon" and not it["local"]:

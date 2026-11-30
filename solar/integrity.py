@@ -17,7 +17,7 @@ Rules
   events     one event, one page: an event listed by several feeds stays in the first page of
              the edition that prints it
   news       one story, one state: headlines about the same people are folded into the newest
-             one; a product's several reviews become one item
+             one; a product's several reviews become one item; royal and celebrity gossip is dropped
   fresh      lists labelled "latest", "new" or "just released" drop items past their shelf life;
              data that is days old carries its date ("as_of") so pages can say so
   civics     procedural votes on the same bill fold into the final vote, each joined to its
@@ -281,6 +281,11 @@ def news(d, now):
             if old or (t and now - t > dt.timedelta(days=SHELF["live_blog"])):
                 drop.add((k, i))
                 log(f"news: live blog '{x.get('title')}' dropped (follows an older event)")
+    from .news import GOSSIP, NOT_NEWS
+    for k, i, x in flat:  # royals, celebrities and video clips are not news; cached lists may still hold them
+        if k in ("big", "local") and (GOSSIP.search(x.get("title") or "") or NOT_NEWS.search(x.get("title") or "")):
+            drop.add((k, i))
+            log(f"news: '{x.get('title')}' dropped (gossip or a show listing, not news)")
     for k in lists:
         n[k] = [x for i, x in enumerate(n[k]) if (k, i) not in drop]
 
@@ -350,11 +355,14 @@ def fresh(d, feeds, now):
     # "Happy news" is happy, and today's: no rescues from disaster, no yesterday's "Good News in History".
     gn = d.get("good_news")
     if isinstance(gn, list):
-        grim = re.compile(r"\b(killed|kills|dies|died|dead|death|shot|shooting|washed|swept|injur\w*|attack\w*|crash\w*|missing|rescue\w*)\b", re.I)
+        grim = re.compile(r"\b(killed|kills|dies|died|dead|death|shot|shooting|washed|swept|injur\w*|attack\w*|crash\w*|missing|rescue\w*|"
+                          r"thie[fv]\w*|theft\w*|steal\w*|stole\w*|robb\w*|burglar\w*|vandal\w*|loot\w*|police|suspect\w*|assault\w*|"
+                          r"arrest\w*|charged|fraud|scam\w*|lawsuit|sued|evict\w*|layoffs?)\b", re.I)
         def stale_history(x):
             m = re.search(r"in History, (\w+ \d{1,2})", x.get("title") or "")
             return bool(m) and m.group(1) != f"{today:%B} {today.day}"
-        keep = [x for x in gn if not grim.search(x.get("title") or "") and not stale_history(x)]
+        from .daily import SPORTY
+        keep = [x for x in gn if not grim.search(x.get("title") or "") and not SPORTY.search(x.get("title") or "") and not stale_history(x)]
         if len(keep) != len(gn):
             log(f"fresh: good news, {len(gn) - len(keep)} grim or dated items dropped")
             d["good_news"] = keep

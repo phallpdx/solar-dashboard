@@ -77,7 +77,16 @@ LOCAL_SOURCES = [
 # Feed items that aren't news stories: shopping, puzzles, horoscopes, live blogs of games and the like.
 NOT_NEWS = re.compile(r"\b(wordle|connections hint|crossword|horoscope|best deals?|deals? of the day|coupon|"
                       r"promo code|sponsored|newsletter|podcast|quiz|recipe|watch live|how to watch|live stream|"
-                      r"what to watch|obituar\w*|photos?:|gallery|readers respond|letters to the editor|opinion:|editorial:)\b", re.I)
+                      r"what to watch|obituar\w*|photos?:|gallery|readers respond|letters to the editor|opinion:|editorial:)\b"
+                      r"|^\s*(watch|video)\s*:|^\s*\d{1,2}/\d{1,2}\s*:|\b(face the nation|meet the press|eye opener|this week with)\b", re.I)
+# Parker wants real news, not royals, celebrities or entertainment gossip: these never make Top stories or Portland news.
+GOSSIP = re.compile(r"\b(princess\w*|prince (?:harry|william|andrew|louis)|prince george(?!['’]s)|duke of sussex|duchess|"
+                    r"meghan markle|kate middleton|king charles|queen (?:camilla|elizabeth)|royal (?:family|baby|wedding|household|rift)|"
+                    r"royals|buckingham palace|kensington palace|kardashian\w*|jenner|taylor swift|travis kelce|beyonc[eé]|"
+                    r"celebrit\w*|celebs?|hollywood|red carpet|oscars|academy awards|grammys|emmys|golden globes?|met gala|"
+                    r"box office|reality (?:tv|star|show)|bachelor(?:ette)?|dancing with the stars|american idol|"
+                    r"actress|pop star|rapper|influencer|tiktok star|opens up|tearful|baby bump|gender reveal|"
+                    r"divorc\w*|split from|stuns? in|look-?alike)\b", re.I)
 PER_SOURCE = 6  # keep one busy site from filling the whole list
 AV_WORDS = re.compile(r"\b(tv|oled|qled|mini-?led|projector|soundbar|speaker|headphone|earbud|airpods|amp|"
                       r"amplifier|receiver|av|a/v|hdmi|dolby|atmos|imax|streaming|turntable|vinyl|hi-?fi|"
@@ -221,7 +230,8 @@ def _headlines(sources, hours, limit, keep=None):
     (names, places), not common ones like "man" or "sentenced"."""
     items, failed = _collect(sources, hours / 24)
     now = dt.datetime.now(dt.timezone.utc)
-    items = [it for it in items if not NOT_NEWS.search(it["title"]) and (keep is None or keep(it))]
+    items = [it for it in items if not NOT_NEWS.search(it["title"]) and not GOSSIP.search(it["title"])
+             and (keep is None or keep(it))]
     if not items:
         raise RuntimeError("no news feeds answered (" + ", ".join(failed) + ")")
     words = [_words(it["title"]) | _words(it["summary"][:160]) for it in items]

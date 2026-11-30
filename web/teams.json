@@ -1,146 +1,161 @@
 {
   "updated": "2026-11-30",
-  "updated_at": "2026-11-30T12:18:02Z",
+  "updated_at": "2026-11-30T13:13:48Z",
   "teams": {
     "blazers": {
-      "mood": "Relieved but cautious",
-      "pulse": "Fans are celebrating a narrow comeback win against New Orleans. Concerns exist regarding Deni Avdija's quad contusion and poor shooting.",
+      "mood": "Relieved, uneasy",
+      "pulse": "Portland erased a 15-point hole to beat the Pelicans 112-109 Sunday as Ja Morant returned from a 15-game hamstring absence. The buzz is tempered by Deni Avdija, the team's leading scorer, leaving with a right quad contusion.",
       "storylines": [
-        "Blazers beat Pelicans 112-109",
-        "Deni Avdija out with quad contusion"
+        "Morant back with 24 points and 10 assists, but nine turnovers; Nori circled them on the box score: \"JA, Too Many!\"",
+        "Avdija (24.9 ppg) out with a quad contusion; more imaging planned and he could miss the next game",
+        "Jrue Holiday and Scoot Henderson scored 20 each; Damian Lillard sat with calf tightness",
+        "Win came after a four-game winning streak"
       ],
       "sources": [
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401909336"
+          "name": "ABC News (AP)",
+          "url": "https://abcnews.com/Sports/wireStory/morant-returns-24-points-portlands-112-109-victory-138523096"
         },
         {
-          "name": "Daily Independent (AP)",
-          "url": "https://www.yourvalley.net/stories/trail-blazers-beat-the-warriors-116-94-to-advance-to-the-nba-cup-quarterfinals,744809"
-        },
-        {
-          "name": "Yardbarker",
-          "url": "https://www.yardbarker.com/nba/articles/blazers_top_warriors_as_deni_avdija_scores_26_at_moda_center/s1_17908_44630047"
+          "name": "Blazer's Edge",
+          "url": "https://www.blazersedge.com/from-press-row/119103/portland-trail-blazers-ja-morant-nba-return-from-injury-highlights-new-orleans-pelicans-recap-micah-nori-jrue-holiday"
         },
         {
           "name": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910037"
+          "url": "https://www.espn.com/nba/story/_/id/50640065/avdija-departs-blazers-game-pelicans-injury"
+        },
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/deni-avdija-potential-return-timeline-041102038.html"
         }
       ]
     },
     "timbers": {
-      "mood": "Resilient but disappointed",
-      "pulse": "Fans are processing a tough playoff exit after losing to FC Dallas on penalties. There is pride in the team's resiliency.",
+      "mood": "Gutted but proud",
+      "pulse": "The season is over: FC Dallas won a 5-3 shootout Saturday after a 2-2 draw at Providence Park to sweep the first-round series 2-0. Portland clawed back from 2-0 down late, so fans are hurting but see something to build on under Martí Cifuentes.",
       "storylines": [
-        "Lost to FC Dallas in shootout on 2026-11-28",
-        "Eric Izoita signed to first-team contract"
+        "Caicedo (79') and Guerra (85') rallied Portland from 2-0 down; Dallas went 5-for-5 in the shootout",
+        "Aravena's shootout attempt was saved and Velde skied a 60th-minute penalty",
+        "Game 1 was a 3-0 loss in Frisco",
+        "ESPN's review: Cifuentes' attacking style turned the season around; the top offseason need is a couple of defenders"
       ],
       "sources": [
         {
-          "name": "ABC News (AP)",
-          "url": "https://abcnews.com/Sports/wireStory/joaqun-valiente-scores-2-goals-dallas-beats-timbers-138350680"
-        },
-        {
-          "name": "Stumptown Footy",
-          "url": "https://stumptown-footy.ghost.io/mls-cup-playoffs-round-one-game-1-recap-highlights-portland-timbers-at-fc-dallas/"
-        },
-        {
           "name": "MLSsoccer.com",
-          "url": "https://www.mlssoccer.com/playoffs/2026/news/portland-timbers-face-must-win-game-2-vs-fc-dallas"
+          "url": "https://mlssoccer.com/playoffs/2026/news/fc-dallas-down-portland-timbers-in-pks-to-complete-round-one-sweep"
         },
         {
-          "name": "Timbers",
-          "url": "https://www.timbers.com/news/recap-timbers-lose-3-0-to-fc-dallas-in-game-1-of-round-one"
+          "name": "KPTV",
+          "url": "https://www.kptv.com/2026/11/29/dallas-blows-2-goal-lead-beats-portland-5-3-penalty-shootout-sweep-first-round-series/"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027"
         }
       ]
     },
     "f1": {
-      "mood": "tense and competitive",
-      "pulse": "Fans are reacting to intense battles and strategic errors in Qatar. There is excitement regarding McLaren's fight with Red Bull.",
+      "mood": "Sympathy for Russell",
+      "pulse": "Champion Kimi Antonelli won Qatar by 31 seconds for his 10th win of 2026, but the talk is George Russell, who led from pole until track debris lodged in his floor. With the title settled, attention turns to a three-way fight for third in next weekend's Abu Dhabi finale.",
       "storylines": [
-        "McLaren and Red Bull tied for P3 heading into Abu Dhabi.",
-        "Ferrari secured second in the Teams' Championship.",
-        "Mercedes won the season's Teams' Championship.",
-        "Alexander Dunne leads F2 after a Qatar victory."
+        "Qatar: Antonelli, Russell, Piastri; Verstappen 4th, Norris 5th",
+        "Russell called the debris from Lindblad's lap-one hit on the braking boards \"pretty unacceptable\" and said it warranted a VSC; Wolff said it needed \"a chainsaw\"",
+        "Verstappen locked up P2 in the standings",
+        "Russell 282, Hamilton 275, Norris 274 fight for P3 in Abu Dhabi",
+        "Red Bull and McLaren tied for P3 in constructors behind Mercedes and Ferrari"
       ],
       "sources": [
         {
-          "name": "RaceFans",
-          "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-race-result-and-championship-points/"
+          "name": "Formula1.com",
+          "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
         },
         {
-          "name": "The Race",
-          "url": "https://www.the-race.com/formula-1/f1-2026-las-vegas-grand-prix-race-result/"
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/f1/articles/george-russell-qatar-gp-debris-175248443.html"
         },
         {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/f1/news/13617140/qatar-gp-kimi-antonelli-completes-friday-practice-double-as-mercedes-dominate-despite-red-flag-interruptions"
+          "name": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1111555/1/george-russell-shows-damage-mercedes-needed-chainsaw-remove"
         },
         {
-          "name": "GrandPrix.com",
-          "url": "https://www.grandprix.com/races/qatar-gp-2026-practice-1-report.html"
+          "name": "PlanetF1",
+          "url": "https://www.planetf1.com/news/f1-championship-standings-2026-qatar-grand-prix"
         },
         {
-          "name": "Motorsport.com",
-          "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-2026-start-time-schedule-how-to-watch/10877085/"
+          "name": "RacingNews365",
+          "url": "https://racingnews365.com/2026-f1-championship-standings-after-qatar-grand-prix"
         }
       ]
     },
     "ducks": {
-      "mood": "deeply disappointed",
-      "pulse": "Fans are mourning a season described as the most disappointing ever. They feel let down after falling from preseason #2.",
+      "mood": "Heartbroken",
+      "pulse": "Washington beat No. 12 Oregon 33-27 in double overtime at Autzen Saturday, knocking the Ducks out of the Big Ten title game and likely the Playoff. Oregon rallied from 27-13 down, but a go-ahead extra point hit the upright, and fans are taking it hard, with plenty aimed at Dylan Raiola.",
       "storylines": [
-        "Lost to Washington 33-27 in OT",
-        "Second-half comeback fell short against No. 5 Texas Tech"
+        "Next game: bowl not set yet; destination announced Sunday, Dec. 6, so no date, kickoff or TV yet. Sun Bowl is the most common projection",
+        "Gage Hurych's go-ahead PAT doinked off the left upright with 1:09 left; Lanning: it \"doesn't come down to one play\"",
+        "Fans ripped Raiola's fourth-and-7 throw out of bounds; he says he's \"locked in\" for the future",
+        "Opt-out and NFL draft decisions loom, including center Poncho Laloulu"
       ],
       "sources": [
         {
-          "name": "GoDucks",
-          "url": "https://goducks.com/news/2026/11/21/football-oregon-vs-washington-set-for-4-30-pm"
+          "name": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50629589/washington-stuns-oregon-stomps-ducks-big-ten-title-hopes"
         },
         {
-          "name": "GoDucks",
-          "url": "https://goducks.com/news/2026/11/23/football-rivalry-showdown-in-autzen-on-saturday"
+          "name": "Yahoo Sports (Oregonian)",
+          "url": "https://sports.yahoo.com/college-football/articles/washington-stuns-oregon-33-27-044223190.html"
         },
         {
-          "name": "Lookout Eugene-Springfield",
-          "url": "https://lookouteugene-springfield.com/story/ducks/2026/11/20/four-different-ducks-score-as-no-13-oregon-steamrolls-michigan-state-45-7/"
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/predicting-oregons-bowl-game-heartbreaking-181416301.html"
         },
         {
-          "name": "Predictem",
-          "url": "https://www.predictem.com/college-football/washington-at-oregon-odds-pick-preview-rivalry-week-2026/"
+          "name": "Memesita",
+          "url": "https://www.memesita.com/lanning-to-start-player-talks-after-loss-bowl-destination-set-dec-6/"
+        },
+        {
+          "name": "College Football Network",
+          "url": "https://collegefootballnetwork.com/he-should-never-get-another-snap-at-any-level-cfb-fans-react-as-dylan-raiola-makes-horrible-mistake-in-oregons-heartbreaking-loss-vs-washington/"
+        },
+        {
+          "name": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25538811-lanning-raiola-drop-honest-quotes-after-oregons-2ot-loss-washington-ruins-cfp-bracket-chances"
         }
       ]
     },
     "niners": {
-      "mood": "celebratory but cautious",
-      "pulse": "Fans are celebrating a massive comeback win over Seattle. However, concerns exist regarding Brock Purdy's ankle injury.",
+      "mood": "Fired up",
+      "pulse": "Without Brock Purdy, Mac Jones led a comeback from 17-3 down at halftime to beat Seattle 20-17 Sunday, and the defense sacked Sam Darnold nine times. At 10-1 the Niners have the league's best record and swept Seattle; the only worry is Purdy's ankle.",
       "storylines": [
-        "49ers hold No. 1 seed after 10-1 start",
-        "Mac Jones led team to victory over Seahawks",
-        "Brock Purdy has mid-ankle sprain",
-        "Kyle Juszczyk accuses Seahawks player of derogatory comments"
+        "Next game: Sunday, Dec. 6 at the Giants, 10:00 AM PT on FOX",
+        "Jones: 18 of 35, 225 yards, 2 TDs, 1 INT; tying TD to McCaffrey late, Pineiro's field goal won it",
+        "Nine sacks, the team's most in a game since 1989",
+        "Purdy (mid-ankle sprain): Shanahan expects him back vs. the Giants, but Schefter says he's not guaranteed"
       ],
       "sources": [
         {
-          "name": "Seahawks.com",
-          "url": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-at-49ers-in-week-12-on-sunday-november-29"
-        },
-        {
-          "name": "ABC News (AP)",
-          "url": "https://abcnews.com/Sports/wireStory/qb-brock-purdy-miss-49ers-game-seahawks-mac-138489742"
-        },
-        {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/49ers-week-12-injury-report-225357613.html"
-        },
-        {
           "name": "49ers.com",
-          "url": "https://www.49ers.com/news/5-things-to-know-49ers-week-12-matchup-vs-seahawks-mcmc"
+          "url": "https://www.49ers.com/news/49ers-storm-back-to-complete-season-sweep-of-seahawks-in-20-17-victory-takeaways-from-seavssf"
         },
         {
-          "name": "Seahawks.com",
-          "url": "https://www.seahawks.com/news/picks-and-predictions-for-week-12-vs-the-san-francisco-49ers-x8936"
+          "name": "NBC Sports Bay Area",
+          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-seahawks-week-12/1982978/"
+        },
+        {
+          "name": "NFL.com",
+          "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start"
+        },
+        {
+          "name": "49ers Webzone",
+          "url": "https://www.49erswebzone.com/articles/205601-schefter-delivers-concerning-injury-update/"
+        },
+        {
+          "name": "Niners Nation",
+          "url": "https://www.ninersnation.com/post/t6iPHdPnEeHs"
+        },
+        {
+          "name": "Sports Media Watch",
+          "url": "https://www.sportsmediawatch.com/tv-schedules/nfl-tv-schedule/san-francisco-49ers/"
         }
       ]
     }

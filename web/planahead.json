@@ -438,6 +438,28 @@
           "url": "https://stereoboard.com/sam-fender-tickets/portland"
         }
       ]
+    },
+    {
+      "title": "Deftones with Knocked Loose, Cascades Amphitheater, Ridgefield (May 29, 2027)",
+      "kind": "Tickets",
+      "action": "General sale opened Thu Nov 19 at 10 a.m.; buy face value through the official Live Nation listing rather than resale.",
+      "starts": null,
+      "by": null,
+      "why": "The nearest stop on Deftones' 2027 North American tour, with Knocked Loose and Julie opening; artist presales ran from Nov 17.",
+      "sources": [
+        {
+          "name": "Ticket News",
+          "url": "https://www.ticketnews.com/2026/11/deftones-announce-23-date-north-american-tour-for-2027/"
+        },
+        {
+          "name": "SeatGeek tour guide",
+          "url": "https://seatgeek.ca/blog/deftones-announce-north-american-tour-dates-openers-presales-and-tickets"
+        },
+        {
+          "name": "EverOut Portland listing",
+          "url": "https://everout.com/portland/events/deftones-north-american-tour-2027/e263770/"
+        }
+      ]
     }
   ]
 }

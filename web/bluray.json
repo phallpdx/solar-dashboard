@@ -1,20 +1,6 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "deals": [
-    {
-      "title": "Walmart Black Friday movie deals (4K included)",
-      "store": "Walmart",
-      "detail": "Walmart's Black Friday movies, music and books event runs through Nov. 29, per Dealnews. 4K standout: Columbia Classics Collection Volume 5 4K set $96 ($32 off).",
-      "ends": "2026-11-29",
-      "url": "https://www.dealnews.com/Walmart-Black-Friday-Movies-Music-Books-Deals-Up-to-60-off-free-shipping-w-35/22430440.html"
-    },
-    {
-      "title": "A Christmas Story (1983)",
-      "store": "Walmart",
-      "detail": "$9.99, 4K Ultra HD + Blu-ray. Dealnews also lists it at Walmart for $9.99 as part of Walmart's Black Friday deals, which end Nov. 29.",
-      "ends": "2026-11-29",
-      "url": "https://slickdeals.net/f/20376516-a-christmas-story-4k-ultra-hd-blu-ray-9-99-walmart-com"
-    },
     {
       "title": "Arrow Video Black Friday sale: up to 50% off 4K and Blu-ray",
       "store": "Arrow Video",
@@ -70,6 +56,41 @@
       "detail": "HD Report's Cyber Monday box-set roundup (Nov. 28) lists the Lord of the Rings 4K trilogy (no slipcover) at $49.99, 44% off $89.99, and the Harry Potter 8-Film 4K Collection at $68.49. New Gruv customers can get the Extended Edition Lord of the Rings 4K for $42.50 (see the Gruv entry).",
       "ends": "2026-11-30",
       "url": "https://hd-report.com/2026/11/28/cyber-monday-deals-on-4k-blu-ray-box-set-movies-tv-series/"
+    },
+    {
+      "title": "Ready Player One",
+      "store": "",
+      "detail": "4K Ultra HD + Blu-ray, $13",
+      "ends": "2026-11-30",
+      "url": "https://slickdeals.net/f/20436756-ready-player-one-4k-ultra-hd-blu-ray-amazon-com-12-99"
+    },
+    {
+      "title": "Star Trek: The Original 4-Movie Collection",
+      "store": "Amazon",
+      "detail": "4K Ultra HD + Blu-Ray + Digital, $19.93",
+      "ends": "2026-11-30",
+      "url": "https://slickdeals.net/f/20432580-star-trek-the-original-4-movie-collection-4k-ultra-hd-blu-ray-digital-19-95"
+    },
+    {
+      "title": "The End of Oak Street",
+      "store": "Best Buy",
+      "detail": "$12.99 (4K Ultra HD + Digital)",
+      "ends": "2026-11-30",
+      "url": "https://slickdeals.net/f/20438607-the-end-of-oak-street-4k-ultra-hd-digital-code-13-free-s-h"
+    },
+    {
+      "title": "Live Die Repeat: Edge Of Tomorrow",
+      "store": "Walmart",
+      "detail": "$12.99 (4K Ultra HD + Blu-ray)",
+      "ends": "2026-11-30",
+      "url": "https://slickdeals.net/f/20436555-live-die-repeat-edge-of-tomorrow-4k-ultra-hd-blu-ray-12-99-via-walmart-fs"
+    },
+    {
+      "title": "Back to the Future: The Ultimate Trilogy",
+      "store": "Gruv",
+      "detail": "$25.50 & More (4K Film Collections)",
+      "ends": "2026-11-30",
+      "url": "https://slickdeals.net/f/20403093-new-gruv-customers-4k-film-collections-back-to-the-future-the-ultimate-trilogy-25-50-more-free-s-h"
     },
     {
       "title": "Vinegar Syndrome Black Friday sale (4K UHD included)",
@@ -135,74 +156,60 @@
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
     },
     {
-      "title": "Speed Racer",
+      "title": "Interstellar",
       "store": "Amazon",
-      "detail": "$11.99 (4K UHD + Digital)",
+      "detail": "$14.20 (4K UHD + Blu-ray + Digital)",
       "ends": null,
-      "url": "https://slickdeals.net/f/20425884-11-99-speed-racer-4k-uhd-digital-at-amazon"
+      "url": "https://slickdeals.net/f/20432202-interstellar-4k-uhd-blu-ray-digital-14-20-amazon-com"
     },
     {
       "title": "Cinderella (1950)",
-      "store": "Amazon",
+      "store": "Sellet-Ohio via Amazon",
       "detail": "$13.14 (4K UHD + Blu-Ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20407548-prime-cinderella-1950-4k-uhd-blu-ray-digital-13-14-free-shipping"
     },
     {
       "title": "Obsession: Collector's Edition",
-      "store": "Amazon",
-      "detail": "$11, 4K Ultra HD + Blu-ray + Digital",
+      "store": "",
+      "detail": "(4K Ultra HD + Blu-ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20391558-obsession-collector-s-edition-4k-ultra-hd-blu-ray-digital-4k-10-99-amazon"
     },
     {
       "title": "Blade Runner: Final Cut",
       "store": "Amazon.com",
-      "detail": "$12.99, 4K UHD + blu-ray combo pack",
+      "detail": "$12.99 (4K UHD/BD combo pack)",
       "ends": null,
       "url": "https://slickdeals.net/f/20390931-blade-runner-final-cut-4k-uhd-bd-4-disc-set-for-12-99-at-amazon"
     },
     {
-      "title": "The Super Mario Galaxy Movie: Collector's Edition",
-      "store": "Amazon",
-      "detail": "$10.99 at Amazon for Black Friday (4K Ultra HD + Blu-ray + Digital), per a Nov. 24 Slickdeals post.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20389947-the-super-mario-galaxy-movie-collector-s-edition-blu-ray-digital-9"
-    },
-    {
       "title": "Frosty the Snowman",
       "store": "Amazon",
-      "detail": "$9.99, 4K Ultra HD + Blu-ray + Digital",
+      "detail": "$8.99 (4K Ultra HD + Blu-ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20385306-9-99-frosty-the-snowman-4k-ultra-hd-blu-ray-digital-at-amazon"
     },
     {
       "title": "Gremlins",
       "store": "Amazon",
-      "detail": "$9.99, 4K Ultra HD + Blu-ray",
+      "detail": "$9.99 (4K Ultra HD + Blu-ray)",
       "ends": null,
       "url": "https://slickdeals.net/f/20384616-gremlins-4k-ultra-hd-blu-ray-9-99-free-s-h-w-prime-or-35"
     },
     {
-      "title": "Batman 4-Film Collection (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$30.99, 66% off the $89.99 list price, limited quantities, per HD Report (Nov. 25).",
+      "title": "Alien: Covenant, Kingsman: The Golden Circle, Logan, War for the Planet of the Apes",
+      "store": "Best Buy",
+      "detail": "$14.99 on certain UHD BDs",
       "ends": null,
-      "url": "https://hd-report.com/2026/11/25/black-friday-deal-batman-4-film-4k-uhd-blu-ray-collection-only-30-99-66-off/"
+      "url": "https://forum.dvdtalk.com/blu-ray-bargains/633425-4k-ultra-hd-blu-ray-discounts-deals-15-printthread.html"
     },
     {
-      "title": "Steven Spielberg: The Spotlight Collection (4K SteelBook case)",
+      "title": "The Hobbit Trilogy (4K)",
       "store": "Amazon",
-      "detail": "$169.99 (list $199.99) during Amazon's Black Friday deals, per HD Report (Nov. 27).",
+      "detail": "$59.99",
       "ends": null,
-      "url": "https://hd-report.com/2026/11/27/the-steven-spielberg-spotlight-4k-steelbook-case-black-friday/"
-    },
-    {
-      "title": "The Hunt for Red October (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$16.99 in Amazon's Black Friday sale, down from about $26, per SlashFilm's under-$20 4K picks.",
-      "ends": null,
-      "url": "https://www.slashfilm.com/2322792/best-4k-blu-ray-black-friday-deals-under-20-dollars/"
+      "url": "https://www.ign.com/articles/4k-uhd-blu-ray-movie-tv-show-deals-cyber-monday"
     }
   ],
   "upcoming": [],

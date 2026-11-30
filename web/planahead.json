@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -92,24 +92,6 @@
         {
           "name": "Santa visits at Topaz Farm listing (Dec 5)",
           "url": "https://ma.to/event/santa-visits-at-topaz-farm-05-dec-2026"
-        }
-      ]
-    },
-    {
-      "title": "Timberline Mt. Hood Fusion Pass last day to buy (Nov 29)",
-      "kind": "Deadline",
-      "action": "Buy a Fusion Pass by Sun, Nov 29; Timberline's page says it isn't sold after that.",
-      "starts": null,
-      "by": "2026-11-29",
-      "why": "Timberline's season pass page says Fusion Passes are only available through Nov. 29, and Freeskier reports prices rise the longer you wait.",
-      "sources": [
-        {
-          "name": "Timberline season passes",
-          "url": "https://timberlinelodge.com/mountain/season-passes/"
-        },
-        {
-          "name": "Freeskier",
-          "url": "https://www.freeskier.com/timberline-oregon-launches-cheapest-season-pass-in-five-years"
         }
       ]
     },
@@ -226,6 +208,24 @@
         {
           "name": "Powder",
           "url": "https://www.powder.com/news/ikon-pass-epic-pass-deadlines-winter-26-27"
+        }
+      ]
+    },
+    {
+      "title": "Timbers 2027 Sprint Season home opener vs. San Jose (Feb 20)",
+      "kind": "Tickets",
+      "action": "Sprint Season tickets and 2027-28 memberships are on sale now at timbers.com; watch for single-game tickets, which the club says come in the coming weeks.",
+      "starts": null,
+      "by": "2027-02-20",
+      "why": "The Timbers open the short 2027 Sprint Season at Providence Park on Feb 20 with seven home games through May 8; no single-game on-sale date was found.",
+      "sources": [
+        {
+          "name": "Timbers: 2027 MLS Sprint Season schedule",
+          "url": "https://www.timbers.com/news/timbers-unveil-2027-mls-sprint-season-schedule"
+        },
+        {
+          "name": "Timbers tickets",
+          "url": "https://www.timbers.com/tickets?lsource=body"
         }
       ]
     },
@@ -436,24 +436,6 @@
         {
           "name": "Stereoboard Portland listing",
           "url": "https://stereoboard.com/sam-fender-tickets/portland"
-        }
-      ]
-    },
-    {
-      "title": "Timbers 2027 Sprint Season home opener vs. San Jose (Feb 20)",
-      "kind": "Tickets",
-      "action": "Sprint Season tickets and 2027-28 memberships are on sale now at timbers.com; watch for single-game tickets, which the club says come in the coming weeks.",
-      "starts": null,
-      "by": "2027-02-20",
-      "why": "The Timbers open the short 2027 Sprint Season at Providence Park on Feb 20 with seven home games through May 8; no single-game on-sale date was found.",
-      "sources": [
-        {
-          "name": "Timbers: 2027 MLS Sprint Season schedule",
-          "url": "https://www.timbers.com/news/timbers-unveil-2027-mls-sprint-season-schedule"
-        },
-        {
-          "name": "Timbers tickets",
-          "url": "https://www.timbers.com/tickets?lsource=body"
         }
       ]
     }

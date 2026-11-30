@@ -1,14 +1,13 @@
 {
-  "updated": "2026-11-29",
-  "updated_at": "2026-11-29T12:17:01Z",
+  "updated": "2026-11-30",
+  "updated_at": "2026-11-30T08:31:03Z",
   "teams": {
     "blazers": {
-      "mood": "optimistic and surging",
-      "pulse": "Fans are excited as the team holds a strong 13-6 record. Success in the NBA Cup has boosted morale.",
+      "mood": "Relieved but cautious",
+      "pulse": "Fans are celebrating a narrow comeback win against New Orleans. However, concerns exist regarding Deni Avdija's injury and poor shooting performance.",
       "storylines": [
-        "Won Group C of NBA Cup",
-        "Face Memphis Grizzlies on Dec 5th",
-        "Ja Morant questionable with hamstring strain"
+        "Blazers beat Pelicans 112-109",
+        "Deni Avdija out with quad contusion"
       ],
       "sources": [
         {
@@ -33,9 +32,8 @@
       "mood": "Resilient but disappointed",
       "pulse": "Fans are processing a tough playoff exit after losing to FC Dallas on penalties. There is pride in the team's resiliency.",
       "storylines": [
-        "Lost to FC Dallas in shootout on 2026-11-28",
-        "Eric Izoita signed first-team contract",
-        "Timbers2 lost 1-0 to Ventura County FC"
+        "Lost playoff match to FC Dallas via shootout on 2026-11-28",
+        "Eric Izoita signed to first-team contract"
       ],
       "sources": [
         {
@@ -57,13 +55,12 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and intense",
-      "pulse": "Fans are focused on the upcoming Qatar Grand Prix. Excitement builds around qualifying results and driver performances.",
+      "mood": "Intense and competitive",
+      "pulse": "Fans are reacting to Mercedes' dominance and internal driver battles. Tension exists regarding race contact and car damage.",
       "storylines": [
-        "George Russell secured pole for Mercedes.",
-        "Ollie Bearman qualified P11 for Haas.",
-        "Arvid Lindblad outpaced a Ferrari to take P8.",
-        "Kimi Antonelli questioned Mercedes' qualifying strategy."
+        "Antonelli wins Qatar GP over Russell",
+        "Mercedes crowned Teams' Champions",
+        "Ferrari secures P2 in Constructors' Championship"
       ],
       "sources": [
         {
@@ -89,13 +86,12 @@
       ]
     },
     "ducks": {
-      "mood": "Frustrated but resilient",
-      "pulse": "Fans are reeling from an overtime loss to Washington. Despite recent struggles, there is hope following strong second-half performances.",
+      "mood": "Deeply disappointed",
+      "pulse": "Fans consider this the most disappointing season ever. A loss to Washington sealed their fate.",
       "storylines": [
-        "Lost 33-27 in OT to #24 Washington on 2026-11-28.",
-        "#12 Oregon was on the CFP bubble.",
-        "Javian Jones-Priest committed as a 4-star RB.",
-        "Four games matter for Oregon's CFP chances."
+        "Lost to #24 Washington 33-27 in OT",
+        "#12 Oregon vs #24 Washington rivalry",
+        "Season described as program's most disappointing"
       ],
       "sources": [
         {
@@ -117,12 +113,13 @@
       ]
     },
     "niners": {
-      "mood": "Anxious and uncertain",
-      "pulse": "Fans are worried about Brock Purdy's ankle injury. There is uncertainty regarding the backup quarterback situation for Sunday.",
+      "mood": "Triumphant but anxious",
+      "pulse": "Fans are celebrating a massive comeback win and holding the No. 1 seed. However, concerns exist regarding Brock Purdy's ankle sprain.",
       "storylines": [
-        "Mac Jones to start against Seattle due to Purdy's injury",
-        "Austen Pleasants activated; Tatum Bethune waived",
-        "Jack Stoll poached by Rams from practice squad"
+        "49ers hold No. 1 NFC seed after beating Seahawks",
+        "Brock Purdy sidelined with mid-ankle sprain",
+        "Mac Jones started in place of Purdy",
+        "Kyle Juszczyk accused a player of derogatory comments"
       ],
       "sources": [
         {

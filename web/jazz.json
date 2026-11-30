@@ -1,22 +1,6 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "shows": [
-    {
-      "artist": "Mel Brown B3 Organ Group",
-      "kind": "Local",
-      "date": "2026-11-29",
-      "time": "05:30 PM",
-      "venue": "The 1905's",
-      "price": "$30",
-      "what": "An all-star band of Oregon Music Hall of Fame inductees.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "Steve Oliver",
       "kind": "Touring",
@@ -122,6 +106,22 @@
         {
           "name": "Songkick",
           "url": "https://www.songkick.com/concerts/43313706-bad-plus-at-star-theater"
+        }
+      ]
+    },
+    {
+      "artist": "Nick Rolfe & Co.",
+      "kind": "Local",
+      "date": "2026-12-04",
+      "time": "06:30 PM",
+      "venue": "The 1905's",
+      "price": "$30",
+      "what": "Award winning pianist Nick Rolfe has toured extensively and played for many stars.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
         }
       ]
     },

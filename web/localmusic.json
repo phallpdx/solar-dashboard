@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "releases": [
+    {
+      "artist": "Bend’s Cptn Over",
+      "title": "unnamed",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Hold album release Saturday at VTP.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHFFZldEaXFQR2JXNU5DbFFqM1J6cURUVlFMcHNSOWdLR1ItVHpQMS1FbzlBcHdjN3dZR3VmMV96d2Zab1JtcW5qbnpXYUhBb0lVNXprWHd5a2ZCZ2ZWV0NGV043RDUwTWJ0Tm0xbUw0SU5LTlk3eTByd3lTN2JzU1F6MDZ2a3ItT2xueE1Mbk5tOXBJ?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Kisser",
       "title": "double single",
@@ -386,26 +402,6 @@
         {
           "name": "Americana UK",
           "url": "https://americana-uk.com/?p=186327"
-        }
-      ]
-    },
-    {
-      "artist": "Team Dresch",
-      "title": "Furthermore",
-      "type": "Album",
-      "local": true,
-      "genre": "Punk / indie rock",
-      "label": "Jealous Butcher Records",
-      "date": "2026-09-18",
-      "why": "The Portland queercore band's first album in 30 years, announced via Stereogum and covered by BrooklynVegan and The Line of Best Fit.",
-      "links": [
-        {
-          "name": "Stereogum",
-          "url": "https://stereogum.com/2502999/team-dresch-announce-first-new-album-in-30-years-hear-one-song/music"
-        },
-        {
-          "name": "Interview",
-          "url": "https://www.thelineofbestfit.com/features/interviews/the-team-dresch-encore-we-didnt-know-we-needed"
         }
       ]
     }

@@ -1,12 +1,13 @@
 {
   "updated": "2026-11-30",
-  "updated_at": "2026-11-30T10:23:44Z",
+  "updated_at": "2026-11-30T12:18:02Z",
   "teams": {
     "blazers": {
       "mood": "Relieved but cautious",
-      "pulse": "Fans are celebrating a narrow comeback win against the Pelicans. Concerns exist regarding Deni Avdija's quad contusion and poor shooting.",
+      "pulse": "Fans are celebrating a narrow comeback win against New Orleans. Concerns exist regarding Deni Avdija's quad contusion and poor shooting.",
       "storylines": [
-        "Blazers beat Pelicans 112-109"
+        "Blazers beat Pelicans 112-109",
+        "Deni Avdija out with quad contusion"
       ],
       "sources": [
         {
@@ -29,10 +30,10 @@
     },
     "timbers": {
       "mood": "Resilient but disappointed",
-      "pulse": "Fans are processing a tough playoff exit after a shootout loss to Dallas. There is pride in the team's resiliency despite the defeat.",
+      "pulse": "Fans are processing a tough playoff exit after losing to FC Dallas on penalties. There is pride in the team's resiliency.",
       "storylines": [
-        "Lost to FC Dallas in a penalty shootout on 2026-11-28",
-        "Eric Izoita signed first-team contract"
+        "Lost to FC Dallas in shootout on 2026-11-28",
+        "Eric Izoita signed to first-team contract"
       ],
       "sources": [
         {
@@ -54,14 +55,13 @@
       ]
     },
     "f1": {
-      "mood": "Mixed and intense",
-      "pulse": "Fans are reacting to Antonelli's triumph and Russell's misfortune. There is tension regarding driver contact and car damage.",
+      "mood": "tense and competitive",
+      "pulse": "Fans are reacting to intense battles and strategic errors in Qatar. There is excitement regarding McLaren's fight with Red Bull.",
       "storylines": [
-        "Kimi Antonelli won the Qatar Grand Prix.",
-        "George Russell suffered race-ruining damage.",
-        "Ferrari secured P2 in Constructors' Championship.",
-        "Alexander Dunne leads F2 championship.",
-        "Racing Bulls drivers reported opening lap contact."
+        "McLaren and Red Bull tied for P3 heading into Abu Dhabi.",
+        "Ferrari secured second in the Teams' Championship.",
+        "Mercedes won the season's Teams' Championship.",
+        "Alexander Dunne leads F2 after a Qatar victory."
       ],
       "sources": [
         {
@@ -88,11 +88,10 @@
     },
     "ducks": {
       "mood": "deeply disappointed",
-      "pulse": "Fans are frustrated after a disappointing season and an overtime loss to Washington. They view the year as historically underwhelming.",
+      "pulse": "Fans are mourning a season described as the most disappointing ever. They feel let down after falling from preseason #2.",
       "storylines": [
         "Lost to Washington 33-27 in OT",
-        "#1 Oregon lost to #5 Texas Tech",
-        "Season described as most disappointing ever"
+        "Second-half comeback fell short against No. 5 Texas Tech"
       ],
       "sources": [
         {
@@ -118,7 +117,7 @@
       "pulse": "Fans are celebrating a massive comeback win over Seattle. However, concerns exist regarding Brock Purdy's ankle injury.",
       "storylines": [
         "49ers hold No. 1 seed after 10-1 start",
-        "Mac Jones led team to victory",
+        "Mac Jones led team to victory over Seahawks",
         "Brock Purdy has mid-ankle sprain",
         "Kyle Juszczyk accuses Seahawks player of derogatory comments"
       ],

@@ -114,7 +114,7 @@
       "kind": "Local",
       "date": "2026-12-04",
       "time": "06:30 PM",
-      "venue": "The 1905's",
+      "venue": "The 1905",
       "price": "$30",
       "what": "Award winning pianist Nick Rolfe has toured extensively and played for many stars.",
       "tickets": "https://the1905.turntabletickets.com/",
@@ -238,7 +238,7 @@
       "kind": "Local",
       "date": "2026-12-13",
       "time": "7:30 pm",
-      "venue": "Soul'd Out Presents",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "Performance by Maria Mazzotta.",
       "tickets": "https://www.jacklondonrevue.com/tm-event/maria-mazzotta/",
@@ -306,7 +306,7 @@
       "kind": "Local",
       "date": "2026-12-18",
       "time": "8:00 pm",
-      "venue": "Soul'd Out Presents",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "A holiday jazz performance.",
       "tickets": "https://www.ticketweb.com/event/cyrus-nabipoors-crescent-city-christmas-jack-london-revue-tickets/14397894?pl=jacklondon&REFID=clientsitewp",
@@ -358,7 +358,7 @@
       "kind": "Local",
       "date": "2026-12-31",
       "time": "7:30 pm",
-      "venue": "Soul'd Out Presents",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "New Year's Eve event.",
       "tickets": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/",
@@ -374,7 +374,7 @@
       "kind": "Big band",
       "date": "2027-01-07",
       "time": "7:00 pm",
-      "venue": "Jazz Titan Thursdays",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "Performance by Chuck Israels Jazz Orch.",
       "tickets": "https://www.ticketweb.com/event/chuck-israels-jazz-orch-jack-london-revue-tickets/15066803?pl=jacklondon&REFID=clientsitewp",
@@ -390,7 +390,7 @@
       "kind": "Big band",
       "date": "2027-01-14",
       "time": "7:00 pm",
-      "venue": "Jazz Titan Thursdays",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "A jazz organ group performance.",
       "tickets": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066733?pl=jacklondon&REFID=clientsitewp",
@@ -422,7 +422,7 @@
       "kind": "Local",
       "date": "2027-01-16",
       "time": "8:00 pm",
-      "venue": "Soul'd Out Presents",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "Performance by The Tracy Stone Band.",
       "tickets": "https://www.ticketweb.com/event/the-tracy-stone-band-jack-london-revue-tickets/15060853?pl=jacklondon&REFID=clientsitewp",
@@ -454,7 +454,7 @@
       "kind": "Big band",
       "date": "2027-02-04",
       "time": "7:00 pm",
-      "venue": "Jazz Titan Thursdays",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "Performance by Chuck Israels Jazz Orch.",
       "tickets": "https://www.ticketweb.com/event/chuck-israels-jazz-orch-jack-london-revue-tickets/15066813?pl=jacklondon&REFID=clientsitewp",
@@ -470,7 +470,7 @@
       "kind": "Touring",
       "date": "2027-02-07",
       "time": "5:30 pm",
-      "venue": "Soul'd Out Presents",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "Black History Month Tour performance.",
       "tickets": "https://www.ticketweb.com/event/kahil-elzabar-ethnic-jack-london-revue-tickets/14397904?pl=jacklondon&REFID=clientsitewp",
@@ -486,7 +486,7 @@
       "kind": "Local",
       "date": "2027-02-11",
       "time": "7:00 pm",
-      "venue": "Jazz Titan Thursdays",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "A jazz organ group performance.",
       "tickets": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066763?pl=jacklondon&REFID=clientsitewp",
@@ -494,6 +494,30 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066763?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
+      "artist": "Jazz at Lincoln Center Orchestra with Wynton Marsalis",
+      "kind": "Big band",
+      "date": "2027-02-16",
+      "time": "7:30 pm",
+      "venue": "Arlene Schnitzer Concert Hall",
+      "price": null,
+      "what": "The Jazz at Lincoln Center Orchestra, led by artistic director, trumpeter and nine-time Grammy winner Wynton Marsalis, on the Oregon Symphony's 2026/27 calendar; some resale sites list it as sold out.",
+      "tickets": "https://www.portland5.com/arlene-schnitzer-concert-hall/events/jazz-lincoln-center-orchestra-wynton-marsalis",
+      "sources": [
+        {
+          "name": "Portland'5",
+          "url": "https://www.portland5.com/arlene-schnitzer-concert-hall/events/jazz-lincoln-center-orchestra-wynton-marsalis"
+        },
+        {
+          "name": "Oregon Symphony",
+          "url": "https://www.orsymphony.org/productions/2627/jazz-at-lincoln-center-orchestra-with-wynton-marsalis/"
+        },
+        {
+          "name": "TickPick (date and time)",
+          "url": "https://www.tickpick.com/buy-jazz-at-lincoln-center-orchestra-wynton-marsalis-tickets-arlene-schnitzer-concert-hall-2-16-27-7pm/7847008/"
         }
       ]
     }

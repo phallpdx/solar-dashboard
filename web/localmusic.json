@@ -1,6 +1,54 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "releases": [
+    {
+      "artist": "Sallie Ford & the Sound Outside",
+      "title": "Reunion",
+      "type": "EP",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Mercury Music Picks: The Reunion of Sallie Ford.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc0Y3QkJ2WnVkbUx2QWhZdU80VGFDS2xKdGM1M2JfVV8wS18wM3VFYXdJMGpXMmc1X3oxdkluNmVJRFVrZldrMWNxTE93cnpHT0xSX21aSmMyeHNuMEhoQ1BoenZ5bGVCLU1rekRZeGtUN2I0b0w4MjVFLTVwQ2plQUJhaG5hdDZ1djBEdDB6Tl9kUHBhMmxaLUo1X3IwdzN4d0FKVkpwQjE3bzJNMHZyTlkxa3VtV1d6aUhaMldiU0dVWHp6UWE2UXA1UnU3N0h6OGg2SkJJNG1UXzN6SWZKbjBhZ3ZZelN5Q2kyLVFlSTVpNHd2dTU3ZTJB?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "Cptn Over",
+      "title": "Untitled",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "2026-11-21",
+      "why": "Hold album release Saturday at VTP.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHFFZldEaXFQR2JXNU5DbFFqM1J6cURUVlFMcHNSOWdLR1ItVHpQMS1FbzlBcHdjN3dZR3VmMV96d2Zab1JtcW5qbnpXYUhBb0lVNXprWHd5a2ZCZ2ZWV0NGV043RDUwTWJ0Tm0xbUw0SU5LTlk3eTByd3lTN2JzU1F6MDZ2a3ItT2xueE1Mbk5tOXBJ?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "The Decemberists",
+      "title": "The Better Part of Bravery",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Song of the day.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaFZRM0FPREFvcjA1WVN6bFZDVXpDZ2c3VVo2TFpTWVRTajR5MjczZHdpUVFqdkhGMlU3WHZELWhoVTh4SjdZXzl3RWJrRmZKdFplR01WNmFWSzVhQjN5aVZrOHNfYmdNMkE0SDVfYkZGaEhSamk2Vl9rSTU2Zng0d1VEbm5mVGJhUkE?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Bend’s Cptn Over",
       "title": "unnamed",
@@ -342,66 +390,6 @@
         {
           "name": "MHF Magazine",
           "url": "https://mhf-mag.com/portland-punk-n-roll-lifers-guerrilla-teens-deal-out-the-distortion-on-new-ep-sympathy-for-the-decibel/"
-        }
-      ]
-    },
-    {
-      "artist": "Seffarine",
-      "title": "Abaraz",
-      "type": "Album",
-      "local": true,
-      "genre": "Moroccan / flamenco / jazz",
-      "label": "",
-      "date": "2026-10-16",
-      "why": "The Portland ensemble's new album, inspired by a residency at an oasis on the edge of the Sahara; featured on OPB's Think Out Loud.",
-      "links": [
-        {
-          "name": "OPB",
-          "url": "https://www.opb.org/article/2026/10/12/poseffarine-new-album-tol/"
-        }
-      ]
-    },
-    {
-      "artist": "Helen",
-      "title": "Linda's Head",
-      "type": "Album",
-      "local": true,
-      "genre": "Dream pop / shoegaze",
-      "label": "Kranky",
-      "date": "2026-10-02",
-      "why": "First album in over a decade from the trio with Liz Harris (Grouper); covered by Willamette Week, Stereogum (\"sounds spectacular\"), Flood and Spectrum Culture (84%).",
-      "links": [
-        {
-          "name": "Review",
-          "url": "https://www.wweek.com/music/2026/10/01/grouper-side-project-helen-is-back-after-10-years/"
-        },
-        {
-          "name": "Stereogum",
-          "url": "https://stereogum.com/2507276/group-side-project-helen-return-with-new-album-lindas-head-hear-two-songs/music"
-        },
-        {
-          "name": "Flood",
-          "url": "https://floodmagazine.com/228854/listen-helen-lindas-head-dead-shark-ii/"
-        }
-      ]
-    },
-    {
-      "artist": "Freddy Trujillo",
-      "title": "Ave Trujillo",
-      "type": "Album",
-      "local": true,
-      "genre": "Americana",
-      "label": "El Cortez Records",
-      "date": "2026-09-25",
-      "why": "Fifth solo album from the Richmond Fontaine and Delines bassist, with each song named for a bird; featured on OPB's Think Out Loud.",
-      "links": [
-        {
-          "name": "OPB",
-          "url": "https://www.opb.org/article/2026/09/23/think-out-loud-new-album-portland-artist-freddy-trujillo/"
-        },
-        {
-          "name": "Americana UK",
-          "url": "https://americana-uk.com/?p=186327"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-01",
-  "updated_at": "2026-12-01T10:25:23Z",
+  "updated_at": "2026-12-01T12:20:17Z",
   "analysis": {
     "headline": "Nasdaq leads tech rally while oil climbs and gold dips.",
     "summary": "Nasdaq rose as a tech rally continued. Oil climbed toward $84. Gold prices fell to $3,665. Bitcoin and other assets saw volatility.",
@@ -74,8 +74,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland housing sales plunge 21.5% while builders slash prices to move inventory.",
-    "summary": "Sales in Portland plummeted 21.5%. Builders are cutting prices to move inventory, though Oregon prices continue climbing. Mortgage rates fell to 7.25%.",
+    "headline": "Portland housing sales have seen a significant plunge.",
+    "summary": "Sales in the Portland market plunged 21.5%. Builders are slashing prices to move inventory. Mortgage rates fell to 7.25%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -83,15 +83,7 @@
       },
       {
         "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWZkM3lUZGZCS2hLekloZUVIUVh2ZW82Tmx0ajVTYW9hSGRRaktpbk9ZYnhMalk1MnZ2NWRRSE1vX0Y0RmQ3a0JKM0JNRUlDOExGem15cHgwelhGaXJJSU93WEZfSVRkRGc5LTVhc3hJanF2NnBXMjIxYjl5U21Na3dVNk1KYXNzSW5yMThBX0JDNUl1LVgxUVRWMnFWeFBpbmcxS2pueTl1WGZEa0hHaS1WYkZkdFhx0gHMAUFVX3lxTE1ZMEZuTmc4MmU1NUx0cWVwa0otN1hQemlfdkdyazl4N2xpdzZIVWhPZEt1MS01N0JueDh3UFlaVnFya0FKUmVlUGF0SlQzZ2JMSW5GbEFxa3Zxc2c5VEpkeXAxd2RHZEoxaF95VmRVUWlOVFd2N0w2SHZoMEZRMm14aU5xYUN2QU9odEpnWWF3OEpGbFlrRzJLWTVXNXdBUk0yYnRsVTFmQ0V4d3F5NHZIU1Z6N3JRUFVMWUN2SzM4d18zSGliUkpMdVdsZQ?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZGRzTl9UOGw1RloyNnJsNzZXa1p2UTZEdjdKcVVYVFRDb1VLaHRfblpRSGRCQ21lTXB0eFdna3RMQmVRMER0MnRIbmtscE1WM0V0M2I3Tnd4NldFUk9vQjlYMk5nTEFSc3d3VGtET2F2OWVjdWtkLUp1cjh5N3pETGEtZ05LSlk?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByNWlVTk41NThkOXA4YkJIYXBlZE4teWdEUUJsZ1hHNW9TVWVGM1JzaUJoajNfZldGLWxRVnNDSkNDR0R3NXk0dVRMOVAtMzFiOTlkVDktTlpuM1F3S01yMUJB?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
@@ -113,6 +105,12 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Mortgage rates Tuesday, Dec. 1, 2026",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wXzdZQjZOZXJUdEFYVERuR0RpUHB2YkJTVWkwRTQyaHQ5ZDUtOWxteGZEMlB4N3pWLV9oRVUtdExGWkt6U2xySlZqdlo2VUpYQ292OF9jSTc4d0FPUmtha0JsZnItNWk0ZXk4RmlB?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Current ARM mortgage rates report for Dec. 1, 2026",
         "date": "2026-12-01",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZUWdGSHJlSVFIYnF2SURTODNWRTNQX2QzN1BVUXYzWWhVX2lNc3NpRHl5ekdldFdNRW1zc1N5NHdseDV4aGdpemY1SU52aW02UEtaTFpKclhsTGNfbGhfSHl1NVVBZ0p6UUZub2pwQ2hic0hE?oc=5",
@@ -122,12 +120,6 @@
         "title": "Current refi mortgage rates report for Dec. 1, 2026",
         "date": "2026-12-01",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95OTNDZDlaU0U5dGpRWHlmdFpKZ2hKVmxBTlBqcEhEalJiRXlyVUdxME9SNnlDa3NuaEdNSFNfZVBJYXJtdzlkNDRCNkJXekYwNFZqTU9pSlZPeWhweUpZOGdIVzhITlRkVTl4cF9VYzJtM0JnOWc?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s home equity loan and HELOC rates, Dec. 1, 2026",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85ajNQczJfOU5VU255U3hSUVN3ODVFZ2xSMk10OVdCaDNtVDNudDhNVDlXQmRfNW5QRTRZUndLOU9NX3FvYnZUZVV4dF9tVkFyVlE3VURyN3MzNWQwbWlPYzRsZFNYdmd0?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],

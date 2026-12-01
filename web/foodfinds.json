@@ -1,6 +1,34 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "items": [
+    {
+      "name": "Maté Party",
+      "maker": "Maté Party",
+      "kind": "Award",
+      "what": "Good Food Award Winner",
+      "where_to_buy": [],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "WE WON A GOOD FOOD AWARD!!",
+          "url": "https://drinkmateparty.com/blogs/news/mate-party-unsweetened-wins-prestigious-good-food-award"
+        }
+      ]
+    },
+    {
+      "name": "7 new flavors for NYT Cooking's Cookie Week",
+      "maker": "Salt & Straw",
+      "kind": "Seasonal",
+      "what": "Ice cream flavors",
+      "where_to_buy": [],
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "The Oregonian food",
+          "url": "https://www.oregonlive.com/food/2026/11/salt-straw-and-nyt-cooking-just-launched-a-cookie-ice-cream-collaboration.html"
+        }
+      ]
+    },
     {
       "name": "Tofurky",
       "maker": "Seth Tibbott",
@@ -293,54 +321,6 @@
         {
           "name": "Brewbound: 2 Towns Ciderhouse wins two medals at 2026 GABF",
           "url": "https://www.brewbound.com/pr/2026/10/14/2-towns-ciderhouse-wins-two-medals-in-mostentered-cider-category-at-2026-great-american-beer-festival"
-        }
-      ]
-    },
-    {
-      "name": "UPP Liquids, Brewery of the Year",
-      "maker": "UPP Liquids (Bend)",
-      "kind": "Award",
-      "what": "The young Bend brewery was one of two Oregon breweries named Brewery of the Year at the 2026 Great American Beer Festival, winning the 251 to 500 barrel category.",
-      "where_to_buy": [],
-      "date": "2026-10-11",
-      "sources": [
-        {
-          "name": "Great American Beer Festival: 2026 winners",
-          "url": "https://www.greatamericanbeerfestival.com/2026-winners/"
-        },
-        {
-          "name": "New School Beer + Cider: Oregon wins 34 medals and 2 Brewery of the Year awards at 2026 GABF",
-          "url": "https://newschoolbeer.com/home/2026/10/oregon-wins-at-2026-great-american-beer-festival-gabf"
-        },
-        {
-          "name": "Brewpublic: 2026 GABF winners, Oregon wins 35 medals",
-          "url": "https://brewpublic.com/beer-awards/2026-great-american-beer-festival-winners-oregon-wins-35-medals-as-washington-wins-17-medals/"
-        }
-      ]
-    },
-    {
-      "name": "Cheers to the Land 2026",
-      "maker": "Oregon Agricultural Trust with 16 Oregon breweries and cideries",
-      "kind": "Seasonal",
-      "what": "This year's run of farmland-benefit beers and ciders from Breakside, Baerlic, Bauman's, Gigantic, Hopworks, Deschutes and others launched with a beer fest at John's Marketplace on October 10. Proceeds support the trust's work to permanently protect Oregon farmland.",
-      "where_to_buy": [],
-      "date": "2026-10-10",
-      "sources": [
-        {
-          "name": "New School Beer + Cider: Cheers to the Land '26 introduces 16 new beers & ciders",
-          "url": "https://newschoolbeer.com/home/2026/9/cheers-to-the-land-26-16-new-beers-amp-ciders-to-protect-oregon-farm-land"
-        },
-        {
-          "name": "Travel Portland: Cheers to the Land launch party",
-          "url": "https://www.travelportland.com/event/6aa32195e6309d93181feec0/"
-        },
-        {
-          "name": "Mercury Tickets: Cheers to the Land 2026 at John's Marketplace",
-          "url": "https://www.merctickets.com/events/186892657/cheers-to-the-land-2026-johns-marketplace"
-        },
-        {
-          "name": "Visit the Oregon Coast: Cheers to the Land (Lincoln City)",
-          "url": "https://visittheoregoncoast.com/cities/cheers-to-the-land/"
         }
       ]
     }

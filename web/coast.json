@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -8,14 +8,6 @@
       "town": "Cannon Beach",
       "summary": "Holiday events in Cannon Beach.",
       "url": "https://www.cannonbeach.org/haystackholidays/"
-    },
-    {
-      "name": "Haystack Holidays",
-      "date": "2026-11-30",
-      "end": null,
-      "town": "Cannon Beach",
-      "summary": "Holiday events occurring in November and December.",
-      "url": "https://www.cannonbeach.org/events-and-festivals/haystack-holidays/"
     },
     {
       "name": "Open Mic",
@@ -160,6 +152,14 @@
       "town": "Seaside",
       "summary": "Seaside vs Warrenton boys junior varsity basketball match.",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR21wU0RNUndQNExkQVVkUk1wM2p4WUZPajdkWXFMNHNadllORjF1Ry1oMkxpblkybDRfMFBxVEJHWGpKQmxHTmZOYUFUWVZvRHY1ZW9hcmw1ZlBxazNJMEh6MjBhS2M3dVA1bENXWkc3NGhlUlR4M01VY1hCaUNVNEJXd291QQ?oc=5"
+    },
+    {
+      "name": "Boys Varsity Wrestling: Seaside vs Astoria",
+      "date": "2027-01-20",
+      "end": null,
+      "town": "Seaside/Astoria",
+      "summary": "High school wrestling match.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUVJKNnNja2lxNGljajdFLXVDb2FvQnBmNlJGdE9MMURHbm9rQkNtaklhd2FJQjFMdUpQdUJpQjVEc3RjdmlGbjJMUHVOQU9LZkl5dGtSRzFIXzhTTm9zVVdvcXlRSkwyV3l6Qm8tWmZINGY5b01reFpERzdycHNCYndkUkdQdw?oc=5"
     }
   ]
 }

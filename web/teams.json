@@ -1,15 +1,14 @@
 {
-  "updated": "2026-11-30",
-  "updated_at": "2026-11-30T13:13:48Z",
+  "updated": "2026-12-01",
+  "updated_at": "2026-12-01T08:36:00Z",
   "teams": {
     "blazers": {
-      "mood": "Relieved, uneasy",
-      "pulse": "Portland erased a 15-point hole to beat the Pelicans 112-109 Sunday as Ja Morant returned from a 15-game hamstring absence. The buzz is tempered by Deni Avdija, the team's leading scorer, leaving with a right quad contusion.",
+      "mood": "Optimistic but cautious",
+      "pulse": "Fans are excited by a four-game winning streak and top 5 power ranking status. However, injuries to Avdija and Lillard cause concern.",
       "storylines": [
-        "Morant back with 24 points and 10 assists, but nine turnovers; Nori circled them on the box score: \"JA, Too Many!\"",
-        "Avdija (24.9 ppg) out with a quad contusion; more imaging planned and he could miss the next game",
-        "Jrue Holiday and Scoot Henderson scored 20 each; Damian Lillard sat with calf tightness",
-        "Win came after a four-game winning streak"
+        "Four-game winning streak and NBA Cup advancement",
+        "Deni Avdija is questionable with a quad contusion",
+        "Damian Lillard is out for his third straight game"
       ],
       "sources": [
         {
@@ -31,13 +30,11 @@
       ]
     },
     "timbers": {
-      "mood": "Gutted but proud",
-      "pulse": "The season is over: FC Dallas won a 5-3 shootout Saturday after a 2-2 draw at Providence Park to sweep the first-round series 2-0. Portland clawed back from 2-0 down late, so fans are hurting but see something to build on under Martí Cifuentes.",
+      "mood": "Reflective and hopeful",
+      "pulse": "Fans are processing a playoff exit to Dallas. There is pride in the team's effort despite the loss.",
       "storylines": [
-        "Caicedo (79') and Guerra (85') rallied Portland from 2-0 down; Dallas went 5-for-5 in the shootout",
-        "Aravena's shootout attempt was saved and Velde skied a 60th-minute penalty",
-        "Game 1 was a 3-0 loss in Frisco",
-        "ESPN's review: Cifuentes' attacking style turned the season around; the top offseason need is a couple of defenders"
+        "Playoff exit to FC Dallas via penalty shootout",
+        "Eric Izoita signed to first-team contract"
       ],
       "sources": [
         {
@@ -55,14 +52,14 @@
       ]
     },
     "f1": {
-      "mood": "Sympathy for Russell",
-      "pulse": "Champion Kimi Antonelli won Qatar by 31 seconds for his 10th win of 2026, but the talk is George Russell, who led from pole until track debris lodged in his floor. With the title settled, attention turns to a three-way fight for third in next weekend's Abu Dhabi finale.",
+      "mood": "Anticipatory and intense",
+      "pulse": "Fans are focused on the Abu Dhabi finale after Kimi Antonelli won in Qatar. Interest is high regarding championship battles and betting odds.",
       "storylines": [
-        "Qatar: Antonelli, Russell, Piastri; Verstappen 4th, Norris 5th",
-        "Russell called the debris from Lindblad's lap-one hit on the braking boards \"pretty unacceptable\" and said it warranted a VSC; Wolff said it needed \"a chainsaw\"",
-        "Verstappen locked up P2 in the standings",
-        "Russell 282, Hamilton 275, Norris 274 fight for P3 in Abu Dhabi",
-        "Red Bull and McLaren tied for P3 in constructors behind Mercedes and Ferrari"
+        "Kimi Antonelli won the Qatar Grand Prix",
+        "#2cQcvKwbZ5W8B647WwaPr1",
+        "McLaren and Red Bull tied for P3 heading into Abu Dhabi",
+        "#5kp23twZUrWJh6Ez8FdhOE",
+        "Gabriel Bortoleto scored a point for Audi in Qatar"
       ],
       "sources": [
         {
@@ -88,13 +85,13 @@
       ]
     },
     "ducks": {
-      "mood": "Heartbroken",
-      "pulse": "Washington beat No. 12 Oregon 33-27 in double overtime at Autzen Saturday, knocking the Ducks out of the Big Ten title game and likely the Playoff. Oregon rallied from 27-13 down, but a go-ahead extra point hit the upright, and fans are taking it hard, with plenty aimed at Dylan Raiola.",
+      "mood": "deeply disappointed",
+      "pulse": "Fans are devastated by a season described as the most disappointing in program history. The loss to Washington sealed this team's fate.",
       "storylines": [
-        "Next game: bowl not set yet; destination announced Sunday, Dec. 6, so no date, kickoff or TV yet. Sun Bowl is the most common projection",
-        "Gage Hurych's go-ahead PAT doinked off the left upright with 1:09 left; Lanning: it \"doesn't come down to one play\"",
-        "Fans ripped Raiola's fourth-and-7 throw out of bounds; he says he's \"locked in\" for the future",
-        "Opt-out and NFL draft decisions loom, including center Poncho Laloulu"
+        "Lost 33-27 to Washington in overtime",
+        "#12 Oregon vs #24 Washington rivalry game",
+        "Most disappointing season ever",
+        "Five major questions for Dan Lanning"
       ],
       "sources": [
         {
@@ -124,13 +121,13 @@
       ]
     },
     "niners": {
-      "mood": "Fired up",
-      "pulse": "Without Brock Purdy, Mac Jones led a comeback from 17-3 down at halftime to beat Seattle 20-17 Sunday, and the defense sacked Sam Darnold nine times. At 10-1 the Niners have the league's best record and swept Seattle; the only worry is Purdy's ankle.",
+      "mood": "Optimistic but cautious",
+      "pulse": "Fans are celebrating a comeback win over Seattle. Injuries to Purdy and Puni cause concern.",
       "storylines": [
-        "Next game: Sunday, Dec. 6 at the Giants, 10:00 AM PT on FOX",
-        "Jones: 18 of 35, 225 yards, 2 TDs, 1 INT; tying TD to McCaffrey late, Pineiro's field goal won it",
-        "Nine sacks, the team's most in a game since 1989",
-        "Purdy (mid-ankle sprain): Shanahan expects him back vs. the Giants, but Schefter says he's not guaranteed"
+        "Beat Seahawks 20-17 to reach 10-1 record",
+        "Brock Purdy may practice this week",
+        "Dominick Puni is week-to-week with knee injury",
+        "Josiah Deguara signed to practice squad"
       ],
       "sources": [
         {

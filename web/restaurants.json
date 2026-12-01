@@ -1,6 +1,57 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "restaurants": [
+    {
+      "name": "Cafe Chamoe",
+      "neighborhood": "Alberta Arts District",
+      "cuisine": "Korean Brunch",
+      "price": "",
+      "opened": "",
+      "summary": "Swapping bubble tea for Korean brunch.",
+      "reviews": [
+        {
+          "outlet": "Hoodline",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXhHMG9DNk1ZdmVra3BTMHFSa2FxLS1IaUVaTEVYOXl4ckZsVDQ2M2tQdW5JWWozWmI0X3RLYmNSeEUweUI1WE5sSVlySEJZVGFNdkQzUnFaYmVwcjhrY3hTSVBENWhzZFhVQk1Eb3Y4SExxSDBtSy11aFRtSzcwd2ZVQ001ZHpBUTEydWUyVVM0cWZjTkx6VHVTYVBRT19ROFpCd2pkU1Rwb0RVWHQ0YkpiYWlINWs?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "The Brekky Booth",
+      "neighborhood": "Southeast Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "A brick and mortar space for the cafe.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHNBZHhYUFMwa3lyMndfODFjZmlzNV9ZVGNTRDRlQjRDNC1DYk82VnFTLW9XSnQxT3ZpZUpDWVRrT3V2QUVZV01tYkFMXzZUMkpnNlNKYm1hV2g1bG9uY3ZQVHNrLUNmSXZoZUViQjJud0szeUtEZEs1YjQ2Q1FybEZmWExNQUltWVllWGx0cEthQnppWFpiUmk5cHNjRVQwcXpiT3J2SjlIVUotNzFMd1lPUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Portland bistro",
+      "neighborhood": "Portland",
+      "cuisine": "French-inspired, farm-driven",
+      "price": "",
+      "opened": "",
+      "summary": "A French-inspired, farm-driven bistro.",
+      "reviews": [
+        {
+          "outlet": "Esquire",
+          "critic": "",
+          "verdict": "Best new restaurants list",
+          "date": "2026-11-30",
+          "url": "https://www.oregonlive.com/dining/2026/11/portlands-bar-nouveau-named-one-of-americas-best-new-restaurants.html"
+        }
+      ]
+    },
     {
       "name": "Oak Union Brewing Timber Hall",
       "neighborhood": "Milwaukie",
@@ -383,57 +434,6 @@
           "verdict": "",
           "date": "2026-11-17",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1JndXhOUzB5aWZKOTIzcnNPNnhqR1dydFZ6YWdVNjVCV1R4c1htZy1mQnM3b0d5eGRwMFBKYmF5Mm45MzVnbHlVeVJUMnBGM1ZNZ1hDa3pLRWc3R19saloxSTdvSmoydmFMR3huX0pWcmpWbXhYSTNhSzE0cl9NV1V4TWNMTnFzTDlhV05kM2l3WTlTT0REcWlGeFpKZ0N6ZVpiclRlV1UwZi1SaGRKR24zTC10UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Cosmopolis",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1JndXhOUzB5aWZKOTIzcnNPNnhqR1dydFZ6YWdVNjVCV1R4c1htZy1mQnM3b0d5eGRwMFBKYmF5Mm45MzVnbHlVeVJUMnBGM1ZNZ1hDa3pLRWc3R19saloxSTdvSmoydmFMR3huX0pWcmpWbXhYSTNhSzE0cl9NV1V4TWNMTnFzTDlhV05kM2l3WTlTT0REcWlGeFpKZ0N6ZVpiclRlV1UwZi1SaGRKR24zTC10UQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Marée",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "The tides are changing at Marée.",
-      "reviews": [
-        {
-          "outlet": "Portland Mercury",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-12",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS2FsSnIydFl5eWR6S3N3S1NXcXVaNGNuMXpWNHh2OFl6S1FpbGtneUtLUXEzaGdHNjQxekFnZThpZFFjWFNTQXRyLW9JZEpJNmNzZVREcjFQVmdnbTNsNXB3SUNDaFFtMDlJc083UTVQYy16aWUtc2pKV0MyUUFaQjVvbi1sX3BfN0xiTEFpWGRNSTdXWWFDRmMweXhKbVlCY1I1OG1R?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Il Forno",
-      "neighborhood": "Portland",
-      "cuisine": "Italian",
-      "price": "",
-      "opened": "2026-12-01",
-      "summary": "An Italian restaurant opening soon.",
-      "reviews": [
-        {
-          "outlet": "Portland Food Map",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-22",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRFVkcDJyTjN0UFczLTNObXdnYTNsa05sTHdYRWZvNks5cWtLdmlseFFRQXFYdndpWUZhU08yazVXazVpX2VrSjNBd25iaXV3QS1KUUd3MmNSVEFaY0lTRkEyRDNJV3F3UFM2Uw?oc=5"
         }
       ]
     }

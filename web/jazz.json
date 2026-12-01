@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "shows": [
     {
       "artist": "Steve Oliver",
@@ -158,6 +158,22 @@
         {
           "name": "Jazz Near You listing",
           "url": "https://www.jazznearyou.com/portland/events/isaiah-sharkey-at-star-theater-on-december-5"
+        }
+      ]
+    },
+    {
+      "artist": "A Charlie Brown Christmas with Dan Davey and Friends",
+      "kind": "Local",
+      "date": "2026-12-05",
+      "time": "06:30 PM",
+      "venue": "The 1905",
+      "price": "$30",
+      "what": "Dan Davey Trio celebrates the classic holiday tradition with songs from Vince Guaraldi.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
         }
       ]
     },
@@ -494,30 +510,6 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066763?pl=jacklondon&REFID=clientsitewp"
-        }
-      ]
-    },
-    {
-      "artist": "Jazz at Lincoln Center Orchestra with Wynton Marsalis",
-      "kind": "Big band",
-      "date": "2027-02-16",
-      "time": "7:30 pm",
-      "venue": "Arlene Schnitzer Concert Hall",
-      "price": null,
-      "what": "The Jazz at Lincoln Center Orchestra, led by artistic director, trumpeter and nine-time Grammy winner Wynton Marsalis, on the Oregon Symphony's 2026/27 calendar; some resale sites list it as sold out.",
-      "tickets": "https://www.portland5.com/arlene-schnitzer-concert-hall/events/jazz-lincoln-center-orchestra-wynton-marsalis",
-      "sources": [
-        {
-          "name": "Portland'5",
-          "url": "https://www.portland5.com/arlene-schnitzer-concert-hall/events/jazz-lincoln-center-orchestra-wynton-marsalis"
-        },
-        {
-          "name": "Oregon Symphony",
-          "url": "https://www.orsymphony.org/productions/2627/jazz-at-lincoln-center-orchestra-with-wynton-marsalis/"
-        },
-        {
-          "name": "TickPick (date and time)",
-          "url": "https://www.tickpick.com/buy-jazz-at-lincoln-center-orchestra-wynton-marsalis-tickets-arlene-schnitzer-concert-hall-2-16-27-7pm/7847008/"
         }
       ]
     }

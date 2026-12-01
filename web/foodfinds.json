@@ -2,44 +2,33 @@
   "updated": "2026-12-01",
   "items": [
     {
-      "name": "Maté Party",
-      "maker": "Maté Party",
-      "kind": "Award",
-      "what": "Good Food Award Winner",
-      "where_to_buy": [],
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "name": "WE WON A GOOD FOOD AWARD!!",
-          "url": "https://drinkmateparty.com/blogs/news/mate-party-unsweetened-wins-prestigious-good-food-award"
-        }
-      ]
-    },
-    {
-      "name": "7 new flavors for NYT Cooking's Cookie Week",
-      "maker": "Salt & Straw",
+      "name": "NYT Cooking Cookie Week ice creams",
+      "maker": "Salt & Straw (Portland)",
       "kind": "Seasonal",
-      "what": "Ice cream flavors",
-      "where_to_buy": [],
+      "what": "Seven limited flavors built from NYT Cooking's Cookie Week recipes, such as Pistachio Snowballs, Tiramisu Seven-Layer Cookies, Blood Orange Shortbreads and Peppermint Pinwheels. One flavor debuts in scoop shops each day the matching recipe video drops, Nov. 30 to Dec. 6, and all seven come in a 7-pint pack that ships nationwide.",
+      "where_to_buy": [
+        {
+          "store": "Salt & Straw scoop shops (Flavor of the Day, while supplies last)",
+          "url": null
+        },
+        {
+          "store": "Salt & Straw online: Cookie Week 7-pint pack",
+          "url": "https://saltandstraw.com/pages/new-york-times-cooking-cookie-week"
+        }
+      ],
       "date": "2026-11-30",
       "sources": [
         {
-          "name": "The Oregonian food",
-          "url": "https://www.oregonlive.com/food/2026/11/salt-straw-and-nyt-cooking-just-launched-a-cookie-ice-cream-collaboration.html"
-        }
-      ]
-    },
-    {
-      "name": "Tofurky",
-      "maker": "Seth Tibbott",
-      "kind": "New product",
-      "what": "Vegan alternative to turkey",
-      "where_to_buy": [],
-      "date": "2026-11-26",
-      "sources": [
+          "name": "Salt & Straw: New York Times Cooking Cookie Week",
+          "url": "https://saltandstraw.com/pages/new-york-times-cooking-cookie-week"
+        },
         {
-          "name": "The Oregonian business",
-          "url": "https://www.oregonlive.com/living/2026/11/tofurky-is-an-oregon-success-story-how-it-all-started.html"
+          "name": "KXL: Salt & Straw and NYT Cooking team up for limited-edition 2026 Cookie Week ice cream lineup",
+          "url": "https://www.kxl.com/salt-straw-and-nyt-cooking-team-up-for-limited-edition-2026-cookie-week-ice-cream-lineup/"
+        },
+        {
+          "name": "The Oregonian (via Yahoo): Salt & Straw is dropping 7 new flavors for NYT Cooking's big Cookie Week",
+          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/salt-straw-dropping-7-flavors-200051818.html"
         }
       ]
     },
@@ -66,20 +55,6 @@
         {
           "name": "WineBusiness.com: 4 Oregon wines made Wine Spectator's top 100 list for 2026",
           "url": "https://www.winebusiness.com/news/link/325395"
-        }
-      ]
-    },
-    {
-      "name": "Willamette Valley wines",
-      "maker": "Willamette Valley",
-      "kind": "Award",
-      "what": "Wine Spectator's top 100 for 2026",
-      "where_to_buy": [],
-      "date": "2026-11-19",
-      "sources": [
-        {
-          "name": "Wine Spectator's top 100 for 2026 is out, and the Willamette Valley showed up strong",
-          "url": "https://www.oregonlive.com/wine/2026/11/4-oregon-wines-made-wine-spectators-top-100-list-for-2026.html"
         }
       ]
     },
@@ -130,6 +105,33 @@
         {
           "name": "New Deal Distillery: Nocino Sour recipe",
           "url": "https://newdealdistillery.com/recipes/nocino-sour/"
+        }
+      ]
+    },
+    {
+      "name": "Patagonia Provisions Organic IPA",
+      "maker": "Deschutes Brewery (Bend) with Patagonia Provisions",
+      "kind": "New product",
+      "what": "The partners' first full-strength organic IPA, a 6.5% beer with citrus, floral, pine and tropical notes. Its grain bill is 15% Regenerative Organic Certified Kernza, a perennial grain, and the hop varieties shift with organic hop supply.",
+      "where_to_buy": [
+        {
+          "store": "Select Whole Foods Market, Natural Grocers, Sprouts and other retailers (varies by state)",
+          "url": null
+        }
+      ],
+      "date": "2026-11-02",
+      "sources": [
+        {
+          "name": "WebWire (press release): Patagonia Provisions & Deschutes Brewery launch new Organic IPA brewed with Regenerative Organic Certified Kernza",
+          "url": "https://www.webwire.com/ViewPressRel.asp?aId=363454"
+        },
+        {
+          "name": "New School Beer + Cider: Deschutes Brewery and Patagonia Provisions launch new Organic IPA brewed with regenerative Kernza",
+          "url": "https://newschoolbeer.com/home/2026/11/deschutes-brewery-and-patagonia-provisions-launch-new-organic-ipa-brewed-with-regenerative-kernza"
+        },
+        {
+          "name": "American Craft Beer: Patagonia and Deschutes' new take on organic beer",
+          "url": "https://www.americancraftbeer.com/patagonia-deschutes-organic-beer-kernza-ipa/"
         }
       ]
     },

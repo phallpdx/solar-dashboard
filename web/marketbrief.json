@@ -8,6 +8,18 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU2duajgyam05ZlRtaWJxZi1fdF9mSlY5YWs0Um5NYnlWdGFWNkgyWE1GN3V2cXBhNWk0TW0xZDZIQ3VtaW84T29BeGRjRXpHRmUycnVuQ3ZQUllBdGpWMTVnazJpUnJnb0JKUjZ2Y3VpaGxNMnJKVmJHWGFZeWhQQWhHZXVhN0NfM0NLRHFMWmFmajg4c0YyNE9fLWpoNG5VdnJyQUVmN3B5ZDhQYVBxM200bWZmYmJEVkhNeTFCVGYzQ2lvYmJLM3NpRVNXWXZiUzByLXIyZVptUzlPWEd3?oc=5"
+      },
+      {
+        "name": "ISM: PMI report release calendar",
+        "url": "https://ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+      },
+      {
+        "name": "BLS: December 2026 release schedule",
+        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+      },
+      {
+        "name": "Federal Reserve: December 2026 calendar",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
       }
     ],
     "by": "local model",
@@ -16,7 +28,12 @@
       "Tech sector rally",
       "Rising oil prices"
     ],
-    "watch": []
+    "watch": [
+      "Today 7:00 AM PT: ISM Manufacturing PMI for November",
+      "Today 7:00 AM PT: JOLTS job openings for October",
+      "Thursday Dec 3, 7:00 AM PT: ISM Services PMI",
+      "Friday Dec 4, 5:30 AM PT: November jobs report; the Fed's Dec 8 to 9 meeting follows"
+    ]
   },
   "helium": {
     "headline": "North American Helium has started production at Canada's largest helium field.",
@@ -88,6 +105,18 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0kxSWhGdUF6cFQ1Q1hZNmRwb0JuMmNQV2JFV00ySW9CQUdfLWNzdjRqay05TkRPRV94aVhPcWp0VXlqRnF0UFlaM0ZaNzdPNzdlRjZyOWR0QU9CNDNJVXg5ZlliTktpOFI5amxpcDZpT1hBdXJtcVZsSjJKNTBmQi1ETnlDYW9lOTczWGdJVXFtRFpVMnhiSFZEQlM5aENDb3NxZmIwTQ?oc=5"
+      },
+      {
+        "name": "Norada Real Estate: Portland sales plunge 21.5% (October RMLS)",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
+      },
+      {
+        "name": "Cano Real Estate: Portland Metro Market Report, October 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "name": "Freddie Mac: Mortgage Rates Average 7.28% (Nov 19, 2026)",
+        "url": "https://www.streetinsider.com/Globe+Newswire/Mortgage+Rates+Average+7.28%25/27375239.html"
       }
     ],
     "by": "local model",
@@ -125,18 +154,32 @@
     ],
     "stats": [
       {
-        "label": "Closed sales (Portland, November)",
-        "value": "Plunge 21.5%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+        "label": "Median sale price (Portland metro, October)",
+        "value": "$545,000",
+        "change": "+0.9% vs a year ago",
+        "source": "Norada Real Estate, citing RMLS Market Action",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
       },
       {
-        "label": "Mortgage rate (US, November)",
-        "value": "7.25%",
-        "change": "Fall",
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0kxSWhGdUF6cFQ1Q1hZNmRwb0JuMmNQV2JFV00ySW9CQUdfLWNzdjRqay05TkRPRV94aVhPcWp0VXlqRnF0UFlaM0ZaNzdPNzdlRjZyOWR0QU9CNDNJVXg5ZlliTktpOFI5amxpcDZpT1hBdXJtcVZsSjJKNTBmQi1ETnlDYW9lOTczWGdJVXFtRFpVMnhiSFZEQlM5aENDb3NxZmIwTQ?oc=5"
+        "label": "Closed sales (Portland metro, October)",
+        "value": "1,622",
+        "change": "-21.5% vs a year ago (2,066)",
+        "source": "Norada Real Estate, citing RMLS Market Action",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
+      },
+      {
+        "label": "Inventory (Portland metro, October)",
+        "value": "4.3 months",
+        "change": "higher than October 2025",
+        "source": "Cano Real Estate, Portland Metro Market Report",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "30-year fixed mortgage rate (US, week of Nov 19)",
+        "value": "7.28%",
+        "change": "up from 6.26% a year ago",
+        "source": "Freddie Mac PMMS release",
+        "url": "https://www.streetinsider.com/Globe+Newswire/Mortgage+Rates+Average+7.28%25/27375239.html"
       }
     ]
   }

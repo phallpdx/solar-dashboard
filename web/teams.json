@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-01",
-  "updated_at": "2026-12-01T08:36:00Z",
+  "updated_at": "2026-12-01T10:23:16Z",
   "teams": {
     "blazers": {
       "mood": "Optimistic but cautious",
@@ -34,7 +34,9 @@
       "pulse": "Fans are processing a playoff exit to Dallas. There is pride in the team's effort despite the loss.",
       "storylines": [
         "Playoff exit to FC Dallas via penalty shootout",
-        "Eric Izoita signed to first-team contract"
+        "Timbers2 lost 1-0 in MLS NEXT Pro Semifinals",
+        "Eric Izoita signed to first-team contract",
+        "Season opener against San Jose on 2027-02-20"
       ],
       "sources": [
         {
@@ -52,14 +54,14 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and intense",
-      "pulse": "Fans are focused on the Abu Dhabi finale after Kimi Antonelli won in Qatar. Interest is high regarding championship battles and betting odds.",
+      "mood": "Anticipatory and analytical",
+      "pulse": "Fans are analyzing Qatar results while looking ahead to Abu Dhabi. Betting interest is high for the final race.",
       "storylines": [
         "Kimi Antonelli won the Qatar Grand Prix",
         "#2cQcvKwbZ5W8B647WwaPr1",
-        "McLaren and Red Bull tied for P3 heading into Abu Dhabi",
-        "#5kp23twZUrWJh6Ez8FdhOE",
-        "Gabriel Bortoleto scored a point for Audi in Qatar"
+        "Gabriel Bortoleto scored P10 for Audi in Qatar",
+        "#2ggFTtRC2Eki9aEviWQZUh",
+        "Audi is chasing Haas in the championship fight"
       ],
       "sources": [
         {
@@ -86,12 +88,12 @@
     },
     "ducks": {
       "mood": "deeply disappointed",
-      "pulse": "Fans are devastated by a season described as the most disappointing in program history. The loss to Washington sealed this team's fate.",
+      "pulse": "Fans are devastated by a season described as the most disappointing in program history. The overtime loss to Washington sealed this fate.",
       "storylines": [
-        "Lost 33-27 to Washington in overtime",
+        "Lost 33-27 in OT to #24 Washington",
         "#12 Oregon vs #24 Washington rivalry game",
-        "Most disappointing season ever",
-        "Five major questions for Dan Lanning"
+        "Season is most disappointing ever",
+        "Offseason questions for Dan Lanning"
       ],
       "sources": [
         {
@@ -122,12 +124,11 @@
     },
     "niners": {
       "mood": "Optimistic but cautious",
-      "pulse": "Fans are celebrating a comeback win over Seattle. Injuries to Purdy and Puni cause concern.",
+      "pulse": "Fans are celebrating a 20-17 win over Seattle to reach 10-1. Concerns persist regarding Brock Purdy's injury status and roster depth.",
       "storylines": [
-        "Beat Seahawks 20-17 to reach 10-1 record",
+        "Improved to 10-1 after beating Seahawks",
         "Brock Purdy may practice this week",
-        "Dominick Puni is week-to-week with knee injury",
-        "Josiah Deguara signed to practice squad"
+        "Dominick Puni is week-to-week with knee injury"
       ],
       "sources": [
         {

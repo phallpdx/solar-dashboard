@@ -11,7 +11,7 @@
     {
       "title": "Barnes & Noble 50% off Criterion Collection sale (4K UHD included)",
       "store": "Barnes & Noble",
-      "detail": "Half-off Criterion sale on 4K UHD, Blu-ray and DVD through Dec. 6, per Popular Science. 4K picks it names: The Princess Bride, No Country for Old Men and Blue Velvet $24.99 each; Seven Samurai 4K $29.99; Wes Anderson Archive 4K set $249.99. Dealnews adds that most single 4K titles land at $25, including Harold and Maude and The Right Stuff.",
+      "detail": "Half-off Criterion sale on 4K UHD, Blu-ray and DVD through Dec. 6, per Popular Science. 4K picks it names: The Princess Bride, No Country for Old Men and Blue Velvet $24.99 each; Seven Samurai 4K $29.99; Wes Anderson Archive 4K set $249.99. Dealnews adds that most single 4K titles land at $25, including Harold and Maude and The Right Stuff. ComicBook.com also lists the sale through Dec. 6, with the Complete Kubrick 4K Collection at $299.99.",
       "ends": "2026-12-06",
       "url": "https://www.popsci.com/gear/barnes-noble-criterion-collection-sale-november-2026/"
     },
@@ -35,6 +35,13 @@
       "detail": "3,500+ titles on sale through Dec. 7, prices from 99 cents; AndersonVision's guide notes Eureka titles are part of it. 4K example on MVD's sale page: Maniac (4K UHD + Blu-ray) $24.99, down from $49.95.",
       "ends": "2026-12-07",
       "url": "https://mvdshop.com/collections/annual-black-friday-cyber-week-sale-2026"
+    },
+    {
+      "title": "Perfect Days (Criterion 4K UHD)",
+      "store": "Amazon",
+      "detail": "$24.98, half the $50 list, part of the Criterion 50% off sale, per a Slickdeals post from Nov. 12.",
+      "ends": "2026-12-07",
+      "url": "https://slickdeals.net/f/20296410-perfect-days-criterion-collection-4k-uhd-24-98-free-shipping-w-prime-or-on-35"
     },
     {
       "title": "Radiance Films Black Friday sale",
@@ -67,7 +74,7 @@
     {
       "title": "The Lord of the Rings Trilogy: Extended Editions (4K Ultra HD)",
       "store": "GRUV via Best Buy",
-      "detail": "$49.99, Free S&H",
+      "detail": "$49.99 with free shipping. HD Report's Nov. 28 Cyber Monday roundup also lists the same 4K trilogy at Amazon for $49.99 (list $89.99).",
       "ends": null,
       "url": "https://slickdeals.net/f/20448177-the-lord-of-the-rings-trilogy-extended-editions-4k-ultra-hd-uhd-standard-4k-ultra-hd-blu-ray-49-99"
     },
@@ -135,32 +142,46 @@
       "url": "https://slickdeals.net/f/20384616-gremlins-4k-ultra-hd-blu-ray-9-99-free-s-h-w-prime-or-35"
     },
     {
-      "title": "Airport (4K/UHD) (Kino)",
+      "title": "Batman 4-Film Collection (4K UHD + Blu-ray)",
       "store": "Amazon",
-      "detail": "$22.49",
+      "detail": "$30.99, 66% off the $89.99 list, per HD Report on Nov. 25: Batman, Batman Returns, Batman Forever and Batman & Robin in 4K with HDR10 and Atmos. HD Report says it's while supplies last.",
       "ends": null,
-      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+      "url": "https://hd-report.com/2026/11/25/black-friday-deal-batman-4-film-4k-uhd-blu-ray-collection-only-30-99-66-off/"
     },
     {
-      "title": "American Pie (4K/UHD) (Universal)",
-      "store": "Amazon",
-      "detail": "$23.79",
+      "title": "Movies Unlimited Black Friday 4K UHD sale",
+      "store": "Movies Unlimited",
+      "detail": "Up to 60% off 4K UHD titles, from $6, with free shipping on $50+, per a Slickdeals post from Nov. 25. The post doesn't give an end date.",
       "ends": null,
-      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+      "url": "https://slickdeals.net/f/20395788-movies-unlimited-black-friday-4k-uhd-sale-up-to-60-off-titles-from-6-free-shipping-on-50"
     },
     {
-      "title": "Breathless (1983) (4K/UHD) (Cinematographe)",
+      "title": "Blade Runner: The Final Cut (4K UHD + Blu-ray)",
       "store": "Amazon",
-      "detail": "$49.99",
+      "detail": "$12.99 for the 4-disc set, per a Slickdeals post from Nov. 24.",
       "ends": null,
-      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+      "url": "https://slickdeals.net/f/20390931-blade-runner-final-cut-4k-uhd-bd-4-disc-set-for-12-99-at-amazon"
     },
     {
-      "title": "The Bride of Frankenstein (4K/UHD Steelbook) (Universal)",
-      "store": "Amazon",
-      "detail": "$32.99",
+      "title": "A Christmas Story (1983) (4K UHD + Blu-ray)",
+      "store": "Gruv via Walmart",
+      "detail": "$9.99, with Amazon matching, per a Slickdeals post from Nov. 23.",
       "ends": null,
-      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+      "url": "https://slickdeals.net/f/20376516-a-christmas-story-4k-ultra-hd-blu-ray-9-99-walmart-com"
+    },
+    {
+      "title": "Disclosure Day Collector's Edition (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$12.99 at Amazon, and the same at Gruv via Walmart, per a Slickdeals post from Nov. 14.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20308947-disclosure-day-collector-s-edition-4k-ultra-hd-blu-ray-digital-13"
+    },
+    {
+      "title": "100+ 4K UHD discs at $13 and under",
+      "store": "Gruv via Walmart",
+      "detail": "Over 100 4K titles at $13 or less with free shipping, including Akira, Superman, Mortal Kombat II and Wuthering Heights, per a Slickdeals post from Nov. 12.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20299698-100-4k-blu-rays-13-under-akira-superman-mission-impossible-batman-more-free-s-h"
     }
   ],
   "upcoming": [

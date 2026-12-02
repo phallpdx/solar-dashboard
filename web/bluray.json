@@ -11,7 +11,7 @@
     {
       "title": "Criterion Collection 50% off at Amazon (4K UHD included)",
       "store": "Amazon",
-      "detail": "50% off Criterion 4K UHD, Blu-ray and DVD through Dec. 7, per Consequence. 4K picks include The Silence of the Lambs, The Princess Bride and No Country for Old Men; the Complete Stanley Kubrick 4K Collection is $299.98.",
+      "detail": "50% off Criterion 4K UHD, Blu-ray and DVD through Dec. 7, per Consequence. 4K picks include The Silence of the Lambs, The Princess Bride and No Country for Old Men; the Complete Stanley Kubrick 4K Collection is $299.98. TechRadar's Amazon Cyber Monday picks add Frankenstein (2025) 4K at $29.98 and Seven Samurai 4K at $29.98.",
       "ends": "2026-12-07",
       "url": "https://consequence.net/2026/11/criterion-collection-black-friday-amazon-sale/"
     },
@@ -37,6 +37,20 @@
       "url": "https://www.radiancefilms.co.uk/collections/sale"
     },
     {
+      "title": "Barnes & Noble 50% off OCN Distribution (4K UHD included)",
+      "store": "Barnes & Noble",
+      "detail": "Half off 600+ OCN Distribution titles (the Vinegar Syndrome partner-label distributor) on 4K and Blu-ray, with most 4K discs about $22 to $25, per Dealnews; free shipping on $60+. Dealnews lists it as ending Dec. 6.",
+      "ends": "2026-12-06",
+      "url": "https://www.dealnews.com/Barnes-Noble-OCN-Distribution-Blu-ray-4-K-Ultra-HD-Deals-50-off-free-shipping-w-60/22458465.html"
+    },
+    {
+      "title": "GRUV Cyber Week 4K Steelbook deals",
+      "store": "GRUV",
+      "detail": "Universal's store has a Cyber Week page of 4K Ultra HD Steelbooks, many at $19.99: Practical Magic, Eraser 30th Anniversary, The Conjuring and Twister. Jaws 3 4K Steelbook is $14.99 and Twisters Double Feature $22.99. Some titles show sold out.",
+      "ends": null,
+      "url": "https://gruv.com/collections/steelbook-offers"
+    },
+    {
       "title": "Maurice (4K UHD + Blu-ray)",
       "store": "Amazon",
       "detail": "$20.24 per Dealnews, with the deal listed as valid through Dec. 13.",
@@ -60,7 +74,7 @@
     {
       "title": "Ghostbusters: Frozen Empire",
       "store": "Amazon",
-      "detail": "$14.12 (4K Ultra HD + Blu-ray + Digital 4K)",
+      "detail": "$14.12 (4K Ultra HD + Blu-ray + Digital 4K). Blu-ray.com's This Week on Blu-ray (Nov. 30 to Dec. 6) shows the same price.",
       "ends": null,
       "url": "https://slickdeals.net/f/20453406-14-12-ghostbusters-frozen-empire-4k-ultra-hd-blu-ray-digital-4k-at-amazon"
     },
@@ -74,35 +88,35 @@
     {
       "title": "The Lord of the Rings Trilogy Extended Editions",
       "store": "GRUV Entertainment via eBay",
-      "detail": "$49.99 (4K UHD Blu-ray)",
+      "detail": "$49.99 (4K UHD Blu-ray). HD Report also had the Motion Picture Trilogy 4K at $49.99 on Amazon for Cyber Monday.",
       "ends": null,
       "url": "https://slickdeals.net/f/20450220-the-lord-of-the-rings-trilogy-extended-editions-4k-uhd-blu-ray"
     },
     {
       "title": "Predator 4-Movie Collection",
       "store": "Amazon",
-      "detail": "$28.48 (4K Ultra HD + Blu-ray + Digital)",
+      "detail": "$28.48 (4K Ultra HD + Blu-ray + Digital) Slickdeals post dated Nov. 30.",
       "ends": null,
       "url": "https://slickdeals.net/f/20444670-28-48-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-at-amazon"
     },
     {
       "title": "2 Fast 2 Furious",
       "store": "amazon.com",
-      "detail": "$16.48 (4K Ultra HD + Blu-ray + Digital HD)",
+      "detail": "$16.48 (4K Ultra HD + Blu-ray + Digital HD) Posted Nov. 29 in Slickdeals' Amazon 4K roundup.",
       "ends": null,
       "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
     },
     {
       "title": "2 Guns",
       "store": "amazon.com",
-      "detail": "$13.86 (4K Ultra HD + Blu-ray + Digital 4K)",
+      "detail": "$13.86 (4K Ultra HD + Blu-ray + Digital 4K) Posted Nov. 29 in Slickdeals' Amazon 4K roundup.",
       "ends": null,
       "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
     },
     {
       "title": "The End of Oak Street",
       "store": "GRUV via Best Buy",
-      "detail": "$12.99 (4K Ultra HD + Digital)",
+      "detail": "$12.99 (4K Ultra HD + Digital) at GRUV via Best Buy. Blu-ray.com's This Week on Blu-ray (Nov. 30 to Dec. 6) also lists the 4K at $12.99.",
       "ends": null,
       "url": "https://slickdeals.net/f/20438607-the-end-of-oak-street-2026-4k-ultra-hd-digital-code-13-free-s-h"
     },
@@ -128,11 +142,74 @@
       "url": "https://slickdeals.net/f/20432580-star-trek-the-original-4-movie-collection-4k-ultra-hd-blu-ray-digital-19-95"
     },
     {
-      "title": "Interstellar",
+      "title": "Jurassic Park (4K UHD)",
       "store": "Amazon",
-      "detail": "$14.20 (4K UHD + Blu-ray + Digital)",
+      "detail": "$10.99, per TechRadar's Cyber Monday 4K Blu-ray picks. Reported as an Amazon Cyber Monday price; check it's still on before buying.",
       "ends": null,
-      "url": "https://slickdeals.net/f/20453406-14-12-ghostbusters-frozen-empire-4k-ultra-hd-blu-ray-digital-4k-at-amazon"
+      "url": "https://www.techradar.com/televisions/blu-ray/im-a-4k-blu-ray-fiend-and-these-cyber-monday-deals-are-really-going-to-be-a-problem"
+    },
+    {
+      "title": "The Goonies (4K UHD)",
+      "store": "Amazon",
+      "detail": "$10.99, which TechRadar calls a near record low. Reported as an Amazon Cyber Monday price; check it's still on before buying.",
+      "ends": null,
+      "url": "https://www.techradar.com/televisions/blu-ray/im-a-4k-blu-ray-fiend-and-these-cyber-monday-deals-are-really-going-to-be-a-problem"
+    },
+    {
+      "title": "Top Gun: Maverick (4K UHD)",
+      "store": "Amazon",
+      "detail": "$16.95 (was $19.95), per TechRadar's Amazon Cyber Monday 4K picks (published Nov. 30). Reported as an Amazon Cyber Monday price; check it's still on before buying.",
+      "ends": null,
+      "url": "https://www.techradar.com/televisions/blu-ray/tons-of-4k-blu-rays-are-available-in-amazons-cyber-monday-sale-here-are-my-15-picks-that-show-why-i-love-4k-blu-ray"
+    },
+    {
+      "title": "Blade Runner: The Final Cut (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$12.99 for the 4-disc set, per a Slickdeals post dated Nov. 24.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20390931-blade-runner-final-cut-4k-uhd-bd-4-disc-set-for-12-99-at-amazon"
+    },
+    {
+      "title": "Indiana Jones 4-Movie Collection (4K UHD)",
+      "store": "Amazon",
+      "detail": "$41.64, 54% off list, per HD Report's last-chance Cyber Monday box set roundup (Nov. 30). Reported as an Amazon Cyber Monday price; check it's still on before buying.",
+      "ends": null,
+      "url": "https://hd-report.com/2026/11/30/cyber-monday-deals-on-4k-blu-ray-box-set-movies-tv-series/"
+    },
+    {
+      "title": "Batman 4-Film Collection (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$30.99, per HD Report's Cyber Monday box set roundup (Nov. 28). Reported as an Amazon Cyber Monday price; check it's still on before buying.",
+      "ends": null,
+      "url": "https://hd-report.com/2026/11/28/cyber-monday-deals-on-4k-blu-ray-box-set-movies-tv-series/"
+    },
+    {
+      "title": "Rocky 6-Movie Ultimate Knockout Collection (4K UHD)",
+      "store": "Amazon",
+      "detail": "$57.49, per HD Report (Nov. 28). Reported as an Amazon Cyber Monday price; check it's still on before buying.",
+      "ends": null,
+      "url": "https://hd-report.com/2026/11/28/rocky-6-movie-ultimate-knockout-collection-4k-on-sale-during-cyber-monday/"
+    },
+    {
+      "title": "Daniel Craig 5-Film James Bond Collection (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$40.99, per HD Report (Nov. 28). Reported as an Amazon Cyber Monday price; check it's still on before buying.",
+      "ends": null,
+      "url": "https://hd-report.com/2026/11/28/daniel-craig-5-film-james-bond-4k-blu-ray-collection-is-40-99-for-cyber-monday/"
+    },
+    {
+      "title": "The Complete Rambo 4K Collection",
+      "store": "Amazon",
+      "detail": "All five Rambo films on 4K Blu-ray with digital copies, $71 (list $99.99), per HD Report (Nov. 28). Reported as an Amazon Cyber Monday price; check it's still on before buying.",
+      "ends": null,
+      "url": "https://hd-report.com/2026/11/28/the-complete-rambo-4k-collection-is-only-71-during-cyber-monday/"
+    },
+    {
+      "title": "Scream: The Original Trilogy (4K UHD)",
+      "store": "Target",
+      "detail": "Target's product page shows a sale at $49.95 (reg. $62.99), 21% off.",
+      "ends": null,
+      "url": "https://www.target.com/p/paramount-pictures-scream-the-original-trilogy/-/A-1011959987"
     }
   ],
   "upcoming": [
@@ -140,6 +217,11 @@
       "title": "Kino Lorber December Studio Classics sale",
       "detail": "Kino Lorber has a December KLSC sale page up listing discounted 4K UHD and Blu-ray prices; the page doesn't show start or end dates.",
       "url": "https://kinolorber.com/list/december-klsc-sale"
+    },
+    {
+      "title": "Vinegar Syndrome Partners Only Month",
+      "detail": "AndersonVision's Black Friday 2026 guide says Partners Only Month starts Dec. 3 and can stack onto unshipped Black Friday orders; it doesn't give discount details.",
+      "url": "https://andersonvision.com/andersonvision-does-black-friday-2026-holiday-guide"
     }
   ],
   "more_url": "https://slickdeals.net/deals/bluray-movies/"

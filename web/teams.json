@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-02",
-  "updated_at": "2026-12-02T08:31:45Z",
+  "updated_at": "2026-12-02T10:20:39Z",
   "teams": {
     "blazers": {
       "mood": "frustrated but resilient",
-      "pulse": "Fans feel exhausted after a hard-fought loss to Minnesota. They are encouraged by recent momentum and player performances.",
+      "pulse": "Fans feel exhausted after a hard-fought loss to Minnesota. They are navigating injuries to key players like Damian Lillard.",
       "storylines": [
         "Lost to Timberwolves on 2026-12-02",
         "Deni Avdija nominated for Player of the Week"
@@ -33,7 +33,8 @@
       "pulse": "Fans are processing the end of the 2026 campaign. There is focus on academy growth and future progress.",
       "storylines": [
         "Timbers2 lost 1-0 to Ventura County FC in playoffs",
-        "Eric Izoita signed first-team contract"
+        "Eric Izoita signed first-team contract",
+        "Martí Cifuentes looking toward 2027 season"
       ],
       "sources": [
         {
@@ -52,13 +53,11 @@
     },
     "f1": {
       "mood": "Anticipatory and speculative",
-      "pulse": "Fans are focused on betting odds for the Abu Dhabi season finale. Discussions also surround Antonelli's performance in Qatar.",
+      "pulse": "Fans are focused on Abu Dhabi betting odds and the season finale. Debate exists regarding Mercedes' race strategy.",
       "storylines": [
-        "Kimi Antonelli won the Qatar Grand Prix",
-        "#3pRFG9ZpkyY5sesihu9XEc",
-        "Mercedes adapted to extreme track conditions",
-        "#75Hr1Yzy3BqV2oWxtPDBCi",
-        "Debate over Antonelli's offer to Russell"
+        "Kimi Antonelli won the Qatar Grand Prix.",
+        "Freddie Slater to drive for Audi in Abu Dhabi test.",
+        "George Russell lost victory due to debris in Qatar."
       ],
       "sources": [
         {
@@ -90,7 +89,7 @@
         "Lost to Washington 33-27 in OT",
         "#12 Oregon vs #24 Washington game was disappointing",
         "Offense struggled after Halloween",
-        "Season viewed as most disappointing ever"
+        "Season described as most disappointing ever"
       ],
       "sources": [
         {
@@ -121,11 +120,12 @@
     },
     "niners": {
       "mood": "Optimistic but cautious",
-      "pulse": "Fans are riding high after a comeback win over Seattle. However, injuries to the offensive line cause concern.",
+      "pulse": "Fans are riding high after a comeback win over Seattle. Injuries to Purdy and the offensive line cause concern.",
       "storylines": [
-        "Comeback victory over Seahawks puts playoffs on the brink",
-        "Offensive line hosting four veteran tackles amid injuries",
-        "Ricky Pearsall requires PCL surgery"
+        "Comeback victory against Seahawks puts playoffs in reach.",
+        "Brock Purdy missed last week's game due to injury.",
+        "Offensive line hosting four veteran tackles amid injuries.",
+        "Ricky Pearsall requires PCL surgery."
       ],
       "sources": [
         {

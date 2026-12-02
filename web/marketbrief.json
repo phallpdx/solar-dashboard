@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-02",
-  "updated_at": "2026-12-02T08:33:51Z",
+  "updated_at": "2026-12-02T10:24:03Z",
   "analysis": {
     "headline": "Stocks climbed as an AI trade revival spurred market gains despite rising bond yields.",
     "summary": "Equities rose driven by renewed interest in the AI trade. Bond yields increased to 5.05%. Oil prices surged over 1.5% while gold and Bitcoin saw declines. The broader trend shows strength in tech-related sectors.",
@@ -19,9 +19,13 @@
     "watch": []
   },
   "helium": {
-    "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million liquefier may be built in Swift Current. The market faces tightening supply.",
+    "headline": "North American Helium has started production at Canada's largest helium field.",
+    "summary": "The company brought its large Canadian helium field online and opened a major purification facility in southwest Saskatchewan. A $100 million liquefier may be built in Swift Current. The market faces global shortages and tightening supply.",
     "sources": [
+      {
+        "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEU5ZDdHSzN0WU0tZ3pCa3pDWTVRb3MwYzZITGZPZUM3MzVvaWNiV2hKZHMyZThYX2MybGJ2eXBTQjVuSF8ySVVaRk1iMy1QbVRPdFJkaTR6NnFKRkQ5QnVOR3hIS2t5SThKNXJ0OHlXY1ExS1N5NUJhTmdIRzNCNW1fbm1EMXdTNDNvTGNHanNtdU5WWGZDVDdRUHU?oc=5"
+      },
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNUJ4VHZCSkFUZFFDY0pmVFRMV0pOaDN0ZnBWcXUzVXl5SEUwRzJtQk52MV8yZW9nQkt0aGo0NUNfZnBCZldFMUYzTlc2UUdnRUdVVnNKdXpDMFR4QTZ1X01XSi1TS3M5WG1zbWZJc0taTUl4d2YxLVlGQmhVYUdVazFHb2d0cFVnZGQydTFEUFFRTzF3V0FZQWZfWUM0bkRnel9hdzFTNnZMb3lHZEttbUx3?oc=5"
@@ -33,18 +37,32 @@
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZWdDdrVHktZnZEcENsbElIR0FJMWtaZTFXclg2eWM3M0xRMWRaVUx6cnJsLWwzdXNNR3dSR0JqZTlfakpEZ2VuZjdoTkNmQlBxaS1Sd3Z0N3JnbzFxTDg0MzVEWE5hdnhCZEJIenU5Y3BNNm5idXZLZzZPdEc5MFdMZWV0THdQdzFOMHdtMElHaUhocnZN?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnFBVUJoYlVCakpnQVJab3paQmc4MlJnc0NyZEVob3hMRGlPOHV2aTNLSjh1aWdFbVVLV0lCMWZHS0s3ZGYwcFJBZ2lRbEs2QXZIbm8xNTlPZVBmUEpVa21Dbzc4TlJCYnZTUGpkLU1fSHhKMzFidkFWcWhCN0dZRHhYVDRwQzBVeVVQVXlxczRHV0YycHAtNThCaXQwOGlhVW9hZTgxZnpsWFVCQ3VqVml4cEpfTGc?oc=5"
       }
     ],
     "by": "local model",
     "items": [
       {
         "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Pulsar Helium, Inc. (TSXV:PLSR) Cools Slightly as Topaz Production Well Planning and Widening Losses Frame the Minnesota Story",
+        "date": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX0l3a00zdXNUakt2bWdPSmNmeEtlYVh1NXJqN3Q4b0ZBVmxlSlVCdmUyM21pSVVGZEdyMzFya3ZPeGxzNEgxUnRrZ2NZNkE3a0FDakIteXR3akV3WUV5TFlwUnVhaW5QZGVYZkhVcVhTazd3bm1OZjVFYWl3bDdmUXNtdmpjTnNNVHY5a0VMYzlHU2pYaVJnTkNaV0dvT1dLa2VsdXQ0R2ZyQVhvQmUyNWZnekpZVzVkbmZXOVd0eEZzeWc5TjBQMWhNcnc4aHI4NlFpSlNhMnBaa3hPbEJWMlZYbFE3UEE?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Helium Evolution (TSXV:HEVI): How Is Its Helium Development Plan Progressing?",
+        "date": "2026-11-26",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3pwLWZKeXJFN2diaUZiQmhTc2c5QTdXWmZITkt4V2RlYWhnVDdKNFVFclF1NDdpNlJOdjZsbDh3OFVKRjZwQXhjUllad3QwXzNkZ3ZnNEhfRE5qVGx4VXVyRTd3REltS3NEMkhLd0xvcnV2bVRTTzlZVk5rOEFGODl3WE5qZnVtZXNWbGdCVENldjZjRm5zSVV5aGxoR29SQkhIV3o2UVFHNi1MNElxbENUYkc?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Helium Evolution reports Q3 2026 results, advan...",
+        "date": "2026-11-25",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNkRmYVdwWFZidTJQdDl5eW5RRjFOOTJ3Y3RSUXhsbzFaV3lueE1iamhSZWV6Z0JGeFVTRllXYnVDTlduMVRndTVVZDAtOU54N3p0eUNQV3VYV0VWZHI5WFVKTFhUcVA2V2VKTTZqc1ptakFaQVJtbUlHRC1JVWw3dlVHQnJ3ckFBNUVma2JWdmNtV1JTa2NtTUdIcFhmWldYS2c?oc=5",
         "source": "Google News: helium market"
       },
       {
@@ -52,30 +70,12 @@
         "date": "2026-11-24",
         "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRnk1N1VsMGE4M3BTNHBxVk9HbXdqbHhKSkkyLUdBejdMYVlUZkM5ejRYYVUyRERoUVBDc2MxVVNSSlpBcGEzcmVJQkZnLU9PZGNxR1dwYzVNN0tfb3dHcnFFck1XUkhqdGlmQWM4eEdPY1piZ1ZRX2s5LUlrQTBpVFBfQ2QzdWFud0NEM19lX2FoSkhkRy1LZVRoZFNyY2NGRFRDTDRPVFB4RWp5MGFucThuWHZoY002cU56ZVRJSXBIYnBYTmsxeC1Xb1Y0TEFYZWF0NnpWaER4d3FzWUdLMmRMMmc4TU9PQzR3LU9SRlBWMkJxYzB5aEtJZVc3Q19sLVpHU09fZ052MkhBWkNKODJhTXBYQQ?oc=5",
         "source": "Google News: helium market"
-      },
-      {
-        "title": "Helium getting oil and gas treatment good news for Swift Current",
-        "date": "2026-11-16",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFRKbmtqaHRpZHFoTDZ4VXdpRmtXUGtUNERCOWYxbWl3ZTVBSG9BU3gwRjZCNUlqS1dPWnRZMXdHYkFacDhiOE9TM2xBd3NTbzBRSHlSTGVpMkdWUUlYa253SEM0X1V6dmZjLS04OXpwNXhTa1NCeHQxaWNtdFB4djBlNlpWQWhrcHhaRHJwMFdYVHE5OHpnYkVZWXJrOEFMR0k5MzFqU01vVXc4?oc=5",
-        "source": "Google News: North American Helium"
-      },
-      {
-        "title": "Helium Evolution targets new Saskatchewan discoveries in CAD $3m programme",
-        "date": "2026-11-16",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVURYc1pUdmdITUdGQnlvQ1RENXdpRWs2Ri1QdTVZekgxNjJCUll1TEJsRHJjX0M1eFdkQVZwRlhCSEZIck0wcTNUdmJvNTY2Um53MFFjc2o2QjBadjBSU29peEhTVXRBYjh1N0xGZzl2d1VwQXVtQVhQZFh2RGptalJoRXd4UkVoendWWjUzX1MxRWdDbGpxMkJlSnB2Vks2ZnFsMlFLRzVaNnlfY2NnSXllVElUTzFYZ3FIMG1B?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
-        "title": "Helium Evolution Plans $3M Saskatchewan Seismic Program",
-        "date": "2026-11-16",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmRfdzVTb3dDamkwQ3Z0NllQNUhzOGtWVWI4N0xfLUJPdUJfMEZCdGJZUmhVOER3cFBiNmc2NHVFSl9RUkNSVDFuSFpqMGlac0xHc3gzbUtLSzkyaWQ5a2UwUEVkZFAtaTdXQlZISmFaLVJYbE0tYU84dmlpX0xWMndTWWUybWlEUTdyV0hZVWliYlFTQWcwWEFB?oc=5",
-        "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "New home sales surge as builders slash prices to move inventory.",
-    "summary": "Builders are slashing prices to move inventory and new home sales are surging. Home sales slow as buyers adjust to elevated mortgage rates. Prices continue climbing in Oregon. 30-year mortgage rates fell to 7.25%.",
+    "headline": "New-home sales surge and prices climb in Oregon while home sales slow.",
+    "summary": "Builders are slashing prices to move new-home inventory. Home sales are slowing due to elevated mortgage rates. Prices continue climbing in Oregon. 30-year mortgage rates fell to 7.25% on 2026-11-30.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -103,6 +103,18 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Mortgage rates Wednesday, Dec. 2, 2026",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sYmJTUmJRaEJsWXFqNkE5akVVWExLUVlneHZDMWtmcDdHMlVuYVl5U0ExZ3h1Yi1yYjNERjgzdGZZUHpZeVhkc2FES3dEYjBLaUZ6Vy1OQW1hOTNYME9WT055SjFGcXhBTWh1UXBR?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current refi mortgage rates report for Dec. 2, 2026",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QMTNpLUl5eXZzYTZzX0pxOWFnZzdaS21QZkRpdEJYNnhCWEJuenNwNlhnaFp3dWhZMkpZSmdzTWdfREhvZ0JWR3k1MURMMGY4STFtcXo4WlBUbTh3QnRYejhfeWNscUpYdkhMOWRid1JGdFNaN2c?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-02",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
@@ -112,18 +124,6 @@
         "title": "Today’s home equity loan and HELOC rates, Dec. 2, 2026",
         "date": "2026-12-02",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoT19STFktRHJNUnNQbC16N2taakJWT1FGeWhFbkVqUXhSYXVsYlhVWXZxX1ZCUkdsczREbENvMHA3a1VudFBrN2wyc1FCZU05M3BWZE8zVHlvRkg4Y0h1dEViRWtWZkZC?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Rates Show Mixed Signals on December 1",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lSm93UnBhWTh1T29nc0puWm5rcE5FeFpfY0dMVU5MdGwzR3BGU1JNNVhJaVg5Vmp4ZzE5dmZqWU5NZ29Ub3ZtLUZ6aFljbW5hX3JBMnRwVzVRbmpFRC0tSTlNV0x5cTBDa2psMjl0OA?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Loan Rates: 30-Year Fixed Rate Holds Above 7% as Borrowers Face Higher Costs",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRUjRuTlhZSFBubjVwWEh5Z3RnZWwxWHBFb00tS2VJX0pYWHI2czJwZ3JNZHFCZ0xrR3NKeURaRFYta0VpS3BnQVFtWFRyZnhaUWpYWUtYY1BSVG1UMkhrMjgzTFUyMVNlcTdfNmpla0ZCaklmTTlKeHBJN1U?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],

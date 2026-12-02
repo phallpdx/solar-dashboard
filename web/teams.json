@@ -1,13 +1,15 @@
 {
   "updated": "2026-12-02",
-  "updated_at": "2026-12-02T10:20:39Z",
+  "updated_at": "2026-12-02T12:19:01Z",
   "teams": {
     "blazers": {
       "mood": "frustrated but resilient",
-      "pulse": "Fans feel exhausted after a hard-fought loss to Minnesota. They are navigating injuries to key players like Damian Lillard.",
+      "pulse": "Fans are frustrated by poor shooting despite high effort in recent losses. Excitement remains due to rising star performances.",
       "storylines": [
-        "Lost to Timberwolves on 2026-12-02",
-        "Deni Avdija nominated for Player of the Week"
+        "Lost 104-113 to Timberwolves on 2026-12-02",
+        "Deni Avdija named Player of the Week",
+        "Damian Lillard out with right injury",
+        "Avdija playing through quad contusion"
       ],
       "sources": [
         {
@@ -32,7 +34,7 @@
       "mood": "Reflective and hopeful",
       "pulse": "Fans are processing the end of the 2026 campaign. There is focus on academy growth and future progress.",
       "storylines": [
-        "Timbers2 lost 1-0 to Ventura County FC in playoffs",
+        "Timbers2 lost in MLS NEXT Pro Semifinals",
         "Eric Izoita signed first-team contract",
         "Martí Cifuentes looking toward 2027 season"
       ],
@@ -52,12 +54,12 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and speculative",
-      "pulse": "Fans are focused on Abu Dhabi betting odds and the season finale. Debate exists regarding Mercedes' race strategy.",
+      "mood": "Excited and anticipatory",
+      "pulse": "Fans await the 2026 season finale in Abu Dhabi. Interest focuses on championship outcomes and betting odds.",
       "storylines": [
-        "Kimi Antonelli won the Qatar Grand Prix.",
-        "Freddie Slater to drive for Audi in Abu Dhabi test.",
-        "George Russell lost victory due to debris in Qatar."
+        "Season concludes at Yas Marina Circuit",
+        "Freddie Slater driving for Audi post-season test",
+        "Debate over Antonelli's radio calls regarding Russell"
       ],
       "sources": [
         {
@@ -84,12 +86,12 @@
     },
     "ducks": {
       "mood": "disappointed and frustrated",
-      "pulse": "Fans are reeling from an overtime loss to Washington at Autzen Stadium. This result makes the 2026 season feel like a major disappointment.",
+      "pulse": "Fans are reeling from an overtime loss to Washington at Autzen Stadium. The 2026 season is described as the most disappointing in program history.",
       "storylines": [
-        "Lost to Washington 33-27 in OT",
-        "#12 Oregon vs #24 Washington game was disappointing",
-        "Offense struggled after Halloween",
-        "Season described as most disappointing ever"
+        "Lost to Washington in OT, 33-27 on 2026-11-28",
+        "Season described as most disappointing in program history",
+        "Offense struggled after Halloween success",
+        "Debate over running game effectiveness"
       ],
       "sources": [
         {
@@ -120,12 +122,12 @@
     },
     "niners": {
       "mood": "Optimistic but cautious",
-      "pulse": "Fans are riding high after a comeback win over Seattle. Injuries to Purdy and the offensive line cause concern.",
+      "pulse": "Fans are riding high after a massive comeback win over Seattle. However, injuries to key players cause concern.",
       "storylines": [
-        "Comeback victory against Seahawks puts playoffs in reach.",
+        "Comeback victory against Seahawks puts playoffs within reach.",
         "Brock Purdy missed last week's game due to injury.",
-        "Offensive line hosting four veteran tackles amid injuries.",
-        "Ricky Pearsall requires PCL surgery."
+        "Offensive line depth is tested by multiple injuries.",
+        "Next game is against the New York Giants."
       ],
       "sources": [
         {

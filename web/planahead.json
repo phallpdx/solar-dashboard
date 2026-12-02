@@ -176,6 +176,20 @@
       ]
     },
     {
+      "title": "The Sound of Music Portland tickets on sale Dec. 7",
+      "kind": "Tickets",
+      "action": "Buy The Sound of Music tickets",
+      "starts": "2026-12-07",
+      "by": null,
+      "why": "11 performances in Portland [#7]",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmhvdkcxZnBuOS0zay1YUHNvNXNneTlOdkk4aUd0bEZHVktuZ2pTMDdwV2NMT050azVybmZic0plUnlvaFc0aEhGNXFPSUlBNklpZFg0SFlrdm92bkdrTEY0OUNqOE9LQnBUYlRSa3Y1bDhXUDZYaHNMamdjdElkbVRJUDNDT042MmxZc19KeFFLWWtIWnY3aGVB?oc=5"
+        }
+      ]
+    },
+    {
       "title": "Ikon Pass final sales window",
       "kind": "Deadline",
       "action": "Buy by Dec 10 if you want an Ikon Pass this season; check the current price on ikonpass.com.",

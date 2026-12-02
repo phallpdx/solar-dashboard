@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "releases": [
+    {
+      "artist": "Cptn Over",
+      "title": "unnamed album",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Holding album release in Bend.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHFFZldEaXFQR2JXNU5DbFFqM1J6cURUVlFMcHNSOWdLR1ItVHpQMS1FbzlBcHdjN3dZR3VmMV96d2Zab1JtcW5qbnpXYUhBb0lVNXprWHd5a2ZCZ2ZWV0NGV043RDUwTWJ0Tm0xbUw0SU5LTlk3eTByd3lTN2JzU1F6MDZ2a3ItT2xueE1Mbk5tOXBJ?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "Sallie Ford & the Sound Outside",
+      "title": "unnamed record",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Reunion mentioned in music picks.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc0Y3QkJ2WnVkbUx2QWhZdU80VGFDS2xKdGM1M2JfVV8wS18wM3VFYXdJMGpXMmc1X3oxdkluNmVJRFVrZldrMWNxTE93cnpHT0xSX21aSmMyeHNuMEhoQ1BoenZ5bGVCLU1rekRZeGtUN2I0b0w4MjVFLTVwQ2plQUJhaG5hdDZ1djBEdDB6Tl9kUHBhMmxaLUo1X3IwdzN4d0FKVkpwQjE3bzJNMHZyTlkxa3VtV1d6aUhaMldiU0dVWHp6UWE2UXA1UnU3N0h6OGg2SkJJNG1UXzN6SWZKbjBhZ3ZZelN5Q2kyLVFlSTVpNHd2dTU3ZTJB?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "Whitmer Thomas",
+      "title": "Green Room Blues",
+      "type": "EP",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Announces new EP and title track.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzJLeWdYeDZOSXRGZ2R0dl80c2R5cVhULTlNU2I0Ul9XNXR6cEdMckxkenJ0YkdJRHNLMzVGY0EyT0FRekNHUHJGQjRZSDJxaU9Ea2lhYzd5OXB0bTVFaXFyRi1vdWZFbFBvWGtJTFgwemdXVHdtLVJNNUVVd19LTHc4bzc5Z2hZU3d6aUh4WGtsNEVCaXp2ODhYZE0wb0xOVGhHa1VQQkw?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Sallie Ford & the Sound Outside",
       "title": "Reunion",
@@ -338,58 +386,6 @@
         {
           "name": "Review",
           "url": "https://www.thelineofbestfit.com/albums/jeffrey-silverstein-portlands-leading-cosmic-cowboy-hits-a-rich-seam-on-doggone"
-        }
-      ]
-    },
-    {
-      "artist": "Growing Pains",
-      "title": "Daniel Loves Mandy Forever",
-      "type": "Album",
-      "local": true,
-      "genre": "Indie rock",
-      "label": "",
-      "date": "",
-      "why": "Willamette Week profiled the Portland band's slightly stripped-back follow-up to its shoegaze-leaning records on Oct. 14.",
-      "links": [
-        {
-          "name": "Willamette Week",
-          "url": "https://www.wweek.com/music/2026/10/14/growing-pains-is-not-a-teenage-band-anymore/"
-        }
-      ]
-    },
-    {
-      "artist": "How Strange It Is",
-      "title": "There Is No Evil",
-      "type": "Album",
-      "local": true,
-      "genre": "Shoegaze",
-      "label": "",
-      "date": "",
-      "why": "The Portland shoegaze band's second album, written around frontman Krinsky's North Portland house by I-5; Willamette Week profiled it ahead of the Oct. 22 Show Bar release show.",
-      "links": [
-        {
-          "name": "Willamette Week",
-          "url": "https://www.wweek.com/music/2026/10/20/portland-band-how-strange-it-is-takes-on-everyday-evil-and-infrastructural-decay/"
-        }
-      ]
-    },
-    {
-      "artist": "Guerrilla Teens",
-      "title": "Sympathy for the Decibel",
-      "type": "EP",
-      "local": true,
-      "genre": "Punk 'n' roll",
-      "label": "Sonic Jett Records",
-      "date": "2026-10-16",
-      "why": "New EP from the Portland punk lifers, following 2023's Under the Dagger and 2025's The Monkey's Paw; covered by MHF Magazine.",
-      "links": [
-        {
-          "name": "Bandcamp",
-          "url": "https://guerrillateens.bandcamp.com/music"
-        },
-        {
-          "name": "MHF Magazine",
-          "url": "https://mhf-mag.com/portland-punk-n-roll-lifers-guerrilla-teens-deal-out-the-distortion-on-new-ep-sympathy-for-the-decibel/"
         }
       ]
     }

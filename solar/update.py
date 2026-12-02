@@ -716,6 +716,11 @@ def fetch_sports(state, now_utc):
                 return 0
         return 2.5
 
+    # Copies saved before games carried their status can't tell a canceled game from a real one: fetch afresh.
+    for key in ("blazers", "timbers", "ducks", "niners", "pilots", "psu"):
+        nxt = (store.get(key) or {}).get("next")
+        if isinstance(nxt, dict) and "status" not in nxt:
+            store.pop(key + "_at", None)
     _refresh(store, "blazers", lambda: sports.team("basketball/nba", "Trail Blazers", 3), every("blazers"), now_utc, errors)
     _refresh(store, "timbers", lambda: sports.team("soccer/usa.1", "Timbers"), every("timbers"), now_utc, errors)
     _refresh(store, "f1", sports.f1, 5.5, now_utc, errors)

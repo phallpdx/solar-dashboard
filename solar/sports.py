@@ -53,6 +53,7 @@ def _game(event, team_id):
         "venue": comp.get("venue", {}).get("fullName"),
         "tv": ", ".join(dict.fromkeys(broadcasts)) or None,
         "completed": bool(status.get("completed")),
+        "status": status.get("name"),
         "us": score(us), "them": score(them),
         "won": (us or {}).get("winner"),
         "note": (comp.get("notes") or [{}])[0].get("headline") if comp.get("notes") else None,
@@ -134,7 +135,9 @@ def team(league_path, name, standings_level=None):
     # ESPN's "nextEvent" keeps pointing at the last game until a day or two after it ends (the 49ers card said
     # "No game scheduled yet" with Seattle five days out), so fall back to the schedule once it has nothing ahead.
     now = dt.datetime.now(dt.timezone.utc).isoformat()
-    ahead = lambda gs: [g for g in gs if not g["completed"] and (g["utc"] or "") >= now[:16]]
+    # A playoff "Game 3 (if necessary)" stays on the schedule after the series is decided; ESPN marks it canceled.
+    off = ("STATUS_CANCELED", "STATUS_POSTPONED", "STATUS_ABANDONED", "STATUS_FORFEIT")
+    ahead = lambda gs: [g for g in gs if not g["completed"] and g.get("status") not in off and (g["utc"] or "") >= now[:16]]
     upcoming = ahead([_game(e, team_id) for e in info.get("nextEvent", [])]) or ahead(games)
     return {
         "name": info.get("displayName") or name,

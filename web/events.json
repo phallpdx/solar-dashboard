@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-02",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -66,24 +66,6 @@
       ]
     },
     {
-      "title": "Triumph with April Wine: The Rock & Roll Machine Reloaded Tour",
-      "date": "2026-12-05",
-      "ends": null,
-      "venue": "Moda Center, Rose Quarter",
-      "kind": "Concert",
-      "why": "Saturday 8 p.m. arena show on the Canadian rockers' 50th anniversary tour, so expect evening Rose Quarter traffic and busy MAX trains.",
-      "sources": [
-        {
-          "name": "Live Nation",
-          "url": "https://www.livenation.com/fr-ca/event/vvG1HZ_o62sD6v/triumph-the-rock-roll-machine-reloaded-tour"
-        },
-        {
-          "name": "Ultimate Classic Rock",
-          "url": "https://ultimateclassicrock.com/triumph-new-fall-2026-tour-dates/"
-        }
-      ]
-    },
-    {
       "title": "The American Northwest Portland Nationals (cheer and dance)",
       "date": "2026-12-05",
       "ends": "2026-12-06",
@@ -98,6 +80,24 @@
         {
           "name": "Varsity (2025 edition)",
           "url": "https://tv.varsity.com/articles/14791691-insider-info-2025-the-american-northwest-portland-nationals"
+        }
+      ]
+    },
+    {
+      "title": "Triumph with April Wine: The Rock & Roll Machine Reloaded Tour",
+      "date": "2026-12-05",
+      "ends": null,
+      "venue": "Moda Center, Rose Quarter",
+      "kind": "Concert",
+      "why": "Saturday 8 p.m. arena show on the Canadian rockers' 50th anniversary tour, so expect evening Rose Quarter traffic and busy MAX trains.",
+      "sources": [
+        {
+          "name": "Live Nation",
+          "url": "https://www.livenation.com/fr-ca/event/vvG1HZ_o62sD6v/triumph-the-rock-roll-machine-reloaded-tour"
+        },
+        {
+          "name": "Ultimate Classic Rock",
+          "url": "https://ultimateclassicrock.com/triumph-new-fall-2026-tour-dates/"
         }
       ]
     },
@@ -134,6 +134,38 @@
         {
           "name": "Oregon Convention Center",
           "url": "https://www.oregoncc.org/attend/events/2026/12/crafty-wonderland-holiday-art-craft-market-2026"
+        }
+      ]
+    },
+    {
+      "title": "Scan Fair 2026",
+      "date": "2026-12-12",
+      "ends": "2026-12-13",
+      "venue": "Halls A and A1, Oregon Convention Center",
+      "kind": "Festival",
+      "why": "Scandinavian holiday fair with food, entertainment and crafts, the same weekend as Crafty Wonderland in Hall D, so the convention center and Lloyd District parking will be packed both days.",
+      "sources": [
+        {
+          "name": "Oregon Convention Center",
+          "url": "https://www.oregoncc.org/attend/events/2026/12/scan-fair-2026"
+        },
+        {
+          "name": "Oregon Convention Center (Crafty Wonderland)",
+          "url": "https://www.oregoncc.org/attend/events/2026/12/crafty-wonderland-holiday-art-craft-market-2026"
+        }
+      ]
+    },
+    {
+      "title": "Native American New Year's Eve Pow Wow",
+      "date": "2026-12-31",
+      "ends": "2027-01-01",
+      "venue": "Halls A and A1, Oregon Convention Center",
+      "kind": "Festival",
+      "why": "NARA Northwest's annual sober New Year's Eve powwow runs from 1 p.m. to midnight, a long-running Portland New Year's tradition that brings big crowds to the Lloyd District.",
+      "sources": [
+        {
+          "name": "Oregon Convention Center",
+          "url": "https://www.oregoncc.org/attend/events/2026/12/native-american-new-years-eve-pow-wow-2026"
         }
       ]
     },
@@ -210,6 +242,24 @@
       ]
     },
     {
+      "title": "FAN EXPO Portland 2027",
+      "date": "2027-01-29",
+      "ends": "2027-01-31",
+      "venue": "Oregon Convention Center, Lloyd District",
+      "kind": "Convention",
+      "why": "Three-day pop culture and comics convention with celebrity guests including Colin O'Donoghue, starting the same Friday as WWE SmackDown across the river at the Moda Center, so expect heavy Lloyd District and Rose Quarter traffic.",
+      "sources": [
+        {
+          "name": "Oregon Convention Center",
+          "url": "https://www.oregoncc.org/attend/events/2027/01/fan-expo-portland-2027"
+        },
+        {
+          "name": "PR.com announcement",
+          "url": "https://www.pr.com/press-release/982982"
+        }
+      ]
+    },
+    {
       "title": "WWE Friday Night Smackdown",
       "date": "2027-01-29",
       "ends": null,
@@ -242,42 +292,6 @@
         {
           "name": "Vice tour dates",
           "url": "https://www.vice.com/en/via/gracie-abrams-look-at-my-life-tour-2026-27/"
-        }
-      ]
-    },
-    {
-      "title": "Portland Winter Light Festival",
-      "date": "2027-02-05",
-      "ends": "2027-02-13",
-      "venue": "Pop-up installations across Portland and the Central City",
-      "kind": "Festival",
-      "why": "The 12th annual free festival of light art runs nine nights at installations in parks, public spaces and storefronts around town, drawing evening crowds downtown and on the east side.",
-      "sources": [
-        {
-          "name": "Portland Winter Light Festival",
-          "url": "https://www.pdxwlf.com/"
-        },
-        {
-          "name": "PDXWLF call for participation",
-          "url": "https://pdxwlf.com/?p=5095"
-        }
-      ]
-    },
-    {
-      "title": "Phoebe Bridgers",
-      "date": "2027-02-17",
-      "ends": null,
-      "venue": "Moda Center, Rose Quarter",
-      "kind": "Concert",
-      "why": "Wednesday 7:30 p.m. opening night of her 2027 Lost Tour run, with Grouper opening, so expect weeknight Rose Quarter traffic and crowded MAX trains.",
-      "sources": [
-        {
-          "name": "KATU",
-          "url": "https://katu.com/news/entertainment/phoebe-bridgers-bringing-lost-weekend-tour-to-portland-in-february-17-grouper-moda-center-oregon-dates-performance-live"
-        },
-        {
-          "name": "mxdwn",
-          "url": "https://music.mxdwn.com/2026/11/12/news/phoebe-bridgers-announces-spring-2027-north-american-tour-dates/amp/"
         }
       ]
     }

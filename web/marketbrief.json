@@ -1,48 +1,27 @@
 {
-  "updated": "2026-12-01",
-  "updated_at": "2026-12-01T12:20:17Z",
+  "updated": "2026-12-02",
+  "updated_at": "2026-12-02T08:33:51Z",
   "analysis": {
-    "headline": "Nasdaq leads tech rally while oil climbs and gold dips.",
-    "summary": "Nasdaq rose as a tech rally continued. Oil climbed toward $84. Gold prices fell to $3,665. Bitcoin and other assets saw volatility.",
+    "headline": "Stocks climbed as an AI trade revival spurred market gains despite rising bond yields.",
+    "summary": "Equities rose driven by renewed interest in the AI trade. Bond yields increased to 5.05%. Oil prices surged over 1.5% while gold and Bitcoin saw declines. The broader trend shows strength in tech-related sectors.",
     "sources": [
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU2duajgyam05ZlRtaWJxZi1fdF9mSlY5YWs0Um5NYnlWdGFWNkgyWE1GN3V2cXBhNWk0TW0xZDZIQ3VtaW84T29BeGRjRXpHRmUycnVuQ3ZQUllBdGpWMTVnazJpUnJnb0JKUjZ2Y3VpaGxNMnJKVmJHWGFZeWhQQWhHZXVhN0NfM0NLRHFMWmFmajg4c0YyNE9fLWpoNG5VdnJyQUVmN3B5ZDhQYVBxM200bWZmYmJEVkhNeTFCVGYzQ2lvYmJLM3NpRVNXWXZiUzByLXIyZVptUzlPWEd3?oc=5"
-      },
-      {
-        "name": "ISM: PMI report release calendar",
-        "url": "https://ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
-      },
-      {
-        "name": "BLS: December 2026 release schedule",
-        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-      },
-      {
-        "name": "Federal Reserve: December 2026 calendar",
-        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5"
       }
     ],
     "by": "local model",
-    "session": "2026-11-30",
+    "session": "2026-12-01",
     "drivers": [
-      "Tech sector rally",
-      "Rising oil prices"
+      "AI trade revival",
+      "Rising Treasury yields"
     ],
-    "watch": [
-      "Today 7:00 AM PT: ISM Manufacturing PMI for November",
-      "Today 7:00 AM PT: JOLTS job openings for October",
-      "Thursday Dec 3, 7:00 AM PT: ISM Services PMI",
-      "Friday Dec 4, 5:30 AM PT: November jobs report; the Fed's Dec 8 to 9 meeting follows"
-    ]
+    "watch": []
   },
   "helium": {
-    "headline": "North American Helium has started production at Canada's largest helium field.",
-    "summary": "The company brought its large helium field online and opened a purification facility in southwest Saskatchewan. It raised over $5.5 million through the SWFF. A new production site could ease global shortages.",
+    "headline": "North American Helium brings Canada's largest helium field online.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million liquefier may be built in Swift Current. The market faces tightening supply.",
     "sources": [
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEU5ZDdHSzN0WU0tZ3pCa3pDWTVRb3MwYzZITGZPZUM3MzVvaWNiV2hKZHMyZThYX2MybGJ2eXBTQjVuSF8ySVVaRk1iMy1QbVRPdFJkaTR6NnFKRkQ5QnVOR3hIS2t5SThKNXJ0OHlXY1ExS1N5NUJhTmdIRzNCNW1fbm1EMXdTNDNvTGNHanNtdU5WWGZDVDdRUHU?oc=5"
-      },
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNUJ4VHZCSkFUZFFDY0pmVFRMV0pOaDN0ZnBWcXUzVXl5SEUwRzJtQk52MV8yZW9nQkt0aGo0NUNfZnBCZldFMUYzTlc2UUdnRUdVVnNKdXpDMFR4QTZ1X01XSi1TS3M5WG1zbWZJc0taTUl4d2YxLVlGQmhVYUdVazFHb2d0cFVnZGQydTFEUFFRTzF3V0FZQWZfWUM0bkRnel9hdzFTNnZMb3lHZEttbUx3?oc=5"
@@ -53,7 +32,11 @@
       },
       {
         "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXIzSDl3clVoQldJOElfREVSQXpqMEZsZDVaREVzd3dOVE5hVFhUTzhFb3hKdnhxd0E3c1k0WjV2blhEbjc0djNQS2xaMmxoUW5ON1E1ZVJRSzhIaHE5TUZOaDAyQnVuTWthaG5mcFY2eFBhLUxXZFd0VmJtX1I4VlByMGlLTFY4cFpCWUg5VzhGdEh5LW5NUlctcW1mcEtl?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZWdDdrVHktZnZEcENsbElIR0FJMWtaZTFXclg2eWM3M0xRMWRaVUx6cnJsLWwzdXNNR3dSR0JqZTlfakpEZ2VuZjdoTkNmQlBxaS1Sd3Z0N3JnbzFxTDg0MzVEWE5hdnhCZEJIenU5Y3BNNm5idXZLZzZPdEc5MFdMZWV0THdQdzFOMHdtMElHaUhocnZN?oc=5"
+      },
+      {
+        "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnFBVUJoYlVCakpnQVJab3paQmc4MlJnc0NyZEVob3hMRGlPOHV2aTNLSjh1aWdFbVVLV0lCMWZHS0s3ZGYwcFJBZ2lRbEs2QXZIbm8xNTlPZVBmUEpVa21Dbzc4TlJCYnZTUGpkLU1fSHhKMzFidkFWcWhCN0dZRHhYVDRwQzBVeVVQVXlxczRHV0YycHAtNThCaXQwOGlhVW9hZTgxZnpsWFVCQ3VqVml4cEpfTGc?oc=5"
       }
     ],
     "by": "local model",
@@ -77,22 +60,22 @@
         "source": "Google News: North American Helium"
       },
       {
-        "title": "Helium Evolution Plans $3M Saskatchewan Seismic Program",
-        "date": "2026-11-16",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmRfdzVTb3dDamkwQ3Z0NllQNUhzOGtWVWI4N0xfLUJPdUJfMEZCdGJZUmhVOER3cFBiNmc2NHVFSl9RUkNSVDFuSFpqMGlac0xHc3gzbUtLSzkyaWQ5a2UwUEVkZFAtaTdXQlZISmFaLVJYbE0tYU84dmlpX0xWMndTWWUybWlEUTdyV0hZVWliYlFTQWcwWEFB?oc=5",
-        "source": "Google News: North American Helium"
-      },
-      {
         "title": "Helium Evolution targets new Saskatchewan discoveries in CAD $3m programme",
         "date": "2026-11-16",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVURYc1pUdmdITUdGQnlvQ1RENXdpRWs2Ri1QdTVZekgxNjJCUll1TEJsRHJjX0M1eFdkQVZwRlhCSEZIck0wcTNUdmJvNTY2Um53MFFjc2o2QjBadjBSU29peEhTVXRBYjh1N0xGZzl2d1VwQXVtQVhQZFh2RGptalJoRXd4UkVoendWWjUzX1MxRWdDbGpxMkJlSnB2Vks2ZnFsMlFLRzVaNnlfY2NnSXllVElUTzFYZ3FIMG1B?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Helium Evolution Plans $3M Saskatchewan Seismic Program",
+        "date": "2026-11-16",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmRfdzVTb3dDamkwQ3Z0NllQNUhzOGtWVWI4N0xfLUJPdUJfMEZCdGJZUmhVOER3cFBiNmc2NHVFSl9RUkNSVDFuSFpqMGlac0xHc3gzbUtLSzkyaWQ5a2UwUEVkZFAtaTdXQlZISmFaLVJYbE0tYU84dmlpX0xWMndTWWUybWlEUTdyV0hZVWliYlFTQWcwWEFB?oc=5",
         "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "Portland housing sales have seen a significant plunge.",
-    "summary": "Sales in the Portland market plunged 21.5%. Builders are slashing prices to move inventory. Mortgage rates fell to 7.25%.",
+    "headline": "New home sales surge as builders slash prices to move inventory.",
+    "summary": "Builders are slashing prices to move inventory and new home sales are surging. Home sales slow as buyers adjust to elevated mortgage rates. Prices continue climbing in Oregon. 30-year mortgage rates fell to 7.25%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -100,55 +83,47 @@
       },
       {
         "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByNWlVTk41NThkOXA4YkJIYXBlZE4teWdEUUJsZ1hHNW9TVWVGM1JzaUJoajNfZldGLWxRVnNDSkNDR0R3NXk0dVRMOVAtMzFiOTlkVDktTlpuM1F3S01yMUJB?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFpwdEFMVGZGWERveVVCWEh1dVQ5RjBDSFFxcENSLUx1WlRQbllsYlBMSk4waDBtRDlXdmE1NTdSY0JfN3pQVmpEcHJ0bnI3UjZoOWxxVzlQTnNMQjlIc04wbm1BSUU0anVCSm15ZDloenpCdF9OY1lhY3g5Zk1HWFJPUWRkaEo3V0h1Z29UejBjRXdEOVpnc2xmWnpZNTBRdTVVTTJGNm1iUVA0YWo3bEFYbw?oc=5"
+      },
+      {
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWZkM3lUZGZCS2hLekloZUVIUVh2ZW82Tmx0ajVTYW9hSGRRaktpbk9ZYnhMalk1MnZ2NWRRSE1vX0Y0RmQ3a0JKM0JNRUlDOExGem15cHgwelhGaXJJSU93WEZfSVRkRGc5LTVhc3hJanF2NnBXMjIxYjl5U21Na3dVNk1KYXNzSW5yMThBX0JDNUl1LVgxUVRWMnFWeFBpbmcxS2pueTl1WGZEa0hHaS1WYkZkdFhx0gHMAUFVX3lxTE1ZMEZuTmc4MmU1NUx0cWVwa0otN1hQemlfdkdyazl4N2xpdzZIVWhPZEt1MS01N0JueDh3UFlaVnFya0FKUmVlUGF0SlQzZ2JMSW5GbEFxa3Zxc2c5VEpkeXAxd2RHZEoxaF95VmRVUWlOVFd2N0w2SHZoMEZRMm14aU5xYUN2QU9odEpnWWF3OEpGbFlrRzJLWTVXNXdBUk0yYnRsVTFmQ0V4d3F5NHZIU1Z6N3JRUFVMWUN2SzM4d18zSGliUkpMdVdsZQ?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0kxSWhGdUF6cFQ1Q1hZNmRwb0JuMmNQV2JFV00ySW9CQUdfLWNzdjRqay05TkRPRV94aVhPcWp0VXlqRnF0UFlaM0ZaNzdPNzdlRjZyOWR0QU9CNDNJVXg5ZlliTktpOFI5amxpcDZpT1hBdXJtcVZsSjJKNTBmQi1ETnlDYW9lOTczWGdJVXFtRFpVMnhiSFZEQlM5aENDb3NxZmIwTQ?oc=5"
-      },
-      {
-        "name": "Norada Real Estate: Portland sales plunge 21.5% (October RMLS)",
-        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
-      },
-      {
-        "name": "Cano Real Estate: Portland Metro Market Report, October 2026",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "name": "Freddie Mac: Mortgage Rates Average 7.28% (Nov 19, 2026)",
-        "url": "https://www.streetinsider.com/Globe+Newswire/Mortgage+Rates+Average+7.28%25/27375239.html"
       }
     ],
     "by": "local model",
     "items": [
       {
-        "title": "Older homes, flat prices: What sellers should fix before listing",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfZndoZVVfSWdCbjM5QW1USFFpdkdYc0l1cHp1VVpCS2U0RDZOREh0dVF1NXJxVzdtWlFTOFI4aGN4RFVfblc4cnVRWkEzX0t4UFpLc2c5d19qSl9uYkxpMHhDa09wdi1CTGVZWHl5NTlHR3hsd3hR?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Mortgage rates today, Dec. 1, 2026, rates creep up",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xQVBRb0lnNHVNSmhEamRVX0VTMDVoUjZmR0JjUXVkc29vcm5yWTI2TjJ0Y01uZ0tqMW5MWW5xLUhQal9jUXN2VmRranJFeGVLYV9TNGkxOG1oeU5XMk9DeDhfSjZrZTYxX2dneTBQUQ?oc=5",
+        "title": "Mortgage rates today, Dec. 2, 2026: Rates climb",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CdEZUQ0pPbWJqYzZvZXVqQ01LZXQtNmg3bjVjeE9FNVFSeGZVVWtXZHljeFNFRU1kcjJEcER5R2tqYWRHS1o5dTFZOXFrMDBxcm81WjVTMnlrUmdCaGxCVFRFam15cklFdHRLUGdldw?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Mortgage rates Tuesday, Dec. 1, 2026",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wXzdZQjZOZXJUdEFYVERuR0RpUHB2YkJTVWkwRTQyaHQ5ZDUtOWxteGZEMlB4N3pWLV9oRVUtdExGWkt6U2xySlZqdlo2VUpYQ292OF9jSTc4d0FPUmtha0JsZnItNWk0ZXk4RmlB?oc=5",
+        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current ARM mortgage rates report for Dec. 1, 2026",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZUWdGSHJlSVFIYnF2SURTODNWRTNQX2QzN1BVUXYzWWhVX2lNc3NpRHl5ekdldFdNRW1zc1N5NHdseDV4aGdpemY1SU52aW02UEtaTFpKclhsTGNfbGhfSHl1NVVBZ0p6UUZub2pwQ2hic0hE?oc=5",
+        "title": "Today’s home equity loan and HELOC rates, Dec. 2, 2026",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoT19STFktRHJNUnNQbC16N2taakJWT1FGeWhFbkVqUXhSYXVsYlhVWXZxX1ZCUkdsczREbENvMHA3a1VudFBrN2wyc1FCZU05M3BWZE8zVHlvRkg4Y0h1dEViRWtWZkZC?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current refi mortgage rates report for Dec. 1, 2026",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95OTNDZDlaU0U5dGpRWHlmdFpKZ2hKVmxBTlBqcEhEalJiRXlyVUdxME9SNnlDa3NuaEdNSFNfZVBJYXJtdzlkNDRCNkJXekYwNFZqTU9pSlZPeWhweUpZOGdIVzhITlRkVTl4cF9VYzJtM0JnOWc?oc=5",
+        "title": "Mortgage Rates Show Mixed Signals on December 1",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lSm93UnBhWTh1T29nc0puWm5rcE5FeFpfY0dMVU5MdGwzR3BGU1JNNVhJaVg5Vmp4ZzE5dmZqWU5NZ29Ub3ZtLUZ6aFljbW5hX3JBMnRwVzVRbmpFRC0tSTlNV0x5cTBDa2psMjl0OA?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Mortgage Loan Rates: 30-Year Fixed Rate Holds Above 7% as Borrowers Face Higher Costs",
+        "date": "2026-12-02",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRUjRuTlhZSFBubjVwWEh5Z3RnZWwxWHBFb00tS2VJX0pYWHI2czJwZ3JNZHFCZ0xrR3NKeURaRFYta0VpS3BnQVFtWFRyZnhaUWpYWUtYY1BSVG1UMkhrMjgzTFUyMVNlcTdfNmpla0ZCaklmTTlKeHBJN1U?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],

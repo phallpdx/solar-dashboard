@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "deals": [
-    {
-      "title": "Vinegar Syndrome Black Friday sale (4K UHD included)",
-      "store": "Vinegar Syndrome",
-      "detail": "Started today at 12:01 a.m. ET and runs through Dec. 1 at 11:59 p.m. ET, per the label's official FAQ: 50 to 70% off the list price of all VS, sub-label and partner-label titles released before May 2026, which covers its back catalog of 4K UHD restorations. Titles released from May 2026 on aren't discounted. The FAQ doesn't list per-disc prices.",
-      "ends": "2026-12-01",
-      "url": "https://support.vinegarsyndrome.com/en-US/vinegar-syndrome-does-america-black-friday-sale-2026---faq-9270245"
-    },
     {
       "title": "Barnes & Noble 50% off Criterion Collection sale (4K UHD included)",
       "store": "Barnes & Noble",
@@ -35,13 +28,6 @@
       "detail": "3,500+ titles on sale through Dec. 7, prices from 99 cents; AndersonVision's guide notes Eureka titles are part of it. 4K example on MVD's sale page: Maniac (4K UHD + Blu-ray) $24.99, down from $49.95.",
       "ends": "2026-12-07",
       "url": "https://mvdshop.com/collections/annual-black-friday-cyber-week-sale-2026"
-    },
-    {
-      "title": "Perfect Days (Criterion 4K UHD)",
-      "store": "Amazon",
-      "detail": "$24.98, half the $50 list, part of the Criterion 50% off sale, per a Slickdeals post from Nov. 12.",
-      "ends": "2026-12-07",
-      "url": "https://slickdeals.net/f/20296410-perfect-days-criterion-collection-4k-uhd-24-98-free-shipping-w-prime-or-on-35"
     },
     {
       "title": "Radiance Films Black Friday sale",
@@ -72,18 +58,74 @@
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
     },
     {
-      "title": "The Lord of the Rings Trilogy: Extended Editions (4K Ultra HD)",
-      "store": "GRUV via Best Buy",
-      "detail": "$49.99 with free shipping. HD Report's Nov. 28 Cyber Monday roundup also lists the same 4K trilogy at Amazon for $49.99 (list $89.99).",
+      "title": "Ghostbusters: Frozen Empire",
+      "store": "Amazon",
+      "detail": "4K Ultra HD + Blu-ray + Digital for $14.12",
       "ends": null,
-      "url": "https://slickdeals.net/f/20448177-the-lord-of-the-rings-trilogy-extended-editions-4k-ultra-hd-uhd-standard-4k-ultra-hd-blu-ray-49-99"
+      "url": "https://slickdeals.net/f/20453406-14-12-ghostbusters-frozen-empire-4k-ultra-hd-blu-ray-digital-4k-at-amazon"
     },
     {
-      "title": "2 Fast 2 Furious",
-      "store": "amazon.com",
-      "detail": "$16.48 (4K Ultra HD + Blu-ray + Digital HD)",
+      "title": "Chernobyl",
+      "store": "Amazon/Gruv",
+      "detail": "4K UHD + Blu-ray for $15.99",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20452686-chernobyl-4k-uhd-15-99-amazon-com"
+    },
+    {
+      "title": "The Lord of the Rings Trilogy Extended Editions",
+      "store": "eBay via GRUV Entertainment",
+      "detail": "4K UHD Blu-ray for $49.99",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20450220-the-lord-of-the-rings-trilogy-extended-editions-4k-uhd-blu-ray"
+    },
+    {
+      "title": "Predator 4-Movie Collection",
+      "store": "Amazon",
+      "detail": "4K Ultra HD + Blu-ray + Digital for $28.48",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20444670-28-48-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-at-amazon"
+    },
+    {
+      "title": "4K Blu-Rays: ET, The Thing, 2 Fast 2 Furious 3 and more",
+      "store": "Amazon",
+      "detail": "Select 4K Blu-Rays 3 for $33",
       "ends": null,
       "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
+    },
+    {
+      "title": "The End of Oak Street",
+      "store": "Best Buy via GRUV",
+      "detail": "4K Ultra HD + Digital for $12.99",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20438607-the-end-of-oak-street-2026-4k-ultra-hd-digital-code-13-free-s-h"
+    },
+    {
+      "title": "Ready Player One",
+      "store": "",
+      "detail": "4K Ultra HD + Blu-ray",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20436756-ready-player-one-4k-ultra-hd-blu-ray-amazon-com-12-99"
+    },
+    {
+      "title": "Live Die Repeat: Edge Of Tomorrow",
+      "store": "Walmart via GRUV Entertainment",
+      "detail": "4K Ultra HD + Blu-ray for $12.99",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20436555-live-die-repeat-edge-of-tomorrow-4k-ultra-hd-blu-ray-12-99-via-walmart-fs"
+    },
+    {
+      "title": "Star Trek: The Original 4-Movie Collection",
+      "store": "Amazon",
+      "detail": "4K Ultra HD + Blu-ray + Digital for $19.93",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20432580-star-trek-the-original-4-movie-collection-4k-ultra-hd-blu-ray-digital-19-95"
+    },
+    {
+      "title": "Interstellar",
+      "store": "Amazon",
+      "detail": "4K UHD + Blu-ray + Digital",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20432202-interstellar-4k-uhd-blu-ray-digital-14-20-amazon-com"
     },
     {
       "title": "2 Guns",
@@ -91,97 +133,6 @@
       "detail": "$13.86 (4K Ultra HD + Blu-ray + Digital 4K)",
       "ends": null,
       "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
-    },
-    {
-      "title": "The End of Oak Street (2026)",
-      "store": "Gruv via Best Buy",
-      "detail": "$12.99; Free S&H (4K UHD + Digital Code)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20438607-the-end-of-oak-street-2026-4k-ultra-hd-digital-code-13-free-s-h"
-    },
-    {
-      "title": "Ready Player One",
-      "store": "amazon.com",
-      "detail": "$13 (4K Ultra HD + Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20436756-ready-player-one-4k-ultra-hd-blu-ray-amazon-com-12-99"
-    },
-    {
-      "title": "Live Die Repeat: Edge Of Tomorrow",
-      "store": "GRUV Entertainment via Walmart",
-      "detail": "$12.99; Free S&H (4K UHD + Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20436555-live-die-repeat-edge-of-tomorrow-4k-ultra-hd-blu-ray-12-99-via-walmart-fs"
-    },
-    {
-      "title": "Star Trek: The Original 4-Movie Collection",
-      "store": "amazon.com",
-      "detail": "$19.93 (4K Ultra HD + Blu-Ray + Digital)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20432580-star-trek-the-original-4-movie-collection-4k-ultra-hd-blu-ray-digital-19-95"
-    },
-    {
-      "title": "Interstellar",
-      "store": "amazon.com",
-      "detail": "$14.20 (4K UHD + Blu-ray + Digital)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20432202-interstellar-4k-uhd-blu-ray-digital-14-20-amazon-com"
-    },
-    {
-      "title": "Cinderella (1950)",
-      "store": "Sellet-Ohio via Amazon",
-      "detail": "$13.14; Free S&H (4K UHD + Blu-Ray + Digital)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20407548-prime-cinderella-1950-4k-uhd-blu-ray-digital-13-14-free-shipping"
-    },
-    {
-      "title": "Gremlins",
-      "store": "Amazon",
-      "detail": "$9.99 (4K Ultra HD + Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20384616-gremlins-4k-ultra-hd-blu-ray-9-99-free-s-h-w-prime-or-35"
-    },
-    {
-      "title": "Batman 4-Film Collection (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$30.99, 66% off the $89.99 list, per HD Report on Nov. 25: Batman, Batman Returns, Batman Forever and Batman & Robin in 4K with HDR10 and Atmos. HD Report says it's while supplies last.",
-      "ends": null,
-      "url": "https://hd-report.com/2026/11/25/black-friday-deal-batman-4-film-4k-uhd-blu-ray-collection-only-30-99-66-off/"
-    },
-    {
-      "title": "Movies Unlimited Black Friday 4K UHD sale",
-      "store": "Movies Unlimited",
-      "detail": "Up to 60% off 4K UHD titles, from $6, with free shipping on $50+, per a Slickdeals post from Nov. 25. The post doesn't give an end date.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20395788-movies-unlimited-black-friday-4k-uhd-sale-up-to-60-off-titles-from-6-free-shipping-on-50"
-    },
-    {
-      "title": "Blade Runner: The Final Cut (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$12.99 for the 4-disc set, per a Slickdeals post from Nov. 24.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20390931-blade-runner-final-cut-4k-uhd-bd-4-disc-set-for-12-99-at-amazon"
-    },
-    {
-      "title": "A Christmas Story (1983) (4K UHD + Blu-ray)",
-      "store": "Gruv via Walmart",
-      "detail": "$9.99, with Amazon matching, per a Slickdeals post from Nov. 23.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20376516-a-christmas-story-4k-ultra-hd-blu-ray-9-99-walmart-com"
-    },
-    {
-      "title": "Disclosure Day Collector's Edition (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$12.99 at Amazon, and the same at Gruv via Walmart, per a Slickdeals post from Nov. 14.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20308947-disclosure-day-collector-s-edition-4k-ultra-hd-blu-ray-digital-13"
-    },
-    {
-      "title": "100+ 4K UHD discs at $13 and under",
-      "store": "Gruv via Walmart",
-      "detail": "Over 100 4K titles at $13 or less with free shipping, including Akira, Superman, Mortal Kombat II and Wuthering Heights, per a Slickdeals post from Nov. 12.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20299698-100-4k-blu-rays-13-under-akira-superman-mission-impossible-batman-more-free-s-h"
     }
   ],
   "upcoming": [

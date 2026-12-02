@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -96,24 +96,6 @@
       ]
     },
     {
-      "title": "Kann: January reservations",
-      "kind": "Book",
-      "action": "Book on Resy today, Dec 1, at noon, when January tables are released.",
-      "starts": "2026-12-01",
-      "by": null,
-      "why": "Kann's FAQ says it releases one month of reservations on the 1st of the prior month at noon; confirm the schedule is still current.",
-      "sources": [
-        {
-          "name": "Kann FAQ",
-          "url": "https://kannrestaurant.com/faqs"
-        },
-        {
-          "name": "Kann on Resy",
-          "url": "https://resy.com/cities/portland-or/venues/kann"
-        }
-      ]
-    },
-    {
       "title": "Christmas Ships viewing dinner",
       "kind": "Book",
       "action": "Check the 2026 route schedule, then reserve a riverside window table for a night the fleet passes.",
@@ -150,24 +132,6 @@
         {
           "name": "OBT tickets",
           "url": "https://my.obt.org/817/866"
-        }
-      ]
-    },
-    {
-      "title": "Oregon Symphony Holiday Pops Spectacular (Dec 12 and 13)",
-      "kind": "Tickets",
-      "action": "Buy face-value seats on orsymphony.org for the Arlene Schnitzer Concert Hall shows rather than resale.",
-      "starts": null,
-      "by": "2026-12-12",
-      "why": "The symphony lists the Holiday Pops Spectacular for Dec 12 and 13, 2026, and says single tickets for the 2026/27 season are on sale now.",
-      "sources": [
-        {
-          "name": "Oregon Symphony: Holiday Pops Spectacular",
-          "url": "https://orsymphony.org/productions/2627/holiday-pops-spectacular"
-        },
-        {
-          "name": "Oregon Symphony calendar",
-          "url": "https://www.orsymphony.org/calendar"
         }
       ]
     },
@@ -226,6 +190,24 @@
         {
           "name": "Powder",
           "url": "https://www.powder.com/news/ikon-pass-epic-pass-deadlines-winter-26-27"
+        }
+      ]
+    },
+    {
+      "title": "Oregon Symphony Holiday Pops Spectacular (Dec 12 and 13)",
+      "kind": "Tickets",
+      "action": "Buy face-value seats on orsymphony.org for the Arlene Schnitzer Concert Hall shows rather than resale.",
+      "starts": null,
+      "by": "2026-12-12",
+      "why": "The symphony lists the Holiday Pops Spectacular for Dec 12 and 13, 2026, and says single tickets for the 2026/27 season are on sale now.",
+      "sources": [
+        {
+          "name": "Oregon Symphony: Holiday Pops Spectacular",
+          "url": "https://orsymphony.org/productions/2627/holiday-pops-spectacular"
+        },
+        {
+          "name": "Oregon Symphony calendar",
+          "url": "https://www.orsymphony.org/calendar"
         }
       ]
     },

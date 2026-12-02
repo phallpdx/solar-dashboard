@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
     {
       "name": "NYT Cooking Cookie Week ice creams",
@@ -29,6 +29,20 @@
         {
           "name": "The Oregonian (via Yahoo): Salt & Straw is dropping 7 new flavors for NYT Cooking's big Cookie Week",
           "url": "https://www.yahoo.com/lifestyle/food-drink/articles/salt-straw-dropping-7-flavors-200051818.html"
+        }
+      ]
+    },
+    {
+      "name": "7 new flavors for NYT Cooking's Cookie Week",
+      "maker": "Salt & Straw",
+      "kind": "Seasonal",
+      "what": "Ice cream flavors",
+      "where_to_buy": [],
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "The Oregonian food",
+          "url": "https://www.oregonlive.com/food/2026/11/salt-straw-and-nyt-cooking-just-launched-a-cookie-ice-cream-collaboration.html"
         }
       ]
     },

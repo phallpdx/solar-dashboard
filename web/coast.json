@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -8,14 +8,6 @@
       "town": "Cannon Beach",
       "summary": "Holiday events in Cannon Beach.",
       "url": "https://www.cannonbeach.org/haystackholidays/"
-    },
-    {
-      "name": "Open Mic",
-      "date": "2026-12-01",
-      "end": "2026-12-01",
-      "town": "Seaside",
-      "summary": "Poetry open mic at 6:30 PM.",
-      "url": "https://www.cascadiagetaways.com/blog/seaside-oregon-events"
     },
     {
       "name": "Juliet Yänko New Album Release Event",
@@ -34,12 +26,28 @@
       "url": "https://www.seasideor.com/event/lets-go-birding-coffenbury-lake-bird-walk-7/"
     },
     {
+      "name": "North Coast Poetry Slam (Poetry Open Mic) at The Lyons Den",
+      "date": "2026-12-03",
+      "end": "2026-12-03",
+      "town": "Seaside",
+      "summary": "Open mic night from 6:00 pm to 8:00 pm. No cover.",
+      "url": "https://www.seasideor.com/event/north-coast-poetry-slam-poetry-open-mic-at-the-lyons-den/"
+    },
+    {
       "name": "Next Stop Comedy: Xanadu Astoria",
       "date": "2026-12-04",
       "end": "2026-12-04",
       "town": "Astoria",
       "summary": "Stand-up comedy showcase at 7:00 PM.",
       "url": "https://www.cascadiagetaways.com/blog/seaside-oregon-events"
+    },
+    {
+      "name": "Hanukkah Celebration w/ Linoy Yechieli & Chava Wolin live at The Lyons Den",
+      "date": "2026-12-04",
+      "end": "2026-12-04",
+      "town": "Seaside",
+      "summary": "Holiday songs celebration from 7:00 pm to 9:00 pm. No cover.",
+      "url": "https://www.seasideor.com/event/hanukkah-celebration-w-linoy-yechieli-chava-wolin-live-at-the-lyons-den/"
     },
     {
       "name": "Treasure the Beach: Community Beach Cleanup",
@@ -72,6 +80,14 @@
       "town": "Seaside",
       "summary": "Film screening at 2:00 pm; free.",
       "url": "https://www.seasideor.com/event/film-screening-top-hat/"
+    },
+    {
+      "name": "Seven Day Pickle live at The Lyons Den",
+      "date": "2026-12-05",
+      "end": "2026-12-05",
+      "town": "Seaside",
+      "summary": "Jazz/Funk/Soul music from 7:00 pm to 9:00 pm. $10 cover.",
+      "url": "https://www.seasideor.com/event/seven-day-pickle-live-at-the-lyons-den/"
     },
     {
       "name": "Seaside vs Away Boys Junior Varsity Basketball",
@@ -138,28 +154,12 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmZVZzc5dGV3V0hfR2RIbERydVZrSEZsQkF4dkI5RDdFUzd4TnJWQTdWd2daSjYtX2U4UDFPYmNiMmxjY29JX1gxU08tenJYZ19lREtoM3Y1MDMteURxeXBEYVVBY1dkRGxoLUJvSFVrVVNqMFUtczlkRUV1cGZ6TW8wbHRvZw?oc=5"
     },
     {
-      "name": "Treasure the Beach: Community Beach Cleanup",
-      "date": "2027-01-02",
-      "end": "2027-01-02",
+      "name": "Winter Whale Watch Week 2026",
+      "date": "2026-12-27",
+      "end": "2026-12-31",
       "town": "Seaside",
-      "summary": "Monthly volunteer beach cleanup effort.",
-      "url": "https://www.seasideor.com/event/treasure-the-beach-community-beach-cleanup/2027-01-02/"
-    },
-    {
-      "name": "Boys Junior Varsity Basketball",
-      "date": "2027-01-12",
-      "end": null,
-      "town": "Seaside",
-      "summary": "Seaside vs Warrenton boys junior varsity basketball match.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR21wU0RNUndQNExkQVVkUk1wM2p4WUZPajdkWXFMNHNadllORjF1Ry1oMkxpblkybDRfMFBxVEJHWGpKQmxHTmZOYUFUWVZvRHY1ZW9hcmw1ZlBxazNJMEh6MjBhS2M3dVA1bENXWkc3NGhlUlR4M01VY1hCaUNVNEJXd291QQ?oc=5"
-    },
-    {
-      "name": "Boys Varsity Wrestling: Seaside vs Astoria",
-      "date": "2027-01-20",
-      "end": null,
-      "town": "Seaside/Astoria",
-      "summary": "High school wrestling match.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUVJKNnNja2lxNGljajdFLXVDb2FvQnBmNlJGdE9MMURHbm9rQkNtaklhd2FJQjFMdUpQdUJpQjVEc3RjdmlGbjJMUHVOQU9LZkl5dGtSRzFIXzhTTm9zVVdvcXlRSkwyV3l6Qm8tWmZINGY5b01reFpERzdycHNCYndkUkdQdw?oc=5"
+      "summary": "Volunteer-led whale watching for the gray whale migration. Free.",
+      "url": "https://www.seasideor.com/event/winter-whale-watch-week-2026/"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-01",
-  "updated_at": "2026-12-01T12:17:56Z",
+  "updated": "2026-12-02",
+  "updated_at": "2026-12-02T08:31:45Z",
   "teams": {
     "blazers": {
-      "mood": "Optimistic but cautious",
-      "pulse": "Fans are excited by a four-game winning streak and top 5 power ranking status. However, injuries to Avdija and Lillard cause concern.",
+      "mood": "frustrated but resilient",
+      "pulse": "Fans feel exhausted after a hard-fought loss to Minnesota. They are encouraged by recent momentum and player performances.",
       "storylines": [
-        "Four-game winning streak and NBA Cup advancement",
-        "Deni Avdija is questionable with a quad contusion"
+        "Lost to Timberwolves on 2026-12-02",
+        "Deni Avdija nominated for Player of the Week"
       ],
       "sources": [
         {
@@ -30,10 +30,10 @@
     },
     "timbers": {
       "mood": "Reflective and hopeful",
-      "pulse": "Fans are processing a playoff exit to Dallas. There is pride in the team's effort despite the loss.",
+      "pulse": "Fans are processing the end of the 2026 campaign. There is focus on academy growth and future progress.",
       "storylines": [
-        "Playoff exit to FC Dallas via penalty shootout",
-        "Eric Izoita signed to first-team contract"
+        "Timbers2 lost 1-0 to Ventura County FC in playoffs",
+        "Eric Izoita signed first-team contract"
       ],
       "sources": [
         {
@@ -51,12 +51,14 @@
       ]
     },
     "f1": {
-      "mood": "Excited and speculative",
-      "pulse": "Fans are buzzing about Kimi Antonelli's victory in Qatar. Focus is shifting to the Abu Dhabi finale.",
+      "mood": "Anticipatory and speculative",
+      "pulse": "Fans are focused on betting odds for the Abu Dhabi season finale. Discussions also surround Antonelli's performance in Qatar.",
       "storylines": [
         "Kimi Antonelli won the Qatar Grand Prix",
-        "Gabriel Bortoleto scored a P10 for Audi",
-        "Haas strategy cost Bearman a top 10 finish"
+        "#3pRFG9ZpkyY5sesihu9XEc",
+        "Mercedes adapted to extreme track conditions",
+        "#75Hr1Yzy3BqV2oWxtPDBCi",
+        "Debate over Antonelli's offer to Russell"
       ],
       "sources": [
         {
@@ -82,13 +84,13 @@
       ]
     },
     "ducks": {
-      "mood": "deeply disappointed",
-      "pulse": "Fans feel the season was a failure. The overtime loss to Washington left many feeling devastated.",
+      "mood": "disappointed and frustrated",
+      "pulse": "Fans are reeling from an overtime loss to Washington at Autzen Stadium. This result makes the 2026 season feel like a major disappointment.",
       "storylines": [
         "Lost to Washington 33-27 in OT",
-        "#12 Oregon vs #24 Washington rivalry game",
-        "Season described as most disappointing ever",
-        "Five major questions for Lanning this offseason"
+        "#12 Oregon vs #24 Washington game was disappointing",
+        "Offense struggled after Halloween",
+        "Season viewed as most disappointing ever"
       ],
       "sources": [
         {
@@ -119,12 +121,11 @@
     },
     "niners": {
       "mood": "Optimistic but cautious",
-      "pulse": "Fans are celebrating a 20-17 win over Seattle to reach 10-1. Concerns persist regarding Brock Purdy's injury status.",
+      "pulse": "Fans are riding high after a comeback win over Seattle. However, injuries to the offensive line cause concern.",
       "storylines": [
-        "Beat Seahawks 20-17 to reach 10-1 record",
-        "#166514 Dominick Puni is week-to-week with a knee injury",
-        "#166525 Brock Purdy may practice this week",
-        "#166529 Josiah Deguara signed to practice squad"
+        "Comeback victory over Seahawks puts playoffs on the brink",
+        "Offensive line hosting four veteran tackles amid injuries",
+        "Ricky Pearsall requires PCL surgery"
       ],
       "sources": [
         {

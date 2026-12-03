@@ -154,6 +154,28 @@
       ]
     },
     {
+      "title": "Foo Fighters with Viagra Boys and Sprints, Providence Park (Aug 27, 2027)",
+      "kind": "Tickets",
+      "action": "Register for the artist presale by Sun, Dec 6 at 8:59 p.m.; general sale opens Thu, Dec 10 at 10 a.m. PT.",
+      "starts": "2026-12-10",
+      "by": "2026-12-06",
+      "why": "Newly announced closing night of the Take Cover tour's North American leg; the 2024 Providence Park show drew about 30,000, and sources differ on exact presale days (one lists a newsletter presale Dec 8 and artist presale Dec 9).",
+      "sources": [
+        {
+          "name": "KPIC: Foo Fighters returning to Providence Park",
+          "url": "https://kpic.com/news/entertainment/foo-fighters-returning-to-portland-rose-city-next-summer-for-show-at-providence-parktake-cover-world-tour-dave-grohl-pat-smear-oregon-"
+        },
+        {
+          "name": "Ticket News: Foo Fighters 2027 North American tour",
+          "url": "https://www.ticketnews.com/2026/12/foo-fighters-2027-north-american-tour/"
+        },
+        {
+          "name": "Yahoo: Providence Park to welcome back Foo Fighters",
+          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/providence-park-welcome-back-foo-192114914.html"
+        }
+      ]
+    },
+    {
       "title": "Epic Pass goes off sale Dec 6",
       "kind": "Deadline",
       "action": "Buy by Sun, Dec 6 if you want an Epic Pass this season; after that it isn't sold for 2026/27.",
@@ -172,20 +194,6 @@
         {
           "name": "OnTheSnow Epic Pass buyer's guide",
           "url": "https://www.onthesnow.com/news/buyers-guide-epic-pass"
-        }
-      ]
-    },
-    {
-      "title": "The Sound of Music Portland tickets on sale Dec. 7",
-      "kind": "Tickets",
-      "action": "Buy The Sound of Music tickets",
-      "starts": "2026-12-07",
-      "by": null,
-      "why": "",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/search?q=Portland+concert+%22on+sale%22+OR+presale+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
         }
       ]
     },

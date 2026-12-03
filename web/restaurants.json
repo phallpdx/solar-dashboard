@@ -2,6 +2,23 @@
   "updated": "2026-12-03",
   "restaurants": [
     {
+      "name": "Luncheonette",
+      "neighborhood": "Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "A best new restaurant featured by Portland Food Map.",
+      "reviews": [
+        {
+          "outlet": "Portland Food Map",
+          "critic": "",
+          "verdict": "Best New Restaurant",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjdzc0c1Faem1zY2NRdTZTWG5YYWl6X1VldU5GcHRxdGRldGVRUGgtSDlRdFpQNFhZNzA3VDNIekhja3hkUkt0RDY5Mmc2cEpXYlpoRy1kOTlPZ1JXZXY0eXljLWR3UXp4NkJ4ZHBjeFlpRDQwakE?oc=5"
+        }
+      ]
+    },
+    {
       "name": "French-inspired spot",
       "neighborhood": "Portland",
       "cuisine": "French",

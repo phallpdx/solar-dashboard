@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-03",
   "season": {
-    "summary": "A strong-to-very strong El Niño is strengthening and likely through January-March 2027. There are better than even odds for historic event impacts this winter. The next update is scheduled for 2026-12-10.",
+    "summary": "A strong-to-very strong El Niño is strengthening and likely through January-March 2027. There are better than even odds for historic event impacts this winter. The next update is scheduled for 2026-12-10. El Niño typically influences Pacific Northwest snowpack.",
     "sources": [
       {
         "name": "NOAA CPC ENSO discussion, Nov 2026",
@@ -34,7 +34,7 @@
       "resort": "Mt. Hood Meadows",
       "date": "2026-12-11",
       "status": "Planned",
-      "note": "Opening date is a projection and subject to change.",
+      "note": "The date is a projection and subject to change.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",
@@ -74,7 +74,7 @@
       "resort": "Mt. Hood Skibowl",
       "date": "2026-12-11",
       "status": "Planned",
-      "note": "Opening date is a projection and subject to change.",
+      "note": "The date is a projection and subject to change.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",
@@ -94,7 +94,7 @@
       "resort": "Cooper Spur",
       "date": "2026-12-26",
       "status": "Planned",
-      "note": "Opening date is a projection and subject to change.",
+      "note": "The date is a projection and subject to change.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",

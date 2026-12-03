@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "restaurants": [
+    {
+      "name": "French-inspired spot",
+      "neighborhood": "Portland",
+      "cuisine": "French",
+      "price": "",
+      "opened": "",
+      "summary": "A French-inspired spot featuring grandma-chic cooking.",
+      "reviews": [
+        {
+          "outlet": "KOIN.com",
+          "critic": "",
+          "verdict": "featured among best new restaurants",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVhTZTFCWW1zN2w0ZW9JVWc5bVJWZkg3WGtYQjdnMllacEZpbXRvdjJ3XzFSdFowdWt5cjI1Tlhoam9sSi14aWZVNjM2YzFHS09mVW9QS250dExLMFpJbk4xRGZRMi1RekFEQ3RJWktxOEdEcnNPV3Q0MG1LTDFMYS1iWUItQlhCbVA1TTFlb2ZqODlzWi1aY05ISVJUMk1pSlpKT2pTc0lyNHUxOVVXamRLMkRHNFY5LUV4aUNPRdIBxAFBVV95cUxNODl4YjVqWlJJZUVzUi1Wa0pOWUNKUlpENFJNenVmVFdyRXdER005TlhUOUVNTmpNVDBKRExIV0dFYlRrdVFKVTNvZWo2SnhubENpQk9HcE51ejdBRV9sM2cxQ1AtWFZ2ZndfbW5MOHJjQ2cwa3JLcEtnaGpjOGRhaTVnQ0JjSGlOVG40TGxEaXdoZWNjcWdmYi1oRURGejNOZWE2WUp0T0I0cC1TZGlBbG9WdVA0RXl0cWtRYjNIMlFESjZP?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "St. Johns restaurant",
+      "neighborhood": "St. Johns",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "A restaurant named on a list of best new restaurants in the US.",
+      "reviews": [
+        {
+          "outlet": "The Business Journals",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTZDOTFVN2xadEVaU0Q1LW9hZjBmellzT19Sd2xKX0U4a09lZU5ZZFpZNWhnNHlFQS1VdTB4Vm1Ra2J5T0RpYjBDTmpMeXI2VVFsRG1WZ2NaMFgwMUhOejR1cXk0NTB6Qkk2c1RUWFRtcHZaTWVpdkU5M3RkMDVKWGVOWFJ0cWh2MmU1UlRodXZ0Y2hOdWtwdFNISUs4X0U?oc=5"
+        }
+      ]
+    },
     {
       "name": "Cafe Chamoe",
       "neighborhood": "Alberta Arts District",
@@ -352,64 +386,6 @@
           "verdict": "",
           "date": "2026-11-23",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRllWc2F6WGlMeEJWVmExME1uVnlvRERjUHBQSlFUSkxUV3pKM3ExWlp6VW1zVm8tdlE4SHpuT3k4UzRIMFpEYkNWTXMycnFxU1Jiay05U0FVbzhnZ2FDWGpfNmxWN3I4MlphSERYcjJjNWNuenlVQUlITTBoWC1mQjV1T1VTa3Q5alA1czJvbHlsNmxJQzQ4aV9BbnY?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "1508 Coffee & Cocktails",
-      "neighborhood": "Portland",
-      "cuisine": "Ethiopian hospitality",
-      "price": "",
-      "opened": "upcoming",
-      "summary": "A new spot bringing Ethiopian hospitality to Portland.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUTlqTWxSa3plcDN2Ukltc0dJRm5mMDZCZmFjTl9BWWNrSUNhbXhLaHFXOUpxXy1EZjZGYWhDMUQ5R3phX05tbjl2TTM5X1daTFEwU0N2QkVQdXhiNW53QXFCdVdvTXRJTFpBM1FKakk2MGVHUFZPOHBTN0RlR2NSa3kzZDYwOWxRWWtQZElvUVhVRFNGRnA2RjBmLWRqSlEzeWd4N282dVFCUkdEbHlRSklVVURTRWxzaUxuUUlrMU9pTFE2M0k0RHR1ekk?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Oat Mode",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "open",
-      "summary": "A new establishment that is now open.",
-      "reviews": [
-        {
-          "outlet": "Wisevoter",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZktILTdhQUlsd3lHUmpPWmhzb2pJRTZyNHNtVXVCdVpFMjRDMkt4TTVIN3JZaHptdmRCcEVvei1zazB6ZWxxTmJaU2RYd0QteW8yNU4tdE4yZENhcFlJTHRYckVYdGc1Z0IwS2dmOW1xcEl1c2FGWXFzcTYxUkcxMC1SU3cxWklHZDBGTUtDWGFVdHhf?oc=5"
-        },
-        {
-          "outlet": "Portland Food Map",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-21",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWEJZQ3RMY0xENjlNSUE5M0NyekJvLXhIb1NMdE5ialdDTVF1Z0FLVFc5TWY4bEdNbjVhMlBFMWJBN1otZ0w4Q2MyOGpRNlFvU0pRTzJkNHFJdXdPWnZj?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Bar Sprezzatura",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1JndXhOUzB5aWZKOTIzcnNPNnhqR1dydFZ6YWdVNjVCV1R4c1htZy1mQnM3b0d5eGRwMFBKYmF5Mm45MzVnbHlVeVJUMnBGM1ZNZ1hDa3pLRWc3R19saloxSTdvSmoydmFMR3huX0pWcmpWbXhYSTNhSzE0cl9NV1V4TWNMTnFzTDlhV05kM2l3WTlTT0REcWlGeFpKZ0N6ZVpiclRlV1UwZi1SaGRKR24zTC10UQ?oc=5"
         }
       ]
     }

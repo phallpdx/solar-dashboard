@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "shows": [
-    {
-      "artist": "Steve Oliver",
-      "kind": "Touring",
-      "date": "2026-12-02",
-      "time": "8:00 pm",
-      "venue": "Jack London Revue",
-      "price": "$26.24-$206.49",
-      "what": "Soul'd Out presents an evening with contemporary jazz guitarist, singer and producer Steve Oliver (doors 7 pm, 21+); found on event-listing sites, not on the venue's own page.",
-      "tickets": null,
-      "sources": [
-        {
-          "name": "Happening Next listing",
-          "url": "https://happeningnext.com/event/steve-oliver-eid3fk8rr9wmw"
-        },
-        {
-          "name": "Concerts50 listing",
-          "url": "https://concerts50.com/show/steve-oliver-in-portland-tickets-dec-02-2026"
-        }
-      ]
-    },
-    {
-      "artist": "Christopher Brown Quartet",
-      "kind": "Local",
-      "date": "2026-12-02",
-      "time": null,
-      "venue": "The 1905",
-      "price": "$30",
-      "what": "Acclaimed musician, composer, bandleader, and educator.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "Mel Brown B3 Organ Group",
       "kind": "Local",

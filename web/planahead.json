@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -176,24 +176,16 @@
       ]
     },
     {
-      "title": "The Sound of Music, Keller Auditorium (May 11 to 16, 2027)",
+      "title": "The Sound of Music Portland tickets on sale Dec. 7",
       "kind": "Tickets",
-      "action": "Watch Broadway in Portland for the single-ticket on-sale and buy face value through its official Ticketmaster link rather than resale.",
-      "starts": null,
+      "action": "Buy The Sound of Music tickets",
+      "starts": "2026-12-07",
       "by": null,
-      "why": "Listings show the touring production at Keller May 11 to 16, 2027; no official on-sale date was found, and one aggregator's Dec 31 date is unconfirmed.",
+      "why": "",
       "sources": [
         {
-          "name": "Stereoboard: The Sound of Music, Portland",
-          "url": "https://www.stereoboard.com/the-sound-of-music-tickets/portland"
-        },
-        {
-          "name": "BroadwayWorld Portland listing",
-          "url": "https://www.broadwayworld.com/portland/regional/the-sound-of-music-portland-61492"
-        },
-        {
-          "name": "Broadway in Portland",
-          "url": "https://www.portlandopera.org/broadway/"
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/search?q=Portland+concert+%22on+sale%22+OR+presale+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
         }
       ]
     },
@@ -248,6 +240,28 @@
         {
           "name": "Timbers tickets",
           "url": "https://www.timbers.com/tickets?lsource=body"
+        }
+      ]
+    },
+    {
+      "title": "The Sound of Music, Keller Auditorium (May 11 to 16, 2027)",
+      "kind": "Tickets",
+      "action": "Watch Broadway in Portland for the single-ticket on-sale and buy face value through its official Ticketmaster link rather than resale.",
+      "starts": null,
+      "by": null,
+      "why": "Listings show the touring production at Keller May 11 to 16, 2027; no official on-sale date was found, and one aggregator's Dec 31 date is unconfirmed.",
+      "sources": [
+        {
+          "name": "Stereoboard: The Sound of Music, Portland",
+          "url": "https://www.stereoboard.com/the-sound-of-music-tickets/portland"
+        },
+        {
+          "name": "BroadwayWorld Portland listing",
+          "url": "https://www.broadwayworld.com/portland/regional/the-sound-of-music-portland-61492"
+        },
+        {
+          "name": "Broadway in Portland",
+          "url": "https://www.portlandopera.org/broadway/"
         }
       ]
     },
@@ -462,20 +476,6 @@
         {
           "name": "Stereoboard Portland listing",
           "url": "https://stereoboard.com/sam-fender-tickets/portland"
-        }
-      ]
-    },
-    {
-      "title": "Elbow, Crystal Ballroom (May 12, 2027)",
-      "kind": "Tickets",
-      "action": "Newly listed; watch the promoter's page for the presale and on-sale and buy face value through its official ticket link.",
-      "starts": null,
-      "by": null,
-      "why": "Promoter Monqui now lists Elbow at the Crystal Ballroom on Wed, May 12, 2027; no on-sale date was given in the sources found.",
-      "sources": [
-        {
-          "name": "Monqui: Elbow at Crystal Ballroom",
-          "url": "https://monqui.com/event/elbow/crystal-ballroom/portland-oregon/"
         }
       ]
     }

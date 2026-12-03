@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-02",
-  "updated_at": "2026-12-02T12:19:01Z",
+  "updated": "2026-12-03",
+  "updated_at": "2026-12-03T08:35:01Z",
   "teams": {
     "blazers": {
-      "mood": "frustrated but resilient",
-      "pulse": "Fans are frustrated by poor shooting despite high effort in recent losses. Excitement remains due to rising star performances.",
+      "mood": "Anxious but hopeful",
+      "pulse": "Fans are excited by the team's 14-7 record and rising national profile. However, concerns grow as Damian Lillard misses games due to calf soreness.",
       "storylines": [
-        "Lost 104-113 to Timberwolves on 2026-12-02",
-        "Deni Avdija named Player of the Week",
-        "Damian Lillard out with right injury",
-        "Avdija playing through quad contusion"
+        "Damian Lillard is out with a right calf issue.",
+        "Robert Williams III is questionable for Thursday's game.",
+        "Next game is against the Utah Jazz on 2026-12-03.",
+        "Trade deadline discussions are increasing ahead of December 15th."
       ],
       "sources": [
         {
@@ -31,12 +31,12 @@
       ]
     },
     "timbers": {
-      "mood": "Reflective and hopeful",
-      "pulse": "Fans are processing the end of the 2026 campaign. There is focus on academy growth and future progress.",
+      "mood": "reflective and expectant",
+      "pulse": "Fans are reviewing the 2026 season while preparing for roster changes. Focus remains on academy talent and upcoming draft dates.",
       "storylines": [
-        "Timbers2 lost in MLS NEXT Pro Semifinals",
-        "Eric Izoita signed first-team contract",
-        "Martí Cifuentes looking toward 2027 season"
+        "Reviewing 2026 season and roster decisions",
+        "MLS SuperDraft scheduled for 2027-12-21",
+        "Timbers2 lost to Ventura County FC in playoffs"
       ],
       "sources": [
         {
@@ -54,12 +54,13 @@
       ]
     },
     "f1": {
-      "mood": "Excited and anticipatory",
-      "pulse": "Fans await the 2026 season finale in Abu Dhabi. Interest focuses on championship outcomes and betting odds.",
+      "mood": "Anticipatory and excited",
+      "pulse": "Fans are focused on the 2026 season finale in Abu Dhabi. Excitement builds around championship battles and driver movements.",
       "storylines": [
-        "Season concludes at Yas Marina Circuit",
-        "Freddie Slater driving for Audi post-season test",
-        "Debate over Antonelli's radio calls regarding Russell"
+        "Red Bull-McLaren contest remains undecided",
+        "George Russell fighting for P3",
+        "Verstappen racing at Daytona 24 Hours in 2027",
+        "Freddie Slater driving for Audi post-season test"
       ],
       "sources": [
         {
@@ -85,13 +86,12 @@
       ]
     },
     "ducks": {
-      "mood": "disappointed and frustrated",
-      "pulse": "Fans are reeling from an overtime loss to Washington at Autzen Stadium. The 2026 season is described as the most disappointing in program history.",
+      "mood": "questioning and analytical",
+      "pulse": "Fans are analyzing football's drive-by-drive performance against Washington. There is debate regarding offensive struggles at Autzen.",
       "storylines": [
-        "Lost to Washington in OT, 33-27 on 2026-11-28",
-        "Season described as most disappointing in program history",
-        "Offense struggled after Halloween success",
-        "Debate over running game effectiveness"
+        "Offense struggled in win over Washington",
+        "#14 UCLA vs Oregon MBB matchup",
+        "Early National Signing Day for 2027 class"
       ],
       "sources": [
         {
@@ -122,12 +122,11 @@
     },
     "niners": {
       "mood": "Optimistic but cautious",
-      "pulse": "Fans are riding high after a massive comeback win over Seattle. However, injuries to key players cause concern.",
+      "pulse": "Fans are excited by a four-game winning streak and the No. 1 NFC seed. However, concerns exist regarding Brock Purdy's ankle sprain.",
       "storylines": [
-        "Comeback victory against Seahawks puts playoffs within reach.",
-        "Brock Purdy missed last week's game due to injury.",
-        "Offensive line depth is tested by multiple injuries.",
-        "Next game is against the New York Giants."
+        "Beat Seahawks 20-17 to reach 10-1 record",
+        "Brock Purdy returning to practice with limited mobility",
+        "Potential playoff berth clinch against Giants this week"
       ],
       "sources": [
         {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -8,6 +8,14 @@
       "town": "Cannon Beach",
       "summary": "Holiday events in Cannon Beach.",
       "url": "https://www.cannonbeach.org/haystackholidays/"
+    },
+    {
+      "name": "BSR Holiday Round Up",
+      "date": "2026-12-02",
+      "end": "2026-12-09",
+      "town": "Astoria",
+      "summary": "Holiday round up events.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRU9KMHJ5cXJMMkdFWTFZTzJDaHI5VnJyTzZNMnhJQ2pGcmxlRTRGeExnZ2RIZXZJNFRhSnQwZ3k2a0k0NlZDQUtweDRTbzg5R01NeUYzNmdrTWhyRW9RUzdHWThfVGxkMG9VWVdWVXdEbTdCZVNIY2dfOUJ0blJQZE5yaWotUE1BbUozUg?oc=5"
     },
     {
       "name": "Juliet Yänko New Album Release Event",
@@ -146,20 +154,12 @@
       "url": "https://www.seasideor.com/event/lets-go-birding-winter-solstice-bird-walk/"
     },
     {
-      "name": "Seaside vs Away Boys Varsity Basketball",
-      "date": "2026-12-18",
-      "end": null,
+      "name": "History & Hops",
+      "date": "2026-12-17",
+      "end": "2026-12-17",
       "town": "Seaside",
-      "summary": "Boys varsity basketball game.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmZVZzc5dGV3V0hfR2RIbERydVZrSEZsQkF4dkI5RDdFUzd4TnJWQTdWd2daSjYtX2U4UDFPYmNiMmxjY29JX1gxU08tenJYZ19lREtoM3Y1MDMteURxeXBEYVVBY1dkRGxoLUJvSFVrVVNqMFUtczlkRUV1cGZ6TW8wbHRvZw?oc=5"
-    },
-    {
-      "name": "Winter Whale Watch Week 2026",
-      "date": "2026-12-27",
-      "end": "2026-12-31",
-      "town": "Seaside",
-      "summary": "Volunteer-led whale watching for the gray whale migration. Free.",
-      "url": "https://www.seasideor.com/event/winter-whale-watch-week-2026/"
+      "summary": "Local history discussions from 6:00 pm to 7:00 pm; free.",
+      "url": "https://www.seasideor.com/event/history-hops-7/"
     }
   ]
 }

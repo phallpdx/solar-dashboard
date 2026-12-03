@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02",
-  "updated_at": "2026-12-02T12:23:27Z",
+  "updated": "2026-12-03",
+  "updated_at": "2026-12-03T08:39:43Z",
   "analysis": {
     "headline": "Stocks climbed as an AI trade revival spurred market gains despite rising bond yields.",
     "summary": "Equities rose driven by renewed interest in the AI trade. Bond yields increased to 5.05%. Oil prices surged over 1.5% while gold and Bitcoin saw declines. The broader trend shows strength in tech-related sectors.",
@@ -36,13 +36,9 @@
     ]
   },
   "helium": {
-    "headline": "North American Helium has started production at Canada's largest helium field.",
-    "summary": "The company brought its large helium field online and opened a major purification facility in southwest Saskatchewan. A $100 million liquefier may be built in Swift Current. The market faces global shortages and tightening supply.",
+    "headline": "North American Helium brings Canada's largest helium field online.",
+    "summary": "The company brought a major helium field online and opened Canada's largest purification facility in southwest Saskatchewan. A $100 million liquefier may be built in Swift Current. Global shortages could be eased by new production in Saskatchewan.",
     "sources": [
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEU5ZDdHSzN0WU0tZ3pCa3pDWTVRb3MwYzZITGZPZUM3MzVvaWNiV2hKZHMyZThYX2MybGJ2eXBTQjVuSF8ySVVaRk1iMy1QbVRPdFJkaTR6NnFKRkQ5QnVOR3hIS2t5SThKNXJ0OHlXY1ExS1N5NUJhTmdIRzNCNW1fbm1EMXdTNDNvTGNHanNtdU5WWGZDVDdRUHU?oc=5"
-      },
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNUJ4VHZCSkFUZFFDY0pmVFRMV0pOaDN0ZnBWcXUzVXl5SEUwRzJtQk52MV8yZW9nQkt0aGo0NUNfZnBCZldFMUYzTlc2UUdnRUdVVnNKdXpDMFR4QTZ1X01XSi1TS3M5WG1zbWZJc0taTUl4d2YxLVlGQmhVYUdVazFHb2d0cFVnZGQydTFEUFFRTzF3V0FZQWZfWUM0bkRnel9hdzFTNnZMb3lHZEttbUx3?oc=5"
@@ -54,6 +50,10 @@
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZWdDdrVHktZnZEcENsbElIR0FJMWtaZTFXclg2eWM3M0xRMWRaVUx6cnJsLWwzdXNNR3dSR0JqZTlfakpEZ2VuZjdoTkNmQlBxaS1Sd3Z0N3JnbzFxTDg0MzVEWE5hdnhCZEJIenU5Y3BNNm5idXZLZzZPdEc5MFdMZWV0THdQdzFOMHdtMElHaUhocnZN?oc=5"
+      },
+      {
+        "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnFBVUJoYlVCakpnQVJab3paQmc4MlJnc0NyZEVob3hMRGlPOHV2aTNLSjh1aWdFbVVLV0lCMWZHS0s3ZGYwcFJBZ2lRbEs2QXZIbm8xNTlPZVBmUEpVa21Dbzc4TlJCYnZTUGpkLU1fSHhKMzFidkFWcWhCN0dZRHhYVDRwQzBVeVVQVXlxczRHV0YycHAtNThCaXQwOGlhVW9hZTgxZnpsWFVCQ3VqVml4cEpfTGc?oc=5"
       }
     ],
     "by": "local model",
@@ -77,120 +77,89 @@
         "source": "Google News: North American Helium"
       },
       {
-        "title": "Helium Evolution Plans $3M Saskatchewan Seismic Program",
-        "date": "2026-11-16",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTmRfdzVTb3dDamkwQ3Z0NllQNUhzOGtWVWI4N0xfLUJPdUJfMEZCdGJZUmhVOER3cFBiNmc2NHVFSl9RUkNSVDFuSFpqMGlac0xHc3gzbUtLSzkyaWQ5a2UwUEVkZFAtaTdXQlZISmFaLVJYbE0tYU84dmlpX0xWMndTWWUybWlEUTdyV0hZVWliYlFTQWcwWEFB?oc=5",
-        "source": "Google News: North American Helium"
-      },
-      {
         "title": "Helium Evolution targets new Saskatchewan discoveries in CAD $3m programme",
         "date": "2026-11-16",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVURYc1pUdmdITUdGQnlvQ1RENXdpRWs2Ri1QdTVZekgxNjJCUll1TEJsRHJjX0M1eFdkQVZwRlhCSEZIck0wcTNUdmJvNTY2Um53MFFjc2o2QjBadjBSU29peEhTVXRBYjh1N0xGZzl2d1VwQXVtQVhQZFh2RGptalJoRXd4UkVoendWWjUzX1MxRWdDbGpxMkJlSnB2Vks2ZnFsMlFLRzVaNnlfY2NnSXllVElUTzFYZ3FIMG1B?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Saskatchewan helium industry heats up as Crown permits attract nearly $5 million in bids",
+        "date": "2026-11-11",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd3NpNlgzbS00SHh0b1NYVHR0S2wzNHd3allHRWpDWkJVamtSVnU0Y2tQWlJraXc1NjZvVVRHYjRfeElGRnlWaXV2MG1nQmE1dENFcDk2bVFPSG1NVmk5MVl2a282UDFEbWVMZm9VX1V6R0syc3hDVjY0QVR0RURMN0xkS0hfZDBadWZISWJ6eWRxbkVCWkl0SEZCODJ1djZYcDVuQ1k1TXJrak0wMlZlcENnTjJLSDEzdWpVbEt2NlFhejAz?oc=5",
         "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "New home sales surge as builders slash prices to move inventory.",
-    "summary": "Builders are slashing prices and new-home sales are surging. Home sales slow as buyers adjust to elevated mortgage rates. Prices in Oregon continue climbing.",
+    "headline": "The Portland metro housing market has slowed further as mortgage rates climbed past 7%.",
+    "summary": "Median sale price held at $545,000 in September 2026 with closed sales at 1,752. Inventory rose to 4.2 months. Mortgage rates climbed past 7% causing a slowdown.",
     "sources": [
       {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX3JzSi1GM3hVdVN6UjhnWURrMlZpWWR5TENZVnI2SVZrcU5OUFNONTEtbnF3WmJsQ19aZjFVZWZsQXJMdHlGaW5jQURrSGpUckhPQ0ZVQmRRYVNhWE5BSzY4ZmZsRjJBb0tOYjlOVHNJODVHMlBpT1R4NmZGN0VBZWxhNi1JaDVMcWc?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFpwdEFMVGZGWERveVVCWEh1dVQ5RjBDSFFxcENSLUx1WlRQbllsYlBMSk4waDBtRDlXdmE1NTdSY0JfN3pQVmpEcHJ0bnI3UjZoOWxxVzlQTnNMQjlIc04wbm1BSUU0anVCSm15ZDloenpCdF9OY1lhY3g5Zk1HWFJPUWRkaEo3V0h1Z29UejBjRXdEOVpnc2xmWnpZNTBRdTVVTTJGNm1iUVA0YWo3bEFYbw?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWZkM3lUZGZCS2hLekloZUVIUVh2ZW82Tmx0ajVTYW9hSGRRaktpbk9ZYnhMalk1MnZ2NWRRSE1vX0Y0RmQ3a0JKM0JNRUlDOExGem15cHgwelhGaXJJSU93WEZfSVRkRGc5LTVhc3hJanF2NnBXMjIxYjl5U21Na3dVNk1KYXNzSW5yMThBX0JDNUl1LVgxUVRWMnFWeFBpbmcxS2pueTl1WGZEa0hHaS1WYkZkdFhx0gHMAUFVX3lxTE1ZMEZuTmc4MmU1NUx0cWVwa0otN1hQemlfdkdyazl4N2xpdzZIVWhPZEt1MS01N0JueDh3UFlaVnFya0FKUmVlUGF0SlQzZ2JMSW5GbEFxa3Zxc2c5VEpkeXAxd2RHZEoxaF95VmRVUWlOVFd2N0w2SHZoMEZRMm14aU5xYUN2QU9odEpnWWF3OEpGbFlrRzJLWTVXNXdBUk0yYnRsVTFmQ0V4d3F5NHZIU1Z6N3JRUFVMWUN2SzM4d18zSGliUkpMdVdsZQ?oc=5"
-      },
-      {
-        "name": "RMLS Market Action via Norada Real Estate",
-        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
-      },
-      {
-        "name": "RMLS Market Action via Cano Real Estate",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "name": "RMLS Market Action via Lovejoy Real Estate",
-        "url": "https://lovejoyrealestate.com/blog/"
-      },
-      {
-        "name": "Freddie Mac PMMS via GlobeNewswire",
-        "url": "https://www.streetinsider.com/Globe+Newswire/Mortgage+Rates+Average+7.28%25/27375239.html"
+        "name": "Web search: Portland housing data",
+        "url": "https://lovejoyrealestate.com/portland-metro-market-update-september-2026"
       }
     ],
     "by": "local model",
     "items": [
       {
+        "title": "$120 Million Multifamily Asset Sale Brokered by Institutional Property Advisors in Phoenix’s Southeast Valley",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXZsbXZybHZHSzc1a1h4am0xZmpXb3c4eEJQcExCbEFIMUVuRk5GZkZOLVUxRUE0T21XUDNYOFFfRUc1THU1V203OVFUcnVfTi01RjdQZXdMdHNOS0JSa0szUWh3Zm1KdEtYWUhNU2pySC1jenpYMHY3N05FaHBlUHVxeXBXM1dpT2pzeVAzSko3X3pGazczOGJ0TWpmb3Z0VFFOSGk5MVlEZ0lEMnNQdmRPUG1kU3BGRFRSZ1dn?oc=5",
+        "source": "Google News: Portland housing"
+      },
+      {
+        "title": "Mortgage rates today, Dec. 3, 2026: Rates continue heading up",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MNGFpc25RU1RROE02a0NWUDJLblVRUG1sVnM0czlULS1lek9oNzRPd0N3RzJEOEdBaVdNUENJN3NMSkZwSzFhUm5qeGRvdlZOUFBFbmpLeE5TQnZPTHViV2sxQkVwVXFFcmRlcDdHZw?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Today’s home equity loan and HELOC rates, Dec. 3, 2026",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UaGYyLUVrQXJrX2NEZGtMVGtidVI5Ul85SU9mNkJSTFMwRFdXRU04a0NDVWhieUFyVU9GUklfQVlCZG0yMHpLN1FrdmVZWU83UmUtbEpqc3RsQUkzV3JJOEUxM3pvZWxC?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Realtor.com 2027 Housing Forecast",
         "date": "2026-12-02",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yRzl3WWJhRm5HVnIxSHYtemxMTnNJTy1BVTJNVUtHMVVzV051WjBBcXE4UHo4OWVQWDNUS1JSMnZPN0s5blBrUHZOOUFaNEJ4ZllLeEkxRWE3b1FyV1ZwX1NzUzlPb05xU3pwUmJfRFIzUQ?oc=5",
         "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Realtor.com® 2027 Housing Forecast: Market Balance Will Tilt Toward Buyers, But Affordability Expected to Lag",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMGR1SFNBRnFEX0p0S2VHaUhJZXZESC0yOU9TT3ZQTHhjeGtMeHJoVklXWEp0WkowVW5jYlp2dzRuSzFORUdzdVgxN1Y4bmNpNHUwNzFOSk5VRWI4clJLZlRlVXNWZ3FfQ1dXME1KNWJ5TEFXekdvN3JXVklqaEpPWS03QmhPQVdCcDZoMG50UmNNZmpGYmJZU0Q2cmZSUzdtZ1RETHdxc3Bzb3JyQk90dS16VDV3ZFdLY0diYXlydkNaNUdzQ0VDUTFsd1JNeXJiTEV0OVFaNTR5NF9DbDJLWWF3bGNaU0tIUVRidkhjYjZ3ZW5oTGJ4eWloWQ?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Mortgage rates today, Dec. 2, 2026: Rates climb",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CdEZUQ0pPbWJqYzZvZXVqQ01LZXQtNmg3bjVjeE9FNVFSeGZVVWtXZHljeFNFRU1kcjJEcER5R2tqYWRHS1o5dTFZOXFrMDBxcm81WjVTMnlrUmdCaGxCVFRFam15cklFdHRLUGdldw?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage rates Wednesday, Dec. 2, 2026",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sYmJTUmJRaEJsWXFqNkE5akVVWExLUVlneHZDMWtmcDdHMlVuYVl5U0ExZ3h1Yi1yYjNERjgzdGZZUHpZeVhkc2FES3dEYjBLaUZ6Vy1OQW1hOTNYME9WT055SjFGcXhBTWh1UXBR?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage and refinance interest rates today, Wednesday, December 2, 2026: Mortgage rates move decidedly higher",
-        "date": "2026-12-02",
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxON1VMelRwd0VkWEJtazRwSUdsZFRDZHhvT3QxLVh0bFJRcEV1YnltZ0pESjU1N1ZWNU1DUDJMdDdoZ1BWMlkxamZ6QXhJeVRKb2picHRNNDRmVlhoVlROeW1aalF5aEctZmh6eEtkY1czNnlQR1JKMFRPdHdEMkxDSVkydmxGZWlZcklxbHN2dFVsSnlhTUJiZkRWVlZUNmZVZWFnRm50eUFXUnpCQVNnYjNtUGVDNVFhX1VmN1NuX0VXc180eVJpU0NhTjg5N0V3VjlibzUxeVQtWWRDVkx0UzlRMWcyOW82NDBuYjFsRGRwajFtM1pkUTRfNmgxYk5uUEE3Q0ZPZE1uZFRpYkd3?oc=5",
-        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Median sale price (Portland metro, October)",
+        "label": "Median sale price (Portland metro, July)",
+        "value": "$555,000",
+        "change": "Down 1.8% from June",
+        "source": "maddinghomes.com",
+        "url": "https://maddinghomes.com/market-report"
+      },
+      {
+        "label": "Days on market (Portland metro, March)",
+        "value": "79 days",
+        "change": "decreased 13%",
+        "source": "greenbuckrealestate.com",
+        "url": "https://greenbuckrealestate.com/blog/portland-metro-real-estate-march-2026-market-action-report"
+      },
+      {
+        "label": "Median sale price (Portland metro, September)",
         "value": "$545,000",
-        "change": "+0.9% vs a year ago",
-        "source": "RMLS Market Action via Norada Real Estate",
-        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
+        "change": "unchanged from a year ago",
+        "source": "lovejoyrealestate.com",
+        "url": "https://lovejoyrealestate.com/portland-metro-market-update-september-2026"
       },
       {
-        "label": "Closed sales (Portland metro, October)",
-        "value": "1,622",
-        "change": "-21.5% vs a year ago (2,066)",
-        "source": "RMLS Market Action via Cano Real Estate",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "label": "Months of inventory (Portland metro, October)",
-        "value": "4.3 months",
-        "change": "up from 3.1 a year ago",
-        "source": "RMLS Market Action via Norada Real Estate",
-        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
-      },
-      {
-        "label": "Total market time (Portland metro, October)",
-        "value": "67 days",
-        "change": "vs 69 days a year ago",
-        "source": "RMLS Market Action via Lovejoy Real Estate",
-        "url": "https://lovejoyrealestate.com/blog/"
-      },
-      {
-        "label": "30-year fixed mortgage rate (Freddie Mac, Nov 19)",
-        "value": "7.28%",
-        "change": "vs 6.26% a year ago",
-        "source": "Freddie Mac PMMS via GlobeNewswire",
-        "url": "https://www.streetinsider.com/Globe+Newswire/Mortgage+Rates+Average+7.28%25/27375239.html"
+        "label": "Closed sales (Portland metro, September)",
+        "value": "1,752",
+        "change": "down 4.0%",
+        "source": "lovejoyrealestate.com",
+        "url": "https://lovejoyrealestate.com/portland-metro-market-update-september-2026"
       }
     ]
   }

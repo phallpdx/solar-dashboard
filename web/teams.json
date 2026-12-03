@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-03",
-  "updated_at": "2026-12-03T10:27:51Z",
+  "updated_at": "2026-12-03T12:19:00Z",
   "teams": {
     "blazers": {
       "mood": "Anxious but hopeful",
-      "pulse": "Fans are reacting to Damian Lillard's calf injury and Robert Williams III's questionable status. Despite recent losses, the team's 14-7 record makes them must-see basketball.",
+      "pulse": "Fans are navigating injury concerns regarding Damian Lillard and Robert Williams III. However, the team's 14-7 record provides excitement for the season.",
       "storylines": [
-        "Damian Lillard out with right calf issue",
-        "Robert Williams III is questionable for next game",
-        "Next game against Utah Jazz on 2026-12-03",
-        "Trade deadline discussions approaching December 15th"
+        "Damian Lillard out with calf issue",
+        "Robert Williams III questionable",
+        "Next game against Utah Jazz",
+        "Trade deadline discussions approaching"
       ],
       "sources": [
         {
@@ -31,12 +31,11 @@
       ]
     },
     "timbers": {
-      "mood": "reflective and expectant",
-      "pulse": "Fans are reviewing the 2026 season while preparing for roster changes. Focus remains on academy talent.",
+      "mood": "Reflective and expectant",
+      "pulse": "Fans are reviewing the 2026 season while looking toward roster changes. Focus is on academy growth and upcoming draft dates.",
       "storylines": [
         "Reviewing 2026 season and roster decisions",
-        "MLS SuperDraft scheduled for 2027-12-21",
-        "Eric Izoita signed to first-team contract"
+        "Timbers2 lost in MLS NEXT Pro playoffs"
       ],
       "sources": [
         {
@@ -54,12 +53,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and intense",
-      "pulse": "Fans are focused on the Abu Dhabi Grand Prix. There is excitement regarding championship standings and driver movements.",
+      "mood": "Anticipatory and speculative",
+      "pulse": "Fans are focused on the season finale at Abu Dhabi. Interest is high regarding betting markets and championship stakes.",
       "storylines": [
         "Red Bull-McLaren contest remains undecided",
-        "George Russell fighting for P3 in standings",
-        "Max Verstappen racing Daytona 24 Hours in 2027"
+        "George Russell fighting for P3",
+        "Verstappen to race Daytona 24 Hours in 2027",
+        "Aston Martin seeks turnaround with Honda"
       ],
       "sources": [
         {
@@ -86,7 +86,7 @@
     },
     "ducks": {
       "mood": "questioning and analytical",
-      "pulse": "Fans are analyzing football's drive-by-drive performance against Washington. There is debate regarding offensive struggles at Autzen.",
+      "pulse": "Fans are analyzing football's performance against Washington. There is debate regarding offensive struggles at Autzen.",
       "storylines": [
         "Offense struggled in win over Washington",
         "#14 UCLA vs Oregon MBB matchup",
@@ -121,12 +121,9 @@
     },
     "niners": {
       "mood": "Cautiously optimistic",
-      "pulse": "Fans are excited by a four-game winning streak and top seed status. However, injuries to Purdy and Jones cause concern.",
+      "pulse": "Fans are celebrating a four-game winning streak and maintaining the NFC's top seed. However, concerns exist regarding ankle injuries to both Brock Purdy and Mac Jones.",
       "storylines": [
-        "Beat Seahawks 20-17; currently 10-1",
-        "Purdy and Jones both limited with ankle injuries",
-        "Can clinch playoff berth this week against Giants",
-        "Defense improving under Raheem Morris"
+        "Clinch playoff berth with win over Giants and specific help"
       ],
       "sources": [
         {

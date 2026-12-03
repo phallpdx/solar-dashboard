@@ -1,39 +1,29 @@
 {
   "updated": "2026-12-03",
-  "updated_at": "2026-12-03T10:30:38Z",
+  "updated_at": "2026-12-03T12:23:18Z",
   "analysis": {
-    "headline": "Stocks climbed as an AI trade revival spurred market gains despite rising bond yields.",
-    "summary": "Equities rose driven by renewed interest in the AI trade. Bond yields increased to 5.05%. Oil prices surged over 1.5% while gold and Bitcoin saw declines. The broader trend shows strength in tech-related sectors.",
+    "headline": "Markets mixed as security fears and Bitcoin volatility weigh on indices.",
+    "summary": "Stocks saw varied performance with Nasdaq sliding while Dow rose. Bonds saw yields rise to 5.08%. Oil prices fell significantly. Gold climbed amid market shifts. Bitcoin tumbled due to quantum security concerns.",
     "sources": [
       {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5"
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ3pRTkFJUVRScFhLZnhOenh0dWFCZWdOeF8weDFDRVVkQ2o3U0NpTzZ1Q0Q3cnpuMUFzWEZ1OEhJeng1ZjNIeU93WTVpeXB5NkVyX0RWNEptcnRQSVJvTGVTY0xOeHdXU09HSXV0WEdDaS1ZMS14NWppR1RjblJpZ1hKYXd4Y1lFYTVYUmxJYTBTZ9IBlwFBVV95cUxPTWdhcTh6UVpMQnBKLTA4bkJBWnhsaDlkLV9CYURJcTlhY0Y1Z2xZREFFMHJ6elVyMlRpVEFQcXViUHVEV255QlhiVFlDWG1aeGJGaUY1ZlZYMld0VUIwNnZhaXJ4bnhhQjU3M2IxMUtUbVB5OVZCdHJrMnBaN05jRnBuVWJZUkhKVU1aeHRycDdoLWlYQ0Vr?oc=5"
       },
       {
-        "name": "CNBC: 4 big things we're watching in the week ahead (Nov 29, 2026)",
-        "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEtiVmN4SXNSSW5vLTRCMnBzT1V5bjUzRzl2SXg1Q3B3SmkzNzlLWG0yLTdDZHlhYnluczZ3TTF3LWZmdUdKRmFqVURwNFg3cEZZU2o1U25FR1BJSzNIa2VLUlJQcGQtOUZsTHA1NjhHOHZHUzdESU5US1lpdEN1eG1la084Vkk?oc=5"
       },
       {
-        "name": "Market Sunrise: Stock market week ahead, Nov 30 to Dec 4, 2026",
-        "url": "https://marketsunrise.com/stock-market-week-ahead/"
-      },
-      {
-        "name": "BLS release schedule, December 2026",
-        "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5"
       }
     ],
     "by": "local model",
-    "session": "2026-12-01",
+    "session": "2026-12-02",
     "drivers": [
-      "AI trade revival",
-      "Rising Treasury yields"
+      "NSA cybersecurity warnings regarding post-quantum encryption"
     ],
-    "watch": [
-      "Today after the close: Salesforce and Snowflake report earnings",
-      "Thu Dec 3, 7 a.m. PT: ISM services index for November",
-      "Fri Dec 4, 5:30 a.m. PT: November jobs report from the Labor Department",
-      "Dec 8 to 9: Federal Reserve policy meeting"
-    ]
+    "watch": []
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
@@ -91,8 +81,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland's housing market shows slowing sales and fluctuating prices.",
-    "summary": "Median sale price was $545,000 in September 2026 with closed sales down 4.0%. Inventory rose to 4.2 months. Pending sales fell 17.9% from last year as mortgage rates climbed past 7%.",
+    "headline": "Portland housing market slowed as mortgage rates climbed.",
+    "summary": "Median sale price was $545,000 in September 2026 with 1,752 closed sales. Inventory rose to 4.2 months. Pending sales fell 17.9% from September 2025.",
     "sources": [
       {
         "name": "Web search: Portland housing data",
@@ -114,6 +104,12 @@
         "source": "Google News: Portland housing"
       },
       {
+        "title": "Mortgage and refinance interest rates today, Thursday, December 3, 2026: Purchase rates keep rising",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSGJ0eGdXT3RFZkUxY3gzTXlFQk1FVXFqamoxNkxteDRRVmlBUXpfWW5QRE5hREVqdVcxUmttMDkyenlvUG1kN09LQ2FYbDdRWFREcTlFbVYzTWlqakszRWR3ZFZETjB4cjZtX0VBSldpWlBTeHhqRVBOSFZIMF9xNUNKSDNHcHBNdEdvNGNtLXdaRUIzbkE0bnlXWXp6QVRoZWRkeVlQclZOWWtQWDg4RFBNR055TFE1Ym1RNzg5R2sta25FOHA1Y3pRdVktZDFTYXU5VTlZa0Vlc0hUQVJvclowVTF6YmRmNzJwSmRqSlRnTnRCNmdidnVwWG5vWkRC?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Mortgage rates today, Dec. 3, 2026: Rates continue heading up",
         "date": "2026-12-03",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MNGFpc25RU1RROE02a0NWUDJLblVRUG1sVnM0czlULS1lek9oNzRPd0N3RzJEOEdBaVdNUENJN3NMSkZwSzFhUm5qeGRvdlZOUFBFbmpLeE5TQnZPTHViV2sxQkVwVXFFcmRlcDdHZw?oc=5",
@@ -123,12 +119,6 @@
         "title": "Mortgage Rates Today: December 3, 2026 – Rates Climb For 4th Straight Day",
         "date": "2026-12-03",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82NnVWTklsWFRPM1JhYXlTcDFvZmQ4VzlUbVVrcmROZFp2cEdTZlh0M1B2Sm5NYlN1aHpqLUJqV3JfUzFscWEtb3FVQUN5d1ROUzRqS2VsV1IyQW5mSFBCZmFNODhBYjROMXQ4aEdrVEhFOEE?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Current ARM mortgage rates report for Dec. 3, 2026",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyS1pNck1aN3c5OEFqWThGU05TWFlYRmNBWm54ajQtdlVtUVo0Rnkyc2tWWC1XVU5BdXoyTE9wa3NuaUtHYUo3ZHJlTW55UFJMdXNhXzZ2bHlZNjhGcEtGTUFqZDFGdHpxVlJoMXZBWXgyNGg0?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
@@ -141,18 +131,18 @@
         "url": "https://maddinghomes.com/market-report"
       },
       {
-        "label": "Days on Market (Portland metro, July)",
-        "value": "54",
-        "change": "Fastest pace of 2026",
-        "source": "maddinghomes.com",
-        "url": "https://maddinghomes.com/market-report"
-      },
-      {
-        "label": "Median sale price (Portland metro, March)",
-        "value": "$543,800",
-        "change": "increased 3.6%",
+        "label": "Days on market (Portland metro, March)",
+        "value": "79 days",
+        "change": "decreased 13%",
         "source": "greenbuckrealestate.com",
         "url": "https://greenbuckrealestate.com/blog/portland-metro-real-estate-march-2026-market-action-report"
+      },
+      {
+        "label": "Median sale price (Portland metro, September)",
+        "value": "$545,000",
+        "change": "unchanged from a year ago",
+        "source": "lovejoyrealestate.com",
+        "url": "https://lovejoyrealestate.com/portland-metro-market-update-september-2026"
       },
       {
         "label": "Closed sales (Portland metro, September)",

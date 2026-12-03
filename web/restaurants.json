@@ -2,6 +2,23 @@
   "updated": "2026-12-03",
   "restaurants": [
     {
+      "name": "Doug Fir",
+      "neighborhood": "Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "The new Doug Fir reveals lineup and changes.",
+      "reviews": [
+        {
+          "outlet": "OregonLive.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-25",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeTRXOVhsNG0xLXlIY1RTX0ZpSV95dG1VS2lra2Vod3c3b0prQzZJWkppZUxDNXVuMUl4RWdySmhWRW5EQWFQWDFLdXI5azVsRTBCQnhRdy1xTFVtTW9BTk1ORnMzRWJ0Z0RLa1E1cHdNUFJVeGM0V25KZzZOZFhVMENPRmlhQlRBaEZzVEE1YlpVTnFNRm1JSDRHV0hRdlA5?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Luncheonette",
       "neighborhood": "Portland",
       "cuisine": "",
@@ -94,6 +111,13 @@
       "opened": "",
       "summary": "A French-inspired, farm-driven bistro.",
       "reviews": [
+        {
+          "outlet": "OregonLive.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3V0OXZkT3gwd2RaNk54VHk0TWRaSEhad0o3Qld2aWxoWFdBZEQ0RC1FcUNRaEVTVTg4bTB6QVZabHEtUF91ZWVGSy1mb2VkNEk3S2psUVM2NGJNRUp5cTRncnV1UExkcXUtWFp4dGpsY1lSbld4V2dNRXhjRVUxZkVpMTlOa0M2djNpU1NqSlZUSjB3RGUzeE9VX281YkJISDNnMlVpS1drRU04LVdIbA?oc=5"
+        },
         {
           "outlet": "Esquire",
           "critic": "",
@@ -386,23 +410,6 @@
           "verdict": "",
           "date": "2026-11-13",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlFLX1cxbFpkS0JodGRBeXZtNnUtR2JTcUtVeDRkRUFrUVd3elh0aUdQdG14UUZJcU1LTTZNblZGckdwdUV1TUV4UGJNc3J5Q0x6VTNtLWNxd0JQRlJnZnptZjRGX2pGWk52Vkx1SmFaYVVfTzBROE5iRG0ydXpkNy1XQkVPVGt3ZmdxMW1xbVZlcXV4?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Sumo Sushi",
-      "neighborhood": "Milwaukie",
-      "cuisine": "Sushi",
-      "price": "",
-      "opened": "upcoming",
-      "summary": "Taking over a former Shari's location.",
-      "reviews": [
-        {
-          "outlet": "WhatNow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRllWc2F6WGlMeEJWVmExME1uVnlvRERjUHBQSlFUSkxUV3pKM3ExWlp6VW1zVm8tdlE4SHpuT3k4UzRIMFpEYkNWTXMycnFxU1Jiay05U0FVbzhnZ2FDWGpfNmxWN3I4MlphSERYcjJjNWNuenlVQUlITTBoWC1mQjV1T1VTa3Q5alA1czJvbHlsNmxJQzQ4aV9BbnY?oc=5"
         }
       ]
     }

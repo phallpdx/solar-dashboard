@@ -1,16 +1,15 @@
 {
   "updated": "2026-12-04",
-  "updated_at": "2026-12-04T10:27:34Z",
+  "updated_at": "2026-12-04T12:23:43Z",
   "teams": {
     "blazers": {
       "mood": "Relieved but cautious",
-      "pulse": "Fans are celebrating a comeback win over Utah despite an abysmal start. Uncertainty remains regarding arena lease negotiations.",
+      "pulse": "Fans are celebrating a comeback win over Utah despite an abysmal start. Uncertainty remains regarding arena lease negotiations and upcoming trade decisions.",
       "storylines": [
-        "Blazers beat Jazz 118-109.",
-        "Robert Williams III was out due to illness.",
+        "Blazers defeated Jazz 118-109 after trailing early.",
         "Arena lease negotiations will miss year-end deadline.",
-        "Rip City Remix traded Ruben Nembhard Jr.",
-        "Next game is against Memphis Grizzlies."
+        "Robert Williams III was out due to illness.",
+        "Rip City Remix traded Ruben Nembhard Jr."
       ],
       "sources": [
         {
@@ -33,10 +32,11 @@
     },
     "timbers": {
       "mood": "Reflective and transitioning",
-      "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is shifting toward upcoming roster moves.",
+      "pulse": "Fans are looking back at 2026 before turning the page to 2027. The focus is shifting toward upcoming roster moves.",
       "storylines": [
-        "Reviewing the 2026 season",
-        "MLS announces new competition format for 2027/28"
+        "Reviewing the 2026 season performance",
+        "MLS announces new competition format for 2027/28 MLS Season",
+        "SuperDraft scheduled for 2027-12-21"
       ],
       "sources": [
         {
@@ -54,13 +54,12 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and tense",
-      "pulse": "Fans are focused on the season finale at Yas Marina Circuit. High stakes in constructors' standings drive excitement.",
+      "mood": "Anticipatory season finale",
+      "pulse": "Fans are focused on the 2026 Abu Dhabi Grand Prix. Excitement builds around championship deciders and driver traditions.",
       "storylines": [
-        "Haas and Audi battle for P7 in constructors' standings.",
-        "Alexander Dunne and Nikola Tsolov fight for F2 title.",
-        "Charles Leclerc clarified Ferrari team orders with Lewis Hamilton.",
-        "George Russell seeks to wrap up a challenging year."
+        "Verstappen topped FP1 in Abu Dhabi",
+        "Haas and Audi battle for P7",
+        "Dunne and Tsolov fight F2 title"
       ],
       "sources": [
         {
@@ -86,12 +85,12 @@
       ]
     },
     "ducks": {
-      "mood": "Optimistic but critical",
+      "mood": "Optimistic but cautious",
       "pulse": "Fans are excited about early signing period success and volleyball's NCAA tournament run. Frustration exists regarding football offensive struggles against Washington.",
       "storylines": [
         "Football holds #4 national ranking during early signing period",
         "Offense struggled in drive-by-drive performance against Washington",
-        "Early commitments include Semaj Stanford and Cameron Wagner"
+        "Early National Signing Day commitments include Semaj Stanford and Cameron Wagner"
       ],
       "sources": [
         {
@@ -121,12 +120,13 @@
       ]
     },
     "niners": {
-      "mood": "Cautiously optimistic",
-      "pulse": "Fans are monitoring playoff scenarios and key player injuries. There is focus on Brock Purdy's recovery status.",
+      "mood": "Anxious but hopeful",
+      "pulse": "Fans are navigating injury concerns for key receivers while eyeing the top seed. There is also tension regarding upcoming stadium conditions.",
       "storylines": [
-        "Purdy and Mac Jones limited with ankle injuries",
-        "Mike Evans and Deebo Samuel missed practice",
-        "Potential extension for DeForest Buckner"
+        "Brock Purdy's health status is trending positively.",
+        "Mike Evans and Deebo Samuel missed practice due to injuries.",
+        "The team is competing for the NFC 1 seed.",
+        "DeForest Buckner has mutual interest in a contract extension."
       ],
       "sources": [
         {

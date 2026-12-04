@@ -398,6 +398,22 @@
       ]
     },
     {
+      "artist": "MEL BROWN B3 ORGAN GROUP",
+      "kind": "Big band",
+      "date": "2027-01-28",
+      "time": "7:00 pm",
+      "venue": "Jazz Titan Thursdays",
+      "price": null,
+      "what": "A jazz titan performance.",
+      "tickets": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066753?pl=jacklondon&REFID=clientsitewp",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066753?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
       "artist": "Black Tie/White Noise: Low with The Christopher Brown Quartet (Early Show)",
       "kind": "Local",
       "date": "2027-01-30",

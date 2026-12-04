@@ -1,21 +1,17 @@
 {
   "updated": "2026-12-04",
-  "updated_at": "2026-12-04T08:43:24Z",
+  "updated_at": "2026-12-04T10:29:40Z",
   "analysis": {
     "headline": "Markets mixed as AI revenue concerns and encryption fears weigh on tech and crypto.",
-    "summary": "Stocks saw mixed results with S&P 500 up slightly while Dow fell. Bonds rose as yields fell to 5.08%. Oil dropped 1.60% and gold fell 2.73%. Bitcoin tumbled 3.89% amid mounting encryption security concerns.",
+    "summary": "Stocks saw mixed results with Nasdaq up while Dow fell amid OpenAI revenue reports. Bonds rose as Treasury yields declined. Oil and Gold prices both dropped significantly. Bitcoin fell due to mounting encryption security concerns.",
     "sources": [
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5"
-      },
       {
         "name": "Google News: Business",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5"
       },
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkpWVi1FbV9ycExfa3piUkYxTnpPOUVTaE5PTnBUS3JnZTNwbEVLckFydUdDWmQtZ2l1eHBubmtacGRtWHVLVDBpdDJQcFNZbTlxWUdwTlluNzNaTWRSM1FXMTFsc1NuUTlad1k1Y0ZWZkFrLWxPYlQybjRGYWR6U05QMEJmbFIwblpfbWxVc1BfWnhEbVBpLXNMYw?oc=5"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5"
       },
       {
         "name": "Google News: stock market",
@@ -25,16 +21,16 @@
     "by": "local model",
     "session": "2026-12-03",
     "drivers": [
-      "OpenAI revenue target concerns",
-      "Encryption and quantum computing fears"
+      "OpenAI revenue slowdown report",
+      "Encryption and quantum security fears"
     ],
     "watch": [
-      "November jobs report release on Friday [#15]"
+      "November jobs report release"
     ]
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million liquefier may be built in Swift Current. The market faces tightening supply and global shortages.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. The market faces global shortages and tightening supply.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -68,12 +64,6 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Pulsar Helium, Inc. (TSXV:PLSR) Cools Slightly as Topaz Production Well Planning and Widening Losses Frame the Minnesota Story",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX0l3a00zdXNUakt2bWdPSmNmeEtlYVh1NXJqN3Q4b0ZBVmxlSlVCdmUyM21pSVVGZEdyMzFya3ZPeGxzNEgxUnRrZ2NZNkE3a0FDakIteXR3akV3WUV5TFlwUnVhaW5QZGVYZkhVcVhTazd3bm1OZjVFYWl3bDdmUXNtdmpjTnNNVHY5a0VMYzlHU2pYaVJnTkNaV0dvT1dLa2VsdXQ0R2ZyQVhvQmUyNWZnekpZVzVkbmZXOVd0eEZzeWc5TjBQMWhNcnc4aHI4NlFpSlNhMnBaa3hPbEJWMlZYbFE3UEE?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
         "title": "Helium Evolution (TSXV:HEVI): How Is Its Helium Development Plan Progressing?",
         "date": "2026-11-26",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3pwLWZKeXJFN2diaUZiQmhTc2c5QTdXWmZITkt4V2RlYWhnVDdKNFVFclF1NDdpNlJOdjZsbDh3OFVKRjZwQXhjUllad3QwXzNkZ3ZnNEhfRE5qVGx4VXVyRTd3REltS3NEMkhLd0xvcnV2bVRTTzlZVk5rOEFGODl3WE5qZnVtZXNWbGdCVENldjZjRm5zSVV5aGxoR29SQkhIV3o2UVFHNi1MNElxbENUYkc?oc=5",
@@ -84,12 +74,18 @@
         "date": "2026-11-25",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNkRmYVdwWFZidTJQdDl5eW5RRjFOOTJ3Y3RSUXhsbzFaV3lueE1iamhSZWV6Z0JGeFVTRllXYnVDTlduMVRndTVVZDAtOU54N3p0eUNQV3VYV0VWZHI5WFVKTFhUcVA2V2VKTTZqc1ptakFaQVJtbUlHRC1JVWw3dlVHQnJ3ckFBNUVma2JWdmNtV1JTa2NtTUdIcFhmWldYS2c?oc=5",
         "source": "Google News: helium market"
+      },
+      {
+        "title": "Helium Evolution Reports Third Quarter 2026 Results and Provides Development Update",
+        "date": "2026-11-24",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRnk1N1VsMGE4M3BTNHBxVk9HbXdqbHhKSkkyLUdBejdMYVlUZkM5ejRYYVUyRERoUVBDc2MxVVNSSlpBcGEzcmVJQkZnLU9PZGNxR1dwYzVNN0tfb3dHcnFFck1XUkhqdGlmQWM4eEdPY1piZ1ZRX2s5LUlrQTBpVFBfQ2QzdWFud0NEM19lX2FoSkhkRy1LZVRoZFNyY2NGRFRDTDRPVFB4RWp5MGFucThuWHZoY002cU56ZVRJSXBIYnBYTmsxeC1Xb1Y0TEFYZWF0NnpWaER4d3FzWUdLMmRMMmc4TU9PQzR3LU9SRlBWMkJxYzB5aEtJZVc3Q19sLVpHU09fZ052MkhBWkNKODJhTXBYQQ?oc=5",
+        "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "Oregon prices climb while builders slash prices to move inventory.",
-    "summary": "Prices in Oregon keep climbing and new-home sales are surging as builders cut prices. Mortgage rates are stable but could head higher.",
+    "headline": "New-home sales surge as builders slash prices while Oregon home prices climb.",
+    "summary": "Builders are slashing prices to move new-home inventory. Home sales have slowed due to elevated mortgage rates. 30-year mortgage rates climbed to 7.28%. Prices continue climbing in Oregon.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -97,19 +93,15 @@
       },
       {
         "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFpwdEFMVGZGWERveVVCWEh1dVQ5RjBDSFFxcENSLUx1WlRQbllsYlBMSk4waDBtRDlXdmE1NTdSY0JfN3pQVmpEcHJ0bnI3UjZoOWxxVzlQTnNMQjlIc04wbm1BSUU0anVCSm15ZDloenpCdF9OY1lhY3g5Zk1HWFJPUWRkaEo3V0h1Z29UejBjRXdEOVpnc2xmWnpZNTBRdTVVTTJGNm1iUVA0YWo3bEFYbw?oc=5"
+      },
+      {
+        "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWZkM3lUZGZCS2hLekloZUVIUVh2ZW82Tmx0ajVTYW9hSGRRaktpbk9ZYnhMalk1MnZ2NWRRSE1vX0Y0RmQ3a0JKM0JNRUlDOExGem15cHgwelhGaXJJSU93WEZfSVRkRGc5LTVhc3hJanF2NnBXMjIxYjl5U21Na3dVNk1KYXNzSW5yMThBX0JDNUl1LVgxUVRWMnFWeFBpbmcxS2pueTl1WGZEa0hHaS1WYkZkdFhx0gHMAUFVX3lxTE1ZMEZuTmc4MmU1NUx0cWVwa0otN1hQemlfdkdyazl4N2xpdzZIVWhPZEt1MS01N0JueDh3UFlaVnFya0FKUmVlUGF0SlQzZ2JMSW5GbEFxa3Zxc2c5VEpkeXAxd2RHZEoxaF95VmRVUWlOVFd2N0w2SHZoMEZRMm14aU5xYUN2QU9odEpnWWF3OEpGbFlrRzJLWTVXNXdBUk0yYnRsVTFmQ0V4d3F5NHZIU1Z6N3JRUFVMWUN2SzM4d18zSGliUkpMdVdsZQ?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VYWNHQnFlMmtmLWFQb2ozWC1yTUw2cmtEbmdHTlVuOElpWmd0eV9hLW1Pejc5ODRBV05YcHhSTnM3S3VWNUZCR2ZibndMZDhETkpibGNWcy1LS2FEQkptUFBnYWdCMkt4TGpneXJ1VUtzM0VlZGRlR0JpRQ?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CdEZUQ0pPbWJqYzZvZXVqQ01LZXQtNmg3bjVjeE9FNVFSeGZVVWtXZHljeFNFRU1kcjJEcER5R2tqYWRHS1o5dTFZOXFrMDBxcm81WjVTMnlrUmdCaGxCVFRFam15cklFdHRLUGdldw?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MNGFpc25RU1RROE02a0NWUDJLblVRUG1sVnM0czlULS1lek9oNzRPd0N3RzJEOEdBaVdNUENJN3NMSkZwSzFhUm5qeGRvdlZOUFBFbmpLeE5TQnZPTHViV2sxQkVwVXFFcmRlcDdHZw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdXBQOURxTWwtRGs1ZXJidTAxSjMtcXo5Vzlqd0hKbk9lTEloMzRwcXRla1d1emx3c0RuTTlEc0tvU1hWMVhIb3FReTRUMjJsUWw2c2drNERmalZBeGUwbG0zYmF6d1hoYWh0MmZETE5ERlltZ3Ftd2N1RFE0U1NtWEUtWG5tdW5EdEVGMVNlN0J2T2dyZ0w4b29wQUw4Nm9wRUJCLUNB?oc=5"
       }
     ],
     "by": "local model",
@@ -127,6 +119,12 @@
         "source": "Google News: Portland housing"
       },
       {
+        "title": "Mortgage rates today, Dec. 4, 2026, rates continue to rise",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qX2dDUDB4OURaVkJfNzRaMTQzcDlfck9raXJJYzUySkxUanVSY3pVeXMzeUxlajU1aWR6N0tLNjNkci11RkdmSklyV3duenVTZnphSkpRMkUxbzQtRWkySVJkWldTLVpFdC1NMjNsTQ?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-04",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
@@ -137,12 +135,6 @@
         "date": "2026-12-04",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IOS1uMEJ0OWgxcnY3SWlIVHJrbkpFOFd3LUZBTGREenZqLVIwUFc1Qk9qaXNIdmlKang4RWdXQy1rd05sRlRESU1wVU1xVnZkODhFWWZmcEJXT25hMENtRmFVbHMzXzZKUjRfSlBxaF9ZVkp4d0E?oc=5",
         "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Home-Sale Prices Tick Down for Fourth Straight Week",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNTRtdW1IMk9mRUZCMklRaldiUjBGSC1wLTZ6NGhBSkF6TTRJNENaSW5TTFF2NWJFeTBpSEY1amJyZGVId3p0S19MWmtURHAzM0pwU3BmMzJUY2xtZjhIZWQ1T1NOMGU3b0pfZDlPT01sTlJxOU1UTk5lVFN5cGJaSzZTcm12bmd6MVhvb3dYaUhZbGRvY3RR?oc=5",
-        "source": "Google News: Portland housing"
       }
     ],
     "stats": [

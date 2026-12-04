@@ -2,6 +2,23 @@
   "updated": "2026-12-04",
   "restaurants": [
     {
+      "name": "Slabtown's newest restaurant",
+      "neighborhood": "Slabtown",
+      "cuisine": "comfort food",
+      "price": "",
+      "opened": "",
+      "summary": "Offers comfort food and mini martinis.",
+      "reviews": [
+        {
+          "outlet": "The Portland Tribune",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUxKVzFMR1BYUzVtYXdUblRNT0xPMWI3OVVpMmtLNURxME1lLXpSMlhQUnBQVHRTWUY3OWcwWU12RXZtVHlLdWZ5NllQdmlKVVdYTEg3cmNtc0p1NzNhYjJrbnBreDR3VnpDeWltNmY2eUkxYUItMWw0WlRLc2k2Z1dVLWc2ZEJwMkEtbFBPMTl4ci14RjVidEJxN3VkTmxPSFdjc3VIdXlyY2hxcnphVTVFXzFCb2sy?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Ship in A Bottle",
       "neighborhood": "Southeast Division Street",
       "cuisine": "Oyster Bar",
@@ -410,23 +427,6 @@
           "verdict": "",
           "date": "2026-11-24",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGNMNjNweXZ4TXNSR3R0RDEwc1FFSTlERzhDUjI5UXVrWEhNeHJ5Mk01ODFMU1BLbF9yUndxcnhuUmI3Mi1HM2dXcGY3c1NHTjl2cUNMLTNWVTJrM0tCMm1kbzF0ZERkQlMxU1BVZDY1MVJwR1h0N2tSdzNUVUR5MkM4MG5NUGVXQ3ROQ1otSEtlV1dlQVhNSnVlTm4?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Aomori",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "2026-11-24",
-      "summary": "Received a 4 star review.",
-      "reviews": [
-        {
-          "outlet": "Portland Food Map",
-          "critic": "",
-          "verdict": "4 Star Review",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hc0JSajlnUDNnMVd1c1gyNk90QkMwZFZ5N0MwQjhESjd5bUdiSnZUZnJ5ZnRSNUN5c0Zxb0JUWTVVNzF0SlkwaGN2bkJmYzdQYkNMd09rZnBHOW02M2U2cEdKVlBJMDA?oc=5"
         }
       ]
     }

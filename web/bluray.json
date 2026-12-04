@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "deals": [
     {
       "title": "Barnes & Noble 50% off Criterion Collection sale (4K UHD included)",
@@ -58,81 +58,165 @@
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
     },
     {
-      "title": "Wayne's World: 30th Anniversary (1992)",
+      "title": "The Killer's Game: Amazon Exclusive SteelBook",
       "store": "Amazon",
-      "detail": "$11.02, 4K UHD Blu-ray + Digital",
+      "detail": "$7.49 (4K + Blu-ray + Digital)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20467389-7-49-the-killer-s-game-amazon-exclusive-steelbook-4k-ultra-hd-blu-ray-digital-at-amazon"
+    },
+    {
+      "title": "Wayne's World: 30th Anniversary",
+      "store": "Amazon",
+      "detail": "$11.02 (4K UHD Blu-ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20460054-11-02-wayne-s-world-30th-anniversary-1992-4k-uhd-blu-ray-digital-at-amazon"
     },
     {
       "title": "Rudolph the Red-Nosed Reindeer",
       "store": "Amazon",
-      "detail": "$9.99, 4K Ultra HD + Blu-ray + Digital",
+      "detail": "$9.99 (4K Ultra HD + blu-ray + Digital 4K)",
       "ends": null,
       "url": "https://slickdeals.net/f/20459769-rudolph-the-red-nosed-reindeer-4k-ultra-hd-blu-ray-digital-4k-9-99-free-shipping-w-prime-or-on-35"
     },
     {
       "title": "Ghostbusters: Frozen Empire",
       "store": "Amazon",
-      "detail": "$14.12, 4K Ultra HD + Blu-ray + Digital 4K",
+      "detail": "$14.12 (4K Ultra HD + Blu-ray + Digital 4K)",
       "ends": null,
       "url": "https://slickdeals.net/f/20453406-14-12-ghostbusters-frozen-empire-4k-ultra-hd-blu-ray-digital-4k-at-amazon"
     },
     {
       "title": "Chernobyl",
       "store": "Amazon",
-      "detail": "$16, 4K UHD + Blu-ray",
+      "detail": "$16 (4K UHD + Blu-ray)",
       "ends": null,
       "url": "https://slickdeals.net/f/20452686-chernobyl-4k-uhd-15-99-amazon-com"
     },
     {
       "title": "The Lord of the Rings Trilogy Extended Editions",
       "store": "GRUV Entertainment via eBay",
-      "detail": "$50, 4K UHD Blu-ray",
+      "detail": "$50 (4K UHD Blu-ray)",
       "ends": null,
       "url": "https://slickdeals.net/f/20450220-the-lord-of-the-rings-trilogy-extended-editions-4k-uhd-blu-ray"
     },
     {
       "title": "Predator 4-Movie Collection",
       "store": "Amazon",
-      "detail": "$28.48, 4K Ultra HD + Blu-ray + Digital",
+      "detail": "$28.48 (4K Ultra HD + Blu-ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20444670-28-48-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-at-amazon"
     },
     {
-      "title": "The End of Oak Street (2026)",
-      "store": "Gruv via Best Buy",
-      "detail": "$12.99, 4K Ultra HD + Digital Code",
+      "title": "The End of Oak Street",
+      "store": "GRUV via Best Buy",
+      "detail": "$12.99 (4K Ultra HD + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20438607-the-end-of-oak-street-2026-4k-ultra-hd-digital-code-13-free-s-h"
     },
     {
       "title": "Ready Player One",
       "store": "Amazon",
-      "detail": "$13, 4K Ultra HD + Blu-ray",
+      "detail": "$13 (4K Ultra HD + Blu-ray)",
       "ends": null,
       "url": "https://slickdeals.net/f/20436756-ready-player-one-4k-ultra-hd-blu-ray-amazon-com-12-99"
     },
     {
+      "title": "ET, The Thing, 2 Fast 2 Furious 3",
+      "store": "Amazon",
+      "detail": "3 for $33 (4K Blu-Rays)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
+    },
+    {
       "title": "Live Die Repeat: Edge Of Tomorrow",
       "store": "GRUV Entertainment via Walmart",
-      "detail": "$12.99, 4K Ultra HD + Blu-ray",
+      "detail": "$12.99 (4K Ultra HD + Blu-ray)",
       "ends": null,
       "url": "https://slickdeals.net/f/20436555-live-die-repeat-edge-of-tomorrow-4k-ultra-hd-blu-ray-12-99-via-walmart-fs"
     },
     {
-      "title": "2 Fast 2 Furious",
-      "store": "Amazon",
-      "detail": "$16.48, 4K Ultra HD + Blu-ray + Digital HD",
+      "title": "2 Guns",
+      "store": "amazon.com",
+      "detail": "$13.86 (4K Ultra HD + Blu-ray + Digital 4K)",
       "ends": null,
       "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
     },
     {
-      "title": "2 Guns",
-      "store": "Amazon",
-      "detail": "$13.86, 4K Ultra HD + Blu-ray + Digital 4K",
+      "title": "Deepstar Six (Re-Release) (4K/UHD)",
+      "store": "Home Theater Forum",
+      "detail": "$22.49 | $29.02 | $33.49",
       "ends": null,
-      "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+    },
+    {
+      "title": "Dogtooth (4K/UHD)",
+      "store": "Home Theater Forum",
+      "detail": "$22.49 | $29.99 | $33.49",
+      "ends": null,
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+    },
+    {
+      "title": "Dracula: Complete Legacy Collection (4K/UHD)",
+      "store": "Home Theater Forum",
+      "detail": "$49.99 | $49.99 | $66.99",
+      "ends": null,
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+    },
+    {
+      "title": "The French Dispatch (4K/UHD)",
+      "store": "Home Theater Forum",
+      "detail": "$34.99 | $35.99",
+      "ends": null,
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+    },
+    {
+      "title": "The Good, The Bad, The Weird (4K/UHD LE)",
+      "store": "Home Theater Forum",
+      "detail": "$37.99 | $37.99",
+      "ends": null,
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+    },
+    {
+      "title": "Habit (4K/UHD)",
+      "store": "Home Theater Forum",
+      "detail": "$49.99 | $29.99",
+      "ends": null,
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+    },
+    {
+      "title": "Halloween II (1981) (4K/UHD LE Steelbook)",
+      "store": "Amazon Exclusive",
+      "detail": "$44.98",
+      "ends": null,
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+    },
+    {
+      "title": "Isle of Dogs (4K/UHD)",
+      "store": "Home Theater Forum",
+      "detail": "$34.99 | $35.99",
+      "ends": null,
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+    },
+    {
+      "title": "The Life of Chuck (4K/UHD)",
+      "store": "Home Theater Forum",
+      "detail": "$23.99 | $23.99 | $27.49",
+      "ends": null,
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+    },
+    {
+      "title": "Mama (4K/UHD)",
+      "store": "Home Theater Forum",
+      "detail": "$32.99 | $32.99 | $33.99",
+      "ends": null,
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
+    },
+    {
+      "title": "Nightmare on Elm Street: 7-Film Collection (4K/UHD)",
+      "store": "Home Theater Forum",
+      "detail": "$96.99 | $96.99 | $134.99",
+      "ends": null,
+      "url": "https://www.hometheaterforum.com/weekly-roundup-9-30-2025"
     }
   ],
   "upcoming": [

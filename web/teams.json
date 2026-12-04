@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-03",
-  "updated_at": "2026-12-03T12:19:00Z",
+  "updated": "2026-12-04",
+  "updated_at": "2026-12-04T08:40:51Z",
   "teams": {
     "blazers": {
-      "mood": "Anxious but hopeful",
-      "pulse": "Fans are navigating injury concerns regarding Damian Lillard and Robert Williams III. However, the team's 14-7 record provides excitement for the season.",
+      "mood": "Resilient but frustrated",
+      "pulse": "Fans are celebrating a comeback win over Utah despite an early deficit. Uncertainty surrounds arena lease negotiations with the City Council.",
       "storylines": [
-        "Damian Lillard out with calf issue",
-        "Robert Williams III questionable",
-        "Next game against Utah Jazz",
-        "Trade deadline discussions approaching"
+        "Blazers beat Jazz 118-109 after trailing by as many as 18 points in the second quarter.",
+        "Robert Williams III is out due to illness.",
+        "Moda Center lease negotiations will miss year-end deadline.",
+        "Rip City Remix traded Ruben Nembhard for players and a pick."
       ],
       "sources": [
         {
@@ -31,11 +31,12 @@
       ]
     },
     "timbers": {
-      "mood": "Reflective and expectant",
-      "pulse": "Fans are reviewing the 2026 season while looking toward roster changes. Focus is on academy growth and upcoming draft dates.",
+      "mood": "Reflective and transitioning",
+      "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is shifting toward upcoming roster moves.",
       "storylines": [
-        "Reviewing 2026 season and roster decisions",
-        "Timbers2 lost in MLS NEXT Pro playoffs"
+        "Reviewing 2026 season performance",
+        "MLS announces new 2027/28 competition format",
+        "SuperDraft scheduled for 2027-12-21"
       ],
       "sources": [
         {
@@ -53,13 +54,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and speculative",
-      "pulse": "Fans are focused on the season finale at Abu Dhabi. Interest is high regarding betting markets and championship stakes.",
+      "mood": "Anticipatory season finale",
+      "pulse": "Fans are focused on the Abu Dhabi Grand Prix as the 2026 season concludes. Interest is high regarding driver performance and team dynamics.",
       "storylines": [
-        "Red Bull-McLaren contest remains undecided",
-        "George Russell fighting for P3",
-        "Verstappen to race Daytona 24 Hours in 2027",
-        "Aston Martin seeks turnaround with Honda"
+        "Alexander Dunne and Nikola Tsolov battle for F2 title.",
+        "Ferrari clarifies team orders between Leclerc and Hamilton.",
+        "Max Verstappen seeks Red Bull victory in Abu Dhabi.",
+        "Lando Norris reflects on his successful 2026 season."
       ],
       "sources": [
         {
@@ -85,12 +86,13 @@
       ]
     },
     "ducks": {
-      "mood": "questioning and analytical",
-      "pulse": "Fans are analyzing football's performance against Washington. There is debate regarding offensive struggles at Autzen.",
+      "mood": "Optimistic but cautious",
+      "pulse": "Fans are excited about early signing period success and volleyball's NCAA tournament run. However, recent football performance against Washington has caused debate.",
       "storylines": [
-        "Offense struggled in win over Washington",
-        "#14 UCLA vs Oregon MBB matchup",
-        "Early National Signing Day for 2027 class"
+        "Football holds #4 national ranking during early signing period",
+        "Ducks men's basketball played shorthanded against #14 UCLA",
+        "Volleyball selected for NCAA tournament under Trent Kersten",
+        "Offense struggled in game against Washington"
       ],
       "sources": [
         {
@@ -120,10 +122,13 @@
       ]
     },
     "niners": {
-      "mood": "Cautiously optimistic",
-      "pulse": "Fans are celebrating a four-game winning streak and maintaining the NFC's top seed. However, concerns exist regarding ankle injuries to both Brock Purdy and Mac Jones.",
+      "mood": "cautiously optimistic",
+      "pulse": "Fans are focused on playoff positioning and managing key injuries. There is concern over wide receiver health but confidence in Purdy's recovery.",
       "storylines": [
-        "Clinch playoff berth with win over Giants and specific help"
+        "Purdy and Jones limited with ankle injuries",
+        "#2 Mike Evans and Deebo Samuel missed practice",
+        "Potential extension for DeForest Buckner",
+        "Next game against the Giants"
       ],
       "sources": [
         {

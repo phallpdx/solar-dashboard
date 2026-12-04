@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "shows": [
-    {
-      "artist": "Mel Brown B3 Organ Group",
-      "kind": "Local",
-      "date": "2026-12-03",
-      "time": "7:00 pm",
-      "venue": "Jack London Revue",
-      "price": "$26.24-$206.49",
-      "what": "Mel Brown's all-star organ band (all four members are Oregon Music Hall of Fame inductees), which played Thursdays at Jimmy Mak's for 20 years, in the Jazz Titan Thursdays series; 21+.",
-      "tickets": "https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays/",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays/"
-        }
-      ]
-    },
-    {
-      "artist": "Aimee Nolte Quartet",
-      "kind": "Vocal",
-      "date": "2026-12-03",
-      "time": "06:30 pm",
-      "venue": "The 1905",
-      "price": "$35",
-      "what": "Pianist, vocalist, composer, and educator with a popular YouTube channel.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "Kamasi Washington with Bartees Strange (KEXP Yule Benefit Tour)",
       "kind": "Touring",
@@ -133,6 +101,22 @@
       "venue": "The 1905",
       "price": "$30",
       "what": "Dan Davey Trio celebrates the classic holiday tradition with songs from Vince Guaraldi.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
+        }
+      ]
+    },
+    {
+      "artist": "Behind The Scene with The Christopher Brown Quartet",
+      "kind": "Local",
+      "date": "2026-12-06",
+      "time": "01:00 pm",
+      "venue": "The 1905",
+      "price": null,
+      "what": "A jazz workshop and concert for teenage musicians.",
       "tickets": "https://the1905.turntabletickets.com/",
       "sources": [
         {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -96,28 +96,6 @@
       ]
     },
     {
-      "title": "Christmas Ships viewing dinner",
-      "kind": "Book",
-      "action": "Check the 2026 route schedule, then reserve a riverside window table for a night the fleet passes.",
-      "starts": "2026-12-03",
-      "by": null,
-      "why": "The official site says the 2026 schedule is posted, and a festival listing puts the parades Dec 3 to 20; Vancouver's tourism office advises reserving waterfront seats well in advance (Vancouver nights listed Dec 16 to 18).",
-      "sources": [
-        {
-          "name": "Christmas Ships parade schedule",
-          "url": "https://www.christmasships.org/parade-schedule"
-        },
-        {
-          "name": "Visit Vancouver WA",
-          "url": "https://www.visitvancouverwa.com/event/christmas-ships-parade-2026/17940/"
-        },
-        {
-          "name": "Carnifest 2026 listing",
-          "url": "https://www.carnifest.com/portland-christmas-ships-parade-2026/"
-        }
-      ]
-    },
-    {
       "title": "Oregon Ballet Theatre: Balanchine's The Nutcracker (Dec 5 to 24)",
       "kind": "Tickets",
       "action": "Single tickets are on sale from OBT; buy direct for face value rather than resale.",
@@ -198,6 +176,20 @@
       ]
     },
     {
+      "title": "The Sound of Music Portland tickets",
+      "kind": "Tickets",
+      "action": "Tickets on sale Dec. 7",
+      "starts": "2026-12-07",
+      "by": null,
+      "why": "The Sound of Music Portland performances",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmhvdkcxZnBuOS0zay1YUHNvNXNneTlOdkk4aUd0bEZHVktuZ2pTMDdwV2NMT050azVybmZic0plUnlvaFc0aEhGNXFPSUlBNklpZFg0SFlrdm92bkdrTEY0OUNqOE9LQnBUYlRSa3Y1bDhXUDZYaHNMamdjdElkbVRJUDNDT042MmxZc19KeFFLWWtIWnY3aGVB?oc=5"
+        }
+      ]
+    },
+    {
       "title": "Ikon Pass final sales window",
       "kind": "Deadline",
       "action": "Buy by Dec 10 if you want an Ikon Pass this season; check the current price on ikonpass.com.",
@@ -212,6 +204,20 @@
         {
           "name": "Powder",
           "url": "https://www.powder.com/news/ikon-pass-epic-pass-deadlines-winter-26-27"
+        }
+      ]
+    },
+    {
+      "title": "Get Foo Fighters tickets",
+      "kind": "Tickets",
+      "action": "Tickets drop Dec. 10",
+      "starts": "2026-12-10",
+      "by": null,
+      "why": "Foo Fighters return to Providence Park",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTFSSUhOeTRrMkhGTXplY295WTN3d0RhNVFOanNYanlES2ZwSXBVMXRDWV9KMC0xc1dWWUk2QkVOcW4xMHhMMzBNXzJPN3pDdUlUN2RkM1Ztb2F0cmVfRWJhM0UzUGFmV3ZhdE4xNVB2b2JKemQ1VXduZUpRbkh2UVFVeVRJLTZSNzMzNUdFMWNfdw?oc=5"
         }
       ]
     },
@@ -462,28 +468,6 @@
         {
           "name": "Monqui: Caroline Rose at Wonder Ballroom",
           "url": "https://monqui.com/event/caroline-rose-2/wonder-ballroom/portland-oregon/"
-        }
-      ]
-    },
-    {
-      "title": "Sam Fender, Portland (May 5, 2027, venue TBA)",
-      "kind": "Tickets",
-      "action": "Watch Sam Fender's official site for the Portland venue and on-sale; the rest of the tour's presales and general sale have already run.",
-      "starts": null,
-      "by": null,
-      "why": "Complex reports Portland is the one exception to the tour's Nov 17 presale and Nov 19 general sale and runs on its own schedule; the Portland venue and on-sale date weren't announced in the sources found.",
-      "sources": [
-        {
-          "name": "Complex",
-          "url": "https://www.complex.com/music/a/will-lavin/sam-fender-north-america-tour-2027-dates-buy-tickets"
-        },
-        {
-          "name": "Ticket News",
-          "url": "https://www.ticketnews.com/2026/11/sam-fender-2027-north-american-tour/"
-        },
-        {
-          "name": "Stereoboard Portland listing",
-          "url": "https://stereoboard.com/sam-fender-tickets/portland"
         }
       ]
     }

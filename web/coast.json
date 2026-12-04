@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -16,30 +16,6 @@
       "town": "Astoria",
       "summary": "Holiday round up events.",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRU9KMHJ5cXJMMkdFWTFZTzJDaHI5VnJyTzZNMnhJQ2pGcmxlRTRGeExnZ2RIZXZJNFRhSnQwZ3k2a0k0NlZDQUtweDRTbzg5R01NeUYzNmdrTWhyRW9RUzdHWThfVGxkMG9VWVdWVXdEbTdCZVNIY2dfOUJ0blJQZE5yaWotUE1BbUozUg?oc=5"
-    },
-    {
-      "name": "Juliet Yänko New Album Release Event",
-      "date": "2026-12-03",
-      "end": null,
-      "town": "Manzanita",
-      "summary": "An evening of story and song at Hoffman Center.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMmZkMDZvSTNhb0kyaV9YNG4tSzFsRlNwX1Mtbks4NWU0dzB0QW9HMW5zSTlaMGlCUVRCOFdyczZKZ3FiMFpxZHBpYnRza21kclpfVDJIS2ZWNEl2NUVwVmxqc1lLam4tdTRzUXM2U2lNdTQySko2WGJqdnFYdkRQa1FLVlNVaVoxSV9VcmhaQkVKTlpQTHYxU3Z5X0hFR19mV0l3S2xlaTZaTkVoU2hpU1VZUlJGSTFRWXBRM1RhZFJOeUt2SjNSV1RxcFV4VzlsV1hqUQ?oc=5"
-    },
-    {
-      "name": "Let’s Go Birding! Coffenbury Lake Bird Walk",
-      "date": "2026-12-03",
-      "end": "2026-12-03",
-      "town": "Seaside",
-      "summary": "Bird walk from 9:30 am - 10:30 am; free.",
-      "url": "https://www.seasideor.com/event/lets-go-birding-coffenbury-lake-bird-walk-7/"
-    },
-    {
-      "name": "North Coast Poetry Slam (Poetry Open Mic) at The Lyons Den",
-      "date": "2026-12-03",
-      "end": "2026-12-03",
-      "town": "Seaside",
-      "summary": "Open mic night from 6:00 pm to 8:00 pm. No cover.",
-      "url": "https://www.seasideor.com/event/north-coast-poetry-slam-poetry-open-mic-at-the-lyons-den/"
     },
     {
       "name": "Next Stop Comedy: Xanadu Astoria",
@@ -130,6 +106,14 @@
       "url": "https://www.seasideor.com/event/army-vs-navy-football-game/"
     },
     {
+      "name": "Holiday Swim & Reindeer Games",
+      "date": "2026-12-12",
+      "end": "2026-12-12",
+      "town": "Seaside",
+      "summary": "Swimming and holiday games from 3:00 pm to 5:00 pm, free.",
+      "url": "https://www.seasideor.com/event/holiday-swim-reindeer-games/"
+    },
+    {
       "name": "Boys Varsity Basketball",
       "date": "2026-12-14",
       "end": null,
@@ -160,6 +144,14 @@
       "town": "Seaside",
       "summary": "Local history discussions from 6:00 pm to 7:00 pm; free.",
       "url": "https://www.seasideor.com/event/history-hops-7/"
+    },
+    {
+      "name": "Winter Whale Watch Week 2026",
+      "date": "2026-12-27",
+      "end": "2026-12-31",
+      "town": "Seaside",
+      "summary": "Volunteer-led whale watching during migration week, free.",
+      "url": "https://www.seasideor.com/event/winter-whale-watch-week-2026/"
     }
   ]
 }

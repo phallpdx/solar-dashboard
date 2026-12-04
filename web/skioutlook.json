@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "season": {
     "summary": "A strong-to-very strong El Niño is strengthening and likely through January-March 2027. There are better than even odds for a historic event this winter. The next update is scheduled for 2026-12-10. Impacts consistent with El Niño are higher, though not guaranteed.",
     "sources": [
@@ -52,9 +52,9 @@
     },
     {
       "resort": "Timberline",
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "status": "Planned",
-      "note": "Opening date is a projection.",
+      "note": "The date is a projection and subject to change.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",

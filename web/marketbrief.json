@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-04",
-  "updated_at": "2026-12-04T12:25:37Z",
+  "updated_at": "2026-12-04T13:15:17Z",
   "analysis": {
     "headline": "Stocks waver as OpenAI revenue reports and upcoming jobs data impact sentiment.",
     "summary": "OpenAI's reported revenue weakness fueled AI sector fears. Bonds saw yields fall while oil and gold prices declined. Bitcoin dropped amid concerns over AI threats to encryption security.",
@@ -156,42 +156,42 @@
         "value": "$545,000",
         "change": "+0.9% vs a year ago, flat vs September",
         "source": "RMLS Market Action, Oct 2026, via Norada Real Estate",
-        "url": "https://www.noradarealestate.com/?p=87096"
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
       },
       {
         "label": "Closed sales (Portland metro, October)",
         "value": "1,622",
         "change": "-21.5% vs a year ago",
         "source": "RMLS Market Action, Oct 2026, via Norada Real Estate",
-        "url": "https://www.noradarealestate.com/?p=87096"
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
       },
       {
         "label": "Pending sales (Portland metro, October)",
         "value": "1,587",
         "change": "-20.2% vs a year ago",
         "source": "RMLS Market Action, Oct 2026, via Norada Real Estate",
-        "url": "https://www.noradarealestate.com/?p=87096"
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
       },
       {
         "label": "Inventory (Portland metro, October)",
         "value": "4.3 months",
         "change": "up from 3.1 months a year ago",
         "source": "RMLS Market Action, Oct 2026, via Norada Real Estate",
-        "url": "https://www.noradarealestate.com/?p=87096"
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
       },
       {
         "label": "Total market time (Portland metro, October)",
         "value": "67 days",
         "change": "vs 69 days a year ago",
         "source": "RMLS Market Action, Oct 2026, via Norada Real Estate",
-        "url": "https://www.noradarealestate.com/?p=87096"
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
       },
       {
-        "label": "30-year fixed mortgage rate (U.S., week of Nov 25)",
+        "label": "30-year fixed mortgage rate (U.S., Freddie Mac, Dec 3)",
         "value": "7.21%",
-        "change": "down from 7.28% the week before",
-        "source": "Freddie Mac PMMS via Morningstar/GlobeNewswire",
-        "url": "https://www.morningstar.com/news/globe-newswire/9885152/mortgage-rates-dip-to-721"
+        "change": "unchanged from the week before; 6.19% a year ago",
+        "source": "Freddie Mac PMMS via MPA Mag",
+        "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
       }
     ]
   }

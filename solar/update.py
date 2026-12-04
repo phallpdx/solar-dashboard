@@ -1517,7 +1517,7 @@ def build(state, status, now_utc):
         "science": (state.get("science") or {}).get("items"),
         "longreads": cu.get("longreads"),
         "civics": civics_view(state, today),
-        "shellfish": {**((state.get("extras") or {}).get("shellfish") or {}),
+        "shellfish": {**(coastsafety.clean((state.get("extras") or {}).get("shellfish")) or {}),
                       "crab_season": coastsafety.crab_season(dt.date.fromisoformat(today))},
     }
 

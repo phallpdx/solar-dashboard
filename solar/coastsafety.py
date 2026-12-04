@@ -7,6 +7,25 @@ import urllib.request
 UA = {"User-Agent": "Mozilla/5.0 (solar-dashboard personal dashboard)"}
 URL = "https://www.oregon.gov/oda/programs/foodsafety/shellfish/pages/shellfishclosures.aspx"
 KINDS = ["Razor clams", "Mussels", "Bay clams", "Crab", "Scallops"]
+# Typos ODA has published on the page itself (e.g. "Californai border" in Dec 2026), fixed before display.
+TYPOS = {"Californai": "California", "Califronia": "California", "Washingon": "Washington", "Oregno": "Oregon"}
+
+
+def tidy(text):
+    """Fix known misspellings in ODA's closure text."""
+    if not text:
+        return text
+    for bad, good in TYPOS.items():
+        text = re.sub(r"\b" + bad + r"\b", good, text)
+    return text
+
+
+def clean(result):
+    """Apply tidy() to every item's detail; also used on copies cached before the fix."""
+    if not result:
+        return result
+    items = [{**it, "detail": tidy(it.get("detail"))} for it in result.get("items") or []]
+    return {**result, "items": items}
 
 
 def _text(page):
@@ -42,7 +61,7 @@ def parse(page):
         out.append({"kind": kind, "status": status, "detail": why})
     if not out:
         raise RuntimeError("couldn't read any shellfish statuses")
-    return {"items": out, "updated": updated.group(1) if updated else None, "url": URL}
+    return clean({"items": out, "updated": updated.group(1) if updated else None, "url": URL})
 
 
 def status():

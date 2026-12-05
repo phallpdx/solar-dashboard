@@ -188,6 +188,20 @@
       ]
     },
     {
+      "title": "Buy The Sound of Music tickets",
+      "kind": "Tickets",
+      "action": "On sale Dec 7",
+      "starts": "2026-12-07",
+      "by": null,
+      "why": "11 performances in Portland",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmhvdkcxZnBuOS0zay1YUHNvNXNneTlOdkk4aUd0bEZHVktuZ2pTMDdwV2NMT050azVybmZic0plUnlvaFc0aEhGNXFPSUlBNklpZFg0SFlrdm92bkdrTEY0OUNqOE9LQnBUYlRSa3Y1bDhXUDZYaHNMamdjdElkbVRJUDNDT042MmxZc19KeFFLWWtIWnY3aGVB?oc=5"
+        }
+      ]
+    },
+    {
       "title": "Forrest Frank tour tickets",
       "kind": "Tickets",
       "action": "Buy presale tickets",
@@ -216,6 +230,20 @@
         {
           "name": "Powder",
           "url": "https://www.powder.com/news/ikon-pass-epic-pass-deadlines-winter-26-27"
+        }
+      ]
+    },
+    {
+      "title": "Buy Foo Fighters tickets",
+      "kind": "Tickets",
+      "action": "Tickets drop Dec 10",
+      "starts": "2026-12-10",
+      "by": null,
+      "why": "Providence Park show",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTFSSUhOeTRrMkhGTXplY295WTN3d0RhNVFOanNYanlES2ZwSXBVMXRDWV9KMC0xc1dWWUk2QkVOcW4xMHhMMzBNXzJPN3pDdUlUN2RkM1Ztb2F0cmVfRWJhM0UzUGFmV3ZhdE4xNVB2b2JKemQ1VXduZUpRbkh2UVFVeVRJLTZSNzMzNUdFMWNfdw?oc=5"
         }
       ]
     },
@@ -444,38 +472,6 @@
         {
           "name": "SeatGeek tour guide",
           "url": "https://seatgeek.ca/blog/phoebe-bridgers-announces-new-the-lost-tour-run-dates-openers-and-tickets"
-        }
-      ]
-    },
-    {
-      "title": "Conversations With Nick Cave, Arlene Schnitzer Concert Hall (Apr 12, 2027)",
-      "kind": "Tickets",
-      "action": "General sale opened Fri, Nov 13 at 10 a.m.; buy face value through the official links at nickcave.com rather than resale.",
-      "starts": null,
-      "by": null,
-      "why": "One of only five North American dates on his 2027 talk-and-piano tour; presale registration ran Nov 11 to 12.",
-      "sources": [
-        {
-          "name": "Ticket News",
-          "url": "https://www.ticketnews.com/2026/11/nick-cave-plots-5-date-north-american-conversations-tour-for-2027/"
-        },
-        {
-          "name": "Music Times",
-          "url": "https://www.musictimes.com/articles/113235/20261108/nick-cave-brings-his-unfiltered-q-piano-tour-back-north-america.htm"
-        }
-      ]
-    },
-    {
-      "title": "Mt. Hood Meadows season pass",
-      "kind": "Buy",
-      "action": "If you want a Meadows pass, buy soon; the price climbs as the season nears and sales eventually close.",
-      "starts": null,
-      "by": null,
-      "why": "Meadows' FAQ says season passes are dynamically priced and rise as the season approaches; check the live price on skihood.com.",
-      "sources": [
-        {
-          "name": "Mt. Hood Meadows FAQ",
-          "url": "https://www.skihood.com/explore/help/FAQ"
         }
       ]
     }

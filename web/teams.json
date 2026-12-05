@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-05",
-  "updated_at": "2026-12-05T08:34:05Z",
+  "updated_at": "2026-12-05T10:28:59Z",
   "teams": {
     "blazers": {
       "mood": "Anxious yet resilient",
@@ -9,7 +9,7 @@
         "Damian Lillard is out against Memphis due to calf injury management.",
         "Blazers defeated Utah 118-109 after a poor start.",
         "Senator Wyden calls for new ownership if arena deals fail.",
-        "President Dewayne Hankins is leaving the team this month."
+        "President Dewayne Hankins is leaving the team at month's end."
       ],
       "sources": [
         {
@@ -32,7 +32,7 @@
     },
     "timbers": {
       "mood": "Reflective and transitioning",
-      "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is on academy talent development.",
+      "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is on academy talent and roster changes.",
       "storylines": [
         "Reviewing the 2026 season"
       ],
@@ -56,12 +56,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and tense",
-      "pulse": "Fans are watching for a McLaren vs Red Bull shootout. Racing Bulls faced their toughest Friday of the year.",
+      "mood": "Anticipatory and competitive",
+      "pulse": "Fans are focused on the season finale at Yas Marina Circuit. Excitement builds around a potential McLaren vs Red Bull shootout.",
       "storylines": [
-        "Lando Norris topped FP2 in Abu Dhabi",
-        "McLaren aims to challenge for pole position",
-        "Red Bull seeks third place in standings"
+        "McLaren shows strong pace in practice",
+        "Red Bull fighting for third in standings",
+        "Ferrari struggling to find performance",
+        "Mercedes facing challenges with pace"
       ],
       "sources": [
         {
@@ -83,13 +84,12 @@
       ]
     },
     "ducks": {
-      "mood": "Anxious yet hopeful",
-      "pulse": "Fans are focused on offensive line issues and potential staff changes. There is excitement regarding recruiting and volleyball success.",
+      "mood": "Anxious but hopeful",
+      "pulse": "Fans are focused on offensive line issues and potential staff changes. Volleyball success provides excitement.",
       "storylines": [
-        "Offensive line identified as most problematic unit.",
-        "Tae Walden Jr. signed to 2027 class.",
-        "Oregon holds at number 4 nationally in early signing period.",
-        "OC hire made but not yet announced."
+        "Offensive line identified as most problematic unit",
+        "4-star Tae Walden Jr. signed for 2027 class",
+        "Oregon holds at number 4 nationally during signing period"
       ],
       "sources": [
         {
@@ -120,12 +120,12 @@
     },
     "niners": {
       "mood": "Cautiously optimistic",
-      "pulse": "Fans are excited about Brock Purdy's return but worried about Deebo Samuel being out. There is also anxiety regarding MetLife Stadium's turf.",
+      "pulse": "Fans are excited about Brock Purdy's return but worried about Deebo Samuel being out. There is anxiety regarding MetLife Stadium's turf.",
       "storylines": [
-        "Brock Purdy returns from ankle sprain",
-        "Deebo Samuel ruled out vs Giants",
-        "Potential playoff berth clinch for 10-1 Niners",
-        "Next game vs New York Giants"
+        "Purdy returns from ankle sprain vs Giants",
+        "Deebo Samuel ruled out for Week 13",
+        "49ers can clinch playoff berth with win",
+        "Next game against New York Giants"
       ],
       "sources": [
         {

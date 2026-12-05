@@ -2,6 +2,38 @@
   "updated": "2026-12-05",
   "releases": [
     {
+      "artist": "Jeffrey Silverstein",
+      "title": "Doggone",
+      "type": "Album",
+      "local": true,
+      "genre": "Country Pacific Northwestern",
+      "label": "",
+      "date": "",
+      "why": "The Portland songwriter collects oddities, textures and stories of the Pacific Northwest on his third album.",
+      "links": [
+        {
+          "name": "Willamette Week music",
+          "url": "https://www.wweek.com/music/2026/11/10/jeffrey-silversteins-country-pacific-northwestern/"
+        }
+      ]
+    },
+    {
+      "artist": "The Long December",
+      "title": "A Long December…",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Album review.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sSkVjdzJUb0x1WkVzWnZMZ0ViRmVWU1QxWkRsTTJBM2J0dW1MWU1WUjhTMTBkRE9lSW41X2FSZDdmYndwSjg2cTB2bU9ob1VlSnZFRnBYZjdxSW90czM0TnY1TTlMQ2FVLUNPei1nekhVSi1kSUFneU9zcGVQZw?oc=5"
+        }
+      ]
+    },
+    {
       "artist": "Lexie San Miguel",
       "title": "The Sound of the Lexie San Miguel EP",
       "type": "EP",
@@ -350,38 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMFRxbVNqS0FDM0pBUGt2UzZ0SllXeF9CZ3BPandKb2lvX0JldTFDdFlqUFNSZXBZdTR5a1RVUWliczNZV183Y3BmUk5aUGZmbXdMcU05NUowZVpSUlpPVHpMUmFXUkRNNEFmbTYxRm5SSDN0T29fMEJjclVMMHpta3QyLUZZZU5qYVcxNGltUUR5U2tkbGdtRVVield2VkNmcU9aY0dscVVGUEFkX1dCWDdsVFZSSlQtQXd5bldGcVZIZ2xhdnI2WVlR?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Sour Widows",
-      "title": "Sigil",
-      "type": "Album",
-      "local": true,
-      "genre": "Magic",
-      "label": "Sophomore Album",
-      "date": "",
-      "why": "Sour Widows conjure magic on their sophomore album.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYUJ1M0pIVzNkZU9ncnhnVmg4dDBadXdFcjJHeGpEbmhtcUxwTVNmbFkyMHZnbnVnMzVXYUlHOXo2VGpLQlpmMzNzcDNnNVZBMDNRcXloWlNoZVBabGJvQ0p6UHdLRzhCc3lucUQ2WUNPYldHX3l0OFNUdzNFOHg4VG40YTFHd3k2aGlCRVVhTXc1Z0pUTzd4SmtwVQ?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Darci Phenix",
-      "title": "Ruby",
-      "type": "Single",
-      "local": true,
-      "genre": "",
-      "label": "New single",
-      "date": "",
-      "why": "Darci Phenix released a new single titled Ruby.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nd3I2bGI3YjNEU3NNY0Z1RWJBVWgzcUlIOVItUkNRVkhqQ0ttT1ZsMGJocjBUcmhCM2NyQWFwa2lvRU5KQlpJZWtxMVNsWVJPRy1seWZNME1pQ0xyQkktcUJrLVJqQzdFMHBabzJjMVVYcHZwZUZXM1JDVVM?oc=5"
         }
       ]
     }

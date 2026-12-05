@@ -1,25 +1,17 @@
 {
   "updated": "2026-12-05",
-  "updated_at": "2026-12-05T08:36:34Z",
+  "updated_at": "2026-12-05T10:31:13Z",
   "analysis": {
-    "headline": "Markets tumbled due to tech sell-offs, Nvidia reporting delays, and weak jobs data.",
-    "summary": "Stocks fell on OpenAI financial pressures and Nvidia's delayed SEC filing. Bonds saw yields rise as the 10-year Treasury yield reached 5.02%. Oil prices declined while gold rose slightly. Bitcoin dropped alongside the broader tech sell-off.",
+    "headline": "Major indices tumbled following Nvidia's filing delay and OpenAI news.",
+    "summary": "Stocks fell significantly, led by Nasdaq, due to Nvidia reporting failures and OpenAI concerns. Bonds saw yields fall while oil prices declined. Gold rose slightly amid volatility, and Bitcoin dropped heavily.",
     "sources": [
       {
         "name": "Google News: Business",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1Z3Um00TlFtSERKeWk3bnhBdGZTdExVZEFFMm5WNUlHdDd6N3JoQTFsd0pUZ2ljbjdFV1NXNVM4QmpBMlpyaW43TzZzQWNSczVLNnNlV0ZvQzB2SjFuU0N0VHEyczhmZEpXcTRnS21zaml5SHJDUDJqUEJld3lvN3hfTHh2aUxNRjk0WkFxTmd0OEhfYUNSYnF6b1JmQk44eXFHSlFLZkVicWtVdFliWQ?oc=5"
       },
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRmN6bW5iSGpUR09acHE1U040WEpjSl9JOVVWdHkwQVBERWNQSDlqSEQ3Z2lvQ19KQnpkb0NON1FqcHJfeThNSVd5bGZnUGRLOXBET2hDWklXR0ZuSDBwSmlYd1JYLWtWM0FVWXE3QmFiSkxsWWZfWXBUS1lmcGxsajBoWE9IaEFBQ2NPNDFIamNVX05kek8wOFFfQW9vQQ?oc=5"
-      },
-      {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1JVRVB2MEtlV1hCblhmWHpkQ2tpRHdHZE5uaEVfdUZwakduaU92NmFfWTItQ1FSXzJ4NmhtZFMtWDlJT0ZLampvVUZtbXpESkI5YmVCSW01cGZsYUtNVkJPR0xXTTRpaFBSOGpHb3NQeUcyWFd2Tlp6Zll1SUtaVk9zQXFRSl9XcVJfX0NMZ0xkNFFzSE9BSVBxbTA1R3VjT3Q1NVpQcklLcE5GMGJWSnZJV2V1UEc2?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
       },
       {
         "name": "Google News: stock market",
@@ -33,14 +25,14 @@
     "by": "local model",
     "session": "2026-12-04",
     "drivers": [
-      "Nvidia delays SEC filing due to reporting failures",
-      "OpenAI financial pressure ahead of planned IPO"
+      "Nvidia delays SEC filing after probe uncovered reporting failures",
+      "OpenAI news impacting tech stocks"
     ],
     "watch": []
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million liquefier could be built in Swift Current. The market faces global shortages and tightening supply.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. It raised over $5.5 million through its SWFF. Global supply is tightening as new drilling targets are identified.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -48,7 +40,15 @@
       },
       {
         "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVl6UjQxWXhnWDBWLUdSaTl6TTItdUJia19SSWpPMTQtX3JPbE1aY2JyVHZNWDNsSnZKMm9Tc1U3SWRSQ0t6VmVvTy1RUGFFZ0hLZm5FOEJtNmpVOTg5VVAxVnZDTU9PVjg2RF9QVUFURGcwME53Y19hZG5aME81YjhwUmR6d1laYTBmZnphMzVRdXRZVk95TVNReGhyYWpleU5oZWR5NERCbHhBcWlGUEUxeDY3bDA0bEE?oc=5"
+      },
+      {
+        "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWFNN09zMzdJSWZ3aFpGSkdyeEktb1VLLTZwY0FBMVAtaE45dHR4M0I3Y0dzVWptV2FoMHZqNWoxTzBIREkzemtBS1EwRV9kOTdPZTJEUVIzdEF1dzU0UldMOE54bnhWeEs4bHZIN0kyUmlPQkRQR2hNcG15ZVYyRTFrOF9VTUhjSVRWcHV4UlFDZ1lYamYwNHhzZWVsYjdLRVE2ZFBub0dWTmdMUjJlRGdEdWhDY0M1bzVieS0xTk8?oc=5"
+      },
+      {
+        "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU3ZZdEZSdEowbHpPUUk2N0MwZk9tMWJaVTMxenJGVDZLeXV6aHdmc1hFRnplcld3dWF1ZV9zcmc2c2dEM011Tmc2alBXMUJfZXlkMHNTQ24tUUktMHlFMmlROTVZdmJYdjFsV1NfOVJBaG9hTnB2OE8ydjBsZlVBVGhLYWlFTVZ6TWNlal9oZ3RWM1A1WEZBMG1SQVdTM0VOTW80azc1OFlNZXZvczJ6cFBMZ1lTSGd1bHFPc25FZ3JaZzZ2cDlvRy1LQk5lY2lfQ0cybEh4SGQtdw?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -56,7 +56,7 @@
       },
       {
         "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnFBVUJoYlVCakpnQVJab3paQmc4MlJnc0NyZEVob3hMRGlPOHV2aTNLSjh1aWdFbVVLV0lCMWZHS0s3ZGYwcFJBZ2lRbEs2QXZIbm8xNTlPZVBmUEpVa21Dbzc4TlJCYnZTUGpkLU1fSHhKMzFidkFWcWhCN0dZRHhYVDRwQzBVeVVQVXlxczRHV0YycHAtNThCaXQwOGlhVW9hZTgxZnpsWFVCQ3VqVml4cEpfTGc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXIzSDl3clVoQldJOElfREVSQXpqMEZsZDVaREVzd3dOVE5hVFhUTzhFb3hKdnhxd0E3c1k0WjV2blhEbjc0djNQS2xaMmxoUW5ON1E1ZVJRSzhIaHE5TUZOaDAyQnVuTWthaG5mcFY2eFBhLUxXZFd0VmJtX1I4VlByMGlLTFY4cFpCWUg5VzhGdEh5LW5NUlctcW1mcEtl?oc=5"
       }
     ],
     "by": "local model",
@@ -94,8 +94,8 @@
     ]
   },
   "realestate": {
-    "headline": "New-home sales surge as builders slash prices to move inventory.",
-    "summary": "Home-sale prices have ticked down for four straight weeks. Mortgage rates are stable but could head higher, with the 30-year rate at 7.28%. Home sales slow as buyers adjust to elevated mortgage rates.",
+    "headline": "New home sales surge as builders slash prices to move inventory.",
+    "summary": "Home sale prices have ticked down for four straight weeks. Mortgage rates are stable but could head higher, with the 30-year rate at 7.28%. Home sales slow as buyers adjust to elevated mortgage rates.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -125,6 +125,12 @@
     "by": "local model",
     "items": [
       {
+        "title": "Realtor.com Projects Home Price Declines in 11 US Markets",
+        "date": "2026-12-05",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CRkJXRWY5ejk4RFI0MFQ1dzFWZVB4STAta3I3UkxUc0ZIdk1Ob3cwTkJrdFI4M2UzWi10bXFoRjVDWTJrSWxUbmtKb0MxQVhjWXhQdWRLU1ppUmk5dm9BZjBlNWVSdjJGRE5rektB?oc=5",
+        "source": "Google News: Portland housing"
+      },
+      {
         "title": "Realtor.com Forecasts Home Price Declines in 11 US Markets",
         "date": "2026-12-05",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1INmFRUEZwUzBJQkJmcGFFYUxzdmRzaG9QY09Sb0h6OTNrdFNoZTlMZlZRX3dvVUxiUy1faWZibWlLUkRTVlVaa3hNTXFlMzdpQTZwYldRRWs2b0lsX3ZsaUtn?oc=5",
@@ -143,15 +149,9 @@
         "source": "Google News: Portland housing"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "Realtor.com Forecasts Home Price Declines in 11 US Markets",
         "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Home prices are expected to fall in 11 major markets next year",
-        "date": "2026-12-04",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSjZ6cmsyVGlFSl9RRnEtejRWT1Y1UnF4bXZ2aGlpbjRXNVVBbEd6enBzSnB3Qm9rYTJidVlyRG9TWmhmemJQTWtLNXUxUGREc0JEcGhnbkRwLUJhMy1fTlpXQW9qR1Vha2FScXo3dmM5b3duSnRIM0lYOUtOQ3ZIdWdjU3ZydkRwcEc3by1kODAyYTlLY3B30gGXAUFVX3lxTFBKNnpyazJUaUVKX1FGcS16NFZPVjVScXhtdnZoaWluNFc1VUFsR3p6cHNKcHdCb2thMmJ1WXJEb1NaaGZ6YlBNa0s1dTFQZERzQkRwaGduRHAtQmEzLV9OWldBb2pHVWFrYVJxejd2Yzlvd25KdEgzSVg5S05Ddkh1Z2NTdnJ2RHBwRzdvLWQ4MDJhOUtjcHc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZWthSVdUTFJ3VnVEVzhCemlWNmp5MmI5Rmlmd1F3WFF5V3NXUVRnWUZfNVFyTzliN3pqNU04RTV6bVhnU09RdjVPdTRobjNYbld0XzB3QnRlYXpFMC1PVEF4OUE3bnVETkZz?oc=5",
         "source": "Google News: Portland housing"
       }
     ],

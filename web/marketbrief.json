@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-05",
-  "updated_at": "2026-12-05T12:24:40Z",
+  "updated_at": "2026-12-05T13:15:19Z",
   "analysis": {
     "headline": "Major indices tumbled following Nvidia's filing delay and OpenAI news.",
     "summary": "Stocks fell significantly, led by Nasdaq, due to Nvidia reporting failures and OpenAI concerns. Bonds saw yields fall while oil prices declined. Gold rose slightly amid volatility, and Bitcoin dropped heavily.",
@@ -20,6 +20,18 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQU85YXB0WWtZR3hjRVZjVGFWbko5Vndhd0Q2QUpZcFhfX0Qxb1Q1MVRHWGVsNmhKS2E3M0FZdzl4T2VtLWlmODZNcGNqMzFyR2RNandGdU1ua2ZpenktWkd0T3A5OFhBYlFqb0RqTHR5Vm1qZHloS1g4R0RiVzR6Nmd6YkRuYjAyb1drYUJxaVU4U1FLcWU0dU43TVpSQVlySkltTXJEdkdXR3ZlUFdYZmZwTQ?oc=5"
+      },
+      {
+        "name": "Guggenheim Investments: 2026 U.S. economic calendar",
+        "url": "https://www.guggenheiminvestments.com/services/advisor-resources/us-economic-calendar"
+      },
+      {
+        "name": "Yahoo Finance: Fed expected to raise rates in December and early 2027, says OECD",
+        "url": "https://finance.yahoo.com/economy/policy/articles/fed-expected-raise-rates-december-132958300.html"
+      },
+      {
+        "name": "CryptoTicker: Fed rate decision December 9, CPI the next day",
+        "url": "https://cryptoticker.io/en/fed-rate-decision-us-inflation-bitcoin-two-dates/"
       }
     ],
     "by": "local model",
@@ -28,7 +40,10 @@
       "Nvidia delays SEC filing after probe uncovered reporting failures",
       "OpenAI news impacting tech stocks"
     ],
-    "watch": []
+    "watch": [
+      "Wednesday, Dec 9: Fed rate decision at 2:00 p.m. ET (11 a.m. Pacific) after the Dec 8-9 meeting; the OECD expects a quarter-point hike",
+      "Thursday, Dec 10: November consumer price index (CPI) at 8:30 a.m. ET (5:30 a.m. Pacific), after a hotter-than-expected October reading"
+    ]
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
@@ -100,6 +115,14 @@
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWZkM3lUZGZCS2hLekloZUVIUVh2ZW82Tmx0ajVTYW9hSGRRaktpbk9ZYnhMalk1MnZ2NWRRSE1vX0Y0RmQ3a0JKM0JNRUlDOExGem15cHgwelhGaXJJSU93WEZfSVRkRGc5LTVhc3hJanF2NnBXMjIxYjl5U21Na3dVNk1KYXNzSW5yMThBX0JDNUl1LVgxUVRWMnFWeFBpbmcxS2pueTl1WGZEa0hHaS1WYkZkdFhx0gHMAUFVX3lxTE1ZMEZuTmc4MmU1NUx0cWVwa0otN1hQemlfdkdyazl4N2xpdzZIVWhPZEt1MS01N0JueDh3UFlaVnFya0FKUmVlUGF0SlQzZ2JMSW5GbEFxa3Zxc2c5VEpkeXAxd2RHZEoxaF95VmRVUWlOVFd2N0w2SHZoMEZRMm14aU5xYUN2QU9odEpnWWF3OEpGbFlrRzJLWTVXNXdBUk0yYnRsVTFmQ0V4d3F5NHZIU1Z6N3JRUFVMWUN2SzM4d18zSGliUkpMdVdsZQ?oc=5"
+      },
+      {
+        "name": "Norada Real Estate: RMLS Portland October 2026 figures",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
+      },
+      {
+        "name": "MPA Mag: Mortgage rates hold at 7.21% as Fed decision looms next week",
+        "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
       }
     ],
     "by": "local model",

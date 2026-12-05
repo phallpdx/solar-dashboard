@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "releases": [
+    {
+      "artist": "Lexie San Miguel",
+      "title": "The Sound of the Lexie San Miguel EP",
+      "type": "EP",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Discusses her new EP.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83TTY1SV92MHJDeHd0SmZrWEdIQmp6Z1hFck91VkdzbmMxNFRGbE9BSEJWUFBIaEUtRFJPT2JFczFvZ1d0THhFR3p3dWZ5R0VETFpKNzF3Yy1xbXVtZ1R6bVNkQW1QOGY1UzlMZnk3MVdKM1RMa3BDUjJ3?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "Chris Margolin & The Contraband",
+      "title": "Taste",
+      "type": "Single",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "New single release.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZTJock9PcUJib0tLeF9COGNaUDBXcW9DUW9kWGNScnVSb2FPS1ZpYUVta2JKbTVHaS1PejhiU25GWmJGalcxV3NiSWFQOTl5MklmSFQ1VGNxTlFlRmprRDlmSEhKNGhNSjVla04xdjhsYS1NdkNkQ2daUERvOGxtMDNRcGZSckNtVnVReDJRd0hnWDZaU2o3Z0ZXRW5fUGJSTEFmb2tXMlBjRUZfZkM4UzJ6QTBEYlgyTjlRcDln?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "Easy Honey",
+      "title": "ADIEU",
+      "type": "Single",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Releasing single and touring.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbG1rNHByOWlaelJzMS0wZWNSVldKUDZRM1RvLTB1WksySEhuT1pYUnRnOU41YmItSm03eUpFdll2S1FNVFlzSjZKQVUzb01IODcxdHY1bmtqNGZIOU5VNWdPRWYtQUl4YjlNdWZyQzhOV3pnYlV6Y3RYTWVoVDdibVBQbms0RmRFRnU5TkdldGRVNUt2ek1kaUtYQUxUR2VtMU5IcjJHVEp1NzM3QWFTNkRXRjk5dU45NHhzQkFFSms0Zzk0clZtcGFTY0hWQ01nRFY0TGJDdDdPSWh2NXBNaTdVbnBMdHpHdGZLNEhhbGc?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "Aan",
+      "title": "Over The Mountain",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "An album release show featuring Abronia and Old Unconscious.",
+      "links": [
+        {
+          "name": "Web search: Portland album releases",
+          "url": "https://www.showdownpdx.com/tm-event/over-the-mountain-aan-album-release-show-featuring-abronia"
+        }
+      ]
+    },
     {
       "artist": "Cptn Over",
       "title": "unnamed album",
@@ -318,74 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nd3I2bGI3YjNEU3NNY0Z1RWJBVWgzcUlIOVItUkNRVkhqQ0ttT1ZsMGJocjBUcmhCM2NyQWFwa2lvRU5KQlpJZWtxMVNsWVJPRy1seWZNME1pQ0xyQkktcUJrLVJqQzdFMHBabzJjMVVYcHZwZUZXM1JDVVM?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Zoe FitzGerald Carter",
-      "title": "Chaos By Design",
-      "type": "Album",
-      "local": true,
-      "genre": "album",
-      "label": "fourth album",
-      "date": "2026-10-14",
-      "why": "Zoe FitzGerald Carter is releasing her fourth album.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaTVWVVdlWXQ3MGZOaEljMDhWV05UVkFTMGtxZ2F3bTNfRFFxbUJGRURnUWJKdGl0SXBCaHc5aFBPSnpvcGRrREhGOEZhSjIzLTRqWFhCeHNhVDNTQmZlcl94RTducUZFdTZqQXlwb3JzYUljWjJFeTJiQkFLbENldzhjU1NOdmdLWnVoUTRRMFNreTdfajBmNllSUFVXVXNHWDBqeFJKYUJRcmlMc1h3alBaaEF0ZlV0R0g1aXNzQUQ0TlNmOHo3djVGbF8tdw?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "How Strange It Is",
-      "title": "Everyday Evil and Infrastructural Decay",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "2026-10-20",
-      "why": "Portland band takes on decay in new work.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWURWakJXZy00dWRYZ1IyejMwMWVhUktTWjgxejh6ZlBxbm5DUmx2anFEbEE3MUlWUURoaHRBaHdoWnJzMjdPc0V1S1ExRFBadHBFSVFVcUg3UEk1NE4yZk1PUXBkWU1tX1FTNTBDc1h6dEZmbXl0czA5R1JpUUFtYzlPdHo3MHpkVjRfMnFZM05kb1NidU9BMVZ6WjVONWxRN2tvUjZDRjQ0bkpaaExVOE5PSk1HVW1FWERLQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Isabeau Waia'u Walker",
-      "title": "Cloudhunter",
-      "type": "EP",
-      "local": true,
-      "genre": "Indie folk",
-      "label": "Better Company",
-      "date": "",
-      "why": "KEXP's music directors reviewed the Portland songwriter's new EP in their Oct. 19 New Music Reviews for DJs, calling it a beautiful set of evocative indie folk.",
-      "links": [
-        {
-          "name": "KEXP review",
-          "url": "https://www.kexp.org/read/2026/10/19/new-music-reviews-1019/"
-        },
-        {
-          "name": "Bandcamp",
-          "url": "https://isabeauwalker.bandcamp.com/music"
-        }
-      ]
-    },
-    {
-      "artist": "Jeffrey Silverstein",
-      "title": "Doggone",
-      "type": "Album",
-      "local": true,
-      "genre": "Cosmic country / folk",
-      "label": "Full Time Hobby",
-      "date": "2026-10-23",
-      "why": "Third full-length, recorded in Portland with Rose City Band's Rick Pedrosa and guests Devendra Banhart and Merle Law; The Line of Best Fit gave it 8/10 and the Mercury's Spin Cycle covered it.",
-      "links": [
-        {
-          "name": "Review",
-          "url": "https://www.thelineofbestfit.com/albums/jeffrey-silverstein-portlands-leading-cosmic-cowboy-hits-a-rich-seam-on-doggone"
         }
       ]
     }

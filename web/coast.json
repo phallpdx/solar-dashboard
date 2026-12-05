@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -16,22 +16,6 @@
       "town": "Astoria",
       "summary": "Holiday round up events.",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRU9KMHJ5cXJMMkdFWTFZTzJDaHI5VnJyTzZNMnhJQ2pGcmxlRTRGeExnZ2RIZXZJNFRhSnQwZ3k2a0k0NlZDQUtweDRTbzg5R01NeUYzNmdrTWhyRW9RUzdHWThfVGxkMG9VWVdWVXdEbTdCZVNIY2dfOUJ0blJQZE5yaWotUE1BbUozUg?oc=5"
-    },
-    {
-      "name": "Next Stop Comedy: Xanadu Astoria",
-      "date": "2026-12-04",
-      "end": "2026-12-04",
-      "town": "Astoria",
-      "summary": "Stand-up comedy showcase at 7:00 PM.",
-      "url": "https://www.cascadiagetaways.com/blog/seaside-oregon-events"
-    },
-    {
-      "name": "Hanukkah Celebration w/ Linoy Yechieli & Chava Wolin live at The Lyons Den",
-      "date": "2026-12-04",
-      "end": "2026-12-04",
-      "town": "Seaside",
-      "summary": "Holiday songs celebration from 7:00 pm to 9:00 pm. No cover.",
-      "url": "https://www.seasideor.com/event/hanukkah-celebration-w-linoy-yechieli-chava-wolin-live-at-the-lyons-den/"
     },
     {
       "name": "Treasure the Beach: Community Beach Cleanup",
@@ -152,6 +136,14 @@
       "town": "Seaside",
       "summary": "Volunteer-led whale watching during migration week, free.",
       "url": "https://www.seasideor.com/event/winter-whale-watch-week-2026/"
+    },
+    {
+      "name": "THE BREWERS BALL",
+      "date": "2026-12-31",
+      "end": "2026-12-31",
+      "town": "Seaside",
+      "summary": "New Year's Eve celebration with a DJ and balloon drop at 8:00 pm.",
+      "url": "https://www.seasideor.com/event/the-brewers-ball/"
     }
   ]
 }

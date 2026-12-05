@@ -1,16 +1,15 @@
 {
-  "updated": "2026-12-04",
-  "updated_at": "2026-12-04T13:13:21Z",
+  "updated": "2026-12-05",
+  "updated_at": "2026-12-05T08:34:05Z",
   "teams": {
     "blazers": {
-      "mood": "Fired up",
-      "pulse": "Portland beat Utah 118-109 Thursday behind Deni Avdija's 27 points and Scoot Henderson's 26, its fifth win in six games and a 15-7 record. Fans are riding high after Sunday's late comeback against the Pelicans in Ja Morant's return, with Tuesday's loss to Minnesota the only recent blip.",
+      "mood": "Anxious yet resilient",
+      "pulse": "Fans are facing arena negotiation stalemates and leadership changes. A gritty comeback win provides a glimmer of hope.",
       "storylines": [
-        "Beat the Jazz 118-109: Avdija 27 pts, 10 ast; Henderson 26; Clingan 13 and 14 boards",
-        "Ja Morant back from a hamstring strain with 24 and 10 vs. New Orleans; Jrue Holiday hit the go-ahead drive",
-        "Damian Lillard missed games with calf tightness",
-        "Lost 113-104 to Minnesota on Tuesday",
-        "Next: Memphis at home Saturday in the NBA Cup quarterfinals"
+        "Damian Lillard is out against Memphis due to calf injury management.",
+        "Blazers defeated Utah 118-109 after a poor start.",
+        "Senator Wyden calls for new ownership if arena deals fail.",
+        "President Dewayne Hankins is leaving the team this month."
       ],
       "sources": [
         {
@@ -32,14 +31,10 @@
       ]
     },
     "timbers": {
-      "mood": "Reset mode",
-      "pulse": "The season ended with a first-round sweep by FC Dallas, the last loss on penalties after Portland had come back from two goals down. The talk now is offseason roster moves ahead of the short 2027 Sprint Season.",
+      "mood": "Reflective and transitioning",
+      "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is on academy talent development.",
       "storylines": [
-        "Out in round one: Dallas won the decider 5-3 on penalties",
-        "Options picked up for Antony, Gage Guerra, Ariel Lassiter, Ian Smith and Finn Surman",
-        "Options declined on Kamal Miller, Zac McGraw, Alexander Aravena and Omir Fernandez",
-        "Still talking with keeper James Pantemis and Eric Miller; Cifuentes and Grabavoy want more young talent",
-        "Defense that gave up 61 goals and Diego Chara's coming retirement are the big questions"
+        "Reviewing the 2026 season"
       ],
       "sources": [
         {
@@ -61,13 +56,12 @@
       ]
     },
     "f1": {
-      "mood": "Victory lap",
-      "pulse": "Kimi Antonelli wrapped up the title back in Mexico, so this weekend's Abu Dhabi finale is a celebration more than a decider. Max Verstappen set the pace in the first practice session.",
+      "mood": "Anticipatory and tense",
+      "pulse": "Fans are watching for a McLaren vs Red Bull shootout. Racing Bulls faced their toughest Friday of the year.",
       "storylines": [
-        "Antonelli, 20, is F1's youngest ever champion and the first Italian champ since Ascari in 1953",
-        "Verstappen fastest in Abu Dhabi FP1, ahead of Leclerc and Hamilton",
-        "Ferrari drivers reported downshift problems over the radio in FP1",
-        "Season finale: Sunday, 5 a.m. Pacific (5 p.m. local)"
+        "Lando Norris topped FP2 in Abu Dhabi",
+        "McLaren aims to challenge for pole position",
+        "Red Bull seeks third place in standings"
       ],
       "sources": [
         {
@@ -89,13 +83,13 @@
       ]
     },
     "ducks": {
-      "mood": "Heartbroken",
-      "pulse": "Washington beat Oregon 33-27 in double overtime at Autzen, which ended the Ducks' Big Ten title game and playoff hopes. Fans are stung, but Dan Lanning says Oregon will accept a bowl bid.",
+      "mood": "Anxious yet hopeful",
+      "pulse": "Fans are focused on offensive line issues and potential staff changes. There is excitement regarding recruiting and volleyball success.",
       "storylines": [
-        "Lost 33-27 in 2OT to Washington; no Big Ten title game or playoff",
-        "Lanning confirmed Oregon will play in a bowl, though some players may opt out",
-        "Most projections point to the Sun Bowl; Holiday and Alamo also mentioned",
-        "Next game: bowl matchup expected Sunday, Dec. 6 (Selection Day); date, kickoff and TV not set yet"
+        "Offensive line identified as most problematic unit.",
+        "Tae Walden Jr. signed to 2027 class.",
+        "Oregon holds at number 4 nationally in early signing period.",
+        "OC hire made but not yet announced."
       ],
       "sources": [
         {
@@ -125,13 +119,13 @@
       ]
     },
     "niners": {
-      "mood": "Happy",
-      "pulse": "The 49ers came back from 14 down at halftime to beat Seattle 20-17 with Mac Jones starting for an injured Brock Purdy, sweeping the Seahawks and moving to 10-1. Fans are thrilled, with an eye on whether Purdy's ankle is ready for the Giants.",
+      "mood": "Cautiously optimistic",
+      "pulse": "Fans are excited about Brock Purdy's return but worried about Deebo Samuel being out. There is also anxiety regarding MetLife Stadium's turf.",
       "storylines": [
-        "Beat Seattle 20-17: nine sacks, Ji'Ayir Brown's late pick sealed it",
-        "Purdy (ankle) back at practice limited; Lynch says he starts if he clears the final checks",
-        "Mike Evans (Achilles) among nine who sat out Wednesday's practice",
-        "Next game: Sunday at the Giants, 10 a.m. Pacific on FOX"
+        "Brock Purdy returns from ankle sprain",
+        "Deebo Samuel ruled out vs Giants",
+        "Potential playoff berth clinch for 10-1 Niners",
+        "Next game vs New York Giants"
       ],
       "sources": [
         {

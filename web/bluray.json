@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "deals": [
     {
       "title": "Barnes & Noble 50% off Criterion Collection sale (4K UHD included)",
@@ -16,25 +16,11 @@
       "url": "https://consequence.net/2026/11/criterion-collection-black-friday-amazon-sale/"
     },
     {
-      "title": "Barnes & Noble 50% off OCN Distribution sale (Vinegar Syndrome and partner labels, 4K UHD included)",
-      "store": "Barnes & Noble",
-      "detail": "Half off more than 600 OCN Distribution titles on 4K UHD and Blu-ray through Dec. 6, per Dealnews, with 4K discs around $22 (B&N's sale page shows 4K editions at $22.49, down from $44.99). Free shipping on orders of $60 or more.",
-      "ends": "2026-12-06",
-      "url": "https://www.dealnews.com/Barnes-Noble-OCN-Distribution-Blu-ray-4-K-Ultra-HD-Deals-50-off-free-shipping-w-60/22458465.html"
-    },
-    {
       "title": "MVD Annual Black Friday & Cyber Week Sale",
       "store": "MVD",
       "detail": "3,500+ titles on sale through Dec. 7, prices from 99 cents; AndersonVision's guide notes Eureka titles are part of it. 4K example on MVD's sale page: Maniac (4K UHD + Blu-ray) $24.99, down from $49.95.",
       "ends": "2026-12-07",
       "url": "https://mvdshop.com/collections/annual-black-friday-cyber-week-sale-2026"
-    },
-    {
-      "title": "Radiance Films Black Friday sale",
-      "store": "Radiance Films",
-      "detail": "Radiance's sale runs until Dec. 9; AndersonVision's Black Friday 2026 guide lists the US offer through Dec. 9 with a $75 minimum. Check each title for a 4K edition; I couldn't see specific 4K prices.",
-      "ends": "2026-12-09",
-      "url": "https://www.radiancefilms.co.uk/collections/sale"
     },
     {
       "title": "KPop Demon Hunters (Criterion 4K UHD)",
@@ -44,25 +30,18 @@
       "url": "https://hd-report.com/2026/11/12/kpop-demon-hunters-4k-uhd-blu-ray-dvd-50-off/"
     },
     {
+      "title": "Radiance Films Black Friday sale",
+      "store": "Radiance Films",
+      "detail": "Radiance's sale runs until Dec. 9; AndersonVision's Black Friday 2026 guide lists the US offer through Dec. 9 with a $75 minimum. Check each title for a 4K edition; I couldn't see specific 4K prices.",
+      "ends": "2026-12-09",
+      "url": "https://www.radiancefilms.co.uk/collections/sale"
+    },
+    {
       "title": "Maurice (4K UHD + Blu-ray)",
       "store": "Amazon",
       "detail": "$20.24 per Dealnews, with the deal listed as valid through Dec. 13.",
       "ends": "2026-12-13",
       "url": "https://www.dealnews.com/s313/Amazon/22389318.html"
-    },
-    {
-      "title": "Passengers (4K UHD + Digital)",
-      "store": "Amazon",
-      "detail": "$13.29, per Dealnews; listing expires Dec. 15.",
-      "ends": "2026-12-15",
-      "url": "https://www.dealnews.com/s313/Amazon/22398824.html"
-    },
-    {
-      "title": "Blow Out (Criterion 4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$26.36 per a Dealnews listing from Nov. 23, which shows the deal expiring Dec. 23. Dealnews flags the listing as a UK-region edition, so check the Blu-ray disc's region before buying.",
-      "ends": "2026-12-23",
-      "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
     },
     {
       "title": "Weapons (4K UHD SteelBook)",
@@ -72,11 +51,25 @@
       "url": "https://www.dealnews.com/s313/Amazon/22390137.html"
     },
     {
+      "title": "Passengers (4K UHD + Digital)",
+      "store": "Amazon",
+      "detail": "$13.29, per Dealnews; listing expires Dec. 15.",
+      "ends": "2026-12-15",
+      "url": "https://www.dealnews.com/s313/Amazon/22398824.html"
+    },
+    {
       "title": "A Knight of the Seven Kingdoms (4K UHD SteelBook)",
       "store": "Amazon",
       "detail": "$59.57, about $9 under the $68.32 list price, per Dealnews; listing valid through Dec. 15.",
       "ends": "2026-12-15",
       "url": "https://www.dealnews.com/s313/Amazon/22402239.html"
+    },
+    {
+      "title": "Blow Out (Criterion 4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$26.36 per a Dealnews listing from Nov. 23, which shows the deal expiring Dec. 23. Dealnews flags the listing as a UK-region edition, so check the Blu-ray disc's region before buying.",
+      "ends": "2026-12-23",
+      "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
     },
     {
       "title": "Imaginary (4K UHD)",
@@ -93,30 +86,9 @@
       "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
     },
     {
-      "title": "Live Die Repeat: Edge Of Tomorrow",
-      "store": "GRUV Entertainment via Walmart",
-      "detail": "$12.99 (4K Ultra HD + Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20436555-live-die-repeat-edge-of-tomorrow-4k-ultra-hd-blu-ray-12-99-via-walmart-fs"
-    },
-    {
-      "title": "Ready Player One",
-      "store": "Amazon",
-      "detail": "$13 (4K Ultra HD + Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20436756-ready-player-one-4k-ultra-hd-blu-ray-amazon-com-12-99"
-    },
-    {
-      "title": "Chernobyl",
-      "store": "Amazon",
-      "detail": "$16 (4K UHD + Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20452686-chernobyl-4k-uhd-15-99-amazon-com"
-    },
-    {
       "title": "The Killer's Game: Amazon Exclusive SteelBook",
       "store": "Amazon",
-      "detail": "$7.49 (4K + Blu-ray + Digital)",
+      "detail": "$7.49 (4K Ultra HD + Blu-ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20467389-7-49-the-killer-s-game-amazon-exclusive-steelbook-4k-ultra-hd-blu-ray-digital-at-amazon"
     },
@@ -142,6 +114,13 @@
       "url": "https://slickdeals.net/f/20453406-14-12-ghostbusters-frozen-empire-4k-ultra-hd-blu-ray-digital-4k-at-amazon"
     },
     {
+      "title": "Chernobyl",
+      "store": "Amazon",
+      "detail": "$16 (4K UHD + Blu-ray)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20452686-chernobyl-4k-uhd-15-99-amazon-com"
+    },
+    {
       "title": "The Lord of the Rings Trilogy Extended Editions",
       "store": "GRUV Entertainment via eBay",
       "detail": "$49.99 (4K UHD Blu-ray)",
@@ -156,18 +135,18 @@
       "url": "https://slickdeals.net/f/20444670-28-48-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-at-amazon"
     },
     {
-      "title": "Amazon 4K UHD 3 for $33 (E.T., The Thing, 2 Fast 2 Furious and more)",
-      "store": "Amazon",
-      "detail": "Select 4K UHD discs, 3 for $33 (about $11 each), per a Slickdeals post this week; 2 Guns 4K is in the same post at $13.86.",
+      "title": "2 Fast 2 Furious",
+      "store": "amazon.com",
+      "detail": "$16.48 (4K Ultra HD + Blu-ray + Digital HD)",
       "ends": null,
       "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
     },
     {
-      "title": "The End of Oak Street",
-      "store": "GRUV via Best Buy",
-      "detail": "$12.99 (4K Ultra HD + Digital)",
+      "title": "2 Guns",
+      "store": "amazon.com",
+      "detail": "$13.86 (4K Ultra HD + Blu-ray + Digital 4K)",
       "ends": null,
-      "url": "https://slickdeals.net/f/20438607-the-end-of-oak-street-2026-4k-ultra-hd-digital-code-13-free-s-h"
+      "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
     }
   ],
   "upcoming": [

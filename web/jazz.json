@@ -1,62 +1,6 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "shows": [
-    {
-      "artist": "Kamasi Washington with Bartees Strange (KEXP Yule Benefit Tour)",
-      "kind": "Touring",
-      "date": "2026-12-04",
-      "time": "8:00 pm",
-      "venue": "McMenamins Crystal Ballroom",
-      "price": "$70.40-$81.80",
-      "what": "Los Angeles saxophonist Kamasi Washington co-headlines KEXP's Yule Benefit Tour with Bartees Strange, with Portland's Stas THEE Boss opening; doors 6:30 pm.",
-      "tickets": "https://cascadetickets.com/event/yule-benefit-tour-2026-with-kamasi-washington-and-bartees-strange/mcmenamins-crystal-ballroom-hotel-portland-or/portland-oregon/",
-      "sources": [
-        {
-          "name": "Cascade Tickets (official ticketing)",
-          "url": "https://cascadetickets.com/event/yule-benefit-tour-2026-with-kamasi-washington-and-bartees-strange/mcmenamins-crystal-ballroom-hotel-portland-or/portland-oregon/"
-        },
-        {
-          "name": "PDX Pipeline",
-          "url": "https://www.pdxpipeline.com/yule-benefit-tour-2026-crystal-ballroom-kamasi-washington-bartees-strange-stas-thee-boss-12-2026/"
-        }
-      ]
-    },
-    {
-      "artist": "The Bad Plus",
-      "kind": "Touring",
-      "date": "2026-12-04",
-      "time": "8:00 pm",
-      "venue": "Star Theater",
-      "price": "$43.75",
-      "what": "The long-running jazz group in its piano-less lineup with Ben Monder on guitar and Chris Speed on tenor saxophone; doors 7 pm, 21+.",
-      "tickets": "https://www.startheaterportland.com/tm-event/the-bad-plus/",
-      "sources": [
-        {
-          "name": "Star Theater",
-          "url": "https://www.startheaterportland.com/tm-event/the-bad-plus/"
-        },
-        {
-          "name": "Songkick",
-          "url": "https://www.songkick.com/concerts/43313706-bad-plus-at-star-theater"
-        }
-      ]
-    },
-    {
-      "artist": "Nick Rolfe & Co.",
-      "kind": "Local",
-      "date": "2026-12-04",
-      "time": "06:30 PM",
-      "venue": "The 1905",
-      "price": "$30",
-      "what": "Award winning pianist Nick Rolfe has toured extensively and played for many stars.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "Lau Noah x Adam Neely",
       "kind": "Touring",
@@ -142,6 +86,22 @@
         {
           "name": "TickPick event listing",
           "url": "https://www.tickpick.com/buy-glenn-miller-orchestra-in-the-christmas-mood-tickets-newmark-theatre-12-8-26-7pm/7824759/"
+        }
+      ]
+    },
+    {
+      "artist": "Arietta Ward Birthday Show",
+      "kind": "Vocal",
+      "date": "2026-12-09",
+      "time": "06:30 pm",
+      "venue": "The 1905",
+      "price": "$25",
+      "what": "A birthday performance by vocalist Arietta Ward.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
         }
       ]
     },

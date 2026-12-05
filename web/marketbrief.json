@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-05",
-  "updated_at": "2026-12-05T10:31:13Z",
+  "updated_at": "2026-12-05T12:24:40Z",
   "analysis": {
     "headline": "Major indices tumbled following Nvidia's filing delay and OpenAI news.",
     "summary": "Stocks fell significantly, led by Nasdaq, due to Nvidia reporting failures and OpenAI concerns. Bonds saw yields fall while oil prices declined. Gold rose slightly amid volatility, and Bitcoin dropped heavily.",
@@ -32,7 +32,7 @@
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. It raised over $5.5 million through its SWFF. Global supply is tightening as new drilling targets are identified.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A potential $100 million liquefier may be built in Swift Current. Global shortages exist, while North American production improves supply security.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -40,15 +40,7 @@
       },
       {
         "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVl6UjQxWXhnWDBWLUdSaTl6TTItdUJia19SSWpPMTQtX3JPbE1aY2JyVHZNWDNsSnZKMm9Tc1U3SWRSQ0t6VmVvTy1RUGFFZ0hLZm5FOEJtNmpVOTg5VVAxVnZDTU9PVjg2RF9QVUFURGcwME53Y19hZG5aME81YjhwUmR6d1laYTBmZnphMzVRdXRZVk95TVNReGhyYWpleU5oZWR5NERCbHhBcWlGUEUxeDY3bDA0bEE?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWFNN09zMzdJSWZ3aFpGSkdyeEktb1VLLTZwY0FBMVAtaE45dHR4M0I3Y0dzVWptV2FoMHZqNWoxTzBIREkzemtBS1EwRV9kOTdPZTJEUVIzdEF1dzU0UldMOE54bnhWeEs4bHZIN0kyUmlPQkRQR2hNcG15ZVYyRTFrOF9VTUhjSVRWcHV4UlFDZ1lYamYwNHhzZWVsYjdLRVE2ZFBub0dWTmdMUjJlRGdEdWhDY0M1bzVieS0xTk8?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU3ZZdEZSdEowbHpPUUk2N0MwZk9tMWJaVTMxenJGVDZLeXV6aHdmc1hFRnplcld3dWF1ZV9zcmc2c2dEM011Tmc2alBXMUJfZXlkMHNTQ24tUUktMHlFMmlROTVZdmJYdjFsV1NfOVJBaG9hTnB2OE8ydjBsZlVBVGhLYWlFTVZ6TWNlal9oZ3RWM1A1WEZBMG1SQVdTM0VOTW80azc1OFlNZXZvczJ6cFBMZ1lTSGd1bHFPc25FZ3JaZzZ2cDlvRy1LQk5lY2lfQ0cybEh4SGQtdw?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -56,7 +48,7 @@
       },
       {
         "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXIzSDl3clVoQldJOElfREVSQXpqMEZsZDVaREVzd3dOVE5hVFhUTzhFb3hKdnhxd0E3c1k0WjV2blhEbjc0djNQS2xaMmxoUW5ON1E1ZVJRSzhIaHE5TUZOaDAyQnVuTWthaG5mcFY2eFBhLUxXZFd0VmJtX1I4VlByMGlLTFY4cFpCWUg5VzhGdEh5LW5NUlctcW1mcEtl?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnFBVUJoYlVCakpnQVJab3paQmc4MlJnc0NyZEVob3hMRGlPOHV2aTNLSjh1aWdFbVVLV0lCMWZHS0s3ZGYwcFJBZ2lRbEs2QXZIbm8xNTlPZVBmUEpVa21Dbzc4TlJCYnZTUGpkLU1fSHhKMzFidkFWcWhCN0dZRHhYVDRwQzBVeVVQVXlxczRHV0YycHAtNThCaXQwOGlhVW9hZTgxZnpsWFVCQ3VqVml4cEpfTGc?oc=5"
       }
     ],
     "by": "local model",
@@ -65,12 +57,6 @@
         "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
         "date": "2026-12-04",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
-        "title": "Helium stocks from Blue Star and Avanti to Pulsar",
-        "date": "2026-12-03",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3VjktaW12VW13Q3hxeVdDVHJrSUJPSzFnb2VhTDltc3ZBckFmd0VJQm1pT1lsT05UUVVuSmxpS3lCMDBLeFRUWHdaYzlwUQ?oc=5",
         "source": "Google News: helium market"
       },
       {
@@ -90,12 +76,18 @@
         "date": "2026-11-24",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR0cxY2lheUE4X0VYVGlQa2tMS1VXWVcwOWl5Q3E5RXNKMzQ4dnlaTFdlYThYQVRtS2p4VWxMOEd5TnllREk3R0ZFOXdXOXRmMmFuTnBISEpZcnd3QlJSREVGb19ob0hCcFFnVmk2OGhVLV9UenhZbndiZEdkdjZzQXBwUjJlNldKc3pfNzYyZUZFNWRjWl9NTzFEVHFiZU94NW5BUmIyTlplMFg4dzdQZ0RRdmlkSXZ3bUF0OWRoVm1meWUtYjg3OU9DRzg4dE94NVFvcS0wNFpYYlZCZWk2blVvSXNQeFpSOEJfNzZ30gHzAUFVX3lxTFBRZ0lHSF9RMkJUOUg4bF9qZHh5N0ozdUJUblNRamNVcjJTYmhCX0hfeUVBU3hGV2sxX2RkaHdZbW1NVUs2aWliZ1dUZW8xQXdwRkpNRHc0WXhsRGZaMkplZVJVNE9qb19UOE5MVnFxNkNYaU5fZGpsMUc2RjFUMXU2Z2NhYWFYbDgyRWZmdUtWbGxhVHBkd0p1bVJ4WERBQWQwYUlXSTJDaXNUQUIwSkNDemZHWHoxeTNuZUdmelUxMWphM2k2akFjdm9uTlI0UWx1M0pyb3I1UEtaRGtaUmY2WjdUZldfdXhlRDFzRElvSVFKMA?oc=5",
         "source": "Google News: helium market"
+      },
+      {
+        "title": "DOE helium designation changes investment for small US helium producers",
+        "date": "2026-11-20",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3lGQW1YSFlOYzZrYUlodEpXeDdOYnh1MkFlMUdXWl9tRnBwUWhidTJVVUxsTlpfNjB3VmJXYTE0SU9JT05GMjU3WUNkUE96amY4bzVpVlcxeFE0OVlqQzZyR3VLS0pGVm1PRWxhVjVqWXlRNHdrYWpVYjRHbGJ0aFg2T081dk9EZXd4YTAxaU1FTGVndzVLWHJZSmE1Ukk5UTlZcks2NV83Q1dwVEFsV2NxM1JwQ2VJTEVr?oc=5",
+        "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "New home sales surge as builders slash prices to move inventory.",
-    "summary": "Home sale prices have ticked down for four straight weeks. Mortgage rates are stable but could head higher, with the 30-year rate at 7.28%. Home sales slow as buyers adjust to elevated mortgage rates.",
+    "headline": "New-home sales surge as builders slash prices to move inventory.",
+    "summary": "Builders are slashing prices to move inventory and new-home sales are surging. Home sales slow as buyers adjust to elevated mortgage rates. Prices in Oregon continue climbing.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -106,20 +98,8 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFpwdEFMVGZGWERveVVCWEh1dVQ5RjBDSFFxcENSLUx1WlRQbllsYlBMSk4waDBtRDlXdmE1NTdSY0JfN3pQVmpEcHJ0bnI3UjZoOWxxVzlQTnNMQjlIc04wbm1BSUU0anVCSm15ZDloenpCdF9OY1lhY3g5Zk1HWFJPUWRkaEo3V0h1Z29UejBjRXdEOVpnc2xmWnpZNTBRdTVVTTJGNm1iUVA0YWo3bEFYbw?oc=5"
       },
       {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNTRtdW1IMk9mRUZCMklRaldiUjBGSC1wLTZ6NGhBSkF6TTRJNENaSW5TTFF2NWJFeTBpSEY1amJyZGVId3p0S19MWmtURHAzM0pwU3BmMzJUY2xtZjhIZWQ1T1NOMGU3b0pfZDlPT01sTlJxOU1UTk5lVFN5cGJaSzZTcm12bmd6MVhvb3dYaUhZbGRvY3RR?oc=5"
-      },
-      {
         "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdWFWdVBza0pSVnFKby1qTWFrZURDbndwMElvMTdTUWpTVWtWeEEwbFIyT1FYQllCWWJnTVp1MmxWS3NrNVE4VkQwSmgyaVVSQl9IaHRLaVoySERPUjBXc0R3T2Y2U09ydnR5N1Jjc3p6SWkteEgzazFiaWN1MllBTFZ2OHQ2cXBIeUtGSzJFVkFTcmFBdHY1TQ?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VYWNHQnFlMmtmLWFQb2ozWC1yTUw2cmtEbmdHTlVuOElpWmd0eV9hLW1Pejc5ODRBV05YcHhSTnM3S3VWNUZCR2ZibndMZDhETkpibGNWcy1LS2FEQkptUFBnYWdCMkt4TGpneXJ1VUtzM0VlZGRlR0JpRQ?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcjJzSGJkTVU5TWFWbzJWOUppQmU4WlFXOE02UzBkUzJ6NDJzQUlIUXdXRnhFU0stNllYSU9VRk5tenZsc0xiV0NNNFpnczdjVGE5ejhIaHB3M3RLMkxuTWpGRU51NGN6TGpYUUpreHJzM2RCbS11MzgwNFdsQm5lbU9tWW1NT1RsRmUwRGxnSDNPaWJhaVHSAZsBQVVfeXFMUEViVmFTazdHbE5vU1F0VEtmUW1rd3h5VzJhWnpSYTNPa1MxdDhCQ1F4WjVNNWh6ZHN4b2xIUW1acVJqNTh4QWR3ZkY3OW9jcXZjcHBFZ2tXalQ4amFvYnJJT1VIWFNoNURYY05mNGMwZzB6MkNHSDVtYkRGTDhQVWxOQmo4eTY0cjVYOUM1aU9JQ0I2WlNOY0dkcTg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWZkM3lUZGZCS2hLekloZUVIUVh2ZW82Tmx0ajVTYW9hSGRRaktpbk9ZYnhMalk1MnZ2NWRRSE1vX0Y0RmQ3a0JKM0JNRUlDOExGem15cHgwelhGaXJJSU93WEZfSVRkRGc5LTVhc3hJanF2NnBXMjIxYjl5U21Na3dVNk1KYXNzSW5yMThBX0JDNUl1LVgxUVRWMnFWeFBpbmcxS2pueTl1WGZEa0hHaS1WYkZkdFhx0gHMAUFVX3lxTE1ZMEZuTmc4MmU1NUx0cWVwa0otN1hQemlfdkdyazl4N2xpdzZIVWhPZEt1MS01N0JueDh3UFlaVnFya0FKUmVlUGF0SlQzZ2JMSW5GbEFxa3Zxc2c5VEpkeXAxd2RHZEoxaF95VmRVUWlOVFd2N0w2SHZoMEZRMm14aU5xYUN2QU9odEpnWWF3OEpGbFlrRzJLWTVXNXdBUk0yYnRsVTFmQ0V4d3F5NHZIU1Z6N3JRUFVMWUN2SzM4d18zSGliUkpMdVdsZQ?oc=5"
       }
     ],
     "by": "local model",

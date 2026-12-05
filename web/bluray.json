@@ -102,21 +102,21 @@
     {
       "title": "Rudolph the Red-Nosed Reindeer",
       "store": "Amazon",
-      "detail": "$9.99 (4K Ultra HD + blu-ray + Digital 4K)",
+      "detail": "$9.99 (4K Ultra HD + Blu-ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20459769-rudolph-the-red-nosed-reindeer-4k-ultra-hd-blu-ray-digital-4k-9-99-free-shipping-w-prime-or-on-35"
     },
     {
       "title": "Ghostbusters: Frozen Empire",
       "store": "Amazon",
-      "detail": "$14.12 (4K Ultra HD + Blu-ray + Digital)",
+      "detail": "$14.12 (4K Ultra HD + Blu-ray + Digital 4K)",
       "ends": null,
       "url": "https://slickdeals.net/f/20453406-14-12-ghostbusters-frozen-empire-4k-ultra-hd-blu-ray-digital-4k-at-amazon"
     },
     {
       "title": "Chernobyl",
       "store": "Amazon",
-      "detail": "$16 (4K UHD + blu-ray)",
+      "detail": "$15.99 (4K Ultra HD + Blu-ray)",
       "ends": null,
       "url": "https://slickdeals.net/f/20452686-chernobyl-4k-uhd-15-99-amazon-com"
     },
@@ -142,9 +142,16 @@
       "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
     },
     {
-      "title": "4K Blu-Rays: ET, The Thing, 2 Fast 2 Furious 3",
-      "store": "Amazon",
-      "detail": "3 for $33",
+      "title": "2 Fast 2 Furious",
+      "store": "amazon.com",
+      "detail": "$16.48 (4K Ultra HD + Blu-ray + Digital HD)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
+    },
+    {
+      "title": "2 Guns",
+      "store": "amazon.com",
+      "detail": "$13.86 (4K Ultra HD + Blu-ray + Digital 4K)",
       "ends": null,
       "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
     }

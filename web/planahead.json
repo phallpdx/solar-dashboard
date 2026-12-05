@@ -188,34 +188,6 @@
       ]
     },
     {
-      "title": "Buy The Sound of Music tickets",
-      "kind": "Tickets",
-      "action": "On sale Dec 7",
-      "starts": "2026-12-07",
-      "by": null,
-      "why": "11 performances in Portland",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmhvdkcxZnBuOS0zay1YUHNvNXNneTlOdkk4aUd0bEZHVktuZ2pTMDdwV2NMT050azVybmZic0plUnlvaFc0aEhGNXFPSUlBNklpZFg0SFlrdm92bkdrTEY0OUNqOE9LQnBUYlRSa3Y1bDhXUDZYaHNMamdjdElkbVRJUDNDT042MmxZc19KeFFLWWtIWnY3aGVB?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Forrest Frank tour tickets",
-      "kind": "Tickets",
-      "action": "Buy presale tickets",
-      "starts": "2026-12-09",
-      "by": null,
-      "why": "Jesus Generation tour",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
-        }
-      ]
-    },
-    {
       "title": "Ikon Pass final sales window",
       "kind": "Deadline",
       "action": "Buy by Dec 10 if you want an Ikon Pass this season; check the current price on ikonpass.com.",
@@ -230,34 +202,6 @@
         {
           "name": "Powder",
           "url": "https://www.powder.com/news/ikon-pass-epic-pass-deadlines-winter-26-27"
-        }
-      ]
-    },
-    {
-      "title": "Buy Foo Fighters tickets",
-      "kind": "Tickets",
-      "action": "Tickets drop Dec 10",
-      "starts": "2026-12-10",
-      "by": null,
-      "why": "Providence Park show",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTFSSUhOeTRrMkhGTXplY295WTN3d0RhNVFOanNYanlES2ZwSXBVMXRDWV9KMC0xc1dWWUk2QkVOcW4xMHhMMzBNXzJPN3pDdUlUN2RkM1Ztb2F0cmVfRWJhM0UzUGFmV3ZhdE4xNVB2b2JKemQ1VXduZUpRbkh2UVFVeVRJLTZSNzMzNUdFMWNfdw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Forrest Frank tour tickets",
-      "kind": "Tickets",
-      "action": "Buy general sale tickets",
-      "starts": "2026-12-11",
-      "by": null,
-      "why": "Jesus Generation tour",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
         }
       ]
     },
@@ -472,6 +416,38 @@
         {
           "name": "SeatGeek tour guide",
           "url": "https://seatgeek.ca/blog/phoebe-bridgers-announces-new-the-lost-tour-run-dates-openers-and-tickets"
+        }
+      ]
+    },
+    {
+      "title": "Nothing But Thieves, Crystal Ballroom (Apr 1, 2027)",
+      "kind": "Tickets",
+      "action": "Watch for the on-sale through the Live Nation and Ticketmaster listing and buy face value; skip resale sites listing it early.",
+      "starts": null,
+      "by": null,
+      "why": "A Portland stop on the Stray Dogs World Tour at the 1,500-capacity ballroom; Songkick showed it as on sale soon and the official on-sale date wasn't confirmed in the sources found.",
+      "sources": [
+        {
+          "name": "Live Nation: Nothing But Thieves Stray Dogs World Tour",
+          "url": "https://www.livenation.com/event/vvG1HZ_5cqhwrb/nothing-but-thieves-the-stray-dogs-world-tour"
+        },
+        {
+          "name": "Stereoboard: Nothing But Thieves, Portland (Apr 1, 2027)",
+          "url": "https://www.stereoboard.com/nothing-but-thieves-tickets/portland/2027-04-01"
+        }
+      ]
+    },
+    {
+      "title": "Pickathon 2027 early bird tickets",
+      "kind": "Deadline",
+      "action": "Join the Pickathon newsletter and watch for early bird tickets around early January; 2027 dates and prices aren't announced yet.",
+      "starts": null,
+      "by": null,
+      "why": "Pickathon put 2026 early bird tickets on sale Jan 7, 2026 and called them the lowest price of the year; the 2027 sale hadn't been announced when checked.",
+      "sources": [
+        {
+          "name": "Pickathon: Early bird Jan 7, 10 a.m. (2026)",
+          "url": "https://pickathon.com/2026/01/wednesday-is-the-new-thursday-early-bird-jan-7-10-am/"
         }
       ]
     }

@@ -18,6 +18,22 @@
       ]
     },
     {
+      "artist": "JUNE MCDOOM",
+      "kind": "Local",
+      "date": "2026-12-06",
+      "time": "8:00 pm",
+      "venue": "Soul'd Out Presents",
+      "price": null,
+      "what": "A performance by June McDoom.",
+      "tickets": "https://www.jacklondonrevue.com/tm-event/june-mcdoom/",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.jacklondonrevue.com/tm-event/june-mcdoom/"
+        }
+      ]
+    },
+    {
       "artist": "Glenn Miller Orchestra: In the Christmas Mood",
       "kind": "Big band",
       "date": "2026-12-08",
@@ -190,6 +206,22 @@
       ]
     },
     {
+      "artist": "The Sam Harris Band Performing Charlie Brown Christmas, and more",
+      "kind": "Local",
+      "date": "2026-12-20",
+      "time": "8:00 pm",
+      "venue": "Soul'd Out Presents",
+      "price": null,
+      "what": "A performance of Charlie Brown Christmas.",
+      "tickets": "https://www.ticketweb.com/event/the-sam-harris-band-performing-jack-london-revue-tickets/15058813?pl=jacklondon&REFID=clientsitewp",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.ticketweb.com/event/the-sam-harris-band-performing-jack-london-revue-tickets/15058813?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
       "artist": "The Three Ds: A Christmas Nog II",
       "kind": "Latin",
       "date": "2026-12-23",
@@ -222,6 +254,22 @@
         {
           "name": "Eventworld listing",
           "url": "https://www.eventworld.com/kat-edmonson-portland-tickets-12-29-2026/event/488842"
+        }
+      ]
+    },
+    {
+      "artist": "The Sean Holmes Band",
+      "kind": "Local",
+      "date": "2026-12-29",
+      "time": "8:00 pm",
+      "venue": "Soul'd Out Presents",
+      "price": null,
+      "what": "A performance by The Sean Holmes Band.",
+      "tickets": "https://www.ticketweb.com/event/the-sean-holmes-band-jack-london-revue-tickets/14374424?pl=jacklondon&REFID=clientsitewp",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.ticketweb.com/event/the-sean-holmes-band-jack-london-revue-tickets/14374424?pl=jacklondon&REFID=clientsitewp"
         }
       ]
     },
@@ -302,6 +350,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/the-tracy-stone-band-jack-london-revue-tickets/15060853?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
+      "artist": "KIMAYA DIGGS",
+      "kind": "Touring",
+      "date": "2027-01-18",
+      "time": "8:00 pm",
+      "venue": "Soul'd Out Presents",
+      "price": null,
+      "what": "A performance by Kimaya Diggs.",
+      "tickets": "https://www.ticketweb.com/event/kimaya-diggs-jack-london-revue-tickets/14366664?pl=jacklondon&REFID=clientsitewp",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.ticketweb.com/event/kimaya-diggs-jack-london-revue-tickets/14366664?pl=jacklondon&REFID=clientsitewp"
         }
       ]
     },

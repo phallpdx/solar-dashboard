@@ -2,6 +2,22 @@
   "updated": "2026-12-06",
   "releases": [
     {
+      "artist": "Blu Miller",
+      "title": "Bask in the Wonder",
+      "type": "Album",
+      "local": true,
+      "genre": "Debut Album",
+      "label": "",
+      "date": "",
+      "why": "Review of debut album.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMFRxbVNqS0FDM0pBUGt2UzZ0SllXeF9CZ3BPandKb2lvX0JldTFDdFlqUFNSZXBZdTR5a1RVUWliczNZV183Y3BmUk5aUGZmbXdMcU05NUowZVpSUlpPVHpMUmFXUkRNNEFmbTYxRm5SSDN0T29fMEJjclVMMHpta3QyLUZZZU5qYVcxNGltUUR5U2tkbGdtRVVield2VkNmcU9aY0dscVVGUEFkX1dCWDdsVFZSSlQtQXd5bldGcVZIZ2xhdnI2WVlR?oc=5"
+        }
+      ]
+    },
+    {
       "artist": "Julien Baker",
       "title": "This World or the Next",
       "type": "Album",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBodGR5dktXVVc2eTZ0YVVHZGxtd1FhZ0pSV2lrS3ZaNXR2Y3NyWVRXamdrMWg5eEM2aFpOa1ZCd1dxZmxid0N1cjExaVk3Q0wzd0RZc2JDMnhnZWNKRElndVhmcw?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Unknown Mortal Orchestra",
-      "title": "Psychedelic Rock",
-      "type": "Album",
-      "local": true,
-      "genre": "Psychedelic Rock",
-      "label": "",
-      "date": "",
-      "why": "Brings psychedelic rock from Portland.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa1ZwSS00YkNBZWQ3cGlzdk1pZmdYeWU0Ui1OQWNuc1k1NjZ4eXctd0ppeWdoaUd0eXE0cUp3T0FldnVsUEtGY3FiZGQyR2s5c3ZLOVhxZnZZUWtfeHZtclBlOEtnQ3lMdkNVLWNMMS03YXRPWDEtb0JFV25vMU1nUjVxSnZZa0Nkb04tYjBEaEV2UzJpejFjNGctWGhxLUh4WDg1T09NWUFaVGFlS1Q1RF9mU2VfUHQ2MFRZbXR1bXpXQmNMeHpZOVpCdw?oc=5"
         }
       ]
     }

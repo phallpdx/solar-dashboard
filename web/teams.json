@@ -1,13 +1,12 @@
 {
   "updated": "2026-12-06",
-  "updated_at": "2026-12-06T08:35:01Z",
+  "updated_at": "2026-12-06T10:27:50Z",
   "teams": {
     "blazers": {
-      "mood": "disappointed and frustrated",
-      "pulse": "Fans are reeling from a quick NBA Cup exit against Memphis. Tension is rising due to stalled arena renovation negotiations.",
+      "mood": "frustrated and disappointed",
+      "pulse": "Fans are disheartened after an early NBA Cup exit against Memphis. Poor three-point shooting has dampened recent momentum.",
       "storylines": [
-        "Lost NBA Cup quarterfinal to Grizzlies",
-        "Jrue Holiday out with shoulder soreness"
+        "Lost to Grizzlies in NBA Cup quarterfinals"
       ],
       "sources": [
         {
@@ -30,10 +29,10 @@
     },
     "timbers": {
       "mood": "Reflective and transitioning",
-      "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is shifting toward academy talent and new competition formats.",
+      "pulse": "Fans are looking back at 2026 before turning the page to 2027. There is focus on new MLS competition formats.",
       "storylines": [
         "Reviewing the 2026 season",
-        "New MLS competition format for 2027/28 season",
+        "New MLS competition format for 2027/28",
         "Timbers2 lost 1-0 to Ventura County FC in playoffs"
       ],
       "sources": [
@@ -56,13 +55,14 @@
       ]
     },
     "f1": {
-      "mood": "Excited and anticipatory",
-      "pulse": "Fans are reacting to Isack Hadjar's maiden pole position. There is tension regarding qualifying performances from McLaren and Ferrari.",
+      "mood": "Anticipatory and excited",
+      "pulse": "Fans are buzzing over Isack Hadjar's maiden pole position. There is also focus on race strategy and driver transitions.",
       "storylines": [
-        "Isack Hadjar secured his first F1 pole position.",
-        "Gabriel Bortoleto faced a frustrating Q2 issue.",
-        "Hamilton and Leclerc had contrasting qualifying results.",
-        "McLaren drivers were not quick enough in qualifying."
+        "Isack Hadjar secured his first-ever F1 pole position.",
+        "McLaren clarified Gianpiero Lambiase's transition plan to dismiss fake news.",
+        "Lewis Hamilton took P6 while Charles Leclerc took P8 in qualifying.",
+        "Gabriel Bortoleto faced a frustrating Q2 issue with his Audi.",
+        "F1 will race in Abu Dhabi through 2040."
       ],
       "sources": [
         {
@@ -85,11 +85,12 @@
     },
     "ducks": {
       "mood": "Anxious yet hopeful",
-      "pulse": "Fans are reviewing the 2026 regular season while looking toward upcoming changes. There is significant focus on offensive line issues and potential staff shifts.",
+      "pulse": "Fans are reviewing the 2026 regular season while looking toward upcoming changes. Concerns exist regarding offensive line stability.",
       "storylines": [
         "Offensive line identified as most problematic unit",
-        "4* ATH Tae Walden Jr. signed for 2027 class",
-        "Oregon holds at number 4 nationally during early signing period"
+        "Tae Walden Jr. signed to 2027 class",
+        "Coach Lanning's NSD press conference held",
+        "Team ranked #4 nationally during early signing period"
       ],
       "sources": [
         {
@@ -120,12 +121,12 @@
     },
     "niners": {
       "mood": "Optimistic and expectant",
-      "pulse": "Fans are excited about Brock Purdy's return from an ankle injury. There is anticipation regarding his wife giving birth.",
+      "pulse": "Fans are excited for Brock Purdy's return from an ankle injury. There is anticipation regarding his wife giving birth in New York.",
       "storylines": [
-        "Brock Purdy starts against the Giants",
-        "Deebo Samuel is out for Week 13",
-        "49ers look to move to 11-1 record",
-        "Potential playoff berth clinch on the line"
+        "Purdy returns after missing one game with an ankle sprain.",
+        "Deebo Samuel is out against the Giants.",
+        "Niners are 10-1 and could clinch a playoff berth.",
+        "Matchup against 7-3-1 Giants on Sunday."
       ],
       "sources": [
         {

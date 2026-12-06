@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "restaurants": [
+    {
+      "name": "Takota Coffee",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Small bites featuring Takota Coffee.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFhrTnZxVXlZa252NlFCSWlrUjQ5RS1FVUhUY0dNT0Q4Qjc2VGg5cUw2UE15b2hYY2dKSjV0RlpLVV9yNGVpRHI3eFZnVU9ORVE1RHBaeGpEZW4zREVndENoR1N4YUtiUHZ4THR0UlNiYlpwcXBNQ196NXN6S1JkLUQ4R1VMV08ySEhObkU1RFBmRUROWU9PUTFfRW1CQQ?oc=5"
+        }
+      ]
+    },
     {
       "name": "Ponto",
       "neighborhood": "NE",
@@ -410,23 +427,6 @@
           "verdict": "",
           "date": "2026-11-27",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN0UyYUNnd3Z0ei1XUTNjZUFULUtIVTZDeTR4eDJHbDVabTRqVXJtMFJMeDZzLUlvWjkzUDczMUhiX3ZPZ1NrZXpoMGtfaVk4UWh1Y0tYMS1YdC1nSVVvOHVDbzdHQWNxbHJyQVNTTUdPcGxEVzlvR2xQb3hYTDEtcEhDR0Q5MkZaOEdiVUtkUU10UkxTUzVCdGRjbWdlcEFOYWdJblg3eVNvU2RzZXc?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Krampus",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "empty",
-      "summary": "",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-20",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWI5QUMtQUVMY3hvVzdlNy1CbXdCdnBHWTJJQVJpTHQ2aGU0MzRTM3kzNXphejhtM2NZOVpWdEZZVEh2aTdhTjJIUWh2SExTVVlzaUpwU1Mxb0ZxZ1pFRGRqRVBVMjNoVFViS0lDZWRmWTlJUkxWZnRVdGRzWDJMcnA2dnZ0NXBMNEF3LXMyZjZjVDQ5aTBjbmY1RVV5SHdSTlByWG5TaHFBcGtHMWlfNjJB?oc=5"
         }
       ]
     }

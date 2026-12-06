@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-06",
-  "updated_at": "2026-12-06T08:37:07Z",
+  "updated_at": "2026-12-06T10:29:59Z",
   "analysis": {
     "headline": "Major indices tumbled following Nvidia's filing delay and OpenAI news.",
     "summary": "Stocks fell significantly, led by Nasdaq, due to Nvidia reporting failures and OpenAI concerns. Bonds saw yields fall while oil prices declined. Gold rose slightly amid volatility, and Bitcoin dropped heavily.",
@@ -47,7 +47,7 @@
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million liquefier may be built in Swift Current. The market faces global shortages.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier could be located in Swift Current. The market faces global shortages and tightening supply.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -81,15 +81,9 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Westgate Energy Output Rises 50% in Q3",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjFYNlYtbTFOX3l4eW1GTFdnTE5SZ2R6U0MxZHpKb0g2NlZvWWZRcjdLc0MzSDJCX0dUZUxUOWJLSmQwekJBTmZNSWlBV2lhRWFuVEkzNWEyUnN2dHBHcjg0NUxuSHI3Xzg0bjBfdHNPSGVQc2YtYldXa1lIZmU2dXp6YzI2VjdxTy00ekdR?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
-        "title": "Top 5 Canadian Mining Stocks This Week: Walhalla Gold Gains 75 Percent",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lOXdSczkwZ19VLWVZY0o3alpYS2t3Q2lxelZOUGVrQWdWNmc4cHZFSXd3d095cngtRFQ0OW5tOG1zc3pfRmhPZmVTRzVBMFlySllpb19R?oc=5",
+        "title": "Helium Evolution reports Q3 2026 results, advan...",
+        "date": "2026-11-25",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNkRmYVdwWFZidTJQdDl5eW5RRjFOOTJ3Y3RSUXhsbzFaV3lueE1iamhSZWV6Z0JGeFVTRllXYnVDTlduMVRndTVVZDAtOU54N3p0eUNQV3VYV0VWZHI5WFVKTFhUcVA2V2VKTTZqc1ptakFaQVJtbUlHRC1JVWw3dlVHQnJ3ckFBNUVma2JWdmNtV1JTa2NtTUdIcFhmWldYS2c?oc=5",
         "source": "Google News: helium market"
       },
       {
@@ -97,12 +91,18 @@
         "date": "2026-11-24",
         "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRnk1N1VsMGE4M3BTNHBxVk9HbXdqbHhKSkkyLUdBejdMYVlUZkM5ejRYYVUyRERoUVBDc2MxVVNSSlpBcGEzcmVJQkZnLU9PZGNxR1dwYzVNN0tfb3dHcnFFck1XUkhqdGlmQWM4eEdPY1piZ1ZRX2s5LUlrQTBpVFBfQ2QzdWFud0NEM19lX2FoSkhkRy1LZVRoZFNyY2NGRFRDTDRPVFB4RWp5MGFucThuWHZoY002cU56ZVRJSXBIYnBYTmsxeC1Xb1Y0TEFYZWF0NnpWaER4d3FzWUdLMmRMMmc4TU9PQzR3LU9SRlBWMkJxYzB5aEtJZVc3Q19sLVpHU09fZ052MkhBWkNKODJhTXBYQQ?oc=5",
         "source": "Google News: helium market"
+      },
+      {
+        "title": "REV Exploration Confirms Helium Discovery with Strong Initial Gas Flow at Aden Dome",
+        "date": "2026-11-24",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR0cxY2lheUE4X0VYVGlQa2tMS1VXWVcwOWl5Q3E5RXNKMzQ4dnlaTFdlYThYQVRtS2p4VWxMOEd5TnllREk3R0ZFOXdXOXRmMmFuTnBISEpZcnd3QlJSREVGb19ob0hCcFFnVmk2OGhVLV9UenhZbndiZEdkdjZzQXBwUjJlNldKc3pfNzYyZUZFNWRjWl9NTzFEVHFiZU94NW5BUmIyTlplMFg4dzdQZ0RRdmlkSXZ3bUF0OWRoVm1meWUtYjg3OU9DRzg4dE94NVFvcS0wNFpYYlZCZWk2blVvSXNQeFpSOEJfNzZ30gHzAUFVX3lxTFBRZ0lHSF9RMkJUOUg4bF9qZHh5N0ozdUJUblNRamNVcjJTYmhCX0hfeUVBU3hGV2sxX2RkaHdZbW1NVUs2aWliZ1dUZW8xQXdwRkpNRHc0WXhsRGZaMkplZVJVNE9qb19UOE5MVnFxNkNYaU5fZGpsMUc2RjFUMXU2Z2NhYWFYbDgyRWZmdUtWbGxhVHBkd0p1bVJ4WERBQWQwYUlXSTJDaXNUQUIwSkNDemZHWHoxeTNuZUdmelUxMWphM2k2akFjdm9uTlI0UWx1M0pyb3I1UEtaRGtaUmY2WjdUZldfdXhlRDFzRElvSVFKMA?oc=5",
+        "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "New-home sales surge while overall home sales slow.",
-    "summary": "Builders are slashing prices to move new-home inventory. Home sales are slowing due to elevated mortgage rates. Oregon prices continue climbing, though some reports show home-sale prices ticking down.",
+    "headline": "New-home sales surge as builders slash prices to move inventory.",
+    "summary": "Builders are slashing prices to move inventory and new-home sales are surging. Home sales slow as buyers adjust to elevated mortgage rates. The average US 30-year mortgage rate rose to 7.28%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -113,12 +113,8 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObFpwdEFMVGZGWERveVVCWEh1dVQ5RjBDSFFxcENSLUx1WlRQbllsYlBMSk4waDBtRDlXdmE1NTdSY0JfN3pQVmpEcHJ0bnI3UjZoOWxxVzlQTnNMQjlIc04wbm1BSUU0anVCSm15ZDloenpCdF9OY1lhY3g5Zk1HWFJPUWRkaEo3V0h1Z29UejBjRXdEOVpnc2xmWnpZNTBRdTVVTTJGNm1iUVA0YWo3bEFYbw?oc=5"
       },
       {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWZkM3lUZGZCS2hLekloZUVIUVh2ZW82Tmx0ajVTYW9hSGRRaktpbk9ZYnhMalk1MnZ2NWRRSE1vX0Y0RmQ3a0JKM0JNRUlDOExGem15cHgwelhGaXJJSU93WEZfSVRkRGc5LTVhc3hJanF2NnBXMjIxYjl5U21Na3dVNk1KYXNzSW5yMThBX0JDNUl1LVgxUVRWMnFWeFBpbmcxS2pueTl1WGZEa0hHaS1WYkZkdFhx0gHMAUFVX3lxTE1ZMEZuTmc4MmU1NUx0cWVwa0otN1hQemlfdkdyazl4N2xpdzZIVWhPZEt1MS01N0JueDh3UFlaVnFya0FKUmVlUGF0SlQzZ2JMSW5GbEFxa3Zxc2c5VEpkeXAxd2RHZEoxaF95VmRVUWlOVFd2N0w2SHZoMEZRMm14aU5xYUN2QU9odEpnWWF3OEpGbFlrRzJLWTVXNXdBUk0yYnRsVTFmQ0V4d3F5NHZIU1Z6N3JRUFVMWUN2SzM4d18zSGliUkpMdVdsZQ?oc=5"
-      },
-      {
         "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNTRtdW1IMk9mRUZCMklRaldiUjBGSC1wLTZ6NGhBSkF6TTRJNENaSW5TTFF2NWJFeTBpSEY1amJyZGVId3p0S19MWmtURHAzM0pwU3BmMzJUY2xtZjhIZWQ1T1NOMGU3b0pfZDlPT01sTlJxOU1UTk5lVFN5cGJaSzZTcm12bmd6MVhvb3dYaUhZbGRvY3RR?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcjJzSGJkTVU5TWFWbzJWOUppQmU4WlFXOE02UzBkUzJ6NDJzQUlIUXdXRnhFU0stNllYSU9VRk5tenZsc0xiV0NNNFpnczdjVGE5ejhIaHB3M3RLMkxuTWpGRU51NGN6TGpYUUpreHJzM2RCbS11MzgwNFdsQm5lbU9tWW1NT1RsRmUwRGxnSDNPaWJhaVHSAZsBQVVfeXFMUEViVmFTazdHbE5vU1F0VEtmUW1rd3h5VzJhWnpSYTNPa1MxdDhCQ1F4WjVNNWh6ZHN4b2xIUW1acVJqNTh4QWR3ZkY3OW9jcXZjcHBFZ2tXalQ4amFvYnJJT1VIWFNoNURYY05mNGMwZzB6MkNHSDVtYkRGTDhQVWxOQmo4eTY0cjVYOUM1aU9JQ0I2WlNOY0dkcTg?oc=5"
       }
     ],
     "by": "local model",

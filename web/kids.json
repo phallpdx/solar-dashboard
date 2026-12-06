@@ -121,6 +121,54 @@
       "where": "Columbia River, Multnomah Channel and Willamette",
       "detail": "Lighted boats parade on 15 nights; the official site posts route-by-route schedules, including North Portland Harbor and the Multnomah Channel. The Dec. 3 to 20 range comes from a third-party listing, so check the official schedule for your viewing spot.",
       "url": "https://www.christmasships.org/parade-schedule"
+    },
+    {
+      "title": "Storytime at Washington County Libraries",
+      "date": "2026-12-06",
+      "ends": null,
+      "where": "Washington County",
+      "detail": "Free storytimes including Toddler Times are available.",
+      "url": "https://pdxparent.com/series/storytime-at-washington-county-libraries/"
+    },
+    {
+      "title": "Nutcracker Tea Party",
+      "date": "2026-12-06",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Enjoy tea and ballet performances for $45 – $60.",
+      "url": "https://pdxparent.com/event-single/nutcracker-tea-party/"
+    },
+    {
+      "title": "Winter Village at Orenco Station",
+      "date": "2026-12-06",
+      "ends": null,
+      "where": "Hillsboro",
+      "detail": "An outdoor ice-skating rink offering seasonal cheer.",
+      "url": "https://pdxparent.com/series/winter-village-orenco-station/"
+    },
+    {
+      "title": "OMSI On Ice",
+      "date": "2026-12-06",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Experience an indoor synthetic ice rink for $8 – $10.",
+      "url": "https://pdxparent.com/series/omsi-on-ice/"
+    },
+    {
+      "title": "Mountainside Christmas Market",
+      "date": "2026-12-06",
+      "ends": null,
+      "where": "Beaverton",
+      "detail": "Shop local vendors at the farm for free.",
+      "url": "https://pdxparent.com/series/mountainside-christmas-market-2/"
+    },
+    {
+      "title": "Christmas Trees & Santa at Topaz Farm",
+      "date": "2026-12-06",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Meet farm animals and Santa with free admission.",
+      "url": "https://pdxparent.com/series/christmas-trees-santa-at-topaz-farm-2/"
     }
   ]
 }

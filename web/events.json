@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -80,24 +80,6 @@
         {
           "name": "Varsity (2025 edition)",
           "url": "https://tv.varsity.com/articles/14791691-insider-info-2025-the-american-northwest-portland-nationals"
-        }
-      ]
-    },
-    {
-      "title": "Triumph with April Wine: The Rock & Roll Machine Reloaded Tour",
-      "date": "2026-12-05",
-      "ends": null,
-      "venue": "Moda Center, Rose Quarter",
-      "kind": "Concert",
-      "why": "Saturday 8 p.m. arena show on the Canadian rockers' 50th anniversary tour, so expect evening Rose Quarter traffic and busy MAX trains.",
-      "sources": [
-        {
-          "name": "Live Nation",
-          "url": "https://www.livenation.com/fr-ca/event/vvG1HZ_o62sD6v/triumph-the-rock-roll-machine-reloaded-tour"
-        },
-        {
-          "name": "Ultimate Classic Rock",
-          "url": "https://ultimateclassicrock.com/triumph-new-fall-2026-tour-dates/"
         }
       ]
     },

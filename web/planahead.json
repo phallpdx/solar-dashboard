@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -188,6 +188,20 @@
       ]
     },
     {
+      "title": "Forrest Frank presales",
+      "kind": "Tickets",
+      "action": "Buy Forrest Frank tickets",
+      "starts": "2026-12-09",
+      "by": null,
+      "why": "Jesus Generation tour #22",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
+        }
+      ]
+    },
+    {
       "title": "Ikon Pass final sales window",
       "kind": "Deadline",
       "action": "Buy by Dec 10 if you want an Ikon Pass this season; check the current price on ikonpass.com.",
@@ -202,6 +216,20 @@
         {
           "name": "Powder",
           "url": "https://www.powder.com/news/ikon-pass-epic-pass-deadlines-winter-26-27"
+        }
+      ]
+    },
+    {
+      "title": "Forrest Frank on sale",
+      "kind": "Tickets",
+      "action": "Buy Forrest Frank tickets",
+      "starts": "2026-12-11",
+      "by": null,
+      "why": "Jesus Generation tour #22",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
         }
       ]
     },

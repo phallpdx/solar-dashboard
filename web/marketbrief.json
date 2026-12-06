@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "updated_at": "2026-12-05T13:15:19Z",
+  "updated": "2026-12-06",
+  "updated_at": "2026-12-06T08:37:07Z",
   "analysis": {
     "headline": "Major indices tumbled following Nvidia's filing delay and OpenAI news.",
     "summary": "Stocks fell significantly, led by Nasdaq, due to Nvidia reporting failures and OpenAI concerns. Bonds saw yields fall while oil prices declined. Gold rose slightly amid volatility, and Bitcoin dropped heavily.",
@@ -47,7 +47,7 @@
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A potential $100 million liquefier may be built in Swift Current. Global shortages exist, while North American production improves supply security.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million liquefier may be built in Swift Current. The market faces global shortages.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -75,9 +75,21 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Helium Evolution reports Q3 2026 results, advan...",
-        "date": "2026-11-25",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNkRmYVdwWFZidTJQdDl5eW5RRjFOOTJ3Y3RSUXhsbzFaV3lueE1iamhSZWV6Z0JGeFVTRllXYnVDTlduMVRndTVVZDAtOU54N3p0eUNQV3VYV0VWZHI5WFVKTFhUcVA2V2VKTTZqc1ptakFaQVJtbUlHRC1JVWw3dlVHQnJ3ckFBNUVma2JWdmNtV1JTa2NtTUdIcFhmWldYS2c?oc=5",
+        "title": "Helium stocks run from Blue Star's first sales to Pulsar's Minnesota plant plan",
+        "date": "2026-12-03",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3VjktaW12VW13Q3hxeVdDVHJrSUJPSzFnb2VhTDltc3ZBckFmd0VJQm1pT1lsT05UUVVuSmxpS3lCMDBLeFRUWHdaYzlwUQ?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Westgate Energy Output Rises 50% in Q3",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjFYNlYtbTFOX3l4eW1GTFdnTE5SZ2R6U0MxZHpKb0g2NlZvWWZRcjdLc0MzSDJCX0dUZUxUOWJLSmQwekJBTmZNSWlBV2lhRWFuVEkzNWEyUnN2dHBHcjg0NUxuSHI3Xzg0bjBfdHNPSGVQc2YtYldXa1lIZmU2dXp6YzI2VjdxTy00ekdR?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Top 5 Canadian Mining Stocks This Week: Walhalla Gold Gains 75 Percent",
+        "date": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lOXdSczkwZ19VLWVZY0o3alpYS2t3Q2lxelZOUGVrQWdWNmc4cHZFSXd3d095cngtRFQ0OW5tOG1zc3pfRmhPZmVTRzVBMFlySllpb19R?oc=5",
         "source": "Google News: helium market"
       },
       {
@@ -85,24 +97,12 @@
         "date": "2026-11-24",
         "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRnk1N1VsMGE4M3BTNHBxVk9HbXdqbHhKSkkyLUdBejdMYVlUZkM5ejRYYVUyRERoUVBDc2MxVVNSSlpBcGEzcmVJQkZnLU9PZGNxR1dwYzVNN0tfb3dHcnFFck1XUkhqdGlmQWM4eEdPY1piZ1ZRX2s5LUlrQTBpVFBfQ2QzdWFud0NEM19lX2FoSkhkRy1LZVRoZFNyY2NGRFRDTDRPVFB4RWp5MGFucThuWHZoY002cU56ZVRJSXBIYnBYTmsxeC1Xb1Y0TEFYZWF0NnpWaER4d3FzWUdLMmRMMmc4TU9PQzR3LU9SRlBWMkJxYzB5aEtJZVc3Q19sLVpHU09fZ052MkhBWkNKODJhTXBYQQ?oc=5",
         "source": "Google News: helium market"
-      },
-      {
-        "title": "REV Exploration Confirms Helium Discovery with Strong Initial Gas Flow at Aden Dome",
-        "date": "2026-11-24",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR0cxY2lheUE4X0VYVGlQa2tMS1VXWVcwOWl5Q3E5RXNKMzQ4dnlaTFdlYThYQVRtS2p4VWxMOEd5TnllREk3R0ZFOXdXOXRmMmFuTnBISEpZcnd3QlJSREVGb19ob0hCcFFnVmk2OGhVLV9UenhZbndiZEdkdjZzQXBwUjJlNldKc3pfNzYyZUZFNWRjWl9NTzFEVHFiZU94NW5BUmIyTlplMFg4dzdQZ0RRdmlkSXZ3bUF0OWRoVm1meWUtYjg3OU9DRzg4dE94NVFvcS0wNFpYYlZCZWk2blVvSXNQeFpSOEJfNzZ30gHzAUFVX3lxTFBRZ0lHSF9RMkJUOUg4bF9qZHh5N0ozdUJUblNRamNVcjJTYmhCX0hfeUVBU3hGV2sxX2RkaHdZbW1NVUs2aWliZ1dUZW8xQXdwRkpNRHc0WXhsRGZaMkplZVJVNE9qb19UOE5MVnFxNkNYaU5fZGpsMUc2RjFUMXU2Z2NhYWFYbDgyRWZmdUtWbGxhVHBkd0p1bVJ4WERBQWQwYUlXSTJDaXNUQUIwSkNDemZHWHoxeTNuZUdmelUxMWphM2k2akFjdm9uTlI0UWx1M0pyb3I1UEtaRGtaUmY2WjdUZldfdXhlRDFzRElvSVFKMA?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
-        "title": "DOE helium designation changes investment for small US helium producers",
-        "date": "2026-11-20",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3lGQW1YSFlOYzZrYUlodEpXeDdOYnh1MkFlMUdXWl9tRnBwUWhidTJVVUxsTlpfNjB3VmJXYTE0SU9JT05GMjU3WUNkUE96amY4bzVpVlcxeFE0OVlqQzZyR3VLS0pGVm1PRWxhVjVqWXlRNHdrYWpVYjRHbGJ0aFg2T081dk9EZXd4YTAxaU1FTGVndzVLWHJZSmE1Ukk5UTlZcks2NV83Q1dwVEFsV2NxM1JwQ2VJTEVr?oc=5",
-        "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "New-home sales surge as builders slash prices to move inventory.",
-    "summary": "Builders are slashing prices to move inventory and new-home sales are surging. Home sales slow as buyers adjust to elevated mortgage rates. Prices in Oregon continue climbing.",
+    "headline": "New-home sales surge while overall home sales slow.",
+    "summary": "Builders are slashing prices to move new-home inventory. Home sales are slowing due to elevated mortgage rates. Oregon prices continue climbing, though some reports show home-sale prices ticking down.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -117,16 +117,24 @@
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWZkM3lUZGZCS2hLekloZUVIUVh2ZW82Tmx0ajVTYW9hSGRRaktpbk9ZYnhMalk1MnZ2NWRRSE1vX0Y0RmQ3a0JKM0JNRUlDOExGem15cHgwelhGaXJJSU93WEZfSVRkRGc5LTVhc3hJanF2NnBXMjIxYjl5U21Na3dVNk1KYXNzSW5yMThBX0JDNUl1LVgxUVRWMnFWeFBpbmcxS2pueTl1WGZEa0hHaS1WYkZkdFhx0gHMAUFVX3lxTE1ZMEZuTmc4MmU1NUx0cWVwa0otN1hQemlfdkdyazl4N2xpdzZIVWhPZEt1MS01N0JueDh3UFlaVnFya0FKUmVlUGF0SlQzZ2JMSW5GbEFxa3Zxc2c5VEpkeXAxd2RHZEoxaF95VmRVUWlOVFd2N0w2SHZoMEZRMm14aU5xYUN2QU9odEpnWWF3OEpGbFlrRzJLWTVXNXdBUk0yYnRsVTFmQ0V4d3F5NHZIU1Z6N3JRUFVMWUN2SzM4d18zSGliUkpMdVdsZQ?oc=5"
       },
       {
-        "name": "Norada Real Estate: RMLS Portland October 2026 figures",
-        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
-      },
-      {
-        "name": "MPA Mag: Mortgage rates hold at 7.21% as Fed decision looms next week",
-        "url": "https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836"
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNTRtdW1IMk9mRUZCMklRaldiUjBGSC1wLTZ6NGhBSkF6TTRJNENaSW5TTFF2NWJFeTBpSEY1amJyZGVId3p0S19MWmtURHAzM0pwU3BmMzJUY2xtZjhIZWQ1T1NOMGU3b0pfZDlPT01sTlJxOU1UTk5lVFN5cGJaSzZTcm12bmd6MVhvb3dYaUhZbGRvY3RR?oc=5"
       }
     ],
     "by": "local model",
     "items": [
+      {
+        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "date": "2026-12-06",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Portland wants to expand a renter protection program without knowing how it’s working",
+        "date": "2026-12-05",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVkhFVnVlQ0sxYVhRcDZKM0pDcEFaZzE0VUNDWVUtZnI2WnpUWEhjWlNRRVdRRldJenlOeWpkWDZncHZIOE40cVVtZUpiZzVORmVnOFQ4RjRySXU3ZmhBN01GUXFHdWZjTjBST2VBZ2pHdUIxNk5YVFZDQl9JV1JKRDBCQmVFaEw4V1BsZUh6ZmM1UXZTd090R29ySG1Ec0hTU191LTJHZXBjZmltRUpmaEdIc2lZZnpCLWEzWS1zSThteTA3WVViQUpxZjVvdw?oc=5",
+        "source": "Google News: Portland housing"
+      },
       {
         "title": "Realtor.com Projects Home Price Declines in 11 US Markets",
         "date": "2026-12-05",
@@ -140,21 +148,9 @@
         "source": "Google News: Portland housing"
       },
       {
-        "title": "Realtor.com Forecasts Home Price Declines in 11 US Markets",
+        "title": "home prices Archives",
         "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wUFNIR2JyNGxMdDBaZFdJNlJFNWZhSzBTWUI5NDlQNXhSazBDMU1uQ21VUUN4RmxTbWhyUDdXem05NXpueVc4QTJxenJaek1rMDd6S1RxTzBMRDlPSUgzRjNYRWtsSUk?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Realtor.com Forecasts Home Price Declines in 11 US Markets",
-        "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvV3k2UTNFVUJ4VkZ3TWY2MzNfVnpvZTNQTllZZzV4bmJYV1g1RmkzaWdsbENnNWpYYmtXSHRzajlVMkdxX2JmZjhwQVNnLVlzRmRFejNFcWY2UDc1MUtqUDBVb3VlU3Y0RGltVllYN1BIWms?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Realtor.com Forecasts Home Price Declines in 11 US Markets",
-        "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZWthSVdUTFJ3VnVEVzhCemlWNmp5MmI5Rmlmd1F3WFF5V3NXUVRnWUZfNVFyTzliN3pqNU04RTV6bVhnU09RdjVPdTRobjNYbld0XzB3QnRlYXpFMC1PVEF4OUE3bnVETkZz?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JRDRRN0YyTF9jUjRBeHhSa2lYemt4Y0tHTHJYbFVieHNkOGhJNVMxeGM5TTNtcnRONjh3aGtOTnRmZHUyY0gtMC1zYlFLaHY1c1JxVzZRMXJLbFAzZnFacGdlam0?oc=5",
         "source": "Google News: Portland housing"
       }
     ],

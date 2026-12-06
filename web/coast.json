@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -16,46 +16,6 @@
       "town": "Astoria",
       "summary": "Holiday round up events.",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRU9KMHJ5cXJMMkdFWTFZTzJDaHI5VnJyTzZNMnhJQ2pGcmxlRTRGeExnZ2RIZXZJNFRhSnQwZ3k2a0k0NlZDQUtweDRTbzg5R01NeUYzNmdrTWhyRW9RUzdHWThfVGxkMG9VWVdWVXdEbTdCZVNIY2dfOUJ0blJQZE5yaWotUE1BbUozUg?oc=5"
-    },
-    {
-      "name": "Treasure the Beach: Community Beach Cleanup",
-      "date": "2026-12-05",
-      "end": "2026-12-05",
-      "town": "Seaside",
-      "summary": "Monthly volunteer beach cleanup effort from 9:00 am to 11:00 am.",
-      "url": "https://www.seasideor.com/event/treasure-the-beach-community-beach-cleanup/2026-12-05/"
-    },
-    {
-      "name": "Festival of Trees",
-      "date": "2026-12-05",
-      "end": "2026-12-05",
-      "town": "Seaside",
-      "summary": "Holiday winter wonderland open from 9:00 am to 5:00 pm.",
-      "url": "https://www.seasideor.com/event/festival-of-trees/"
-    },
-    {
-      "name": "Christmas Bazaar & Cafe",
-      "date": "2026-12-05",
-      "end": "2026-12-05",
-      "town": "Seaside",
-      "summary": "Holiday crafts and cafe from 10:00 am to 3:00 pm.",
-      "url": "https://www.seasideor.com/event/christmas-bazaar-cafe-2/"
-    },
-    {
-      "name": "Film Screening – Top Hat",
-      "date": "2026-12-05",
-      "end": "2026-12-05",
-      "town": "Seaside",
-      "summary": "Film screening at 2:00 pm; free.",
-      "url": "https://www.seasideor.com/event/film-screening-top-hat/"
-    },
-    {
-      "name": "Seven Day Pickle live at The Lyons Den",
-      "date": "2026-12-05",
-      "end": "2026-12-05",
-      "town": "Seaside",
-      "summary": "Jazz/Funk/Soul music from 7:00 pm to 9:00 pm. $10 cover.",
-      "url": "https://www.seasideor.com/event/seven-day-pickle-live-at-the-lyons-den/"
     },
     {
       "name": "Seaside vs Away Boys Junior Varsity Basketball",
@@ -144,6 +104,14 @@
       "town": "Seaside",
       "summary": "New Year's Eve celebration with a DJ and balloon drop at 8:00 pm.",
       "url": "https://www.seasideor.com/event/the-brewers-ball/"
+    },
+    {
+      "name": "Treasure the Beach: Community Beach Cleanup",
+      "date": "2027-01-02",
+      "end": null,
+      "town": "Seaside",
+      "summary": "Monthly volunteer beach cleanup from 9:00 am to 11:00 am.",
+      "url": "https://www.seasideor.com/series/treasure-the-beach-community-beach-cleanup/"
     }
   ]
 }

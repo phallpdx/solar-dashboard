@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "shows": [
-    {
-      "artist": "Lau Noah x Adam Neely",
-      "kind": "Touring",
-      "date": "2026-12-05",
-      "time": "8:00 pm",
-      "venue": "Jack London Revue",
-      "price": "$26.24-$206.49",
-      "what": "Lau Noah and Adam Neely, whose debut EP blends jazz and progressive rock with Spanish folk, classical music and Americana.",
-      "tickets": "https://www.jacklondonrevue.com/tm-event/lau-noah-x-adam-neely/",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.jacklondonrevue.com/tm-event/lau-noah-x-adam-neely/"
-        }
-      ]
-    },
-    {
-      "artist": "Isaiah Sharkey",
-      "kind": "Touring",
-      "date": "2026-12-05",
-      "time": "8:00 pm",
-      "venue": "Star Theater",
-      "price": null,
-      "what": "Isaiah Sharkey, billed under jazz/blues and R&B, plays Portland between dates at Yoshi's and Blue Note Hawaii; found on ticket listings, not on the venue's own page.",
-      "tickets": "https://www.tickpick.com/buy-isaiah-sharkey-tickets-star-theater-portland-12-5-26-8pm/8242330/",
-      "sources": [
-        {
-          "name": "TickPick listing",
-          "url": "https://www.tickpick.com/buy-isaiah-sharkey-tickets-star-theater-portland-12-5-26-8pm/8242330/"
-        },
-        {
-          "name": "Jazz Near You listing",
-          "url": "https://www.jazznearyou.com/portland/events/isaiah-sharkey-at-star-theater-on-december-5"
-        }
-      ]
-    },
-    {
-      "artist": "A Charlie Brown Christmas with Dan Davey and Friends",
-      "kind": "Local",
-      "date": "2026-12-05",
-      "time": "06:30 PM",
-      "venue": "The 1905",
-      "price": "$30",
-      "what": "Dan Davey Trio celebrates the classic holiday tradition with songs from Vince Guaraldi.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "Behind The Scene with The Christopher Brown Quartet",
       "kind": "Local",
@@ -434,6 +382,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066763?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
+      "artist": "An Evening With Trio Subtonic",
+      "kind": "Touring",
+      "date": "2027-02-19",
+      "time": "7:00 pm",
+      "venue": "Soul'd Out Presents",
+      "price": null,
+      "what": "A musical performance by Trio Subtonic.",
+      "tickets": "https://www.ticketweb.com/event/an-evening-with-trio-subtonic-jack-london-revue-tickets/14422154?pl=jacklondon&REFID=clientsitewp",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.ticketweb.com/event/an-evening-with-trio-subtonic-jack-london-revue-tickets/14422154?pl=jacklondon&REFID=clientsitewp"
         }
       ]
     }

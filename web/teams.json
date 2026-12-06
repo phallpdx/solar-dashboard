@@ -1,15 +1,13 @@
 {
-  "updated": "2026-12-05",
-  "updated_at": "2026-12-05T12:20:08Z",
+  "updated": "2026-12-06",
+  "updated_at": "2026-12-06T08:35:01Z",
   "teams": {
     "blazers": {
-      "mood": "Anxious yet resilient",
-      "pulse": "Fans are facing arena negotiation stalemates and leadership changes. A gritty comeback win provides a glimmer of hope.",
+      "mood": "disappointed and frustrated",
+      "pulse": "Fans are reeling from a quick NBA Cup exit against Memphis. Tension is rising due to stalled arena renovation negotiations.",
       "storylines": [
-        "Damian Lillard is out against Memphis due to calf injury management.",
-        "Blazers defeated Utah 118-109 after a poor start.",
-        "Senator Wyden calls for new ownership if arena deals fail.",
-        "President Dewayne Hankins is leaving the team this month."
+        "Lost NBA Cup quarterfinal to Grizzlies",
+        "Jrue Holiday out with shoulder soreness"
       ],
       "sources": [
         {
@@ -32,9 +30,11 @@
     },
     "timbers": {
       "mood": "Reflective and transitioning",
-      "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is on academy talent development.",
+      "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is shifting toward academy talent and new competition formats.",
       "storylines": [
-        "Reviewing the 2026 season"
+        "Reviewing the 2026 season",
+        "New MLS competition format for 2027/28 season",
+        "Timbers2 lost 1-0 to Ventura County FC in playoffs"
       ],
       "sources": [
         {
@@ -56,13 +56,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and tense",
-      "pulse": "Fans are focused on the upcoming Abu Dhabi Grand Prix. Excitement builds around McLaren's pace and potential championship battles.",
+      "mood": "Excited and anticipatory",
+      "pulse": "Fans are reacting to Isack Hadjar's maiden pole position. There is tension regarding qualifying performances from McLaren and Ferrari.",
       "storylines": [
-        "Norris topped FP3 ahead of Russell and Piastri.",
-        "McLaren shows impressive pace at Yas Marina Circuit.",
-        "Red Bull aims to beat McLaren for third in standings.",
-        "Ferrari seeks more performance after a difficult Friday."
+        "Isack Hadjar secured his first F1 pole position.",
+        "Gabriel Bortoleto faced a frustrating Q2 issue.",
+        "Hamilton and Leclerc had contrasting qualifying results.",
+        "McLaren drivers were not quick enough in qualifying."
       ],
       "sources": [
         {
@@ -84,13 +84,12 @@
       ]
     },
     "ducks": {
-      "mood": "Anxious but hopeful",
-      "pulse": "Fans are focused on offensive line issues and potential staff changes. Volleyball success provides a bright spot.",
+      "mood": "Anxious yet hopeful",
+      "pulse": "Fans are reviewing the 2026 regular season while looking toward upcoming changes. There is significant focus on offensive line issues and potential staff shifts.",
       "storylines": [
-        "Offensive line identified as most problematic unit.",
-        "Tae Walden Jr. signed to 2027 class.",
-        "Oregon holds at number four nationally.",
-        "Volleyball advances to NCAA Round 2 against Missouri."
+        "Offensive line identified as most problematic unit",
+        "4* ATH Tae Walden Jr. signed for 2027 class",
+        "Oregon holds at number 4 nationally during early signing period"
       ],
       "sources": [
         {
@@ -120,13 +119,13 @@
       ]
     },
     "niners": {
-      "mood": "Cautiously optimistic",
-      "pulse": "Fans are excited about Purdy's return and a potential playoff clinch. Concerns exist regarding Deebo Samuel's absence.",
+      "mood": "Optimistic and expectant",
+      "pulse": "Fans are excited about Brock Purdy's return from an ankle injury. There is anticipation regarding his wife giving birth.",
       "storylines": [
-        "Purdy returns from ankle sprain but won't travel to NY",
-        "Deebo Samuel is out vs. Giants in Week 13",
-        "Giants vs 49ers division-leader matchup",
-        "Potential to move to 11-1 record"
+        "Brock Purdy starts against the Giants",
+        "Deebo Samuel is out for Week 13",
+        "49ers look to move to 11-1 record",
+        "Potential playoff berth clinch on the line"
       ],
       "sources": [
         {

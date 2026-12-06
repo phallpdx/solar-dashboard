@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-06",
-  "updated_at": "2026-12-06T12:25:11Z",
+  "updated_at": "2026-12-06T13:15:02Z",
   "analysis": {
     "headline": "Major indices tumbled following Nvidia's filing delay and OpenAI news.",
     "summary": "Stocks fell significantly, led by Nasdaq, due to Nvidia reporting failures and OpenAI concerns. Bonds saw yields fall while oil prices declined. Gold rose slightly amid volatility, and Bitcoin dropped heavily.",
@@ -32,6 +32,10 @@
       {
         "name": "CryptoTicker: Fed rate decision December 9, CPI the next day",
         "url": "https://cryptoticker.io/en/fed-rate-decision-us-inflation-bitcoin-two-dates/"
+      },
+      {
+        "name": "BLS: Consumer Price Index (next release Dec 10, 2026, 8:30 a.m. ET)",
+        "url": "https://www.bls.gov/cpi/"
       }
     ],
     "by": "local model",

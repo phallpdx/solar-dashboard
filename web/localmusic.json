@@ -2,6 +2,22 @@
   "updated": "2026-12-06",
   "releases": [
     {
+      "artist": "Liz Harris",
+      "title": "Music for Two Films About Water",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Album review for Liz Harris.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTVNVdzFQeFBPb0pwTVY0TTdoZU4xa3p4TzV0bjh6b0JDOFJPMG16NURKMVlUR3pNWU1ZUkNWbmpJR09LN1V4Q1ZNb3JURDEyS3NSb3puY1JIRE9LbmdtODRGYlF5X0FkX0ZYN09pLVRDcWF6MmJ1U1czM3VLZDBib0lzVFpEZWs?oc=5"
+        }
+      ]
+    },
+    {
       "artist": "Blu Miller",
       "title": "Bask in the Wonder",
       "type": "Album",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52UFFZenMxV2V1NEh3VHRsUkNtRXY5R2FmeWxJUUR3S1c1dEJuVWJLWlJVd0hQSmdOZGl0QnJYb1VfU0R0bjVSbm5tZllubnRweXNsTjJvWDJVTjdmVGtrWUt6MG83ckRWVFRvUHVvRVR3eTA3Q0hqWkFn?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Psyclops",
-      "title": "Bound To Burn: Melody of the Martyr",
-      "type": "Album",
-      "local": true,
-      "genre": "Metal",
-      "label": "",
-      "date": "",
-      "why": "Album review for Psyclops.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBodGR5dktXVVc2eTZ0YVVHZGxtd1FhZ0pSV2lrS3ZaNXR2Y3NyWVRXamdrMWg5eEM2aFpOa1ZCd1dxZmxid0N1cjExaVk3Q0wzd0RZc2JDMnhnZWNKRElndVhmcw?oc=5"
         }
       ]
     }

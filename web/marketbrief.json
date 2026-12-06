@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-06",
-  "updated_at": "2026-12-06T10:29:59Z",
+  "updated_at": "2026-12-06T12:25:11Z",
   "analysis": {
     "headline": "Major indices tumbled following Nvidia's filing delay and OpenAI news.",
     "summary": "Stocks fell significantly, led by Nasdaq, due to Nvidia reporting failures and OpenAI concerns. Bonds saw yields fall while oil prices declined. Gold rose slightly amid volatility, and Bitcoin dropped heavily.",
@@ -47,7 +47,7 @@
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier could be located in Swift Current. The market faces global shortages and tightening supply.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier could be located in Swift Current. The market faces global shortages.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -81,21 +81,21 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Helium Evolution reports Q3 2026 results, advan...",
-        "date": "2026-11-25",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNkRmYVdwWFZidTJQdDl5eW5RRjFOOTJ3Y3RSUXhsbzFaV3lueE1iamhSZWV6Z0JGeFVTRllXYnVDTlduMVRndTVVZDAtOU54N3p0eUNQV3VYV0VWZHI5WFVKTFhUcVA2V2VKTTZqc1ptakFaQVJtbUlHRC1JVWw3dlVHQnJ3ckFBNUVma2JWdmNtV1JTa2NtTUdIcFhmWldYS2c?oc=5",
+        "title": "Westgate Energy Output Rises 50% in Q3",
+        "date": "2026-12-01",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjFYNlYtbTFOX3l4eW1GTFdnTE5SZ2R6U0MxZHpKb0g2NlZvWWZRcjdLc0MzSDJCX0dUZUxUOWJLSmQwekJBTmZNSWlBV2lhRWFuVEkzNWEyUnN2dHBHcjg0NUxuSHI3Xzg0bjBfdHNPSGVQc2YtYldXa1lIZmU2dXp6YzI2VjdxTy00ekdR?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Top 5 Canadian Mining Stocks This Week: Walhalla Gold Gains 75 Percent",
+        "date": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lOXdSczkwZ19VLWVZY0o3alpYS2t3Q2lxelZOUGVrQWdWNmc4cHZFSXd3d095cngtRFQ0OW5tOG1zc3pfRmhPZmVTRzVBMFlySllpb19R?oc=5",
         "source": "Google News: helium market"
       },
       {
         "title": "Helium Evolution Reports Third Quarter 2026 Results and Provides Development Update",
         "date": "2026-11-24",
         "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRnk1N1VsMGE4M3BTNHBxVk9HbXdqbHhKSkkyLUdBejdMYVlUZkM5ejRYYVUyRERoUVBDc2MxVVNSSlpBcGEzcmVJQkZnLU9PZGNxR1dwYzVNN0tfb3dHcnFFck1XUkhqdGlmQWM4eEdPY1piZ1ZRX2s5LUlrQTBpVFBfQ2QzdWFud0NEM19lX2FoSkhkRy1LZVRoZFNyY2NGRFRDTDRPVFB4RWp5MGFucThuWHZoY002cU56ZVRJSXBIYnBYTmsxeC1Xb1Y0TEFYZWF0NnpWaER4d3FzWUdLMmRMMmc4TU9PQzR3LU9SRlBWMkJxYzB5aEtJZVc3Q19sLVpHU09fZ052MkhBWkNKODJhTXBYQQ?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
-        "title": "REV Exploration Confirms Helium Discovery with Strong Initial Gas Flow at Aden Dome",
-        "date": "2026-11-24",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR0cxY2lheUE4X0VYVGlQa2tMS1VXWVcwOWl5Q3E5RXNKMzQ4dnlaTFdlYThYQVRtS2p4VWxMOEd5TnllREk3R0ZFOXdXOXRmMmFuTnBISEpZcnd3QlJSREVGb19ob0hCcFFnVmk2OGhVLV9UenhZbndiZEdkdjZzQXBwUjJlNldKc3pfNzYyZUZFNWRjWl9NTzFEVHFiZU94NW5BUmIyTlplMFg4dzdQZ0RRdmlkSXZ3bUF0OWRoVm1meWUtYjg3OU9DRzg4dE94NVFvcS0wNFpYYlZCZWk2blVvSXNQeFpSOEJfNzZ30gHzAUFVX3lxTFBRZ0lHSF9RMkJUOUg4bF9qZHh5N0ozdUJUblNRamNVcjJTYmhCX0hfeUVBU3hGV2sxX2RkaHdZbW1NVUs2aWliZ1dUZW8xQXdwRkpNRHc0WXhsRGZaMkplZVJVNE9qb19UOE5MVnFxNkNYaU5fZGpsMUc2RjFUMXU2Z2NhYWFYbDgyRWZmdUtWbGxhVHBkd0p1bVJ4WERBQWQwYUlXSTJDaXNUQUIwSkNDemZHWHoxeTNuZUdmelUxMWphM2k2akFjdm9uTlI0UWx1M0pyb3I1UEtaRGtaUmY2WjdUZldfdXhlRDFzRElvSVFKMA?oc=5",
         "source": "Google News: helium market"
       }
     ]
@@ -120,33 +120,33 @@
     "by": "local model",
     "items": [
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "They'll do anything to keep their 3% mortgage",
         "date": "2026-12-06",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0VNNWFIUjB0dDloRGRYMnhabzZ5U282cmV1dm5KcmZ3UGozaHpJQXNaSzhlcnNrbDZWeGhDUm1DekpQMjZmWC02UnU2eTVHYXpjdXRyY0ozdHRwSlhLMlQ1MTRTdGRLVUlLbkFRRjMwdHROb3BVT2hDMHdMWjRYV1FEajYwRGZ2N1pXUjMtQi1UNnFfVTBVeV9lWmdEcnhhdHp5ZHZvZjlxRVAtWjQ0akNfcmU2TGFHZVNlaFUyLThidjZwSk9xM0R1TzkxdzNOLVlkdVFpNTJpQQ?oc=5",
+        "source": "Google News: Portland housing"
+      },
+      {
+        "title": "Mortgage and refinance interest rates today, Sunday, December 6, 2026: Purchase and refinance rates up significantly from last week",
+        "date": "2026-12-06",
+        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOaVNpckJ6TzNCa2dnY2x1STYySXNsV3QyYzhCb0dGTzR5ZWdLdGFTUEdENVpielNwN2cxTFloOHU2LW14Szl2V09JVGVYbUpOZm9SUmpDQW1IaU8tTjR0a2JVbmd0OVZhdkU5bWwwdnBxempPMmZTNi1CN1UxNTBXZTd5dm5vcXVlT2o2aWFXclJ6N2FIblh1aGFfMk1od3pzZzE5UV90dFJyTER4R0NYemlEdUl0QlQ2bVBMRS1MRG5EeS1hUV94NU9hVGdXS0NxWnJxQ3VvSTN5TkNad3liUWJKV3VvMUxMSnk2ZXpHdEp5ZWw3RXNPSVk2T09YLURVa3hEQVBTNUNtdDBUWm53WmtxN0c5cWZDeTQxVUk5SV9wOTI3akozZ1dXSQ?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Average US 30-year mortgage rate holds steady at 7.21%",
+        "date": "2026-12-06",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPa0JsdGRRaUh6ZlhjeWhBanFwRnRSTXU0VU9lRWpVTVF0VDROWG5NSDZDYkk4U3RtOVVnZ3hJcS0xQ1lpcm9sbDlwTklBU3N1TkNqZjhzWWR3V1FMa3QwY0FQWmhWeUFKWXloamFXSFFrTlc1bldZSE1EOHlnMzE3Ym8zU1BCaVNNb3M1bFRXRDQwRFF5OFpLSW9LbTVYcm9pMHVSZy13S1Q3QmlGdE9LcjE5UWt1MlBZbTA0Y055dDNSWlRQQUt2SVJjSmFzcmRrZVhlYlh0M1NtR2hVYlFBNXhoT3AyMXFuWUppVG82LVNBQjFsUFdiVmhWLXlHYkNzcFd4N3lR?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Mortgage Rates Today, December 6, 2026: 30-Year Refinance Rate Drops 7 Basis Points",
+        "date": "2026-12-06",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVEhVak9QdnBEV3k1dXpKeDYxX2dmaUE1R3o5dzRGcmJwQ1RCUkRPbTY2VjlkZGhPY25Tak44eHRnR2NUTzJIME5lNGJIMWlvVlQ1ZV9mZTF2dTA0NWJPMUJXdnhudUI5S0RXbUpFLVdzTWIxUGlYeU9QdFo2VVFTLTQzN1V6OUJPMjJOZXBn?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
         "title": "Portland wants to expand a renter protection program without knowing how it’s working",
         "date": "2026-12-05",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVkhFVnVlQ0sxYVhRcDZKM0pDcEFaZzE0VUNDWVUtZnI2WnpUWEhjWlNRRVdRRldJenlOeWpkWDZncHZIOE40cVVtZUpiZzVORmVnOFQ4RjRySXU3ZmhBN01GUXFHdWZjTjBST2VBZ2pHdUIxNk5YVFZDQl9JV1JKRDBCQmVFaEw4V1BsZUh6ZmM1UXZTd090R29ySG1Ec0hTU191LTJHZXBjZmltRUpmaEdIc2lZZnpCLWEzWS1zSThteTA3WVViQUpxZjVvdw?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Realtor.com Projects Home Price Declines in 11 US Markets",
-        "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CRkJXRWY5ejk4RFI0MFQ1dzFWZVB4STAta3I3UkxUc0ZIdk1Ob3cwTkJrdFI4M2UzWi10bXFoRjVDWTJrSWxUbmtKb0MxQVhjWXhQdWRLU1ppUmk5dm9BZjBlNWVSdjJGRE5rektB?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Realtor.com Forecasts Home Price Declines in 11 US Markets",
-        "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1INmFRUEZwUzBJQkJmcGFFYUxzdmRzaG9QY09Sb0h6OTNrdFNoZTlMZlZRX3dvVUxiUy1faWZibWlLUkRTVlVaa3hNTXFlMzdpQTZwYldRRWs2b0lsX3ZsaUtn?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "home prices Archives",
-        "date": "2026-12-05",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JRDRRN0YyTF9jUjRBeHhSa2lYemt4Y0tHTHJYbFVieHNkOGhJNVMxeGM5TTNtcnRONjh3aGtOTnRmZHUyY0gtMC1zYlFLaHY1c1JxVzZRMXJLbFAzZnFacGdlam0?oc=5",
         "source": "Google News: Portland housing"
       }
     ],

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-06",
-  "updated_at": "2026-12-06T10:27:50Z",
+  "updated_at": "2026-12-06T12:21:08Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and disappointed",
@@ -28,12 +28,12 @@
       ]
     },
     "timbers": {
-      "mood": "Reflective and transitioning",
-      "pulse": "Fans are looking back at 2026 before turning the page to 2027. There is focus on new MLS competition formats.",
+      "mood": "Reflective and transitional",
+      "pulse": "Fans are looking back at 2026 before turning the page to 2027. There is a focus on academy talent development.",
       "storylines": [
-        "Reviewing the 2026 season",
-        "New MLS competition format for 2027/28",
-        "Timbers2 lost 1-0 to Ventura County FC in playoffs"
+        "Timbers Fan Podcast reviews 2026 season",
+        "New MLS competition format announced for 2027/28",
+        "Timbers2 lost 1-0 in playoff semifinals"
       ],
       "sources": [
         {
@@ -55,14 +55,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and excited",
-      "pulse": "Fans are buzzing over Isack Hadjar's maiden pole position. There is also focus on race strategy and driver transitions.",
+      "mood": "Excited and anticipatory",
+      "pulse": "Fans are buzzing about Isack Hadjar's first pole position. There is also interest in Racing Bulls' recovery and McLaren's team structure updates.",
       "storylines": [
-        "Isack Hadjar secured his first-ever F1 pole position.",
-        "McLaren clarified Gianpiero Lambiase's transition plan to dismiss fake news.",
-        "Lewis Hamilton took P6 while Charles Leclerc took P8 in qualifying.",
-        "Gabriel Bortoleto faced a frustrating Q2 issue with his Audi.",
-        "F1 will race in Abu Dhabi through 2040."
+        "Isack Hadjar secured his first F1 pole position.",
+        "Racing Bulls achieved double Q3 after a difficult Friday.",
+        "Haas fights Audi for P7 in the Teams' Championship.",
+        "McLaren addresses Gianpiero Lambiase's transition into their team."
       ],
       "sources": [
         {
@@ -85,12 +84,12 @@
     },
     "ducks": {
       "mood": "Anxious yet hopeful",
-      "pulse": "Fans are reviewing the 2026 regular season while looking toward upcoming changes. Concerns exist regarding offensive line stability.",
+      "pulse": "Fans are reviewing the 2026 regular season while looking toward upcoming changes. There is significant focus on offensive line issues and potential staff changes.",
       "storylines": [
         "Offensive line identified as most problematic unit",
         "Tae Walden Jr. signed to 2027 class",
-        "Coach Lanning's NSD press conference held",
-        "Team ranked #4 nationally during early signing period"
+        "Coach Lanning press conference scheduled",
+        "Team holds #4 nationally during early signing period"
       ],
       "sources": [
         {
@@ -121,12 +120,12 @@
     },
     "niners": {
       "mood": "Optimistic and expectant",
-      "pulse": "Fans are excited for Brock Purdy's return from an ankle injury. There is anticipation regarding his wife giving birth in New York.",
+      "pulse": "Fans are excited as Brock Purdy returns from injury to lead the team. There is anticipation regarding his wife's expected childbirth in New York.",
       "storylines": [
-        "Purdy returns after missing one game with an ankle sprain.",
-        "Deebo Samuel is out against the Giants.",
-        "Niners are 10-1 and could clinch a playoff berth.",
-        "Matchup against 7-3-1 Giants on Sunday."
+        "Purdy returning after ankle sprain",
+        "Giants vs 49ers divisional matchup",
+        "Deebo Samuel out against Giants",
+        "Niners seeking playoff seeding"
       ],
       "sources": [
         {

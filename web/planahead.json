@@ -188,20 +188,6 @@
       ]
     },
     {
-      "title": "Forrest Frank presales",
-      "kind": "Tickets",
-      "action": "Buy Forrest Frank tickets",
-      "starts": "2026-12-09",
-      "by": null,
-      "why": "Jesus Generation tour #22",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
-        }
-      ]
-    },
-    {
       "title": "Ikon Pass final sales window",
       "kind": "Deadline",
       "action": "Buy by Dec 10 if you want an Ikon Pass this season; check the current price on ikonpass.com.",
@@ -220,16 +206,32 @@
       ]
     },
     {
-      "title": "Forrest Frank on sale",
-      "kind": "Tickets",
-      "action": "Buy Forrest Frank tickets",
-      "starts": "2026-12-11",
-      "by": null,
-      "why": "Jesus Generation tour #22",
+      "title": "Christmas Ships Parade on the Columbia and Willamette (through Dec 20)",
+      "kind": "Book",
+      "action": "Pick a night from the official 2026 schedule and, if you want a waterfront table, book a riverside restaurant ahead; viewing from docks and riverbanks is free.",
+      "starts": "2026-12-03",
+      "by": "2026-12-20",
+      "why": "The volunteer-run parade sails nightly through mid-December with a combined-fleet run from RiverPlace Marina to Lake Oswego listed for Dec 19; weather can cancel runs, so check the schedule before heading out.",
       "sources": [
         {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
+          "name": "Christmas Ships Parade schedule",
+          "url": "https://www.christmasships.org/parade-schedule"
+        },
+        {
+          "name": "Christmas Ships: Columbia fleet run to Vancouver and Hayden Bay",
+          "url": "https://www.christmasships.org/parade-schedule/thursday-124-mjamesgleason-haydenbay-mekt3-thb8g"
+        },
+        {
+          "name": "Carnifest: Portland Christmas Ships Parade 2026",
+          "url": "https://www.carnifest.com/portland-christmas-ships-parade-2026/"
+        },
+        {
+          "name": "Yopki: RiverPlace Marina meet and greet (Dec 19, 2026)",
+          "url": "https://yopki.com/explore/us/or/portland/events/meet-greet-at-riverplace-marina-christmas-ships-parade-12-19-26"
+        },
+        {
+          "name": "KATU: Annual Christmas Ships parade sets sail",
+          "url": "https://katu.com/news/local/annual-christmas-ships-parade-sets-sail"
         }
       ]
     },

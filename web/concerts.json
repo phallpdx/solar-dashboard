@@ -51,6 +51,16 @@
       "date": "2027-04-03",
       "venue": "Aladdin Theater",
       "tickets": "https://www.aladdin-theater.com/"
+    },
+    {
+      "artist": "Slayyyter",
+      "album": "wor$t man in america",
+      "score": 88,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/music/wort-man-in-america/slayyyter/",
+      "date": "2027-07-13",
+      "venue": "Veterans Memorial Coliseum",
+      "tickets": "https://www.rosequarter.com/events/event-calendar"
     }
   ],
   "missing": [

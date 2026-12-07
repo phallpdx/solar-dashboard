@@ -2,6 +2,40 @@
   "updated": "2026-12-07",
   "restaurants": [
     {
+      "name": "Nonna’s Pasta House",
+      "neighborhood": "",
+      "cuisine": "Pasta",
+      "price": "",
+      "opened": "2026-12-03",
+      "summary": "Taking over the Iron Horse Tavern's Folsom space.",
+      "reviews": [
+        {
+          "outlet": "WhatNow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkxrNEo1Sy1aRDEzRUJIa0trSEgxV1BqYURRRjVXb0tieTNVMWp6V2Z3UzFCYUxKellrRzJudEpPN2hjT1hEYXkzaXpqMUtwRC11Tm5VeWhubllQWkotY1BEbTgyN0JZZlo0aFFhM3JjdnVDSkpZemxWbEc5aUJsMnE2MXdId1Q4UVd1MGtOQTltZVNEUmJ0WDdLbFYwU3hYcklDYlhjS1U5d2I3?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Timber Hall",
+      "neighborhood": "Milwaukie",
+      "cuisine": "Dark folkloric bar & restaurant",
+      "price": "",
+      "opened": "2026-11-27",
+      "summary": "A dark folkloric new bar and restaurant.",
+      "reviews": [
+        {
+          "outlet": "newschoolbeer.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-28",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRzJqZ3FaTnFnM3o0a0pvdVBkaXk2M1FnMWpINzRkRWxFdUZXdjlibklRSGFocDdzNVBfTjRnQTAtWTJ0UHMzX25udjRvcWozeXdEaXAySEh1UVI3S3hGYjgzeXVhd2tkSk5ZdXR5d2laSVJsLVRXeWhOVU5mNDB3MEFFcmJHSXZkQ2FBeHoxV0p6cEtkeVR1aWN2d2publNnbHBGaFFvMkF0Y2VCVFdkRFNSU3U?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Sizzle & Shio",
       "neighborhood": "Mississippi",
       "cuisine": "",
@@ -379,47 +413,6 @@
           "verdict": "",
           "date": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXhHMG9DNk1ZdmVra3BTMHFSa2FxLS1IaUVaTEVYOXl4ckZsVDQ2M2tQdW5JWWozWmI0X3RLYmNSeEUweUI1WE5sSVlySEJZVGFNdkQzUnFaYmVwcjhrY3hTSVBENWhzZFhVQk1Eb3Y4SExxSDBtSy11aFRtSzcwd2ZVQ001ZHpBUTEydWUyVVM0cWZjTkx6VHVTYVBRT19ROFpCd2pkU1Rwb0RVWHQ0YkpiYWlINWs?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "The Brekky Booth",
-      "neighborhood": "Southeast Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "A brick and mortar space for the cafe.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-01",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHNBZHhYUFMwa3lyMndfODFjZmlzNV9ZVGNTRDRlQjRDNC1DYk82VnFTLW9XSnQxT3ZpZUpDWVRrT3V2QUVZV01tYkFMXzZUMkpnNlNKYm1hV2g1bG9uY3ZQVHNrLUNmSXZoZUViQjJud0szeUtEZEs1YjQ2Q1FybEZmWExNQUltWVllWGx0cEthQnppWFpiUmk5cHNjRVQwcXpiT3J2SjlIVUotNzFMd1lPUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Portland bistro",
-      "neighborhood": "Portland",
-      "cuisine": "French-inspired, farm-driven",
-      "price": "",
-      "opened": "",
-      "summary": "A French-inspired, farm-driven bistro.",
-      "reviews": [
-        {
-          "outlet": "OregonLive.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3V0OXZkT3gwd2RaNk54VHk0TWRaSEhad0o3Qld2aWxoWFdBZEQ0RC1FcUNRaEVTVTg4bTB6QVZabHEtUF91ZWVGSy1mb2VkNEk3S2psUVM2NGJNRUp5cTRncnV1UExkcXUtWFp4dGpsY1lSbld4V2dNRXhjRVUxZkVpMTlOa0M2djNpU1NqSlZUSjB3RGUzeE9VX281YkJISDNnMlVpS1drRU04LVdIbA?oc=5"
-        },
-        {
-          "outlet": "Esquire",
-          "critic": "",
-          "verdict": "Best new restaurants list",
-          "date": "2026-11-30",
-          "url": "https://www.oregonlive.com/dining/2026/11/portlands-bar-nouveau-named-one-of-americas-best-new-restaurants.html"
         }
       ]
     }

@@ -1,24 +1,32 @@
 {
   "updated": "2026-12-07",
-  "updated_at": "2026-12-07T10:29:29Z",
+  "updated_at": "2026-12-07T12:25:10Z",
   "analysis": {
-    "headline": "US stocks fell as AI concerns and Nvidia scrutiny weighed on markets.",
-    "summary": "Stocks declined across the board led by Nasdaq's drop amid AI worries. Treasury yields fell while oil prices rose significantly. Gold increased in value despite a yearly decline. Bitcoin saw gains during the session.",
+    "headline": "Major indices declined as tech stocks faced volatility amid AI concerns.",
+    "summary": "Stocks fell led by a Nasdaq plunge after Nvidia shares dropped. Treasury yields decreased while oil prices rose significantly this year. Gold saw a slight gain despite a yearly decline. Bitcoin bounced higher despite being down for the year.",
     "sources": [
       {
         "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5"
       },
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkdmOXBmMFh6dENjb3ZSTzUwSzNtUFEzZElndU5aS3FIUG01bEs3bDl5WkFObmZMNS1YODFVMUZkWkVZUWxveU1GT3BlRjZNT1lwRDJYQXIwcUZZZ0Q5Ujd1QXFBN0pNUElUM2VpdkIzckZfeGFtb1JIWGstZXdhYnV1MGdoLUVDN0xrc1hRWmxnQ0ZoTVNjQk5pQ1RvUlpFYlUwclZoekVJNjQ?oc=5"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0N2ZDlaXzhxbU9qejlkdUVNUkZWQ2d4TFlDMTdkN0dOUV9RSUR5V1R5R2I3X1NwckxIeHJmUkRyVGFCV2drUHdLeV9BcERuNVdzejBVbW9vRzZfVzlCVWpKNENFVHVMTnpGbkJtS1k4TnJoSkVGQ3k3TjZnZHE2OGdnSTBtem5pUXdhWkc2STc4UVo4dGI1TE03Y0FsQUZzcTVKOGNvN0NaejNVb3RQeTJMNUVTa21vb293UVpUSWhXSkx4RGxFdw?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-04",
     "drivers": [
-      "AI-related share concerns",
-      "Nvidia congressional scrutiny"
+      "Nvidia share price drop",
+      "AI-related stock caution"
     ],
     "watch": []
   },
@@ -74,16 +82,16 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Helium Evolution Reports Third Quarter 2026 Results and Provides Development Update",
-        "date": "2026-11-24",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRnk1N1VsMGE4M3BTNHBxVk9HbXdqbHhKSkkyLUdBejdMYVlUZkM5ejRYYVUyRERoUVBDc2MxVVNSSlpBcGEzcmVJQkZnLU9PZGNxR1dwYzVNN0tfb3dHcnFFck1XUkhqdGlmQWM4eEdPY1piZ1ZRX2s5LUlrQTBpVFBfQ2QzdWFud0NEM19lX2FoSkhkRy1LZVRoZFNyY2NGRFRDTDRPVFB4RWp5MGFucThuWHZoY002cU56ZVRJSXBIYnBYTmsxeC1Xb1Y0TEFYZWF0NnpWaER4d3FzWUdLMmRMMmc4TU9PQzR3LU9SRlBWMkJxYzB5aEtJZVc3Q19sLVpHU09fZ052MkhBWkNKODJhTXBYQQ?oc=5",
+        "title": "Pulsar Helium, Inc. (TSXV:PLSR) Cools Slightly as Topaz Production Well Planning and Widening Losses Frame the Minnesota Story",
+        "date": "2026-11-27",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX0l3a00zdXNUakt2bWdPSmNmeEtlYVh1NXJqN3Q4b0ZBVmxlSlVCdmUyM21pSVVGZEdyMzFya3ZPeGxzNEgxUnRrZ2NZNkE3a0FDakIteXR3akV3WUV5TFlwUnVhaW5QZGVYZkhVcVhTazd3bm1OZjVFYWl3bDdmUXNtdmpjTnNNVHY5a0VMYzlHU2pYaVJnTkNaV0dvT1dLa2VsdXQ0R2ZyQVhvQmUyNWZnekpZVzVkbmZXOVd0eEZzeWc5TjBQMWhNcnc4aHI4NlFpSlNhMnBaa3hPbEJWMlZYbFE3UEE?oc=5",
         "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
     "headline": "The Portland metro housing market is balanced with steady prices and a slower pace.",
-    "summary": "Median sale price was $545,000 in October 2026, up 0.9% year-over-year. Closed sales fell 21.5% and pending sales dropped 20.2%. Inventory increased to 4.3 months from 3.1 last fall.",
+    "summary": "Median sale price was $545,000 in October 2026, up 0.9% year-over-year. Closed sales fell 21.5% while inventory rose to 4.3 months. Total market time decreased to 67 days.",
     "sources": [
       {
         "name": "Web search: Portland housing data",
@@ -107,27 +115,27 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Mortgage Rates Today: December 7, 2026 – Rates Jump",
+        "date": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiTWpRTVF5cXJ1NFVqcXE3bjlEMmloVEZEZXRDZDNORkZILTUtOS1GcUMySUs4QWpSUTR5aXR6WkU1OVdESWR5Q0R4ZWtIeEhud0dOY1dHLVJrMUtibG5JZ0pnNFlPNzh2bTdzUC15OW9aLTA?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Mortgage and refinance rates today, Monday, December 7, 2026: Purchase mortgage rates higher than Refinance rates",
+        "date": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWm1ITFA4YVZaY1d0dWVKNjZDSlN5aHlqMFVpNURtdFNVQUFkN1AxV200ejJHMGFrNFdHbFhRUWlLLWJySEt3VE5UeXFDZjlpQ0hPUzdUdDQta0hYR1RZejZSSFptRHFESzUxZzYzSGR5SnNOTnYyb2l6T3BPV2xtNVZHZW9YWGh2cjN5N25aTmVhakpPUXkwVU1Ud080SGs2X2dqeWlXZ0VOUDY5WDFCTnZucThidHU0NWlqZ2tMNkVsaElUMXVRemRSR0pMZ21HSWNxQW94YnJfVDFPd3Z3TUNaVDVROXl5WTNLdURvR28wT2pmbWptR1RINUc0TUlEYUsxMUZpVHVsNXg0Y2x2NGw3dw?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Today’s Mortgage Refinance Rates: December 7, 2026 – Rates Advance Higher",
+        "date": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS1pGc0FZVzA3dmlqUGNZbTR3Y0pDM1dmQWRmOHltQUxWX2lDVjRVZzh2SldQQ0pLWWxYd0hUeGp4bno3aklUMFpHZ3NrVEFCcGdJUUExeXRYUVlrUGVtOWNvVHZzYk9KLTRLY0lubnR6Y3NPMmh6VXc5NU1HWjVDc1ZQTFUtRUUxWFI3TnZB?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s home equity loan and HELOC rates, Dec. 7, 2026",
         "date": "2026-12-07",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81dzRvWFRleURHLVpZMHJud0RsYTNtWTMtcDRwMjdvU2tSZm1WQ0ZId05sMGVxanBWV1FuNG4zcWZyQXBYUzRVSllETFdfNExpTm45Z0l2TGlqZXl6Ujk1QzdQX1NyZGI2?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Will mortgage rates go down in 2027? Most forecasts say they stay near 7%, keeping the housing market frozen",
-        "date": "2026-12-07",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemFZazF1amNHVzhSeTRLc3hRSkgwbU1qTmRhM2FwSVdJdnNDRXRYY1JCOTFlMm16SXg0TXhONVlxdmVua2gtS3dfUFNkcFFXSldRNGxNR2gtXzhDeXdmaF9qZDVkVHlTVU1UeWxGa2lFbXhYWXV6enZremRMckpLUUVNUXRaalEtMTR1ejRiUlc0VlpWcjYzOTRiMktUOWN2WDRjMGtZUVBKc0U5MWxIUHJWc2dudw?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "'The Big Short' investor has a blunt message for homebuyers",
-        "date": "2026-12-06",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNm4wUU44NzhUbl90dzl4Vzc3bkFESFhPUWZ0dzBOTkl1VnJCbE5yYTh2bDFvLUxxaEs2cG5wTlBXVFlLbTNpcGZmS25ndFhBRVZBRWkyaGxqbkZCOXVYdzRkTjdjNHc2bDl1a3YyVDBFREF3Qm9zMldVdmxWZVN6OGNB?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Mortgage and refinance interest rates today, Sunday, December 6, 2026: Purchase and refinance rates up significantly from last week",
-        "date": "2026-12-06",
-        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOaVNpckJ6TzNCa2dnY2x1STYySXNsV3QyYzhCb0dGTzR5ZWdLdGFTUEdENVpielNwN2cxTFloOHU2LW14Szl2V09JVGVYbUpOZm9SUmpDQW1IaU8tTjR0a2JVbmd0OVZhdkU5bWwwdnBxempPMmZTNi1CN1UxNTBXZTd5dm5vcXVlT2o2aWFXclJ6N2FIblh1aGFfMk1od3pzZzE5UV90dFJyTER4R0NYemlEdUl0QlQ2bVBMRS1MRG5EeS1hUV94NU9hVGdXS0NxWnJxQ3VvSTN5TkNad3liUWJKV3VvMUxMSnk2ZXpHdEp5ZWw3RXNPSVk2T09YLURVa3hEQVBTNUNtdDBUWm53WmtxN0c5cWZDeTQxVUk5SV9wOTI3akozZ1dXSQ?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
@@ -156,7 +164,7 @@
       {
         "label": "Closed sales (Portland metro, October)",
         "value": "1,622",
-        "change": "-21.5% from October 2025",
+        "change": "-21.5% vs a year ago",
         "source": "www.noradarealestate.com",
         "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent"
       }

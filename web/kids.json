@@ -153,6 +153,22 @@
       "where": "Portland",
       "detail": "An indoor play park for toddlers costing $5.",
       "url": "https://pdxparent.com/series/southeast-indoor-playground/"
+    },
+    {
+      "title": "MusikLab",
+      "date": "2026-12-07",
+      "ends": null,
+      "where": "Gresham",
+      "detail": "Unstructured music exploration with instruments for all ages. $7.",
+      "url": "https://pdxparent.com/series/musiklab-8/"
+    },
+    {
+      "title": "Tree Time! Preschool Walks",
+      "date": "2026-12-07",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Guided walks and stories to explore nature on trails. $5 – $8.",
+      "url": "https://pdxparent.com/series/tree-time-preschool-walks/"
     }
   ]
 }

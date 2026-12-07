@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-07",
-  "updated_at": "2026-12-07T12:25:10Z",
+  "updated_at": "2026-12-07T13:15:35Z",
   "analysis": {
     "headline": "Major indices declined as tech stocks faced volatility amid AI concerns.",
     "summary": "Stocks fell led by a Nasdaq plunge after Nvidia shares dropped. Treasury yields decreased while oil prices rose significantly this year. Gold saw a slight gain despite a yearly decline. Bitcoin bounced higher despite being down for the year.",
@@ -20,6 +20,14 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0N2ZDlaXzhxbU9qejlkdUVNUkZWQ2d4TFlDMTdkN0dOUV9RSUR5V1R5R2I3X1NwckxIeHJmUkRyVGFCV2drUHdLeV9BcERuNVdzejBVbW9vRzZfVzlCVWpKNENFVHVMTnpGbkJtS1k4TnJoSkVGQ3k3TjZnZHE2OGdnSTBtem5pUXdhWkc2STc4UVo4dGI1TE03Y0FsQUZzcTVKOGNvN0NaejNVb3RQeTJMNUVTa21vb293UVpUSWhXSkx4RGxFdw?oc=5"
+      },
+      {
+        "name": "Federal Reserve: December 2026 calendar",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      },
+      {
+        "name": "Guggenheim Investments: 2026 U.S. Economic Calendar",
+        "url": "https://www.guggenheiminvestments.com/services/advisor-resources/us-economic-calendar"
       }
     ],
     "by": "local model",
@@ -28,7 +36,10 @@
       "Nvidia share price drop",
       "AI-related stock caution"
     ],
-    "watch": []
+    "watch": [
+      "Fed policy meeting Tuesday and Wednesday (Dec. 8–9), with the rate decision, new economic projections and a press conference on Wednesday, per the Federal Reserve's calendar.",
+      "November consumer price index (CPI) inflation report due Thursday, Dec. 10, at 8:30 a.m. Eastern, per Guggenheim's 2026 U.S. economic calendar."
+    ]
   },
   "helium": {
     "headline": "North American Helium has brought Canada's largest helium field online.",
@@ -104,6 +115,10 @@
       {
         "name": "Web search: Portland housing data",
         "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
+      },
+      {
+        "name": "Cano Real Estate: Portland Metro Real Estate Market Report (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       }
     ],
     "by": "local model",
@@ -144,29 +159,29 @@
         "label": "Median sale price (Portland metro, October)",
         "value": "$545,000",
         "change": "+0.9% vs a year ago",
-        "source": "caplanhomes.com",
-        "url": "https://caplanhomes.com/blog/portland-metro-housing-market-report-december-2026"
-      },
-      {
-        "label": "Homes for sale (Portland metro, October)",
-        "value": "7,027 active listings",
-        "change": null,
-        "source": "caplanhomes.com",
-        "url": "https://caplanhomes.com/blog/portland-metro-housing-market-report-december-2026"
-      },
-      {
-        "label": "Days on market (Portland metro, October)",
-        "value": "67 days",
-        "change": "-2.9% vs a year ago",
-        "source": "www.noradarealestate.com",
-        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent"
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
         "label": "Closed sales (Portland metro, October)",
         "value": "1,622",
         "change": "-21.5% vs a year ago",
-        "source": "www.noradarealestate.com",
-        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent"
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Inventory (Portland metro, October)",
+        "value": "4.3 months of supply",
+        "change": "+0.1 months vs September",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Average market time (Portland metro, October)",
+        "value": "67 days",
+        "change": "Slightly faster than September",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       }
     ]
   }

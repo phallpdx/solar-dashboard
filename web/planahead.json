@@ -76,7 +76,7 @@
     {
       "title": "Topaz Farm Christmas trees and holiday market, Sauvie Island",
       "kind": "Buy",
-      "action": "The holiday market and Christmas trees are open per event listings, with free Santa visits still to come Dec 5-6 and Dec 12-13; confirm hours and prices with the farm before driving out.",
+      "action": "The holiday market and Christmas trees are open per event listings, with one more weekend of free Santa visits Dec 12-13; confirm hours and prices with the farm before driving out.",
       "starts": "2026-11-28",
       "by": "2026-12-13",
       "why": "Listings disagree on the exact opening day and 2026 tree prices weren't found; last year trees were $13 per foot.",
@@ -128,10 +128,10 @@
     {
       "title": "Foo Fighters with Viagra Boys and Sprints, Providence Park (Aug 27, 2027)",
       "kind": "Tickets",
-      "action": "Register for the artist presale at livemu.sc/foofighters by Sun, Dec 6 at 8:59 p.m. PT; the artist presale runs Wed, Dec 9, and the Ticketmaster general sale opens Thu, Dec 10 at 10 a.m. PT.",
-      "starts": "2026-12-10",
-      "by": "2026-12-06",
-      "why": "Closing night of the Take Cover tour's North American leg; the 2024 Providence Park show drew about 30,000. One schedule also lists a newsletter presale Tue, Dec 8 for subscribers signed up by Nov 29, and sources differ slightly on presale days.",
+      "action": "Presale registration closed Sun, Dec 6; if you signed up, watch for your presale link the day before your presale (Tue Dec 8 or Wed Dec 9). Otherwise the Ticketmaster general sale opens Thu, Dec 10 at 10 a.m. PT.",
+      "starts": "2026-12-08",
+      "by": "2026-12-10",
+      "why": "Closing night of the Take Cover tour's North American leg; the 2024 Providence Park show drew about 30,000. Sources list a newsletter presale Tue, Dec 8 and an artist presale Wed, Dec 9, and differ slightly on exact presale times.",
       "sources": [
         {
           "name": "Portland Timbers: Foo Fighters return to Providence Park",
@@ -158,7 +158,7 @@
     {
       "title": "The Sound of Music, Keller Auditorium (May 2027)",
       "kind": "Tickets",
-      "action": "Single tickets go on sale Mon, Dec 7 at 10 a.m. PT; buy face value through Broadway in Portland or Portland'5 rather than resale.",
+      "action": "Single tickets go on sale today, Mon, Dec 7 at 10 a.m. PT; buy face value through Broadway in Portland or Portland'5 rather than resale.",
       "starts": "2026-12-07",
       "by": null,
       "why": "A Dec. 2026 ticketing report says the run is now 11 performances, May 11 to 19, 2027; earlier listings said May 11 to 16, so check the final dates when buying.",
@@ -178,20 +178,6 @@
       ]
     },
     {
-      "title": "Forrest Frank presales",
-      "kind": "Tickets",
-      "action": "Presale starts",
-      "starts": "2026-12-09",
-      "by": null,
-      "why": "Jesus Generation tour",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
-        }
-      ]
-    },
-    {
       "title": "Ikon Pass final sales window",
       "kind": "Deadline",
       "action": "Buy by Dec 10 if you want an Ikon Pass this season; check the current price on ikonpass.com.",
@@ -206,34 +192,6 @@
         {
           "name": "Powder",
           "url": "https://www.powder.com/news/ikon-pass-epic-pass-deadlines-winter-26-27"
-        }
-      ]
-    },
-    {
-      "title": "Buy Foo Fighters tickets",
-      "kind": "Tickets",
-      "action": "Get tickets",
-      "starts": "2026-12-10",
-      "by": null,
-      "why": "Providence Park show",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTFSSUhOeTRrMkhGTXplY295WTN3d0RhNVFOanNYanlES2ZwSXBVMXRDWV9KMC0xc1dWWUk2QkVOcW4xMHhMMzBNXzJPN3pDdUlUN2RkM1Ztb2F0cmVfRWJhM0UzUGFmV3ZhdE4xNVB2b2JKemQ1VXduZUpRbkh2UVFVeVRJLTZSNzMzNUdFMWNfdw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Forrest Frank tickets",
-      "kind": "Tickets",
-      "action": "On sale",
-      "starts": "2026-12-11",
-      "by": null,
-      "why": "Jesus Generation tour",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
         }
       ]
     },

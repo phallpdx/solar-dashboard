@@ -194,7 +194,7 @@
       "kind": "Local",
       "date": "2026-12-20",
       "time": "8:00 pm",
-      "venue": "Soul'd Out Presents",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "A performance of Charlie Brown Christmas.",
       "tickets": "https://www.ticketweb.com/event/the-sam-harris-band-performing-jack-london-revue-tickets/15058813?pl=jacklondon&REFID=clientsitewp",
@@ -246,7 +246,7 @@
       "kind": "Local",
       "date": "2026-12-29",
       "time": "8:00 pm",
-      "venue": "Soul'd Out Presents",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "A performance by The Sean Holmes Band.",
       "tickets": "https://www.ticketweb.com/event/the-sean-holmes-band-jack-london-revue-tickets/14374424?pl=jacklondon&REFID=clientsitewp",
@@ -291,7 +291,7 @@
     },
     {
       "artist": "MEL BROWN B3 ORGAN GROUP",
-      "kind": "Big band",
+      "kind": "Local",
       "date": "2027-01-14",
       "time": "7:00 pm",
       "venue": "Jack London Revue",
@@ -342,7 +342,7 @@
       "kind": "Touring",
       "date": "2027-01-18",
       "time": "8:00 pm",
-      "venue": "Soul'd Out Presents",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "A performance by Kimaya Diggs.",
       "tickets": "https://www.ticketweb.com/event/kimaya-diggs-jack-london-revue-tickets/14366664?pl=jacklondon&REFID=clientsitewp",
@@ -355,10 +355,10 @@
     },
     {
       "artist": "MEL BROWN B3 ORGAN GROUP",
-      "kind": "Big band",
+      "kind": "Local",
       "date": "2027-01-28",
       "time": "7:00 pm",
-      "venue": "Jazz Titan Thursdays",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "A jazz titan performance.",
       "tickets": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066753?pl=jacklondon&REFID=clientsitewp",
@@ -370,10 +370,10 @@
       ]
     },
     {
-      "artist": "Black Tie/White Noise: Low with The Christopher Brown Quartet (Early Show)",
+      "artist": "Black Tie/White Noise: Low with The Christopher Brown Quartet",
       "kind": "Local",
       "date": "2027-01-30",
-      "time": "07:00 PM",
+      "time": "7:00 pm early show; 9:45 pm late show",
       "venue": "Jack London Revue",
       "price": null,
       "what": "An early show performance.",
@@ -382,6 +382,10 @@
         {
           "name": "Web search: touring jazz in Portland",
           "url": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE"
+        },
+        {
+          "name": "Extra Chill event listing (late show)",
+          "url": "https://events.extrachill.com/events/late-show-black-tie-white-noise-low-with-the-christopher-brown-quartet"
         }
       ]
     },
@@ -434,11 +438,35 @@
       ]
     },
     {
+      "artist": "Jazz at Lincoln Center Orchestra with Wynton Marsalis",
+      "kind": "Big band",
+      "date": "2027-02-16",
+      "time": "7:30 pm",
+      "venue": "Arlene Schnitzer Concert Hall",
+      "price": null,
+      "what": "Wynton Marsalis leads the Jazz at Lincoln Center Orchestra, billed as the world's premier big band, on what listings describe as part of his final season as its music director.",
+      "tickets": "https://www.orsymphony.org/productions/2627/jazz-at-lincoln-center-orchestra-with-wynton-marsalis/",
+      "sources": [
+        {
+          "name": "Oregon Symphony",
+          "url": "https://www.orsymphony.org/productions/2627/jazz-at-lincoln-center-orchestra-with-wynton-marsalis/"
+        },
+        {
+          "name": "Portland'5",
+          "url": "https://portland5.com/arlene-schnitzer-concert-hall/events/jazz-lincoln-center-orchestra-wynton-marsalis"
+        },
+        {
+          "name": "TickPick",
+          "url": "https://www.tickpick.com/buy-jazz-at-lincoln-center-orchestra-wynton-marsalis-tickets-arlene-schnitzer-concert-hall-2-16-27-7pm/7847008/"
+        }
+      ]
+    },
+    {
       "artist": "An Evening With Trio Subtonic",
       "kind": "Touring",
       "date": "2027-02-19",
       "time": "7:00 pm",
-      "venue": "Soul'd Out Presents",
+      "venue": "Jack London Revue",
       "price": null,
       "what": "A musical performance by Trio Subtonic.",
       "tickets": "https://www.ticketweb.com/event/an-evening-with-trio-subtonic-jack-london-revue-tickets/14422154?pl=jacklondon&REFID=clientsitewp",

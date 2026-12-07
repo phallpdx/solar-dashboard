@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Artists playing the Portland area who are touring a well-reviewed new album. Scores are Metacritic where one exists; otherwise the strongest critic reviews found. Check the venue before buying.",
   "shows": [
     {
@@ -54,6 +54,30 @@
     }
   ],
   "missing": [
+    {
+      "artist": "Shygirl",
+      "album": "SWALLOW!",
+      "score": 83,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
+      "why": "No Portland date found yet"
+    },
+    {
+      "artist": "Kings of Leon",
+      "album": "O My Beloved",
+      "score": 75,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
+      "why": "No Portland date found yet"
+    },
+    {
+      "artist": "Royal Blood",
+      "album": "Dead Company",
+      "score": 75,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
+      "why": "No Portland date found yet"
+    },
     {
       "artist": "Shovel Dance Collective",
       "album": "Everything In Readiness",

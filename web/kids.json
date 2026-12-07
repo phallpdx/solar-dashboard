@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and the north coast, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -33,14 +33,6 @@
       "where": "Vancouver Mall",
       "detail": "Magical holiday photo experience with Santa.",
       "url": "https://pdxparent.com/series/santa-photos-an-elf-christmas-experience-at-vancouver-mall/"
-    },
-    {
-      "title": "Christmas Festival at Redland Family Farm",
-      "date": "2026-11-21",
-      "ends": "2026-12-06",
-      "where": "Oregon City",
-      "detail": "Festival with tractor rides, animal visits, and Santa. $10. 9:30 am - 4:30 pm.",
-      "url": "https://pdxparent.com/series/christmas-festival-at-redland-family-farm/"
     },
     {
       "title": "Winter Wonderland drive-through lights",
@@ -124,51 +116,19 @@
     },
     {
       "title": "Storytime at Washington County Libraries",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "ends": null,
       "where": "Washington County",
-      "detail": "Free storytimes including Toddler Times are available.",
+      "detail": "Free daily storytimes including Toddler Times are available.",
       "url": "https://pdxparent.com/series/storytime-at-washington-county-libraries/"
     },
     {
-      "title": "Nutcracker Tea Party",
-      "date": "2026-12-06",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Enjoy tea and ballet performances for $45 – $60.",
-      "url": "https://pdxparent.com/event-single/nutcracker-tea-party/"
-    },
-    {
       "title": "Winter Village at Orenco Station",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "ends": null,
       "where": "Hillsboro",
-      "detail": "An outdoor ice-skating rink offering seasonal cheer.",
+      "detail": "Enjoy seasonal cheer at an outdoor ice-skating rink.",
       "url": "https://pdxparent.com/series/winter-village-orenco-station/"
-    },
-    {
-      "title": "OMSI On Ice",
-      "date": "2026-12-06",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Experience an indoor synthetic ice rink for $8 – $10.",
-      "url": "https://pdxparent.com/series/omsi-on-ice/"
-    },
-    {
-      "title": "Mountainside Christmas Market",
-      "date": "2026-12-06",
-      "ends": null,
-      "where": "Beaverton",
-      "detail": "Shop local vendors at the farm for free.",
-      "url": "https://pdxparent.com/series/mountainside-christmas-market-2/"
-    },
-    {
-      "title": "Christmas Trees & Santa at Topaz Farm",
-      "date": "2026-12-06",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Meet farm animals and Santa with free admission.",
-      "url": "https://pdxparent.com/series/christmas-trees-santa-at-topaz-farm-2/"
     }
   ]
 }

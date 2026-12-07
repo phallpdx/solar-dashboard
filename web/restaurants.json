@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "restaurants": [
+    {
+      "name": "Sizzle & Shio",
+      "neighborhood": "Mississippi",
+      "cuisine": "",
+      "price": "",
+      "opened": "2026-12-07",
+      "summary": "Taking over the kitchen at StormBreaker Brewing.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3V3OTdMZW9HLU5zcWxmanlHX3JyZnlpcThNQThfNUFPbzRHUXNjZkVPUVRXRUJkQWdNaGtvb3RfMkprMjlteEtCSW5HLVZMQ1JFSHpPaWQzQ1pOV1V2MTBLaEd3cGRDQjJ0THVoNFFSY3hRbk1QNFJ3ZDd4aUd4a1IwQlkxYVZScFpmY3pwLWw3aElSVmJ1M0NPTjhkOFR6RkJmNS1wQU5jOFQ5Q2VVMjdGOFdLdkR4dC1VN0VfLU1mdEF6eGpIMFZ3?oc=5"
+        }
+      ]
+    },
     {
       "name": "Takota Coffee",
       "neighborhood": "",
@@ -403,30 +420,6 @@
           "verdict": "Best new restaurants list",
           "date": "2026-11-30",
           "url": "https://www.oregonlive.com/dining/2026/11/portlands-bar-nouveau-named-one-of-americas-best-new-restaurants.html"
-        }
-      ]
-    },
-    {
-      "name": "Oak Union Brewing Timber Hall",
-      "neighborhood": "Milwaukie",
-      "cuisine": "",
-      "price": "",
-      "opened": "empty",
-      "summary": "Opens Timber Hall in Milwaukie.",
-      "reviews": [
-        {
-          "outlet": "newschoolbeer.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRzJqZ3FaTnFnM3o0a0pvdVBkaXk2M1FnMWpINzRkRWxFdUZXdjlibklRSGFocDdzNVBfTjRnQTAtWTJ0UHMzX25udjRvcWozeXdEaXAySEh1UVI3S3hGYjgzeXVhd2tkSk5ZdXR5d2laSVJsLVRXeWhOVU5mNDB3MEFFcmJHSXZkQ2FBeHoxV0p6cEtkeVR1aWN2d2publNnbHBGaFFvMkF0Y2VCVFdkRFNSU3U?oc=5"
-        },
-        {
-          "outlet": "OregonLive.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN0UyYUNnd3Z0ei1XUTNjZUFULUtIVTZDeTR4eDJHbDVabTRqVXJtMFJMeDZzLUlvWjkzUDczMUhiX3ZPZ1NrZXpoMGtfaVk4UWh1Y0tYMS1YdC1nSVVvOHVDbzdHQWNxbHJyQVNTTUdPcGxEVzlvR2xQb3hYTDEtcEhDR0Q5MkZaOEdiVUtkUU10UkxTUzVCdGRjbWdlcEFOYWdJblg3eVNvU2RzZXc?oc=5"
         }
       ]
     }

@@ -1,34 +1,6 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "deals": [
-    {
-      "title": "Barnes & Noble 50% off Criterion Collection sale (4K UHD included)",
-      "store": "Barnes & Noble",
-      "detail": "Half-off Criterion sale on 4K UHD, Blu-ray and DVD through Dec. 6, per Popular Science. 4K picks it names: The Princess Bride, No Country for Old Men and Blue Velvet $24.99 each; Seven Samurai 4K $29.99; Wes Anderson Archive 4K set $249.99. Dealnews adds that most single 4K titles land at $25, including Harold and Maude and The Right Stuff. ComicBook.com also lists the sale through Dec. 6, with the Complete Kubrick 4K Collection at $299.99.",
-      "ends": "2026-12-06",
-      "url": "https://www.popsci.com/gear/barnes-noble-criterion-collection-sale-november-2026/"
-    },
-    {
-      "title": "Starship Troopers: 20th Anniversary",
-      "store": "Walmart",
-      "detail": "$13.65 (4K Ultra HD + Blu-ray + Digital HD)",
-      "ends": "2026-12-06",
-      "url": "https://slickdeals.net/f/20483808-starship-troopers-20th-anniversary-4k-ultra-hd-blu-ray-digital-hd-13-67-walmart-com"
-    },
-    {
-      "title": "The Muppets Take Manhattan",
-      "store": "Amazon",
-      "detail": "$19.20 (4K Ultra HD + Blu-ray + Digital)",
-      "ends": "2026-12-06",
-      "url": "https://slickdeals.net/f/20481117-the-muppets-take-manhattan-4k-ultra-hd-blu-ray-digital-4k-blu-ray-digital-19-19-amazon-com"
-    },
-    {
-      "title": "Best Buy Cyber Week deals on 4K movies",
-      "store": "Best Buy",
-      "detail": "Best Buy's 4K movie listings carry a 'Cyber Week Deal' filter and a banner saying Cyber Week deals end Dec. 6, limited quantities. Prices vary by title, so filter the search to Cyber Week deals.",
-      "ends": "2026-12-06",
-      "url": "https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&st=4k+movie"
-    },
     {
       "title": "Criterion Collection 50% off at Amazon (4K UHD included)",
       "store": "Amazon",
@@ -114,81 +86,39 @@
       "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
     },
     {
-      "title": "The Killer's Game: Amazon Exclusive SteelBook",
+      "title": "Warner Bros. 4K Digital Movie Sale",
+      "store": "VUDU/Fandango at Home",
+      "detail": "5 qualifying digital films for $10",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20474082-warner-bros-oh-what-4k-fun-digital-sale-5-for-10-superman-2025-the-batman-blazing-saddles-one-battle-after-another-mickey-17-constantine-seven-more"
+    },
+    {
+      "title": "The Killer's Game: Amazon Exclusive SteelBook (2024)",
       "store": "Amazon",
-      "detail": "$7.49 (4K + Blu-ray + Digital)",
+      "detail": "$7.49 for 4K + Blu-ray + Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20467389-7-49-the-killer-s-game-amazon-exclusive-steelbook-4k-ultra-hd-blu-ray-digital-at-amazon"
     },
     {
-      "title": "Wayne's World: 30th Anniversary",
+      "title": "Wayne's World: 30th Anniversary (1992)",
       "store": "Amazon",
-      "detail": "$11.02 (4K UHD Blu-ray + Digital)",
+      "detail": "$11.02 for 4K UHD Blu-ray + Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20460054-11-02-wayne-s-world-30th-anniversary-1992-4k-uhd-blu-ray-digital-at-amazon"
     },
     {
       "title": "Rudolph the Red-Nosed Reindeer",
       "store": "Amazon",
-      "detail": "$9.99 (4K Ultra HD + Blu-ray + Digital)",
+      "detail": "$9.99 for 4K Ultra HD + Blu-ray + Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20459769-rudolph-the-red-nosed-reindeer-4k-ultra-hd-blu-ray-digital-4k-9-99-free-shipping-w-prime-or-on-35"
     },
     {
-      "title": "Ghostbusters: Frozen Empire",
-      "store": "Amazon",
-      "detail": "$14.12 (4K Ultra HD + Blu-ray + Digital)",
+      "title": "Dynasties (4K Ultra HD + Blu-ray)",
+      "store": "Amazon.com",
+      "detail": "66% off",
       "ends": null,
-      "url": "https://slickdeals.net/f/20453406-14-12-ghostbusters-frozen-empire-4k-ultra-hd-blu-ray-digital-4k-at-amazon"
-    },
-    {
-      "title": "Chernobyl",
-      "store": "Amazon",
-      "detail": "$15.99 (4K UHD + Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20452686-chernobyl-4k-uhd-15-99-amazon-com"
-    },
-    {
-      "title": "The Lord of the Rings Trilogy Extended Editions",
-      "store": "GRUV Entertainment via eBay",
-      "detail": "$49.99 (4K UHD Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20450220-the-lord-of-the-rings-trilogy-extended-editions-4k-uhd-blu-ray"
-    },
-    {
-      "title": "Predator 4-Movie Collection",
-      "store": "Amazon",
-      "detail": "$28.48 (4K Ultra HD + Blu-ray + Digital)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20444670-28-48-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-at-amazon"
-    },
-    {
-      "title": "Barnes & Noble OCN Distribution sale: 50% off (4K UHD included)",
-      "store": "Barnes & Noble",
-      "detail": "Half off more than 600 OCN Distribution films on Blu-ray and 4K Ultra HD, free shipping on $60+, per Dealnews. Dealnews didn't name specific 4K discs or confirm an end date, so check the sale page for the 4K editions.",
-      "ends": null,
-      "url": "https://www.dealnews.com/Barnes-Noble-OCN-Distribution-Blu-ray-4-K-Ultra-HD-Deals-50-off-free-shipping-w-60/22458465.html"
-    },
-    {
-      "title": "Amazon 3 for $33 4K Blu-rays",
-      "store": "Amazon",
-      "detail": "Slickdeals post from Nov. 29 for a 3-for-$33 4K deal at Amazon, naming E.T., The Thing and 2 Fast 2 Furious; the same roundup lists Candyman 4K at $18.99 and Get Out 4K at $14.24. The end date wasn't stated, so check that the promotion still shows on the product page.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
-    },
-    {
-      "title": "Blade Runner: The Final Cut (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "4-disc 4K UHD and Blu-ray set for $12.99, posted on Slickdeals Nov. 24.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20390931-blade-runner-final-cut-4k-uhd-bd-4-disc-set-for-12-99-at-amazon"
-    },
-    {
-      "title": "Gremlins (4K Ultra HD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$9.99 with free shipping on Prime or $35+ orders, posted on Slickdeals Nov. 24.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20384616-gremlins-4k-ultra-hd-blu-ray-9-99-free-s-h-w-prime-or-35"
+      "url": "https://moviesonsale.net/deals/4k-uhd"
     }
   ],
   "upcoming": [

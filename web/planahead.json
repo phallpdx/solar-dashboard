@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -96,20 +96,32 @@
       ]
     },
     {
-      "title": "Barnes & Noble Criterion 50% off sale (through Dec 6)",
-      "kind": "Buy",
-      "action": "Buy Criterion 4K wish-list titles now, online or in store; the sale ends Dec 6.",
-      "starts": null,
-      "by": "2026-12-06",
-      "why": "Criterion says all in-stock discs are half off at B&N through Dec 6; B&N notes it doesn't combine with the Premium Member discount.",
+      "title": "Christmas Ships Parade on the Columbia and Willamette (through Dec 20)",
+      "kind": "Book",
+      "action": "Pick a night from the official 2026 schedule and, if you want a waterfront table, book a riverside restaurant ahead; viewing from docks and riverbanks is free.",
+      "starts": "2026-12-03",
+      "by": "2026-12-20",
+      "why": "The volunteer-run parade sails nightly through mid-December with a combined-fleet run from RiverPlace Marina to Lake Oswego listed for Dec 19; weather can cancel runs, so check the schedule before heading out.",
       "sources": [
         {
-          "name": "Criterion on X",
-          "url": "https://x.com/Criterion/status/2118728293608493316"
+          "name": "Christmas Ships Parade schedule",
+          "url": "https://www.christmasships.org/parade-schedule"
         },
         {
-          "name": "Barnes & Noble Criterion page",
-          "url": "https://www.barnesandnoble.com/collections/movies-tv/the-criterion-collection"
+          "name": "Christmas Ships: Columbia fleet run to Vancouver and Hayden Bay",
+          "url": "https://www.christmasships.org/parade-schedule/thursday-124-mjamesgleason-haydenbay-mekt3-thb8g"
+        },
+        {
+          "name": "Carnifest: Portland Christmas Ships Parade 2026",
+          "url": "https://www.carnifest.com/portland-christmas-ships-parade-2026/"
+        },
+        {
+          "name": "Yopki: RiverPlace Marina meet and greet (Dec 19, 2026)",
+          "url": "https://yopki.com/explore/us/or/portland/events/meet-greet-at-riverplace-marina-christmas-ships-parade-12-19-26"
+        },
+        {
+          "name": "KATU: Annual Christmas Ships parade sets sail",
+          "url": "https://katu.com/news/local/annual-christmas-ships-parade-sets-sail"
         }
       ]
     },
@@ -144,28 +156,6 @@
       ]
     },
     {
-      "title": "Epic Pass goes off sale Dec 6",
-      "kind": "Deadline",
-      "action": "Buy by Sun, Dec 6 if you want an Epic Pass this season; after that it isn't sold for 2026/27.",
-      "starts": null,
-      "by": "2026-12-06",
-      "why": "Vail Resorts' Nov 16 release says Dec 6 is the last chance to buy an Epic Pass for 2026/27, and OnTheSnow says prices rise until then.",
-      "sources": [
-        {
-          "name": "Vail Resorts release via Finviz",
-          "url": "https://finviz.com/news/423328/how-to-save-on-your-ski-season-before-epic-passes-go-off-sale-december-6"
-        },
-        {
-          "name": "Vail Resorts release via Webull",
-          "url": "https://www.webull.com/news/15934282987455488"
-        },
-        {
-          "name": "OnTheSnow Epic Pass buyer's guide",
-          "url": "https://www.onthesnow.com/news/buyers-guide-epic-pass"
-        }
-      ]
-    },
-    {
       "title": "The Sound of Music, Keller Auditorium (May 2027)",
       "kind": "Tickets",
       "action": "Single tickets go on sale Mon, Dec 7 at 10 a.m. PT; buy face value through Broadway in Portland or Portland'5 rather than resale.",
@@ -188,6 +178,20 @@
       ]
     },
     {
+      "title": "Forrest Frank presales",
+      "kind": "Tickets",
+      "action": "Presale starts",
+      "starts": "2026-12-09",
+      "by": null,
+      "why": "Jesus Generation tour",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
+        }
+      ]
+    },
+    {
       "title": "Ikon Pass final sales window",
       "kind": "Deadline",
       "action": "Buy by Dec 10 if you want an Ikon Pass this season; check the current price on ikonpass.com.",
@@ -206,32 +210,16 @@
       ]
     },
     {
-      "title": "Christmas Ships Parade on the Columbia and Willamette (through Dec 20)",
-      "kind": "Book",
-      "action": "Pick a night from the official 2026 schedule and, if you want a waterfront table, book a riverside restaurant ahead; viewing from docks and riverbanks is free.",
-      "starts": "2026-12-03",
-      "by": "2026-12-20",
-      "why": "The volunteer-run parade sails nightly through mid-December with a combined-fleet run from RiverPlace Marina to Lake Oswego listed for Dec 19; weather can cancel runs, so check the schedule before heading out.",
+      "title": "Forrest Frank tickets",
+      "kind": "Tickets",
+      "action": "On sale",
+      "starts": "2026-12-11",
+      "by": null,
+      "why": "Jesus Generation tour",
       "sources": [
         {
-          "name": "Christmas Ships Parade schedule",
-          "url": "https://www.christmasships.org/parade-schedule"
-        },
-        {
-          "name": "Christmas Ships: Columbia fleet run to Vancouver and Hayden Bay",
-          "url": "https://www.christmasships.org/parade-schedule/thursday-124-mjamesgleason-haydenbay-mekt3-thb8g"
-        },
-        {
-          "name": "Carnifest: Portland Christmas Ships Parade 2026",
-          "url": "https://www.carnifest.com/portland-christmas-ships-parade-2026/"
-        },
-        {
-          "name": "Yopki: RiverPlace Marina meet and greet (Dec 19, 2026)",
-          "url": "https://yopki.com/explore/us/or/portland/events/meet-greet-at-riverplace-marina-christmas-ships-parade-12-19-26"
-        },
-        {
-          "name": "KATU: Annual Christmas Ships parade sets sail",
-          "url": "https://katu.com/news/local/annual-christmas-ships-parade-sets-sail"
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
         }
       ]
     },

@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "shows": [
-    {
-      "artist": "Behind The Scene with The Christopher Brown Quartet",
-      "kind": "Local",
-      "date": "2026-12-06",
-      "time": "01:00 pm",
-      "venue": "The 1905",
-      "price": null,
-      "what": "A jazz workshop and concert for teenage musicians.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
-    {
-      "artist": "JUNE MCDOOM",
-      "kind": "Local",
-      "date": "2026-12-06",
-      "time": "8:00 pm",
-      "venue": "Soul'd Out Presents",
-      "price": null,
-      "what": "A performance by June McDoom.",
-      "tickets": "https://www.jacklondonrevue.com/tm-event/june-mcdoom/",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.jacklondonrevue.com/tm-event/june-mcdoom/"
-        }
-      ]
-    },
     {
       "artist": "Glenn Miller Orchestra: In the Christmas Mood",
       "kind": "Big band",
@@ -118,6 +86,22 @@
         {
           "name": "Eventworld ticket listing",
           "url": "https://www.eventworld.com/mark-guiliana-portland-tickets-12-11-2026/event/512087"
+        }
+      ]
+    },
+    {
+      "artist": "Zach Connolly Quartet - 'Season's Greetings'",
+      "kind": "Local",
+      "date": "2026-12-11",
+      "time": "06:30 PM",
+      "venue": "The 1905",
+      "price": "$25",
+      "what": "A holiday set featuring jazz vocalist Zach Connolly.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
         }
       ]
     },

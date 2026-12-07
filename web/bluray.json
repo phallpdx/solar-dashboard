@@ -87,31 +87,52 @@
     },
     {
       "title": "Warner Bros. 4K Digital Movie Sale",
-      "store": "VUDU/Fandango at Home",
-      "detail": "5 qualifying digital films for $10",
+      "store": "Fandango At Home",
+      "detail": "Select digital films 5 for $10",
       "ends": null,
       "url": "https://slickdeals.net/f/20474082-warner-bros-oh-what-4k-fun-digital-sale-5-for-10-superman-2025-the-batman-blazing-saddles-one-battle-after-another-mickey-17-constantine-seven-more"
     },
     {
       "title": "The Killer's Game: Amazon Exclusive SteelBook (2024)",
       "store": "Amazon",
-      "detail": "$7.49 for 4K + Blu-ray + Digital",
+      "detail": "$7.49 includes 4K Ultra HD, Blu-ray and Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20467389-7-49-the-killer-s-game-amazon-exclusive-steelbook-4k-ultra-hd-blu-ray-digital-at-amazon"
     },
     {
       "title": "Wayne's World: 30th Anniversary (1992)",
       "store": "Amazon",
-      "detail": "$11.02 for 4K UHD Blu-ray + Digital",
+      "detail": "$11.02 for 4K UHD Blu-ray and Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20460054-11-02-wayne-s-world-30th-anniversary-1992-4k-uhd-blu-ray-digital-at-amazon"
     },
     {
       "title": "Rudolph the Red-Nosed Reindeer",
       "store": "Amazon",
-      "detail": "$9.99 for 4K Ultra HD + Blu-ray + Digital",
+      "detail": "$9.99 includes 4K Ultra HD, Blu-ray and Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20459769-rudolph-the-red-nosed-reindeer-4k-ultra-hd-blu-ray-digital-4k-9-99-free-shipping-w-prime-or-on-35"
+    },
+    {
+      "title": "Starship Troopers: 20th Anniversary",
+      "store": "Walmart",
+      "detail": "$13.65 (4K Ultra HD + Blu-ray + Digital HD)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20483808-starship-troopers-20th-anniversary-4k-ultra-hd-blu-ray-digital-hd-13-67-walmart-com"
+    },
+    {
+      "title": "The Muppets Take Manhattan",
+      "store": "Amazon",
+      "detail": "$19.19 (4K Ultra HD + Blu-ray + Digital)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20481117-the-muppets-take-manhattan-4k-ultra-hd-blu-ray-digital-4k-blu-ray-digital-19-19-amazon-com"
+    },
+    {
+      "title": "Gattaca",
+      "store": "Amazon",
+      "detail": "$14.95 (4K Ultra HD + Blu-ray + Digital)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20480487-gattaca-4k-blu-ray-digital-14-95-amazon-com"
     },
     {
       "title": "Dynasties (4K Ultra HD + Blu-ray)",

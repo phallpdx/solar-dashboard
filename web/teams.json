@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-07",
-  "updated_at": "2026-12-07T08:35:53Z",
+  "updated_at": "2026-12-07T10:26:39Z",
   "teams": {
     "blazers": {
       "mood": "Mixed frustration",
-      "pulse": "Fans are encouraged by the 15-8 record under Micah Nori. However, poor shooting and an NBA Cup loss to Memphis caused disappointment.",
+      "pulse": "Fans are encouraged by the 15-8 record under Micah Nori. However, poor three-point shooting and an NBA Cup loss to Memphis caused disappointment.",
       "storylines": [
         "Team holds a 15-8 record",
         "NBA Cup quarterfinals loss to Grizzlies",
-        "Poor three-point shooting issues"
+        "Jrue Holiday out with shoulder soreness"
       ],
       "sources": [
         {
@@ -33,9 +33,7 @@
       "mood": "Reflective and transitioning",
       "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is on academy talent and roster changes.",
       "storylines": [
-        "Reviewing the 2026 season performance",
-        "Academy players earning professional contracts",
-        "Timbers2 playoff loss to Ventura County FC"
+        "Reviewing 2026 season performance"
       ],
       "sources": [
         {
@@ -57,10 +55,10 @@
       ]
     },
     "f1": {
-      "mood": "bittersweet and controversial",
-      "pulse": "Fans are reacting to Verstappen's win and McLaren losing P3 due to a penalty. There is debate regarding steward decisions and 2027 championship odds.",
+      "mood": "Mixed and contentious",
+      "pulse": "Fans are reacting to Verstappen's victory and McLaren losing third place. Controversy surrounds Lando Norris's post-race penalty.",
       "storylines": [
-        "Verstappen wins Abu Dhabi Grand Prix",
+        "Max Verstappen wins Abu Dhabi Grand Prix",
         "Red Bull secures P3 in Teams' Championship",
         "McLaren loses P3 after Norris penalty",
         "Haas finishes P7 in standings"
@@ -85,13 +83,12 @@
       ]
     },
     "ducks": {
-      "mood": "Optimistic but critical",
-      "pulse": "Fans are excited about volleyball's tournament success. However, there is significant concern regarding the offensive line's performance.",
+      "mood": "Anticipatory and reflective",
+      "pulse": "Fans are looking ahead to the Alamo Bowl after a ranked season. There is also discussion regarding offensive line improvements via the transfer portal.",
       "storylines": [
         "Ducks face Houston in Valero Alamo Bowl",
         "Ranked 17th by CFP committee",
-        "Offensive line identified as most problematic unit",
-        "Tae Walden Jr. signed for 2027 class"
+        "Offensive line identified as problematic unit"
       ],
       "sources": [
         {
@@ -114,11 +111,10 @@
     },
     "niners": {
       "mood": "Optimistic and focused",
-      "pulse": "Fans are excited after defeating the Giants. The team is chasing the No. 1 seed.",
+      "pulse": "Fans are celebrating a road win against the Giants and Purdy's new baby. They are eyeing the NFC West title and top seed.",
       "storylines": [
-        "Beat Giants 33-23 to chase No. 1 seed",
+        "Defeated New York Giants 33-23",
         "Malik Mustapha has a broken forearm",
-        "Deebo Samuel and Dominick Puni were inactive",
         "Next game against Los Angeles Chargers"
       ],
       "sources": [

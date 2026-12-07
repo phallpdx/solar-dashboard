@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-07",
-  "updated_at": "2026-12-07T08:41:16Z",
+  "updated_at": "2026-12-07T10:29:29Z",
   "analysis": {
     "headline": "US stocks fell as AI concerns and Nvidia scrutiny weighed on markets.",
     "summary": "Stocks declined across the board led by Nasdaq's drop amid AI worries. Treasury yields fell while oil prices rose significantly. Gold increased in value despite a yearly decline. Bitcoin saw gains during the session.",
@@ -50,6 +50,12 @@
     "by": "local model",
     "items": [
       {
+        "title": "Helix Exploration Shares Rise 15% as Ollie #1 Well Flows Helium and Hydrogen",
+        "date": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNVpBVHY2ckh3VkFqS2VJUGdvOHc4XzduUkY2Q2huZGVQN0pUZWNsWjA1M0k0cVk1WHd3NkhhdjBCMm9OaElaOVN3RHhxZnJpbFdPWHZ6RlRRUnoyMmhYS1JIaTZxNnVlNGx5aUVkYWdZbFhJb2RwdDhXN3JlU2k5TFVFdjhvU205eTJaWkM0UnZ3TUVYbEZCRGJFeUY1Tjc4eDBSTw?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
         "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
         "date": "2026-12-05",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5",
@@ -68,12 +74,6 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Pulsar Helium, Inc. (TSXV:PLSR) Cools Slightly as Topaz Production Well Planning and Widening Losses Frame the Minnesota Story",
-        "date": "2026-11-27",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX0l3a00zdXNUakt2bWdPSmNmeEtlYVh1NXJqN3Q4b0ZBVmxlSlVCdmUyM21pSVVGZEdyMzFya3ZPeGxzNEgxUnRrZ2NZNkE3a0FDakIteXR3akV3WUV5TFlwUnVhaW5QZGVYZkhVcVhTazd3bm1OZjVFYWl3bDdmUXNtdmpjTnNNVHY5a0VMYzlHU2pYaVJnTkNaV0dvT1dLa2VsdXQ0R2ZyQVhvQmUyNWZnekpZVzVkbmZXOVd0eEZzeWc5TjBQMWhNcnc4aHI4NlFpSlNhMnBaa3hPbEJWMlZYbFE3UEE?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
         "title": "Helium Evolution Reports Third Quarter 2026 Results and Provides Development Update",
         "date": "2026-11-24",
         "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRnk1N1VsMGE4M3BTNHBxVk9HbXdqbHhKSkkyLUdBejdMYVlUZkM5ejRYYVUyRERoUVBDc2MxVVNSSlpBcGEzcmVJQkZnLU9PZGNxR1dwYzVNN0tfb3dHcnFFck1XUkhqdGlmQWM4eEdPY1piZ1ZRX2s5LUlrQTBpVFBfQ2QzdWFud0NEM19lX2FoSkhkRy1LZVRoZFNyY2NGRFRDTDRPVFB4RWp5MGFucThuWHZoY002cU56ZVRJSXBIYnBYTmsxeC1Xb1Y0TEFYZWF0NnpWaER4d3FzWUdLMmRMMmc4TU9PQzR3LU9SRlBWMkJxYzB5aEtJZVc3Q19sLVpHU09fZ052MkhBWkNKODJhTXBYQQ?oc=5",
@@ -83,7 +83,7 @@
   },
   "realestate": {
     "headline": "The Portland metro housing market is balanced with steady prices and a slower pace.",
-    "summary": "Median sale price was $545,000 in October 2026. Closed sales fell 21.5% year over year. Inventory rose to 4.3 months from 3.1.",
+    "summary": "Median sale price was $545,000 in October 2026, up 0.9% year-over-year. Closed sales fell 21.5% and pending sales dropped 20.2%. Inventory increased to 4.3 months from 3.1 last fall.",
     "sources": [
       {
         "name": "Web search: Portland housing data",
@@ -107,12 +107,6 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
-        "date": "2026-12-07",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
         "title": "Today’s home equity loan and HELOC rates, Dec. 7, 2026",
         "date": "2026-12-07",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81dzRvWFRleURHLVpZMHJud0RsYTNtWTMtcDRwMjdvU2tSZm1WQ0ZId05sMGVxanBWV1FuNG4zcWZyQXBYUzRVSllETFdfNExpTm45Z0l2TGlqZXl6Ujk1QzdQX1NyZGI2?oc=5",
@@ -129,6 +123,12 @@
         "date": "2026-12-06",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNm4wUU44NzhUbl90dzl4Vzc3bkFESFhPUWZ0dzBOTkl1VnJCbE5yYTh2bDFvLUxxaEs2cG5wTlBXVFlLbTNpcGZmS25ndFhBRVZBRWkyaGxqbkZCOXVYdzRkTjdjNHc2bDl1a3YyVDBFREF3Qm9zMldVdmxWZVN6OGNB?oc=5",
         "source": "Google News: Portland housing"
+      },
+      {
+        "title": "Mortgage and refinance interest rates today, Sunday, December 6, 2026: Purchase and refinance rates up significantly from last week",
+        "date": "2026-12-06",
+        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOaVNpckJ6TzNCa2dnY2x1STYySXNsV3QyYzhCb0dGTzR5ZWdLdGFTUEdENVpielNwN2cxTFloOHU2LW14Szl2V09JVGVYbUpOZm9SUmpDQW1IaU8tTjR0a2JVbmd0OVZhdkU5bWwwdnBxempPMmZTNi1CN1UxNTBXZTd5dm5vcXVlT2o2aWFXclJ6N2FIblh1aGFfMk1od3pzZzE5UV90dFJyTER4R0NYemlEdUl0QlQ2bVBMRS1MRG5EeS1hUV94NU9hVGdXS0NxWnJxQ3VvSTN5TkNad3liUWJKV3VvMUxMSnk2ZXpHdEp5ZWw3RXNPSVk2T09YLURVa3hEQVBTNUNtdDBUWm53WmtxN0c5cWZDeTQxVUk5SV9wOTI3akozZ1dXSQ?oc=5",
+        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
@@ -156,7 +156,7 @@
       {
         "label": "Closed sales (Portland metro, October)",
         "value": "1,622",
-        "change": "-21.5% vs a year ago",
+        "change": "-21.5% from October 2025",
         "source": "www.noradarealestate.com",
         "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent"
       }

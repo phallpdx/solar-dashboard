@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "releases": [
+    {
+      "artist": "Sallie Ford & the Sound Outside",
+      "title": "Untitled",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Reunion of Sallie Ford and the Sound Outside.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc0Y3QkJ2WnVkbUx2QWhZdU80VGFDS2xKdGM1M2JfVV8wS18wM3VFYXdJMGpXMmc1X3oxdkluNmVJRFVrZldrMWNxTE93cnpHT0xSX21aSmMyeHNuMEhoQ1BoenZ5bGVCLU1rekRZeGtUN2I0b0w4MjVFLTVwQ2plQUJhaG5hdDZ1djBEdDB6Tl9kUHBhMmxaLUo1X3IwdzN4d0FKVkpwQjE3bzJNMHZyTlkxa3VtV1d6aUhaMldiU0dVWHp6UWE2UXA1UnU3N0h6OGg2SkJJNG1UXzN6SWZKbjBhZ3ZZelN5Q2kyLVFlSTVpNHd2dTU3ZTJB?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Liz Harris",
       "title": "Music for Two Films About Water",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlJkWnFjUmRkQVhfQTlSb29rV0c1WkotU0s2NWp6eXRtZ0NVYkxxSHFkWWltaG1VQ3ZjQ3Jvb1VndV9qd3h5d01hblRNcVJOOWFOZW1WQXhKRkZGWUgxc1FFNlV5aThkLVFnZTF0VEQtTWZuVHpmTklqRF9XY25RbDJBY1dNYWxZQk5sdHZwem5aTU1jdlJiNl80b0J5R1U2WXdnUXRCeTc1cWg2M1Vv?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "The Wood Brothers",
-      "title": "Rollin' On",
-      "type": "Album",
-      "local": true,
-      "genre": "Live Album",
-      "label": "",
-      "date": "",
-      "why": "Announced new live album.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52UFFZenMxV2V1NEh3VHRsUkNtRXY5R2FmeWxJUUR3S1c1dEJuVWJLWlJVd0hQSmdOZGl0QnJYb1VfU0R0bjVSbm5tZllubnRweXNsTjJvWDJVTjdmVGtrWUt6MG83ckRWVFRvUHVvRVR3eTA3Q0hqWkFn?oc=5"
         }
       ]
     }

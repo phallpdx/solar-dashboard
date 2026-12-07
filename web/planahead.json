@@ -210,6 +210,20 @@
       ]
     },
     {
+      "title": "Buy Foo Fighters tickets",
+      "kind": "Tickets",
+      "action": "Get tickets",
+      "starts": "2026-12-10",
+      "by": null,
+      "why": "Providence Park show",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTFSSUhOeTRrMkhGTXplY295WTN3d0RhNVFOanNYanlES2ZwSXBVMXRDWV9KMC0xc1dWWUk2QkVOcW4xMHhMMzBNXzJPN3pDdUlUN2RkM1Ztb2F0cmVfRWJhM0UzUGFmV3ZhdE4xNVB2b2JKemQ1VXduZUpRbkh2UVFVeVRJLTZSNzMzNUdFMWNfdw?oc=5"
+        }
+      ]
+    },
+    {
       "title": "Forrest Frank tickets",
       "kind": "Tickets",
       "action": "On sale",

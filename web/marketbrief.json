@@ -1,49 +1,30 @@
 {
   "updated": "2026-12-08",
-  "updated_at": "2026-12-08T08:40:01Z",
+  "updated_at": "2026-12-08T10:25:03Z",
   "analysis": {
-    "headline": "Major indices declined as tech stocks faced volatility amid AI concerns.",
-    "summary": "Stocks fell led by a Nasdaq plunge after Nvidia shares dropped. Treasury yields decreased while oil prices rose significantly this year. Gold saw a slight gain despite a yearly decline. Bitcoin bounced higher despite being down for the year.",
+    "headline": "Major indices fell as tech concerns and Nvidia-related news weighed on markets.",
+    "summary": "Stocks declined with Nasdaq leading losses due to AI slowdown warnings and Nvidia controversies. Treasury yields fell while oil prices rose slightly. Gold and Bitcoin both saw gains despite long-term downward trends.",
     "sources": [
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlZvQnkta2NVaUs4NWg2cGRfUVFmS2ZteXI5bUxfTTJVLVFfeURlcmZENWJDaDRXbUtqMGxPMmR1V3BaRUs5OHhldHdoN2plT2VRWDJ5VjBpREoxSjhjSFlwUkRIV0RCQ1U4MFl4R2VMeVkza2llbzhuQnAwdU5ETnF6dXJGT0U?oc=5"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVV3eUZMNjRxRHFhVEMtYlFsM0dpR0hsdHdBbzluRUZCWktueVNTcUdwLVRoZUNYS01obHVkVEtQRXl0TTBCcEFUemY2VGNTUnhFSG9WZWZibmRhTVExMmFDanNaZTNlSUlxeEdES21CdHRKeHV6aFFoOEZuQzRMN1dMN1RhWkN2UDRfZVBUNGNBQ28?oc=5"
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa0N2ZDlaXzhxbU9qejlkdUVNUkZWQ2d4TFlDMTdkN0dOUV9RSUR5V1R5R2I3X1NwckxIeHJmUkRyVGFCV2drUHdLeV9BcERuNVdzejBVbW9vRzZfVzlCVWpKNENFVHVMTnpGbkJtS1k4TnJoSkVGQ3k3TjZnZHE2OGdnSTBtem5pUXdhWkc2STc4UVo4dGI1TE03Y0FsQUZzcTVKOGNvN0NaejNVb3RQeTJMNUVTa21vb293UVpUSWhXSkx4RGxFdw?oc=5"
-      },
-      {
-        "name": "Federal Reserve: December 2026 calendar",
-        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
-      },
-      {
-        "name": "Guggenheim Investments: 2026 U.S. Economic Calendar",
-        "url": "https://www.guggenheiminvestments.com/services/advisor-resources/us-economic-calendar"
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObUhVYnRjUmhpbVJMRE5uRWNHZkNfRDZndWtkUUVUMm9GTUxGSXlPcUNuOHdiT28wZWJvOWl3ZUJuR2R4SktDa2gzWUU4T3RrN0pWRmQ3VVJwNi03LUxpT1NUQ24wZTlsdi1seDVMV1o0eGZZeWRwS3hWMkMzWG94emNRa0xfMlBjQnBSZ25GTWlYVEU?oc=5"
       }
     ],
     "by": "local model",
-    "session": "2026-12-04",
+    "session": "2026-12-07",
     "drivers": [
-      "Nvidia share price drop",
-      "AI-related stock caution"
+      "Nvidia CEO controversy and earnings report delays",
+      "AI slowdown warnings and tech sector concerns"
     ],
-    "watch": [
-      "Fed policy meeting Tuesday and Wednesday (Dec. 8–9), with the rate decision, new economic projections and a press conference on Wednesday, per the Federal Reserve's calendar.",
-      "November consumer price index (CPI) inflation report due Thursday, Dec. 10, at 8:30 a.m. Eastern, per Guggenheim's 2026 U.S. economic calendar."
-    ]
+    "watch": []
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier could be located in Swift Current. Global helium shortages are noted.",
+    "summary": "The company brought Canada's largest helium field online in Saskatchewan. A new purification facility opened in southwest Saskatchewan. Swift Current could host a $100 million helium liquefier. Global helium supply is tightening.",
     "sources": [
       {
         "name": "Google News: North American Helium",

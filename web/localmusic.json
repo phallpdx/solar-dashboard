@@ -2,6 +2,86 @@
   "updated": "2026-12-08",
   "releases": [
     {
+      "artist": "The Delines",
+      "title": "The Killing of a Motel Maid",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Announces release date for new album.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlJkWnFjUmRkQVhfQTlSb29rV0c1WkotU0s2NWp6eXRtZ0NVYkxxSHFkWWltaG1VQ3ZjQ3Jvb1VndV9qd3h5d01hblRNcVJOOWFOZW1WQXhKRkZGWUgxc1FFNlV5aThkLVFnZTF0VEQtTWZuVHpmTklqRF9XY25RbDJBY1dNYWxZQk5sdHZwem5aTU1jdlJiNl80b0J5R1U2WXdnUXRCeTc1cWg2M1Vv?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "The Decemberists",
+      "title": "I'll Be Your Girl",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Album review.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaVNqTm9BWkh0cnlzNTBFTXNrMFBJc1BmOW5SWG52YlF5b2lLSy1QMjNPT2htTnk0MWFBSS1oVGtQWFBqQzdfU0JDdUxMOHAtU1dPX1ptWHdJanVjMlJGcXpBb0hGaXpFak5FWEtiQ1h6clAycS1Vb3NSWUFIRGZxa2xRb05scWNqelE?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "Loveletters",
+      "title": "Untitled Album",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Review of album.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDAyRzNKcXBhNE5uQkRWVUpxWnhLN3dYLXBaX2hMbXpsSV92Rzc0TzQzdlI5SXlqNk1ZLXBqdWIybm0tQ1JDTmFzY2FxUzJzRmhvMXVZY2F0ck82Z1pkSEgtY042dkoyd1hYRlJKQnFJV3RkM0RNVThRcV9jb2Z2bVB3N0hJc04yMldFLWFSTlFxc1JobE1pS25nX1YyOGhENUpHdXV4RDJlTmJjUDlidkdoVHJXeVV3NnVpRTdfUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "Reiyo the Giant",
+      "title": "Untitled Album",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Review of album.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDAyRzNKcXBhNE5uQkRWVUpxWnhLN3dYLXBaX2hMbXpsSV92Rzc0TzQzdlI5SXlqNk1ZLXBqdWIybm0tQ1JDTmFzY2FxUzJzRmhvMXVZY2F0ck82Z1pkSEgtY042dkoyd1hYRlJKQnFJV3RkM0RNVThRcV9jb2Z2bVB3N0hJc04yMldFLWFSTlFxc1JobE1pS25nX1YyOGhENUpHdXV4RDJlTmJjUDlidkdoVHJXeVV3NnVpRTdfUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "artist": "Saba Lou",
+      "title": "Untitled Album",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Review of album.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDAyRzNKcXBhNE5uQkRWVUpxWnhLN3dYLXBaX2hMbXpsSV92Rzc0TzQzdlI5SXlqNk1ZLXBqdWIybm0tQ1JDTmFzY2FxUzJzRmhvMXVZY2F0ck82Z1pkSEgtY042dkoyd1hYRlJKQnFJV3RkM0RNVThRcV9jb2Z2bVB3N0hJc04yMldFLWFSTlFxc1JobE1pS25nX1YyOGhENUpHdXV4RDJlTmJjUDlidkdoVHJXeVV3NnVpRTdfUQ?oc=5"
+        }
+      ]
+    },
+    {
       "artist": "Nasalrod",
       "title": "old FEAR song",
       "type": "Single",
@@ -302,86 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHFFZldEaXFQR2JXNU5DbFFqM1J6cURUVlFMcHNSOWdLR1ItVHpQMS1FbzlBcHdjN3dZR3VmMV96d2Zab1JtcW5qbnpXYUhBb0lVNXprWHd5a2ZCZ2ZWV0NGV043RDUwTWJ0Tm0xbUw0SU5LTlk3eTByd3lTN2JzU1F6MDZ2a3ItT2xueE1Mbk5tOXBJ?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Kisser",
-      "title": "double single",
-      "type": "Single",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Release double single and sign to labels.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQakNWVldHMzk0THpVM0oyV1FYTHptYjNlSnV2bnE3SnpWenVqWXR0RlowSGk1RnV6WFdkMURKd0tJOWRhS1ljclpTZlhMTmwyX0JDZEZnc04wM2lLOUw4RTFObV9uUGRWblV3OHFmWjk2RGkwcEdsTkNVSXpZc1JvVU5YV3Z2SUZRLVlad29uUGVubmZhd0xReVNBZmpCZW1OYWdj?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Cptn Over",
-      "title": "album release",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "Bend Bulletin",
-      "date": "2026-11-21",
-      "why": "Hold album release this Saturday at VTP.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHFFZldEaXFQR2JXNU5DbFFqM1J6cURUVlFMcHNSOWdLR1ItVHpQMS1FbzlBcHdjN3dZR3VmMV96d2Zab1JtcW5qbnpXYUhBb0lVNXprWHd5a2ZCZ2ZWV0NGV043RDUwTWJ0Tm0xbUw0SU5LTlk3eTByd3lTN2JzU1F6MDZ2a3ItT2xueE1Mbk5tOXBJ?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Trio Subtonic",
-      "title": "unnamed album",
-      "type": "Album",
-      "local": true,
-      "genre": "funk/experimental",
-      "label": "",
-      "date": "",
-      "why": "A Portland power trio is releasing an album.",
-      "links": [
-        {
-          "name": "Web search: Portland album releases",
-          "url": "https://the1905.turntabletickets.com/shows/13297/2026-12-12"
-        }
-      ]
-    },
-    {
-      "artist": "MATO",
-      "title": "WHAT.",
-      "type": "Single",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "The show includes the latest single titled WHAT.",
-      "links": [
-        {
-          "name": "Web search: Portland album releases",
-          "url": "https://ma.to/event/album-release-show-05-dec-2026"
-        }
-      ]
-    },
-    {
-      "artist": "Sallie Ford",
-      "title": "Growing Pains",
-      "type": "EP",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Mercury Music Picks item.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc0Y3QkJ2WnVkbUx2QWhZdU80VGFDS2xKdGM1M2JfVV8wS18wM3VFYXdJMGpXMmc1X3oxdkluNmVJRFVrZldrMWNxTE93cnpHT0xSX21aSmMyeHNuMEhoQ1BoenZ5bGVCLU1rekRZeGtUN2I0b0w4MjVFLTVwQ2plQUJhaG5hdDZ1djBEdDB6Tl9kUHBhMmxaLUo1X3IwdzN4d0FKVkpwQjE3bzJNMHZyTlkxa3VtV1d6aUhaMldiU0dVWHp6UWE2UXA1UnU3N0h6OGg2SkJJNG1UXzN6SWZKbjBhZ3ZZelN5Q2kyLVFlSTVpNHd2dTU3ZTJB?oc=5"
         }
       ]
     }

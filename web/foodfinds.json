@@ -1,17 +1,53 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "items": [
     {
-      "name": "Willamette Valley creamery cheese recipes",
-      "maker": "Willamette Valley creamery",
+      "name": "Drawknife bourbon barrel-aged porter",
+      "maker": "Double Mountain Brewery & Cidery (Hood River)",
       "kind": "New product",
-      "what": "goat's sheep's and cow's milk cheeses",
-      "where_to_buy": [],
-      "date": "2026-12-04",
+      "what": "A new winter seasonal for Double Mountain: a 6.8% porter that rested three months in freshly emptied bourbon barrels, with notes of vanilla, caramel, hazelnut and coffee. It joins the returning Fa La La La La Winter Ale, brewed this year with all-Willamette Valley Centennial hops.",
+      "where_to_buy": [
+        {
+          "store": "Double Mountain locations (500ml refillable bottles)",
+          "url": "https://doublemountainbrewery.com/beer/drawknife"
+        }
+      ],
+      "date": "2026-11-12",
       "sources": [
         {
-          "name": "A beloved Oregon creamery closed this year, and its award-winning cheese recipes are for sale",
-          "url": "https://www.oregonlive.com/retail/2026/12/a-prize-winning-oregon-creamery-shut-down-this-year-now-the-property-equipment-and-recipes-are-for-sale.html"
+          "name": "New School Beer + Cider: Double Mountain Brewery introduces new winter seasonal and one returning classic",
+          "url": "https://newschoolbeer.com/home/2026/11/double-mountain-brewery-winter-seasonals"
+        },
+        {
+          "name": "Double Mountain: Drawknife",
+          "url": "https://doublemountainbrewery.com/beer/drawknife"
+        },
+        {
+          "name": "The Full Pint: Double Mountain releases Drawknife and Fa La La La La Winter Ale",
+          "url": "https://thefullpint.com/beer-news/double-mountain-releases-drawknife-and-fa-la-la-la-la-winter-ale/"
+        }
+      ]
+    },
+    {
+      "name": "Espresso Chip and Sugar Cookie ice creams",
+      "maker": "Tillamook County Creamery Association",
+      "kind": "Seasonal",
+      "what": "Tillamook brought back Espresso Chip, which sold out within months of its 2025 debut, timed to National Coffee Day, along with its holiday Sugar Cookie flavor. Both are limited-time 1.5-quart cartons.",
+      "where_to_buy": [
+        {
+          "store": "Grocery stores nationwide (limited time)",
+          "url": null
+        }
+      ],
+      "date": "2026-09-22",
+      "sources": [
+        {
+          "name": "Parade: Tillamook's 'Best Coffee-Flavored Ice Cream on the Market' Is Back, and So Is a Cozy Holiday Favorite",
+          "url": "https://parade.com/food/tillamook-espresso-chip-sugar-cookie-ice-cream-2026"
+        },
+        {
+          "name": "Yahoo: Tillamook's espresso-packed coffee ice cream is back, and so is a cozy holiday favorite",
+          "url": "https://www.yahoo.com/lifestyle/articles/tillamook-espresso-packed-coffee-ice-193300733.html"
         }
       ]
     },
@@ -43,34 +79,6 @@
         {
           "name": "The Oregonian (via Yahoo): Salt & Straw is dropping 7 new flavors for NYT Cooking's big Cookie Week",
           "url": "https://www.yahoo.com/lifestyle/food-drink/articles/salt-straw-dropping-7-flavors-200051818.html"
-        }
-      ]
-    },
-    {
-      "name": "7 new flavors for NYT Cooking's Cookie Week",
-      "maker": "Salt & Straw",
-      "kind": "Seasonal",
-      "what": "Ice cream flavors",
-      "where_to_buy": [],
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "name": "The Oregonian food",
-          "url": "https://www.oregonlive.com/food/2026/11/salt-straw-and-nyt-cooking-just-launched-a-cookie-ice-cream-collaboration.html"
-        }
-      ]
-    },
-    {
-      "name": "Salt & Straw flavors",
-      "maker": "Salt & Straw",
-      "kind": "Seasonal",
-      "what": "7 new flavors for NYT Cooking's Cookie Week",
-      "where_to_buy": [],
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "name": "Salt & Straw is dropping 7 new flavors for NYT Cooking's big Cookie Week",
-          "url": "https://www.oregonlive.com/food/2026/11/salt-straw-and-nyt-cooking-just-launched-a-cookie-ice-cream-collaboration.html"
         }
       ]
     },
@@ -185,10 +193,6 @@
       "where_to_buy": [],
       "date": "2026-11-01",
       "sources": [
-        {
-          "name": "The Unipiper's Whiskey Run, November 1, 2026",
-          "url": "https://unipipersportland.com/"
-        },
         {
           "name": "KOIN: 'Whiskey and weirdness': The Unipiper unveils limited edition whiskey",
           "url": "https://www.koin.com/news/portland/whiskey-and-weirdness-the-unipiper-unveils-limited-edition-whiskey/"

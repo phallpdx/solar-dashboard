@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -108,6 +108,22 @@
     {
       "name": "Treasure the Beach: Community Beach Cleanup",
       "date": "2027-01-02",
+      "end": null,
+      "town": "Seaside",
+      "summary": "Monthly volunteer beach cleanup from 9:00 am to 11:00 am.",
+      "url": "https://www.seasideor.com/series/treasure-the-beach-community-beach-cleanup/"
+    },
+    {
+      "name": "Emerald Cat Club Cat Show",
+      "date": "2027-01-09",
+      "end": "2027-01-10",
+      "town": "Seaside",
+      "summary": "Cat show and costume contest.",
+      "url": "https://www.seasideor.com/event/emerald-cat-club-cat-show/"
+    },
+    {
+      "name": "Treasure the Beach: Community Beach Cleanup",
+      "date": "2027-02-06",
       "end": null,
       "town": "Seaside",
       "summary": "Monthly volunteer beach cleanup from 9:00 am to 11:00 am.",

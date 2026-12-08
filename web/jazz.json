@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "shows": [
     {
       "artist": "Glenn Miller Orchestra: In the Christmas Mood",
@@ -97,6 +97,22 @@
       "venue": "The 1905",
       "price": "$25",
       "what": "A holiday set featuring jazz vocalist Zach Connolly.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
+        }
+      ]
+    },
+    {
+      "artist": "Trio Subtonic",
+      "kind": "Local",
+      "date": "2026-12-12",
+      "time": null,
+      "venue": "The 1905",
+      "price": "$30",
+      "what": "A power trio blending funk, experimental soundscapes, and soul jazz.",
       "tickets": "https://the1905.turntabletickets.com/",
       "sources": [
         {
@@ -373,7 +389,7 @@
       "artist": "Black Tie/White Noise: Low with The Christopher Brown Quartet",
       "kind": "Local",
       "date": "2027-01-30",
-      "time": "7:00 pm early show; 9:45 pm late show",
+      "time": "7:00 pm early show;",
       "venue": "Jack London Revue",
       "price": null,
       "what": "An early show performance.",

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "updated_at": "2026-12-07T13:15:35Z",
+  "updated": "2026-12-08",
+  "updated_at": "2026-12-08T08:40:01Z",
   "analysis": {
     "headline": "Major indices declined as tech stocks faced volatility amid AI concerns.",
     "summary": "Stocks fell led by a Nasdaq plunge after Nvidia shares dropped. Treasury yields decreased while oil prices rose significantly this year. Gold saw a slight gain despite a yearly decline. Bitcoin bounced higher despite being down for the year.",
@@ -42,8 +42,8 @@
     ]
   },
   "helium": {
-    "headline": "North American Helium has brought Canada's largest helium field online.",
-    "summary": "The Stewart Valley facility produces approximately 73 million cubic feet annually. A liquefaction facility in Swift Current is being planned. Volumes are contracted to major industrial-gas distributors. Global helium supply shortages are a market factor.",
+    "headline": "North American Helium brings Canada's largest helium field online.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier could be located in Swift Current. Global helium shortages are noted.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -55,15 +55,11 @@
       },
       {
         "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZWdDdrVHktZnZEcENsbElIR0FJMWtaZTFXclg2eWM3M0xRMWRaVUx6cnJsLWwzdXNNR3dSR0JqZTlfakpEZ2VuZjdoTkNmQlBxaS1Sd3Z0N3JnbzFxTDg0MzVEWE5hdnhCZEJIenU5Y3BNNm5idXZLZzZPdEc5MFdMZWV0THdQdzFOMHdtMElHaUhocnZN?oc=5"
+      },
+      {
+        "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnFBVUJoYlVCakpnQVJab3paQmc4MlJnc0NyZEVob3hMRGlPOHV2aTNLSjh1aWdFbVVLV0lCMWZHS0s3ZGYwcFJBZ2lRbEs2QXZIbm8xNTlPZVBmUEpVa21Dbzc4TlJCYnZTUGpkLU1fSHhKMzFidkFWcWhCN0dZRHhYVDRwQzBVeVVQVXlxczRHV0YycHAtNThCaXQwOGlhVW9hZTgxZnpsWFVCQ3VqVml4cEpfTGc?oc=5"
-      },
-      {
-        "name": "Web search: North American Helium",
-        "url": "https://nahelium.com/news"
-      },
-      {
-        "name": "Web search: North American Helium",
-        "url": "https://www.facebook.com/61554666299575/posts/saskatchewan-l-canadas-largest-helium-facility-begins-production-in-saskatchewan/122281012610155543"
       }
     ],
     "by": "local model",
@@ -81,21 +77,21 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Inert Gases Market in Canada: Size, Trends and Forecast to 2035",
-        "date": "2026-12-04",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTUwbGlsR2dSdW05RFNMYXY0QVF5MjBvWTFFcmE0Vm1Tek1maDJJUnBUUjRVZGJtSlZQSGxYYlZQWUZKMkRBUVVscm1oNXYxQlhvM216UWhvRHlNYTFVNWUwM3c4VE5CaEdFdG5CMm5XRU41NGRhMUlvaXlfVWpjREJ3TVU4ZUNEa0Q5YWhPa0JRVHVxUlB0VGhmN2QzNG1u?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
-        "title": "Westgate Energy Output Rises 50% in Q3",
-        "date": "2026-12-01",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRjFYNlYtbTFOX3l4eW1GTFdnTE5SZ2R6U0MxZHpKb0g2NlZvWWZRcjdLc0MzSDJCX0dUZUxUOWJLSmQwekJBTmZNSWlBV2lhRWFuVEkzNWEyUnN2dHBHcjg0NUxuSHI3Xzg0bjBfdHNPSGVQc2YtYldXa1lIZmU2dXp6YzI2VjdxTy00ekdR?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
         "title": "Pulsar Helium, Inc. (TSXV:PLSR) Cools Slightly as Topaz Production Well Planning and Widening Losses Frame the Minnesota Story",
         "date": "2026-11-27",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX0l3a00zdXNUakt2bWdPSmNmeEtlYVh1NXJqN3Q4b0ZBVmxlSlVCdmUyM21pSVVGZEdyMzFya3ZPeGxzNEgxUnRrZ2NZNkE3a0FDakIteXR3akV3WUV5TFlwUnVhaW5QZGVYZkhVcVhTazd3bm1OZjVFYWl3bDdmUXNtdmpjTnNNVHY5a0VMYzlHU2pYaVJnTkNaV0dvT1dLa2VsdXQ0R2ZyQVhvQmUyNWZnekpZVzVkbmZXOVd0eEZzeWc5TjBQMWhNcnc4aHI4NlFpSlNhMnBaa3hPbEJWMlZYbFE3UEE?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Helium Evolution Reports Third Quarter 2026 Results and Provides Development Update",
+        "date": "2026-11-24",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRnk1N1VsMGE4M3BTNHBxVk9HbXdqbHhKSkkyLUdBejdMYVlUZkM5ejRYYVUyRERoUVBDc2MxVVNSSlpBcGEzcmVJQkZnLU9PZGNxR1dwYzVNN0tfb3dHcnFFck1XUkhqdGlmQWM4eEdPY1piZ1ZRX2s5LUlrQTBpVFBfQ2QzdWFud0NEM19lX2FoSkhkRy1LZVRoZFNyY2NGRFRDTDRPVFB4RWp5MGFucThuWHZoY002cU56ZVRJSXBIYnBYTmsxeC1Xb1Y0TEFYZWF0NnpWaER4d3FzWUdLMmRMMmc4TU9PQzR3LU9SRlBWMkJxYzB5aEtJZVc3Q19sLVpHU09fZ052MkhBWkNKODJhTXBYQQ?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "DOE helium designation changes investment for small US helium producers",
+        "date": "2026-11-20",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3lGQW1YSFlOYzZrYUlodEpXeDdOYnh1MkFlMUdXWl9tRnBwUWhidTJVVUxsTlpfNjB3VmJXYTE0SU9JT05GMjU3WUNkUE96amY4bzVpVlcxeFE0OVlqQzZyR3VLS0pGVm1PRWxhVjVqWXlRNHdrYWpVYjRHbGJ0aFg2T081dk9EZXd4YTAxaU1FTGVndzVLWHJZSmE1Ukk5UTlZcks2NV83Q1dwVEFsV2NxM1JwQ2VJTEVr?oc=5",
         "source": "Google News: helium market"
       }
     ]

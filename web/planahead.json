@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -156,24 +156,16 @@
       ]
     },
     {
-      "title": "The Sound of Music, Keller Auditorium (May 2027)",
+      "title": "Forrest Frank presales",
       "kind": "Tickets",
-      "action": "Single tickets go on sale today, Mon, Dec 7 at 10 a.m. PT; buy face value through Broadway in Portland or Portland'5 rather than resale.",
-      "starts": "2026-12-07",
+      "action": "Presale starts",
+      "starts": "2026-12-09",
       "by": null,
-      "why": "A Dec. 2026 ticketing report says the run is now 11 performances, May 11 to 19, 2027; earlier listings said May 11 to 16, so check the final dates when buying.",
+      "why": "Jesus Generation tour",
       "sources": [
         {
-          "name": "Ticket News: Sound of Music Portland on sale Dec. 7",
-          "url": "https://www.ticketnews.com/2026/12/sound-of-music-portland-keller-auditorium-tickets-may-2027/"
-        },
-        {
-          "name": "Portland Theater: The Sound of Music at Keller",
-          "url": "https://www.portland-theater.com/shows/keller-auditorium/the-sound-of-music"
-        },
-        {
-          "name": "BroadwayWorld Portland listing",
-          "url": "https://www.broadwayworld.com/portland/regional/the-sound-of-music-portland-61492"
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
         }
       ]
     },
@@ -192,6 +184,34 @@
         {
           "name": "Powder",
           "url": "https://www.powder.com/news/ikon-pass-epic-pass-deadlines-winter-26-27"
+        }
+      ]
+    },
+    {
+      "title": "Foo Fighters tickets",
+      "kind": "Tickets",
+      "action": "Get tickets",
+      "starts": "2026-12-10",
+      "by": null,
+      "why": "Providence Park show",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTFSSUhOeTRrMkhGTXplY295WTN3d0RhNVFOanNYanlES2ZwSXBVMXRDWV9KMC0xc1dWWUk2QkVOcW4xMHhMMzBNXzJPN3pDdUlUN2RkM1Ztb2F0cmVfRWJhM0UzUGFmV3ZhdE4xNVB2b2JKemQ1VXduZUpRbkh2UVFVeVRJLTZSNzMzNUdFMWNfdw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Forrest Frank tickets",
+      "kind": "Tickets",
+      "action": "On sale",
+      "starts": "2026-12-11",
+      "by": null,
+      "why": "Jesus Generation tour",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
         }
       ]
     },

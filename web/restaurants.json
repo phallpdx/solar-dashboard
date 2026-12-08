@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "restaurants": [
+    {
+      "name": "Malpractice, YUI, and More",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Small bites featuring various local spots.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcjQxN3dSNXBsMi1Ndy10NWJSWW9KZGVTbzJudWo2ZERqZ0x3NHM5RTZ1d0lZMmdaQ0hEYU95c0h4WkJwYlYwOGZVY2JEcFFpMURQUGNPR3A3S1VIOUFaY1VWbjlNX0J6cXlRR3Zhd1JYNkpqWkJJM3loM0dYczh3cDNCUGczVmFvZG1mNHowNjg0SlhZVW5qai1LeENfUW5ybzhJdThn?oc=5"
+        }
+      ]
+    },
     {
       "name": "Nonna’s Pasta House",
       "neighborhood": "",
@@ -396,23 +413,6 @@
           "verdict": "",
           "date": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTZDOTFVN2xadEVaU0Q1LW9hZjBmellzT19Sd2xKX0U4a09lZU5ZZFpZNWhnNHlFQS1VdTB4Vm1Ra2J5T0RpYjBDTmpMeXI2VVFsRG1WZ2NaMFgwMUhOejR1cXk0NTB6Qkk2c1RUWFRtcHZaTWVpdkU5M3RkMDVKWGVOWFJ0cWh2MmU1UlRodXZ0Y2hOdWtwdFNISUs4X0U?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Cafe Chamoe",
-      "neighborhood": "Alberta Arts District",
-      "cuisine": "Korean Brunch",
-      "price": "",
-      "opened": "",
-      "summary": "Swapping bubble tea for Korean brunch.",
-      "reviews": [
-        {
-          "outlet": "Hoodline",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXhHMG9DNk1ZdmVra3BTMHFSa2FxLS1IaUVaTEVYOXl4ckZsVDQ2M2tQdW5JWWozWmI0X3RLYmNSeEUweUI1WE5sSVlySEJZVGFNdkQzUnFaYmVwcjhrY3hTSVBENWhzZFhVQk1Eb3Y4SExxSDBtSy11aFRtSzcwd2ZVQ001ZHpBUTEydWUyVVM0cWZjTkx6VHVTYVBRT19ROFpCd2pkU1Rwb0RVWHQ0YkpiYWlINWs?oc=5"
         }
       ]
     }

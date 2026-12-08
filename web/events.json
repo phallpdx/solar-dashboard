@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -30,20 +30,6 @@
         {
           "name": "Travel Portland",
           "url": "https://travelportland.com/event/806447"
-        }
-      ]
-    },
-    {
-      "title": "USA Track and Field Annual Meeting",
-      "date": "2026-11-29",
-      "ends": "2026-12-07",
-      "venue": "Oregon Ballroom, Oregon Convention Center",
-      "kind": "Convention",
-      "why": "Week-long USATF annual meeting in the convention center's Oregon Ballroom, bringing national track and field delegates to the Lloyd District.",
-      "sources": [
-        {
-          "name": "Oregon Convention Center",
-          "url": "https://www.oregoncc.org/attend/events/2026/11/usa-track-and-field-annual-meeting"
         }
       ]
     },

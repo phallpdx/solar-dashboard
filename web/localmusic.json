@@ -2,6 +2,22 @@
   "updated": "2026-12-08",
   "releases": [
     {
+      "artist": "Sallie Ford & the Sound Outside",
+      "title": "Growing Pains",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Mentioned in music picks.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc0Y3QkJ2WnVkbUx2QWhZdU80VGFDS2xKdGM1M2JfVV8wS18wM3VFYXdJMGpXMmc1X3oxdkluNmVJRFVrZldrMWNxTE93cnpHT0xSX21aSmMyeHNuMEhoQ1BoenZ5bGVCLU1rekRZeGtUN2I0b0w4MjVFLTVwQ2plQUJhaG5hdDZ1djBEdDB6Tl9kUHBhMmxaLUo1X3IwdzN4d0FKVkpwQjE3bzJNMHZyTlkxa3VtV1d6aUhaMldiU0dVWHp6UWE2UXA1UnU3N0h6OGg2SkJJNG1UXzN6SWZKbjBhZ3ZZelN5Q2kyLVFlSTVpNHd2dTU3ZTJB?oc=5"
+        }
+      ]
+    },
+    {
       "artist": "The Delines",
       "title": "The Killing of a Motel Maid",
       "type": "Album",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaFZRM0FPREFvcjA1WVN6bFZDVXpDZ2c3VVo2TFpTWVRTajR5MjczZHdpUVFqdkhGMlU3WHZELWhoVTh4SjdZXzl3RWJrRmZKdFplR01WNmFWSzVhQjN5aVZrOHNfYmdNMkE0SDVfYkZGaEhSamk2Vl9rSTU2Zng0d1VEbm5mVGJhUkE?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Bend’s Cptn Over",
-      "title": "unnamed",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Hold album release Saturday at VTP.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHFFZldEaXFQR2JXNU5DbFFqM1J6cURUVlFMcHNSOWdLR1ItVHpQMS1FbzlBcHdjN3dZR3VmMV96d2Zab1JtcW5qbnpXYUhBb0lVNXprWHd5a2ZCZ2ZWV0NGV043RDUwTWJ0Tm0xbUw0SU5LTlk3eTByd3lTN2JzU1F6MDZ2a3ItT2xueE1Mbk5tOXBJ?oc=5"
         }
       ]
     }

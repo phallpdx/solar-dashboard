@@ -1,10 +1,26 @@
 {
   "updated": "2026-12-08",
-  "updated_at": "2026-12-08T10:25:03Z",
+  "updated_at": "2026-12-08T12:17:48Z",
   "analysis": {
-    "headline": "Major indices fell as tech concerns and Nvidia-related news weighed on markets.",
-    "summary": "Stocks declined with Nasdaq leading losses due to AI slowdown warnings and Nvidia controversies. Treasury yields fell while oil prices rose slightly. Gold and Bitcoin both saw gains despite long-term downward trends.",
+    "headline": "Major indices declined as tech selloffs and merger news weighed on markets.",
+    "summary": "Stocks fell due to Nvidia controversies and Tesla's failed SpaceX merger. Bonds saw yields at 5.0% while oil rose 1.01%. Gold and Bitcoin both experienced significant year-to-date losses despite minor daily gains. Tech stocks struggled following AI slowdown warnings and internal control issues.",
     "sources": [
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmd2cmNBVEFwcU5UOHIzNkhKSURrcjdUeXJBVDVQRTRYWWRFUzhXYTRCTTI1VnQtbkdGTWhxdDU2d08xRl85dXlvVVA5dXZkbDZvQ2k0Wm55amxudzFUYmFhM3FDQmhMRHdpTTRXeVEyQ1RBSy0wWGdMVmtScUJoWTlGbjdBR2tHcXh1TXZINFJmdV90UEtqZXZIODlvZXg5NXNGM2puTUI3SWZaRDJqQUdaZjFPZUYzS0Z6cndoTVJSOHRyREhIQXRCRUdvbm8?oc=5"
+      },
+      {
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWU9TZ1pmUmtqSEh5bmtQQ2g0UE5rY293MW5VcFhKODhOQTVrSkFFNDZMWmJTcWxSZ0pudlRaQWVJSm9UbzJzOHotYlI4VFVNci1IckRnbXhVSm1maU9JUFZsakl1Qllja1YwWGU4cHBSemR4WGIzMmttbHphZzc0LXN0T2lXZjFXdGtLWVRoa3RzaFp1MFBHQ05xWG5wbjdKUjNremNZa2MtZXFuODRndV9XVm9JNVo5ZmVOLVlDUzI2Z192Y0d6d2k2Xy1GZC1TWlE4djlPSzhPbWZMZE5sU0RnVVVZWWJMb2xOUzdR?oc=5"
+      },
+      {
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUTR6c3EtVjcxd0FIQWZNYXlDaDV5V2lBWU44ekRtMHgwNFpXWDR0cjdjWEZwQ0l6VDVpQXdNdWV6bWpVZ0JSSldPQm14elpaTWhrZllzbVJNczUwTDNPRGkxdkhXVmFtY19GVzgyQUt6SVhPTU1OSUhaclFWX1BRYVFRdTVaNW1RNXcyd3JxbVR3Vkgxcy1VVDJUU2tCU0hSQk52dlo3ckh0VU1RMTB5VDJyTWlZZ09ORG9FSzNhRVp1RUxUYmlweElsLUZmZkY2VkpYbGpB?oc=5"
+      },
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVV3eUZMNjRxRHFhVEMtYlFsM0dpR0hsdHdBbzluRUZCWktueVNTcUdwLVRoZUNYS01obHVkVEtQRXl0TTBCcEFUemY2VGNTUnhFSG9WZWZibmRhTVExMmFDanNaZTNlSUlxeEdES21CdHRKeHV6aFFoOEZuQzRMN1dMN1RhWkN2UDRfZVBUNGNBQ28?oc=5"
@@ -17,14 +33,16 @@
     "by": "local model",
     "session": "2026-12-07",
     "drivers": [
-      "Nvidia CEO controversy and earnings report delays",
-      "AI slowdown warnings and tech sector concerns"
+      "Tesla/SpaceX merger collapse",
+      "Nvidia CEO controversy and filing issues"
     ],
-    "watch": []
+    "watch": [
+      "Upcoming Fed meeting"
+    ]
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online in Saskatchewan. A new purification facility opened in southwest Saskatchewan. Swift Current could host a $100 million helium liquefier. Global helium supply is tightening.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier could be located in Swift Current. Global helium shortages are noted.",
     "sources": [
       {
         "name": "Google News: North American Helium",

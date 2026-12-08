@@ -1,16 +1,15 @@
 {
   "updated": "2026-12-08",
-  "updated_at": "2026-12-08T10:23:32Z",
+  "updated_at": "2026-12-08T12:15:58Z",
   "teams": {
     "blazers": {
       "mood": "Mixed and volatile",
-      "pulse": "Fans are navigating a rollercoaster of high rankings and recent losses. Tension exists regarding ownership disputes and player development.",
+      "pulse": "Fans are navigating power ranking drops despite a 15-8 record. Tensions exist regarding ownership and arena negotiations.",
       "storylines": [
-        "Team is 15-8, sitting sixth in Western Conference.",
-        "Recent 102-88 loss to Memphis Grizzlies.",
-        "Damian Lillard and Jrue Holiday recovering from injuries.",
-        "Senator Wyden threatening ownership over arena renovations.",
-        "Scoot Henderson's inconsistent performance drawing national attention."
+        "15-8 record, 6th in West",
+        "Lillard and Holiday recovering from injuries",
+        "Scoot Henderson's development under scrutiny",
+        "Senator Wyden threatening ownership over arena"
       ],
       "sources": [
         {
@@ -33,11 +32,11 @@
     },
     "timbers": {
       "mood": "Reflective and transitional",
-      "pulse": "Fans are looking back at 2026 before turning the page to 2027. There is a focus on academy talent development.",
+      "pulse": "Fans are looking back at 2026 before turning the page to 2027. There is focus on academy talent development.",
       "storylines": [
         "Reviewing the 2026 season",
         "New MLS competition format for 2027/28",
-        "Timbers2 playoff loss to Ventura County FC"
+        "Timbers2 lost 1-0 to Ventura County FC in playoffs"
       ],
       "sources": [
         {
@@ -60,12 +59,12 @@
     },
     "f1": {
       "mood": "Reflective and anticipatory",
-      "pulse": "Fans are processing the season's end and upcoming changes. Interest is shifting toward 2027 preparations and post-season testing.",
+      "pulse": "Fans are reflecting on the season while looking toward upcoming testing. There is excitement for ticket sales and driver reveals.",
       "storylines": [
-        "Haas secured P7 in Teams' Championship over Audi.",
-        "Arvid Lindblad suffered a DNF after colliding with Pierre Gasly.",
-        "Mike Krack is departing Aston Martin before 2027.",
-        "Abu Dhabi post-season test features various drivers."
+        "Gasly finished P9 in his 200th Grand Prix",
+        "Haas secured P7 in the Teams' Championship over Audi",
+        "Arvid Lindblad retired after colliding with Pierre Gasly",
+        "Abu Dhabi post-season test features full-time and fresh faces"
       ],
       "sources": [
         {
@@ -115,10 +114,10 @@
     },
     "niners": {
       "mood": "Optimistic and dominant",
-      "pulse": "Fans are excited after a strong road win against the Giants. The team has an 83% chance of securing the No. 1 seed.",
+      "pulse": "Fans are excited after a strong road win against the Giants. The team is building momentum for a deep playoff run.",
       "storylines": [
-        "Purdy's MVP case grows after four touchdowns",
-        "McCaffrey helped set NFL record for players 30 or older",
+        "Purdy's MVP case strengthened by four touchdowns",
+        "McCaffrey helped set NFL record for older players",
         "CJ West expected to miss 3-4 weeks with MCL sprain"
       ],
       "sources": [

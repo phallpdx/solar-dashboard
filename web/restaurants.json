@@ -2,6 +2,40 @@
   "updated": "2026-12-08",
   "restaurants": [
     {
+      "name": "Secret Coffee Lounge",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "A wardrobe opens to a secret coffee lounge.",
+      "reviews": [
+        {
+          "outlet": "That Oregon Life",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRXRaYzlBc3h5UThVenV0bVBXWVBBSVR4SUhaZWE4SXhHb21mUGdIdUtTR3NPdW5rY1d2YzhlSnJzNHJRQ0pjQ18xSlhpZ0RQOEQxWEZ4dG53MVNaUEs1ZmxWLXo5dUVyM1Q5S2gzR0J3RTZfaC1KLThxbnJzTG5lbTlod3gyd081dzE2WjE5WDdRdGc0MVhQampLN2FmeDVPeWZCSVE2bXhyNDloajY1Q2c2VWh1UlJjMjF2dGdKUzBpN21jTGJLSTRxOENKSUtxUUYwbUZ3MnEySUE?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "French-inspired Portland spot",
+      "neighborhood": "",
+      "cuisine": "French",
+      "price": "",
+      "opened": "",
+      "summary": "Grandma-chic cooking featured among best new restaurants.",
+      "reviews": [
+        {
+          "outlet": "KOIN.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVhTZTFCWW1zN2w0ZW9JVWc5bVJWZkg3WGtYQjdnMllacEZpbXRvdjJ3XzFSdFowdWt5cjI1Tlhoam9sSi14aWZVNjM2YzFHS09mVW9QS250dExLMFpJbk4xRGZRMi1RekFEQ3RJWktxOEdEcnNPV3Q0MG1LTDFMYS1iWUItQlhCbVA1TTFlb2ZqODlzWi1aY05ISVJUMk1pSlpKT2pTc0lyNHUxOVVXamRLMkRHNFY5LUV4aUNPRdIBxAFBVV95cUxNODl4YjVqWlJJZUVzUi1Wa0pOWUNKUlpENFJNenVmVFdyRXdER005TlhUOUVNTmpNVDBKRExIV0dFYlRrdVFKVTNvZWo2SnhubENpQk9HcE51ejdBRV9sM2cxQ1AtWFZ2ZndfbW5MOHJjQ2cwa3JLcEtnaGpjOGRhaTVnQ0JjSGlOVG40TGxEaXdoZWNjcWdmYi1oRURGejNOZWE2WUp0T0I0cC1TZGlBbG9WdVA0RXl0cWtRYjNIMlFESjZP?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Cafe Chamoe",
       "neighborhood": "Alberta Arts District",
       "cuisine": "Korean brunch",
@@ -372,47 +406,6 @@
           "verdict": "",
           "date": "2026-12-03",
           "url": "https://www.pdxmonthly.com/eat-and-drink/wine-beer-cocktails-bars/tom-and-jerry-teardrop-lounge/"
-        }
-      ]
-    },
-    {
-      "name": "Doug Fir",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "The new Doug Fir reveals lineup and changes.",
-      "reviews": [
-        {
-          "outlet": "KGW",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-01",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRVpGeEgzckxpSlMxOVBXN2xCeHo3TDMwNlFURFA2ekh0Nk9nSUd4MjJheGltWkR6SkxjVmt3dVU0TzV3TUIxR0JzNEhlaFBPaWtKdzJmdDZTLVMyUk1jM2RfcGhQVk5VT0pLVkF5Y2pOdW04c2JHYzJxZ2UyREt1RUUwdnh3clowSTd0RHFWbnN4eUFXV3I5cWdSb2hzVk9DZWhkVkhENXRvR2kxSW96YmF4VFRhaFBNQzdLOHJjQ2VzNVNzRUdxYm1wM1d3eW1UbVNkelZBR2E?oc=5"
-        },
-        {
-          "outlet": "OregonLive.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-25",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeTRXOVhsNG0xLXlIY1RTX0ZpSV95dG1VS2lra2Vod3c3b0prQzZJWkppZUxDNXVuMUl4RWdySmhWRW5EQWFQWDFLdXI5azVsRTBCQnhRdy1xTFVtTW9BTk1ORnMzRWJ0Z0RLa1E1cHdNUFJVeGM0V25KZzZOZFhVMENPRmlhQlRBaEZzVEE1YlpVTnFNRm1JSDRHV0hRdlA5?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Luncheonette",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "A best new restaurant featured by Portland Food Map.",
-      "reviews": [
-        {
-          "outlet": "Portland Food Map",
-          "critic": "",
-          "verdict": "Best New Restaurant",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjdzc0c1Faem1zY2NRdTZTWG5YYWl6X1VldU5GcHRxdGRldGVRUGgtSDlRdFpQNFhZNzA3VDNIekhja3hkUkt0RDY5Mmc2cEpXYlpoRy1kOTlPZ1JXZXY0eXljLWR3UXp4NkJ4ZHBjeFlpRDQwakE?oc=5"
         }
       ]
     }

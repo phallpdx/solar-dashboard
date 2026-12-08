@@ -2,74 +2,106 @@
   "updated": "2026-12-08",
   "items": [
     {
-      "title": "Mt. Hood National Forest Christmas tree permit",
-      "kind": "Permit",
-      "action": "Buy this year's $5 permits on Recreation.gov (limit five per household) and print yours; digital copies aren't accepted.",
-      "starts": "2026-11-12",
-      "by": "2026-12-31",
-      "why": "A permit-tracking site reports the 2026 permits on sale now with cutting Nov 12 to Dec 31; the Forest Service's own page hadn't been updated for 2026 when checked, so confirm dates on Recreation.gov.",
+      "title": "Foo Fighters, Providence Park (Aug 27, 2027)",
+      "kind": "Tickets",
+      "action": "Newsletter presale is today, Tue Dec 8, and the artist presale is Wed Dec 9 (registration closed Dec 6); general sale is Thu Dec 10. All sales start at 10 a.m. Pacific on Ticketmaster.",
+      "starts": "2026-12-08",
+      "by": "2026-12-10",
+      "why": "Closing night of the Take Cover tour's North American leg, and the 2024 Providence Park show sold out. Openers aren't listed in Ticketmaster's or the Timbers' announcement, and Ticketmaster warns that tickets offered before the official sale may not be valid.",
       "sources": [
         {
-          "name": "More Than Just Parks permit tracker",
-          "url": "https://morethanjustparks.com/christmas-tree-permits/oregon/mt-hood-national-forest"
+          "name": "Ticketmaster on X: Foo Fighters presale and on-sale info",
+          "url": "https://x.com/Ticketmaster/status/2128155485438087535"
         },
         {
-          "name": "Recreation.gov",
-          "url": "https://www.recreation.gov/tree-permits/300259cb-ec55-11ea-8045-369699f3be2d"
+          "name": "Portland Timbers: Foo Fighters return to Providence Park",
+          "url": "https://www.timbers.com/news/foo-fighters-announce-return-to-providence-park-on-aug-27-2027"
         },
         {
-          "name": "Mt. Hood NF Christmas trees",
-          "url": "https://www.fs.usda.gov/r06/mthood/permits/christmas-trees"
+          "name": "That Oregon Life: Foo Fighters at Providence Park",
+          "url": "https://thatoregonlife.com/2026/12/foo-fighters-providence-park-portland-august-27-2027/"
+        },
+        {
+          "name": "KPIC: Foo Fighters returning to Providence Park",
+          "url": "https://kpic.com/news/entertainment/foo-fighters-returning-to-portland-rose-city-next-summer-for-show-at-providence-parktake-cover-world-tour-dave-grohl-pat-smear-oregon-"
+        },
+        {
+          "name": "Ticket News: Foo Fighters 2027 North American tour",
+          "url": "https://www.ticketnews.com/2026/12/foo-fighters-2027-north-american-tour/"
+        },
+        {
+          "name": "Yahoo: Providence Park to welcome back Foo Fighters",
+          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/providence-park-welcome-back-foo-192114914.html"
+        },
+        {
+          "name": "Pollstar: Foo Fighters 2027 Take Cover tour dates",
+          "url": "https://news.pollstar.com/2026/12/03/foo-fighters-announce-2027-north-american-take-cover-tour-dates/"
         }
       ]
     },
     {
-      "title": "ZooLights at the Oregon Zoo (Nov 20 to Jan 3)",
-      "kind": "Tickets",
-      "action": "Open now; buy dated tickets ahead. Prices range $13 to $35 by night, and Any Night tickets work Nov 20 to Dec 31.",
-      "starts": "2026-11-20",
-      "by": "2027-01-03",
-      "why": "Tickets are sold in advance online and price varies by date, so earlier and weeknight picks are cheaper.",
+      "title": "Ikon Pass final sales window",
+      "kind": "Deadline",
+      "action": "Last day to buy any 26/27 Ikon Pass, Base Pass or Session Pass is Thu, Dec 10; the Epic Pass deadline already passed Dec 6.",
+      "starts": null,
+      "by": "2026-12-10",
+      "why": "Alterra's own release says Dec 10 is the last day for all 26/27 Ikon products, and its Dec 3 release repeats that with no extension; the GIFT discount ended Nov 30.",
       "sources": [
         {
-          "name": "Oregon Zoo",
-          "url": "https://www.oregonzoo.org/lights"
+          "name": "Alterra: Dec 10 is the last day to buy a 26/27 Ikon Pass",
+          "url": "https://www.alterramtn.co/en/news/december-10-is-the-last-day-to-buy-a-2627-ikon-pass"
+        },
+        {
+          "name": "Business Wire: One week left to buy, Ikon Pass on sale until Dec 10",
+          "url": "https://www.businesswire.com/news/home/20261203416229/en/One-Week-Left-to-Buy-Ikon-Pass-on-Sale-Until-December-10"
+        },
+        {
+          "name": "Ikon Pass",
+          "url": "https://www.ikonpass.com/en/shop-passes/ikon-pass"
         }
       ]
     },
     {
-      "title": "Holiday Express steam train, Oregon Rail Heritage Center (Nov 27 to Dec 27)",
+      "title": "Jack White, Stumptown Music Hall (Apr 27 and 28, 2027)",
       "kind": "Tickets",
-      "action": "Book a dated ride on orhf.org now; adults $35, kids 3 to 13 $25, under 3 free on a lap, family pass $105.",
-      "starts": "2026-11-27",
-      "by": "2026-12-27",
-      "why": "The rail center's FAQ says many trains sell out and urges buying in advance, and Travel Portland says tickets are limited and sell out quickly.",
+      "action": "Register on Laylo for the artist presale code (presale Wed Dec 9, 10 a.m., ends Thu Dec 10, 10 p.m.); general sale Fri Dec 11 at 10 a.m.",
+      "starts": "2026-12-09",
+      "by": "2026-12-11",
+      "why": "Two Portland nights on a 12-show spring 2027 run in the new venue's first season; Third Man Vault members got a Dec 8 presale, and one outlet said no common on-sale time was given, so confirm on Laylo.",
       "sources": [
         {
-          "name": "Oregon Rail Heritage Center: Holiday Express",
-          "url": "https://orhf.org/holiday-express/"
+          "name": "Pollstar: Jack White spring 2027 headline run",
+          "url": "https://news.pollstar.com/2026/12/07/jack-white-announces-spring-2027-north-american-headline-run/"
         },
         {
-          "name": "Oregon Rail Heritage Center FAQs",
-          "url": "https://orhf.org/faqs/"
+          "name": "mxdwn: Jack White spring 2027 tour dates",
+          "url": "https://music.mxdwn.com/2026/12/07/news/jack-white-announces-spring-2027-north-american-tour-dates/"
         },
         {
-          "name": "PDX Parent listing (Nov 27, 2026)",
-          "url": "https://pdxparent.com/event-single/holiday-express-at-oregon-rail-heritage-center/2026-11-27/"
+          "name": "Exclaim!: Jack White 2027 North American tour",
+          "url": "https://exclaim.ca/music/article/jack-white-plots-2027-north-american-tour"
+        },
+        {
+          "name": "JamBase: Jack White spring 2027 tour",
+          "url": "https://www.jambase.com/article/jack-white-tour-dates-spring-2027"
         }
       ]
     },
     {
-      "title": "Grotto Christmas Festival of Lights (Nov 27 to Dec 30)",
+      "title": "Oregon Symphony Holiday Pops Spectacular (Dec 12 and 13)",
       "kind": "Tickets",
-      "action": "Buy timed entry online ahead; general admission (12+) is $17.95 online, 5 to 9:30 p.m. nightly.",
-      "starts": "2026-11-27",
-      "by": "2026-12-30",
-      "why": "The Grotto's own page lists Nov 27 to Dec 30 (closed Christmas Day) with tickets sold through its site.",
+      "action": "Buy face-value seats on orsymphony.org for the Arlene Schnitzer Concert Hall shows rather than resale.",
+      "starts": null,
+      "by": "2026-12-12",
+      "why": "The symphony lists the Holiday Pops Spectacular for Dec 12 and 13, 2026, and says single tickets for the 2026/27 season are on sale now.",
       "sources": [
         {
-          "name": "The Grotto Christmas Festival of Lights",
-          "url": "https://thegrotto.org/christmas-festival-of-lights/"
+          "name": "Oregon Symphony: Holiday Pops Spectacular",
+          "url": "https://orsymphony.org/productions/2627/holiday-pops-spectacular"
+        },
+        {
+          "name": "Oregon Symphony calendar",
+          "url": "https://www.orsymphony.org/calendar"
         }
       ]
     },
@@ -126,114 +158,6 @@
       ]
     },
     {
-      "title": "Foo Fighters with Viagra Boys and Sprints, Providence Park (Aug 27, 2027)",
-      "kind": "Tickets",
-      "action": "Presale registration closed Sun, Dec 6; if you signed up, watch for your presale link the day before your presale (Tue Dec 8 or Wed Dec 9). Otherwise the Ticketmaster general sale opens Thu, Dec 10 at 10 a.m. PT.",
-      "starts": "2026-12-08",
-      "by": "2026-12-10",
-      "why": "Closing night of the Take Cover tour's North American leg; the 2024 Providence Park show drew about 30,000. Sources list a newsletter presale Tue, Dec 8 and an artist presale Wed, Dec 9, and differ slightly on exact presale times.",
-      "sources": [
-        {
-          "name": "Portland Timbers: Foo Fighters return to Providence Park",
-          "url": "https://www.timbers.com/news/foo-fighters-announce-return-to-providence-park-on-aug-27-2027"
-        },
-        {
-          "name": "That Oregon Life: Foo Fighters at Providence Park",
-          "url": "https://thatoregonlife.com/2026/12/foo-fighters-providence-park-portland-august-27-2027/"
-        },
-        {
-          "name": "KPIC: Foo Fighters returning to Providence Park",
-          "url": "https://kpic.com/news/entertainment/foo-fighters-returning-to-portland-rose-city-next-summer-for-show-at-providence-parktake-cover-world-tour-dave-grohl-pat-smear-oregon-"
-        },
-        {
-          "name": "Ticket News: Foo Fighters 2027 North American tour",
-          "url": "https://www.ticketnews.com/2026/12/foo-fighters-2027-north-american-tour/"
-        },
-        {
-          "name": "Yahoo: Providence Park to welcome back Foo Fighters",
-          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/providence-park-welcome-back-foo-192114914.html"
-        }
-      ]
-    },
-    {
-      "title": "Forrest Frank presales",
-      "kind": "Tickets",
-      "action": "Presale starts",
-      "starts": "2026-12-09",
-      "by": null,
-      "why": "Jesus Generation tour",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Ikon Pass final sales window",
-      "kind": "Deadline",
-      "action": "Buy by Dec 10 if you want an Ikon Pass this season; check the current price on ikonpass.com.",
-      "starts": null,
-      "by": "2026-12-10",
-      "why": "Ikon's site gives Dec 10, 2026 as the 26/27 deadline, Powder says prices climb as winter approaches, and last year sales stopped Dec 11.",
-      "sources": [
-        {
-          "name": "Ikon Pass",
-          "url": "https://www.ikonpass.com/en/shop-passes/ikon-pass"
-        },
-        {
-          "name": "Powder",
-          "url": "https://www.powder.com/news/ikon-pass-epic-pass-deadlines-winter-26-27"
-        }
-      ]
-    },
-    {
-      "title": "Foo Fighters tickets",
-      "kind": "Tickets",
-      "action": "Get tickets",
-      "starts": "2026-12-10",
-      "by": null,
-      "why": "Providence Park show",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTFSSUhOeTRrMkhGTXplY295WTN3d0RhNVFOanNYanlES2ZwSXBVMXRDWV9KMC0xc1dWWUk2QkVOcW4xMHhMMzBNXzJPN3pDdUlUN2RkM1Ztb2F0cmVfRWJhM0UzUGFmV3ZhdE4xNVB2b2JKemQ1VXduZUpRbkh2UVFVeVRJLTZSNzMzNUdFMWNfdw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Forrest Frank tickets",
-      "kind": "Tickets",
-      "action": "On sale",
-      "starts": "2026-12-11",
-      "by": null,
-      "why": "Jesus Generation tour",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Oregon Symphony Holiday Pops Spectacular (Dec 12 and 13)",
-      "kind": "Tickets",
-      "action": "Buy face-value seats on orsymphony.org for the Arlene Schnitzer Concert Hall shows rather than resale.",
-      "starts": null,
-      "by": "2026-12-12",
-      "why": "The symphony lists the Holiday Pops Spectacular for Dec 12 and 13, 2026, and says single tickets for the 2026/27 season are on sale now.",
-      "sources": [
-        {
-          "name": "Oregon Symphony: Holiday Pops Spectacular",
-          "url": "https://orsymphony.org/productions/2627/holiday-pops-spectacular"
-        },
-        {
-          "name": "Oregon Symphony calendar",
-          "url": "https://www.orsymphony.org/calendar"
-        }
-      ]
-    },
-    {
       "title": "Oregon Ballet Theatre: Balanchine's The Nutcracker (Dec 5 to 24)",
       "kind": "Tickets",
       "action": "Running now through Dec 24; buy single tickets direct from OBT for face value rather than resale.",
@@ -252,6 +176,64 @@
       ]
     },
     {
+      "title": "Holiday Express steam train, Oregon Rail Heritage Center (Nov 27 to Dec 27)",
+      "kind": "Tickets",
+      "action": "Book a dated ride on orhf.org now; adults $35, kids 3 to 13 $25, under 3 free on a lap, family pass $105.",
+      "starts": "2026-11-27",
+      "by": "2026-12-27",
+      "why": "The rail center's FAQ says many trains sell out and urges buying in advance, and Travel Portland says tickets are limited and sell out quickly.",
+      "sources": [
+        {
+          "name": "Oregon Rail Heritage Center: Holiday Express",
+          "url": "https://orhf.org/holiday-express/"
+        },
+        {
+          "name": "Oregon Rail Heritage Center FAQs",
+          "url": "https://orhf.org/faqs/"
+        },
+        {
+          "name": "PDX Parent listing (Nov 27, 2026)",
+          "url": "https://pdxparent.com/event-single/holiday-express-at-oregon-rail-heritage-center/2026-11-27/"
+        }
+      ]
+    },
+    {
+      "title": "Grotto Christmas Festival of Lights (Nov 27 to Dec 30)",
+      "kind": "Tickets",
+      "action": "Buy timed entry online ahead; general admission (12+) is $17.95 online, 5 to 9:30 p.m. nightly.",
+      "starts": "2026-11-27",
+      "by": "2026-12-30",
+      "why": "The Grotto's own page lists Nov 27 to Dec 30 (closed Christmas Day) with tickets sold through its site.",
+      "sources": [
+        {
+          "name": "The Grotto Christmas Festival of Lights",
+          "url": "https://thegrotto.org/christmas-festival-of-lights/"
+        }
+      ]
+    },
+    {
+      "title": "Mt. Hood National Forest Christmas tree permit",
+      "kind": "Permit",
+      "action": "Buy this year's $5 permits on Recreation.gov (limit five per household) and print yours; digital copies aren't accepted.",
+      "starts": "2026-11-12",
+      "by": "2026-12-31",
+      "why": "A permit-tracking site reports the 2026 permits on sale now with cutting Nov 12 to Dec 31; the Forest Service's own page hadn't been updated for 2026 when checked, so confirm dates on Recreation.gov.",
+      "sources": [
+        {
+          "name": "More Than Just Parks permit tracker",
+          "url": "https://morethanjustparks.com/christmas-tree-permits/oregon/mt-hood-national-forest"
+        },
+        {
+          "name": "Recreation.gov",
+          "url": "https://www.recreation.gov/tree-permits/300259cb-ec55-11ea-8045-369699f3be2d"
+        },
+        {
+          "name": "Mt. Hood NF Christmas trees",
+          "url": "https://www.fs.usda.gov/r06/mthood/permits/christmas-trees"
+        }
+      ]
+    },
+    {
       "title": "New Year's Eve dinner party at the Ritz-Carlton Portland",
       "kind": "Book",
       "action": "Reserve tickets ahead if you want a dressed-up NYE dinner downtown.",
@@ -262,6 +244,20 @@
         {
           "name": "Ritz-Carlton Portland holiday events",
           "url": "https://www.ritzcarlton.com/en/hotels/pdxrz-the-ritz-carlton-portland/experiences/holidays"
+        }
+      ]
+    },
+    {
+      "title": "ZooLights at the Oregon Zoo (Nov 20 to Jan 3)",
+      "kind": "Tickets",
+      "action": "Open now; buy dated tickets ahead. Prices range $13 to $35 by night, and Any Night tickets work Nov 20 to Dec 31.",
+      "starts": "2026-11-20",
+      "by": "2027-01-03",
+      "why": "Tickets are sold in advance online and price varies by date, so earlier and weeknight picks are cheaper.",
+      "sources": [
+        {
+          "name": "Oregon Zoo",
+          "url": "https://www.oregonzoo.org/lights"
         }
       ]
     },

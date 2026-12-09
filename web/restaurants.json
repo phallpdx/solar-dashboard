@@ -2,6 +2,23 @@
   "updated": "2026-12-09",
   "restaurants": [
     {
+      "name": "Teardrop Lounge",
+      "neighborhood": "Pearl District",
+      "cuisine": "boozy eggnog",
+      "price": "",
+      "opened": "",
+      "summary": "A Pearl District bar serving hot boozy eggnog.",
+      "reviews": [
+        {
+          "outlet": "Portland Monthly",
+          "critic": "",
+          "verdict": "annual favorite",
+          "date": "2026-12-03",
+          "url": "https://www.pdxmonthly.com/eat-and-drink/wine-beer-cocktails-bars/tom-and-jerry-teardrop-lounge/"
+        }
+      ]
+    },
+    {
       "name": "Robo Taco",
       "neighborhood": "SE Portland",
       "cuisine": "",
@@ -389,23 +406,6 @@
           "verdict": "",
           "date": "2026-11-22",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRFVkcDJyTjN0UFczLTNObXdnYTNsa05sTHdYRWZvNks5cWtLdmlseFFRQXFYdndpWUZhU08yazVXazVpX2VrSjNBd25iaXV3QS1KUUd3MmNSVEFaY0lTRkEyRDNJV3F3UFM2Uw?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Galleria & Grotto",
-      "neighborhood": "Jupiter Hotel",
-      "cuisine": "",
-      "price": "",
-      "opened": "2026-12-05",
-      "summary": "A replacement for Doug Fir opening soon.",
-      "reviews": [
-        {
-          "outlet": "newschoolbeer.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3pIb25uVEthYWFWUzk3b0d6aXdQU1FYaFc0ZkR4emI0UEt3bUZJbUlmQ3ZKdjYzNXpqcko0MGlTMVlhTmpDUEowT0lzNGdsY05ncTJ2Z1hTUUFOTGwzZ2w5YWFaRURFYXZZcXhPc0M2Ykg2RGR4TUlCZVBrSVVPUmxGSlkzc2JGdWpqeWRNRmp2MGc3UjRvLQ?oc=5"
         }
       ]
     }

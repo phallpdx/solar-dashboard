@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "name": "Wildwood",
+      "maker": "Laika",
+      "kind": "Award",
+      "what": "6 award nominations",
+      "where_to_buy": [],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "The Oregonian business",
+          "url": "https://www.oregonlive.com/entertainment/2026/12/portlands-wildwood-film-now-streaming-as-award-nominations-roll-in.html"
+        }
+      ]
+    },
+    {
+      "name": "Von Ebert Brewing taproom",
+      "maker": "Von Ebert Brewing",
+      "kind": "New product",
+      "what": "Taking over a vacant NE Portland beer hall",
+      "where_to_buy": [],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "The Oregonian business",
+          "url": "https://www.oregonlive.com/retail/2026/12/a-4th-taproom-is-on-the-horizon-for-one-of-portlands-most-illustrious-breweries.html"
+        }
+      ]
+    },
     {
       "name": "Willamette Valley creamery cheese recipes",
       "maker": "Willamette Valley creamery",
@@ -11,6 +39,20 @@
       "sources": [
         {
           "name": "A beloved Oregon creamery closed this year, and its award-winning cheese recipes are for sale",
+          "url": "https://www.oregonlive.com/retail/2026/12/a-prize-winning-oregon-creamery-shut-down-this-year-now-the-property-equipment-and-recipes-are-for-sale.html"
+        }
+      ]
+    },
+    {
+      "name": "Award-winning cheese recipes",
+      "maker": "Willamette Valley creamery",
+      "kind": "New product",
+      "what": "Cheese recipes for sale after closure",
+      "where_to_buy": [],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "The Oregonian business",
           "url": "https://www.oregonlive.com/retail/2026/12/a-prize-winning-oregon-creamery-shut-down-this-year-now-the-property-equipment-and-recipes-are-for-sale.html"
         }
       ]
@@ -279,87 +321,6 @@
         {
           "name": "Nombase newswire: Public Coast Brewing Co. new label design and seasonal beers",
           "url": "https://www.nombase.com/newswire/2026/10/13/public-coast-brewing-co-announces-new-label-design-and-seasonal-beers-in-honor-of-10th-anniversary"
-        }
-      ]
-    },
-    {
-      "name": "Unseen Realm American Vatted Malt Whiskey",
-      "maker": "Grimoire Spirits (Miles Munroe, former Westward Whiskey master blender)",
-      "kind": "New brand",
-      "what": "The debut release from Miles Munroe's new independent blending company after 13 years at Westward: a vatted malt of American single malts made with barleys like Golden Promise, Genie and AC Metcalf. It is $69.99 for Grimoire Whiskey Society members and ships in early December, with quarterly releases to follow.",
-      "where_to_buy": [
-        {
-          "store": "Grimoire Whiskey Society (members only)",
-          "url": null
-        }
-      ],
-      "date": "2026-10-12",
-      "sources": [
-        {
-          "name": "BevNET: A New American Vatted Malt to Be Released by Master Blender Miles Munroe",
-          "url": "https://bevnet.com/pr/2026/10/12/a-new-american-vatted-malt-to-be-released-by-master-blender-miles-munroe"
-        },
-        {
-          "name": "BevNET: Westward Whiskey Master Blender Miles Munroe Departs After 13 Years, Announces Launch of Grimoire Spirits",
-          "url": "https://www.bevnet.com/pr/2026/06/30/westward-whiskey-master-blender-miles-munroe-departs-after-13-years-announces-launch-of-grimoire-spirits"
-        }
-      ]
-    },
-    {
-      "name": "Breakside IPA and Brewery of the Year",
-      "maker": "Breakside Brewery",
-      "kind": "Award",
-      "what": "Milwaukie's Breakside was named Brewery of the Year in its size category at the 2026 Great American Beer Festival, leaving with six medals including three golds. Its flagship Breakside IPA won gold in American IPA against 164 other entries, and Summer Classic and Hello My Alien also took golds.",
-      "where_to_buy": [
-        {
-          "store": "Breakside Brewery taprooms",
-          "url": null
-        }
-      ],
-      "date": "2026-10-11",
-      "sources": [
-        {
-          "name": "Great American Beer Festival: 2026 winners",
-          "url": "https://www.greatamericanbeerfestival.com/2026-winners/"
-        },
-        {
-          "name": "My Neighborhood News: Austin breweries win three medals at 2026 GABF (lists Breakside IPA as gold)",
-          "url": "https://myneighborhoodnews.com/austin/austin-breweries-win-three-medals-at-2026-great-american-beer-festival-with-meanwhile-brewing-taking-home-two-silvers"
-        },
-        {
-          "name": "Brewpublic: 2026 GABF winners, Oregon wins 35 medals",
-          "url": "https://brewpublic.com/beer-awards/2026-great-american-beer-festival-winners-oregon-wins-35-medals-as-washington-wins-17-medals/"
-        },
-        {
-          "name": "Oregon Beverage Alliance release: Oregon takes home 35 medals at GABF",
-          "url": "https://www.nombase.com/newswire/2026/10/14/oregon-breweries-cideries-take-home-35-medals-at-great-american-beer-festival-third-most-in-the-country"
-        },
-        {
-          "name": "Quartz: 2026 Great American Beer Festival breweries to visit",
-          "url": "https://qz.com/great-american-beer-festival-breweries-2026"
-        }
-      ]
-    },
-    {
-      "name": "Espresso Chip and Sugar Cookie ice creams",
-      "maker": "Tillamook County Creamery Association",
-      "kind": "Seasonal",
-      "what": "Tillamook brought back Espresso Chip, which sold out within months of its 2025 debut, timed to National Coffee Day, along with its holiday Sugar Cookie flavor. Both are limited-time 1.5-quart cartons.",
-      "where_to_buy": [
-        {
-          "store": "Grocery stores nationwide (limited time)",
-          "url": null
-        }
-      ],
-      "date": "2026-09-22",
-      "sources": [
-        {
-          "name": "Parade: Tillamook's 'Best Coffee-Flavored Ice Cream on the Market' Is Back, and So Is a Cozy Holiday Favorite",
-          "url": "https://parade.com/food/tillamook-espresso-chip-sugar-cookie-ice-cream-2026"
-        },
-        {
-          "name": "Yahoo: Tillamook's espresso-packed coffee ice cream is back, and so is a cozy holiday favorite",
-          "url": "https://www.yahoo.com/lifestyle/articles/tillamook-espresso-packed-coffee-ice-193300733.html"
         }
       ]
     }

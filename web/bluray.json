@@ -65,60 +65,60 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
     },
     {
-      "title": "The Killer's Game: Amazon Exclusive 4K UHD SteelBook",
-      "store": "Amazon",
-      "detail": "$7.49 for the 4K Ultra HD + Blu-ray + Digital SteelBook, per a Slickdeals post.",
+      "title": "Zack Snyder's Justice League Trilogy",
+      "store": "VUDU/Fandango at Home or AppleTV",
+      "detail": "$10 (4K UHD Digital Films)",
       "ends": null,
-      "url": "https://slickdeals.net/f/20467389-7-49-the-killer-s-game-amazon-exclusive-steelbook-4k-ultra-hd-blu-ray-digital-at-amazon"
+      "url": "https://slickdeals.net/f/20496516-zack-snyder-s-justice-league-trilogy-4k-uhd-digital-films-ma-9-99-via-vudu-fandango-at-home-or-appletv"
     },
     {
-      "title": "Starship Troopers: 20th Anniversary (4K UHD + Blu-ray + Digital)",
-      "store": "Walmart",
-      "detail": "$13.67, down from $17.09, per a Slickdeals frontpage post.",
+      "title": "The Sopranos: The Complete Series",
+      "store": "Fandango at home",
+      "detail": "$30 (4K UHD Digital TV Show)",
       "ends": null,
-      "url": "https://slickdeals.net/f/20483808-starship-troopers-20th-anniversary-4k-ultra-hd-blu-ray-digital-hd-13-67-walmart-com"
+      "url": "https://slickdeals.net/f/20496447-the-sopranos-full-series-in-4k-for-just-29-at-fandango-at-home-29-99"
     },
     {
-      "title": "Gattaca (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "About $15 (posted at $14.95) against a $31 reference price, per a Slickdeals post from Dec. 5.",
+      "title": "The Lord of the Rings or The Hobbit Trilogy Extended Editions",
+      "store": "AppleTV",
+      "detail": "$15 (4K Digital Films)",
       "ends": null,
-      "url": "https://slickdeals.net/f/20480487-gattaca-4k-blu-ray-digital-14-95-amazon-com"
+      "url": "https://slickdeals.net/f/20495964-the-lord-of-the-rings-or-the-hobbit-trilogy-extended-editions-4k-digital-films-15"
     },
     {
-      "title": "The Muppets Take Manhattan (4K UHD + Blu-ray + Digital)",
+      "title": "A Nightmare on Elm Street 7-Film Collection",
       "store": "Amazon",
-      "detail": "$19.20 against a $35 reference price, per Slickdeals.",
+      "detail": "$52.99 (4K UHD + Digital)",
       "ends": null,
-      "url": "https://slickdeals.net/f/20481117-the-muppets-take-manhattan-4k-ultra-hd-blu-ray-digital-4k-blu-ray-digital-19-19-amazon-com"
-    },
-    {
-      "title": "Motel Hell Limited Edition 4K UHD SteelBook",
-      "store": "Amazon",
-      "detail": "$27.99 against a $45 list price, per Dealnews; deal started Dec. 8.",
-      "ends": null,
-      "url": "https://www.dealnews.com/s313/Amazon/22477113.html"
-    },
-    {
-      "title": "Ghostbusters (4K UHD + Blu-ray 2-disc set)",
-      "store": "Amazon",
-      "detail": "$33.47 per Dealnews.",
-      "ends": null,
-      "url": "https://www.dealnews.com/s313/Amazon/22459086.html"
-    },
-    {
-      "title": "The Wes Anderson Archive (Criterion 4K UHD box set)",
-      "store": "Amazon",
-      "detail": "Ten films on 20 discs for $249.98, half the $500 list and matching its Amazon all-time low, per Dealnews' price tracker.",
-      "ends": null,
-      "url": "https://www.dealnews.com/products/Criterion-Collection/The-Wes-Anderson-Archive-The-Criterion-Collection-4-K-UHD-Blu-ray-Box-Set/566650.html"
+      "url": "https://slickdeals.net/f/20495715-a-nightmare-on-elm-street-7-film-collection-4k-uhd-digital-52-99-free-shipping"
     },
     {
       "title": "Final Fantasy VII: Advent Children Complete",
       "store": "Amazon",
-      "detail": "4K + Blu-ray + Digital for $15.00",
+      "detail": "$15.00 (4K Ultra HD + Blu-ray + Digital HD)",
       "ends": null,
       "url": "https://slickdeals.net/f/20491677-final-fantasy-vii-advent-children-complete-4k-blu-ray-digital-15-00-free-shipping-w-prime-or-on-35"
+    },
+    {
+      "title": "Jack Ryan 5-Film Collection",
+      "store": "AppleTV",
+      "detail": "$7.99 (Digital 4K UHD)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20484891-jack-ryan-5-movie-collection-bundle-digital-4k-for-7-99"
+    },
+    {
+      "title": "Gattaca",
+      "store": "Amazon",
+      "detail": "$14.95 (4K Ultra HD + Blu-ray + Digital)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20480487-gattaca-4k-blu-ray-digital-14-95-amazon-com"
+    },
+    {
+      "title": "Warner Bros. 4K Digital Movie Sale",
+      "store": "Fandango At Home",
+      "detail": "5 for $10 (Select Digital Films)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20474082-warner-bros-oh-what-4k-fun-digital-sale-5-for-10-superman-2025-the-batman-blazing-saddles-one-battle-after-another-mickey-17-constantine-seven-more"
     }
   ],
   "upcoming": [],

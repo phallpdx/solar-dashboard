@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-09",
-  "updated_at": "2026-12-09T08:32:33Z",
+  "updated_at": "2026-12-09T10:24:46Z",
   "analysis": {
     "headline": "US stocks rose as tech rebounded ahead of the Fed decision.",
     "summary": "Stocks climbed led by a Nasdaq rebound in AI sectors. Treasury yields topped 5%. Oil prices increased significantly. Gold declined and Bitcoin saw gains.",
@@ -30,15 +30,11 @@
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company opened Canada's largest helium purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. The SWFF raised over $5.5 million.",
+    "summary": "The company opened Canada's largest purification facility in southwest Saskatchewan. A $100 million liquefier may be built in Swift Current. The SWFF raised over $5.5 million.",
     "sources": [
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNUJ4VHZCSkFUZFFDY0pmVFRMV0pOaDN0ZnBWcXUzVXl5SEUwRzJtQk52MV8yZW9nQkt0aGo0NUNfZnBCZldFMUYzTlc2UUdnRUdVVnNKdXpDMFR4QTZ1X01XSi1TS3M5WG1zbWZJc0taTUl4d2YxLVlGQmhVYUdVazFHb2d0cFVnZGQydTFEUFFRTzF3V0FZQWZfWUM0bkRnel9hdzFTNnZMb3lHZEttbUx3?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVl6UjQxWXhnWDBWLUdSaTl6TTItdUJia19SSWpPMTQtX3JPbE1aY2JyVHZNWDNsSnZKMm9Tc1U3SWRSQ0t6VmVvTy1RUGFFZ0hLZm5FOEJtNmpVOTg5VVAxVnZDTU9PVjg2RF9QVUFURGcwME53Y19hZG5aME81YjhwUmR6d1laYTBmZnphMzVRdXRZVk95TVNReGhyYWpleU5oZWR5NERCbHhBcWlGUEUxeDY3bDA0bEE?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -47,10 +43,6 @@
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZWdDdrVHktZnZEcENsbElIR0FJMWtaZTFXclg2eWM3M0xRMWRaVUx6cnJsLWwzdXNNR3dSR0JqZTlfakpEZ2VuZjdoTkNmQlBxaS1Sd3Z0N3JnbzFxTDg0MzVEWE5hdnhCZEJIenU5Y3BNNm5idXZLZzZPdEc5MFdMZWV0THdQdzFOMHdtMElHaUhocnZN?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnFBVUJoYlVCakpnQVJab3paQmc4MlJnc0NyZEVob3hMRGlPOHV2aTNLSjh1aWdFbVVLV0lCMWZHS0s3ZGYwcFJBZ2lRbEs2QXZIbm8xNTlPZVBmUEpVa21Dbzc4TlJCYnZTUGpkLU1fSHhKMzFidkFWcWhCN0dZRHhYVDRwQzBVeVVQVXlxczRHV0YycHAtNThCaXQwOGlhVW9hZTgxZnpsWFVCQ3VqVml4cEpfTGc?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -92,8 +84,8 @@
     ]
   },
   "realestate": {
-    "headline": "New-home sales surge while overall home sales slow.",
-    "summary": "Builders are slashing prices to move new-home inventory. Home sales are slowing as buyers adjust to elevated mortgage rates. Prices have ticked down for four straight weeks. Mortgage rates remain stuck above 7%.",
+    "headline": "Market activity is slowing as buyers adjust to elevated mortgage rates.",
+    "summary": "Home sales are falling and prices are slipping or ticking down. Builders are slashing prices to move inventory. 30-year mortgage rates climbed to 7.43%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -112,8 +104,8 @@
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNTRtdW1IMk9mRUZCMklRaldiUjBGSC1wLTZ6NGhBSkF6TTRJNENaSW5TTFF2NWJFeTBpSEY1amJyZGVId3p0S19MWmtURHAzM0pwU3BmMzJUY2xtZjhIZWQ1T1NOMGU3b0pfZDlPT01sTlJxOU1UTk5lVFN5cGJaSzZTcm12bmd6MVhvb3dYaUhZbGRvY3RR?oc=5"
       },
       {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWWtlWDVDbFZoV1VuQmdGelZSclA0N3R1Ny05Vnk2bUpaQ3RZWG45aXdnalcybEV4UGs1QXNZVWs3Y0hMak5XMThHeWl1OGZVMlJvU2NSaTNZVGJHMm9uSXZmamdoQnl5VHgtcG5hNElxVS1EZ294SnAwMGlFWjJJTmFrUnZJVEMtWlZtSThmWEY1U3RnSlJkNVZ5RlFiNWdERnBRVmFzbTJKMG1WaVF5QXdQSHZiYlVRS2ptMG1yUnU1NW1ITElqVll4NVQtb2k3a2wzUQ?oc=5"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTZZSGcxOWo1VXpjWHZiR2tMVVFROWR0SXNRMmZoSk5WQ0ViTUoxUDdWckNKOWxLYU1neGtsNmlOT3R4akVYNmJ4bVFNS3BOUEs2dWZzaDBreUxYYzg2VDRyZmdMSkxzNE5XWmdnM21KbWJ3TTkwUjlpMGtVRHdpeFVSNFNLVkNZQ3ljT2VzclJ4c250bG5aY216bnNjUWxhLVE4UA?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
@@ -123,27 +115,27 @@
     "by": "local model",
     "items": [
       {
-        "title": "Mortgage rates Wednesday, Dec. 9, 2026",
+        "title": "Portland wants to expand a renter protection program without knowing how it’s working",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVkhFVnVlQ0sxYVhRcDZKM0pDcEFaZzE0VUNDWVUtZnI2WnpUWEhjWlNRRVdRRldJenlOeWpkWDZncHZIOE40cVVtZUpiZzVORmVnOFQ4RjRySXU3ZmhBN01GUXFHdWZjTjBST2VBZ2pHdUIxNk5YVFZDQl9JV1JKRDBCQmVFaEw4V1BsZUh6ZmM1UXZTd090R29ySG1Ec0hTU191LTJHZXBjZmltRUpmaEdIc2lZZnpCLWEzWS1zSThteTA3WVViQUpxZjVvdw?oc=5",
+        "source": "Google News: Portland housing"
+      },
+      {
+        "title": "Mortgage rates today, Dec. 9, 2026: Not much movement",
         "date": "2026-12-09",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KQlRpQTdOTnk3Q2hjMnlUczBVNnAwck5Ebm5PU0dJUF9rOGtwTGNIbkIxRFVTRlo0ZkhVTGpfZS1fTDhRbDJ1N3FlMEtBUkdMYTBjakF0SEU1d25kNG9kTXFTbkdzQWIyY01xcklUZw?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Current refi mortgage rates report for Dec. 9, 2026",
-        "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ROHEyYTdnWkhtVDZiOWhFNEZFb2RVTEdIa0ZPeGgzMUJBNlpqQ2VpN3NiQmgyMHNkTTFwZ3c3c3NjYzRFOEhYYmdIcEU1T3VVMXo2QjlCUzlxM1Y4NXFTcVBKWUJnTE84WEtRUEVkOE1xdGVsSWc?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Current ARM mortgage rates report for Dec. 9, 2026",
-        "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IUlBGZkpNaDFzWVlRbkNGY0I0YXJMQ0tTY2RJQi1wbHMxZzRIYmpsLV9UOXEzYjVXZGluSS1SZEFrV1Z4ZHJhZm84empoaEl5Z1d2Y1FWcC1zdEZNTmJ4OHBpTzdvOFd6aVFmalNRTUV6bURJ?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
         "title": "The Fed is expected to raise rates this week. Here's why mortgage rates may not budge — even in 2027",
         "date": "2026-12-09",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Mb3lXZDZjT0doUTk4bElXSWNuVGFlYzZtZGRMeEFqeFBSbUREbFJpdjJ1TmVCT3FsSFFhdERpR2pwZGlMalIwMEFta1EwRHFkSV9IVHpGOHRwN1cwVzhPckJwVG9kdDJxUWlKd3NrVUF0U1JtM1d3?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
         "source": "Google News: mortgage rates"
       },
       {

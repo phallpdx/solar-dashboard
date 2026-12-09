@@ -128,7 +128,7 @@
     {
       "title": "Foo Fighters, Providence Park (Aug 27, 2027)",
       "kind": "Tickets",
-      "action": "Newsletter presale is today, Tue Dec 8, and the artist presale is Wed Dec 9 (registration closed Dec 6); general sale is Thu Dec 10. All sales start at 10 a.m. Pacific on Ticketmaster.",
+      "action": "Artist presale is today, Wed Dec 9 (registration closed Dec 6), and general sale is Thu Dec 10; both start at 10 a.m. Pacific on Ticketmaster. The newsletter presale ran Dec 8.",
       "starts": "2026-12-08",
       "by": "2026-12-10",
       "why": "Closing night of the Take Cover tour's North American leg, and the 2024 Providence Park show sold out. Openers aren't listed in Ticketmaster's or the Timbers' announcement, and Ticketmaster warns that tickets offered before the official sale may not be valid.",
@@ -166,7 +166,7 @@
     {
       "title": "Jack White, Stumptown Music Hall (Apr 27 and 28, 2027)",
       "kind": "Tickets",
-      "action": "Register on Laylo for the artist presale code (presale Wed Dec 9, 10 a.m., ends Thu Dec 10, 10 p.m.); general sale Fri Dec 11 at 10 a.m.",
+      "action": "Artist presale is today, Wed Dec 9 at 10 a.m., for fans registered on Laylo, and runs to Thu Dec 10 at 10 p.m.; general sale Fri Dec 11 on AXS.",
       "starts": "2026-12-09",
       "by": "2026-12-11",
       "why": "Two Portland nights on a 12-show spring 2027 run in the new venue's first season; Third Man Vault members got a Dec 8 presale, and one outlet said no common on-sale time was given, so confirm on Laylo.",
@@ -190,44 +190,36 @@
       ]
     },
     {
-      "title": "Foo Fighters general artist presale",
+      "title": "Stumptown Music Hall first season: Decemberists, Shins, Fontaines D.C., Death Cab and more (Apr to Sep 2027)",
       "kind": "Tickets",
-      "action": "General artist presale starts",
-      "starts": "2026-12-09",
-      "by": null,
-      "why": "Foo Fighters at Providence Park #1",
+      "action": "General sale for the first shows is Fri Dec 11 on AXS; register on the venue's site for presale codes. AXS lists King Gizzard's artist presale through Thu Dec 10 at 10 p.m. and Two Door Cinema Club's presale from Thu Dec 10 at noon, with general sale at noon Dec 11 for those shows.",
+      "starts": "2026-12-08",
+      "by": "2026-12-11",
+      "why": "Portland's new 4,250-capacity venue at Lloyd Center announced 22 opening-season dates on Dec 7, including The Decemberists (two nights), The Shins, Fontaines D.C., Death Cab for Cutie (Aug 15), Leon Bridges and King Gizzard (Aug 19); outlets give 10 a.m. and noon on-sale times, so check each show's AXS page.",
       "sources": [
         {
-          "name": "Web search: Portland presales",
-          "url": "https://thatoregonlife.com/2026/12/foo-fighters-providence-park-portland-august-27-2027"
-        }
-      ]
-    },
-    {
-      "title": "Death Cab for Cutie presale",
-      "kind": "Tickets",
-      "action": "Presale begins",
-      "starts": "2026-12-09",
-      "by": null,
-      "why": "Show at Stumptown Music Hall #2",
-      "sources": [
+          "name": "Portland Tribune: Jack White, Sienna Spiro, Leon Bridges and more set for Stumptown Music Hall",
+          "url": "https://portlandtribune.com/2026/12/07/jack-white-sienna-spiro-leon-bridges-and-more-set-for-portlands-new-stumptown-music-hall/"
+        },
         {
-          "name": "Web search: Portland presales",
-          "url": "https://www.facebook.com/deathcabforcutie/posts/portland-oregon-just-added-a-new-show-at-stumptown-music-hall-on-august-15-presa/1724093285740343"
-        }
-      ]
-    },
-    {
-      "title": "Forrest Frank presale",
-      "kind": "Tickets",
-      "action": "Presale for Forrest Frank",
-      "starts": "2026-12-09",
-      "by": null,
-      "why": "Jesus Generation tour",
-      "sources": [
+          "name": "OPB: Stumptown Music Hall announces first shows",
+          "url": "https://www.opb.org/article/2026/12/08/portland-stumptown-music-hall-announces-first-shows-lineup/"
+        },
         {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
+          "name": "KOIN: Stumptown Music Hall inaugural lineup",
+          "url": "https://www.koin.com/news/portland/stumptown-music-hall-open-april-2027-inaugural-lineup/"
+        },
+        {
+          "name": "Ticket News: AEG, Monqui unveil Stumptown Music Hall",
+          "url": "https://www.ticketnews.com/2026/12/aeg-monqui-stumptown-music-hall-portland/"
+        },
+        {
+          "name": "AXS: King Gizzard artist presale (Aug 19, 2027)",
+          "url": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets/promos/1256610"
+        },
+        {
+          "name": "AXS: Two Door Cinema Club (May 16, 2027)",
+          "url": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets"
         }
       ]
     },
@@ -250,62 +242,6 @@
         {
           "name": "Ikon Pass",
           "url": "https://www.ikonpass.com/en/shop-passes/ikon-pass"
-        }
-      ]
-    },
-    {
-      "title": "Buy Foo Fighters tickets",
-      "kind": "Tickets",
-      "action": "Buy Foo Fighters tickets",
-      "starts": "2026-12-10",
-      "by": null,
-      "why": "Providence Park show",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTFSSUhOeTRrMkhGTXplY295WTN3d0RhNVFOanNYanlES2ZwSXBVMXRDWV9KMC0xc1dWWUk2QkVOcW4xMHhMMzBNXzJPN3pDdUlUN2RkM1Ztb2F0cmVfRWJhM0UzUGFmV3ZhdE4xNVB2b2JKemQ1VXduZUpRbkh2UVFVeVRJLTZSNzMzNUdFMWNfdw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Foo Fighters public on-sale",
-      "kind": "Tickets",
-      "action": "Public on-sale starts",
-      "starts": "2026-12-10",
-      "by": null,
-      "why": "Foo Fighters at Providence Park #1",
-      "sources": [
-        {
-          "name": "Web search: Portland presales",
-          "url": "https://thatoregonlife.com/2026/12/foo-fighters-providence-park-portland-august-27-2027"
-        }
-      ]
-    },
-    {
-      "title": "Death Cab for Cutie onsale",
-      "kind": "Tickets",
-      "action": "Onsale begins",
-      "starts": "2026-12-11",
-      "by": null,
-      "why": "Show at Stumptown Music Hall #2",
-      "sources": [
-        {
-          "name": "Web search: Portland presales",
-          "url": "https://www.facebook.com/deathcabforcutie/posts/portland-oregon-just-added-a-new-show-at-stumptown-music-hall-on-august-15-presa/1724093285740343"
-        }
-      ]
-    },
-    {
-      "title": "Forrest Frank tickets",
-      "kind": "Tickets",
-      "action": "Buy Forrest Frank tickets",
-      "starts": "2026-12-11",
-      "by": null,
-      "why": "Jesus Generation tour",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
         }
       ]
     },
@@ -480,6 +416,20 @@
         {
           "name": "Oregon DMV: Sno-Park permits",
           "url": "https://www.oregon.gov/odot/DMV/pages/vehicle/sno_park_permits.aspx"
+        }
+      ]
+    },
+    {
+      "title": "Pickathon 2027 Early Bird passes",
+      "kind": "Buy",
+      "action": "Join Pickathon's email list now and watch for Early Bird passes around the start of January; last year's subscriber discount code went out by email.",
+      "starts": null,
+      "by": null,
+      "why": "Pickathon's own post says 2026 Early Birds went live in early January at the lowest price of the year (the post and its link give Jan 4 and Jan 7); 2027 dates haven't been announced.",
+      "sources": [
+        {
+          "name": "Pickathon: 2026 Early Bird announcement",
+          "url": "https://pickathon.com/2026/01/wednesday-is-the-new-thursday-early-bird-jan-7-10-am/"
         }
       ]
     }

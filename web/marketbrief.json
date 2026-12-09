@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-09",
-  "updated_at": "2026-12-09T10:24:46Z",
+  "updated_at": "2026-12-09T12:20:00Z",
   "analysis": {
     "headline": "US stocks rose as tech rebounded ahead of the Fed decision.",
     "summary": "Stocks climbed led by a Nasdaq rebound in AI sectors. Treasury yields topped 5%. Oil prices increased significantly. Gold declined and Bitcoin saw gains.",
@@ -84,8 +84,8 @@
     ]
   },
   "realestate": {
-    "headline": "Market activity is slowing as buyers adjust to elevated mortgage rates.",
-    "summary": "Home sales are falling and prices are slipping or ticking down. Builders are slashing prices to move inventory. 30-year mortgage rates climbed to 7.43%.",
+    "headline": "Market activity shows slowing sales and fluctuating prices.",
+    "summary": "Home-sale prices have ticked down for four straight weeks. Sales have fallen to the lowest level in over a decade as buyers adjust to elevated mortgage rates. Builders are slashing new-home prices to move inventory. 30-year mortgage rates climbed to 7.43%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -115,9 +115,21 @@
     "by": "local model",
     "items": [
       {
+        "title": "The top housing markets for 2027 have a common denominator",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUNWQ2RKcmtZN1B0VmtVYVdnSklDMUs4eU5LelVTQVJ1LXJ3Q1F5WFZGXzlGazB3clc2QlNxMl82dFV6NVdKaU8tUDlGZ19lRUJrTnRrcUFLOGh1bTU1SjE4VDVWdjlyMHcyNUVWekROWHJhTlY4cTJzaXVEdVBwQ2lfWGlCNE9VekJKZERFc2xSRjhmem5NLVhNZ2xMZllzdG1xb2NB?oc=5",
+        "source": "Google News: Portland housing"
+      },
+      {
         "title": "Portland wants to expand a renter protection program without knowing how it’s working",
         "date": "2026-12-09",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVkhFVnVlQ0sxYVhRcDZKM0pDcEFaZzE0VUNDWVUtZnI2WnpUWEhjWlNRRVdRRldJenlOeWpkWDZncHZIOE40cVVtZUpiZzVORmVnOFQ4RjRySXU3ZmhBN01GUXFHdWZjTjBST2VBZ2pHdUIxNk5YVFZDQl9JV1JKRDBCQmVFaEw4V1BsZUh6ZmM1UXZTd090R29ySG1Ec0hTU191LTJHZXBjZmltRUpmaEdIc2lZZnpCLWEzWS1zSThteTA3WVViQUpxZjVvdw?oc=5",
+        "source": "Google News: Portland housing"
+      },
+      {
+        "title": "Home Price Declines Forecasted for These Metros in 2027",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUW9zWE01Q2VaOExCY2VrQ2l5SmYzOUo4R0M0V1g3bG95TnRScGFOZ3NPeVBRWUFOc19yRFFCLVZwamhXMnpFZjg3cVk1WV9kQ3NLT0tLV0c0QnBTdC1vaHF1T3lEd29JWS01dFcyMXNuaFJhNDhzeTYtajJnUmtPV056SUg1dVJ6Mnh2N2t2d2Y?oc=5",
         "source": "Google News: Portland housing"
       },
       {
@@ -127,21 +139,9 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "The Fed is expected to raise rates this week. Here's why mortgage rates may not budge — even in 2027",
+        "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
         "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Mb3lXZDZjT0doUTk4bElXSWNuVGFlYzZtZGRMeEFqeFBSbUREbFJpdjJ1TmVCT3FsSFFhdERpR2pwZGlMalIwMEFta1EwRHFkSV9IVHpGOHRwN1cwVzhPckJwVG9kdDJxUWlKd3NrVUF0U1JtM1d3?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
-        "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s home equity loan and HELOC rates, Dec. 9, 2026",
-        "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeWJzeDVxYVhPWkxwRllXSTdlZ0tmVEdKV1ctOE54MGpvVGFicDJqTkVxTVE2aGQxT3JjRjlrQmk1dVhpcHYwc2pUYTNzMkZyUFJLbFVoWk9UZDFCTklCenlQckQ5ZEhU?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTk1LNXFJdnQ1TWxYcGNFTVVvUmJHWGJ5TjF6dWQ3eDF6Ymx2YUtCWHJuQS1fc19TSVlFODc4eXVKT2NOcFZ0M3FYNkRaRXRHOEtMTFVtdmNhNC04S0FGZ1g3cVNsMHRDS0I5Q2xKRUlabzRZNkp6ZjRsd1BucVlxcHFUM2RQZ04wM1B3aUdjTG9WcVgwckZBcUo4azNabXY2QU8wVNIBqgFBVV95cUxOaXZwbXJFUXQ3eS1NYWlGdElXRDNQdkNGb1J0TlRzZ3FlUS1WbFRZSU04SWNPREh3aUpBZWZvT1ZTOFo0TDJsZlNtbzVnRnhZS29sbzBONGMtVUVYenEzVkktZjZ0c1luLU1WWTFKaElRWHhlTmRLOC0yQ0p5dEx3NUpTNEJBUHFPWGdJVmZqNFdiNVd1aU9yeWc3NVB2bFU5M0tuZmY3cXdDQQ?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],

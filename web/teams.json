@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-09",
-  "updated_at": "2026-12-09T10:20:57Z",
+  "updated_at": "2026-12-09T12:17:50Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and uncertain",
-      "pulse": "Fans are dealing with offensive struggles and recent losses. Tension exists regarding arena negotiations and ownership threats.",
+      "pulse": "Fans are dealing with offensive struggles and recent losses. Tension exists regarding ownership disputes and arena renovations.",
       "storylines": [
         "Went 1-2 recently including a 102-88 loss to Memphis",
         "Ja Morant averaging 17.4 points in 8 games",
@@ -31,12 +31,12 @@
       ]
     },
     "timbers": {
-      "mood": "Reflective and transitional",
-      "pulse": "Fans are looking back at 2026 before turning the page to 2027. There is a focus on academy talent development.",
+      "mood": "Reflective and transitioning",
+      "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is on academy talent development.",
       "storylines": [
-        "Reviewing the 2026 season",
-        "New MLS competition format for 2027/28 announced",
-        "Timbers2 lost 1-0 to Ventura County FC in playoffs"
+        "Timbers Fan Podcast reviews 2026 season",
+        "MLS announces new competition format for 2027/28 season",
+        "Eric Izoita signs first-team contract"
       ],
       "sources": [
         {
@@ -58,12 +58,12 @@
       ]
     },
     "f1": {
-      "mood": "reflective and anticipatory",
-      "pulse": "Fans are processing Verstappen's final win with Lambiase while looking toward 2027. Interest is shifting to post-season testing and upcoming season launches.",
+      "mood": "Mixed and anticipatory",
+      "pulse": "Fans are reacting to Verstappen's final win with Lambiase and McLaren's penalty petition. There is excitement for 2027 season developments.",
       "storylines": [
         "Verstappen won Abu Dhabi Grand Prix",
-        "McLaren petitioning Norris penalty",
-        "Hadjar fastest in Abu Dhabi test"
+        "McLaren petitioning Norris' penalty",
+        "Isack Hadjar fastest in Abu Dhabi test"
       ],
       "sources": [
         {
@@ -85,13 +85,13 @@
       ]
     },
     "ducks": {
-      "mood": "Optimistic but cautious",
-      "pulse": "Fans are excited about the Alamo Bowl matchup against Houston and recruiting depth. Penei Sewell's injury causes concern.",
+      "mood": "Optimistic and expectant",
+      "pulse": "Fans are excited about the Alamo Bowl matchup against Houston. There is anticipation regarding 2027 recruiting classes.",
       "storylines": [
-        "Ducks face Houston in Valero Alamo Bowl",
-        "#17 ranked Ducks favored by a touchdown",
-        "Penei Sewell expected to miss at least six weeks",
-        "2027 class features Will Mencl"
+        "Ducks to face Houston in Valero Alamo Bowl",
+        "#17 Ducks favored by a touchdown",
+        "Penei Sewell expected to miss at least six weeks with MCL sprain",
+        "Exploring options to honor Haloti Ngata"
       ],
       "sources": [
         {
@@ -114,12 +114,12 @@
     },
     "niners": {
       "mood": "Optimistic and dominant",
-      "pulse": "Fans are excited after five straight wins and top Super Bowl odds. Concerns exist regarding injuries to Kittle and Malik Mustapha.",
+      "pulse": "Fans are excited after five straight wins and improved Super Bowl odds. Concerns exist regarding injuries to Kittle and Malik Mustapha.",
       "storylines": [
-        "11th win secured against Giants",
+        "11th win of season against Giants",
         "Brock Purdy is MVP favorite",
         "George Kittle recovering from Achilles injury",
-        "Next game against Rams"
+        "Next game against Los Angeles Rams"
       ],
       "sources": [
         {

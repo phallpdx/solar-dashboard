@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "note": "Artists playing the Portland area who are touring a well-reviewed new album. Scores are Metacritic where one exists; otherwise the strongest critic reviews found. Check the venue before buying.",
   "shows": [
     {
@@ -21,6 +21,16 @@
       "date": "2027-02-10",
       "venue": "Aladdin Theater",
       "tickets": "https://www.etix.com/ticket/p/96546512/jess-williamson-portland-aladdin-theater"
+    },
+    {
+      "artist": "Richard Thompson",
+      "album": "Hippies, Thugs And Heroes",
+      "score": 95,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/music/hippies-thugs-and-heroes/richard-thompson",
+      "date": "2027-02-10",
+      "venue": "Revolution Hall",
+      "tickets": "https://www.etix.com/ticket/p/47815560/richard-thompson-band-portland-revolution-hall"
     },
     {
       "artist": "Phoebe Bridgers",
@@ -95,13 +105,6 @@
       "score_source": "Metacritic",
       "score_url": "https://www.metacritic.com/music/everything-in-readiness/shovel-dance-collective/",
       "why": "No Portland date found yet"
-    },
-    {
-      "artist": "Richard Thompson",
-      "album": "Hippies, Thugs And Heroes",
-      "score": 95,
-      "score_url": "https://www.metacritic.com/music/hippies-thugs-and-heroes/richard-thompson",
-      "why": "Ticket resellers list Revolution Hall in Feb 2027, but no official venue page confirms it yet"
     },
     {
       "artist": "Charlie Parr",

@@ -2,6 +2,23 @@
   "updated": "2026-12-09",
   "restaurants": [
     {
+      "name": "Galleria & Grotto",
+      "neighborhood": "Jupiter Hotel",
+      "cuisine": "",
+      "price": "",
+      "opened": "2026-12-03",
+      "summary": "A two-story destination for dining, drinks and nightlife.",
+      "reviews": [
+        {
+          "outlet": "newschoolbeer.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3pIb25uVEthYWFWUzk3b0d6aXdQU1FYaFc0ZkR4emI0UEt3bUZJbUlmQ3ZKdjYzNXpqcko0MGlTMVlhTmpDUEowT0lzNGdsY05ncTJ2Z1hTUUFOTGwzZ2w5YWFaRURFYXZZcXhPc0M2Ykg2RGR4TUlCZVBrSVVPUmxGSlkzc2JGdWpqeWRNRmp2MGc3UjRvLQ?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Teardrop Lounge",
       "neighborhood": "Pearl District",
       "cuisine": "boozy eggnog",
@@ -389,23 +406,6 @@
           "verdict": "",
           "date": "2026-11-24",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGNMNjNweXZ4TXNSR3R0RDEwc1FFSTlERzhDUjI5UXVrWEhNeHJ5Mk01ODFMU1BLbF9yUndxcnhuUmI3Mi1HM2dXcGY3c1NHTjl2cUNMLTNWVTJrM0tCMm1kbzF0ZERkQlMxU1BVZDY1MVJwR1h0N2tSdzNUVUR5MkM4MG5NUGVXQ3ROQ1otSEtlV1dlQVhNSnVlTm4?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Il Forno",
-      "neighborhood": "Portland",
-      "cuisine": "Italian",
-      "price": "",
-      "opened": "2026-12-01",
-      "summary": "New Italian restaurant opening soon.",
-      "reviews": [
-        {
-          "outlet": "Portland Food Map",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-22",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JRFVkcDJyTjN0UFczLTNObXdnYTNsa05sTHdYRWZvNks5cWtLdmlseFFRQXFYdndpWUZhU08yazVXazVpX2VrSjNBd25iaXV3QS1KUUd3MmNSVEFaY0lTRkEyRDNJV3F3UFM2Uw?oc=5"
         }
       ]
     }

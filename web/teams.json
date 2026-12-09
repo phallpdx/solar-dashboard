@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08",
-  "updated_at": "2026-12-08T12:15:58Z",
+  "updated": "2026-12-09",
+  "updated_at": "2026-12-09T08:30:01Z",
   "teams": {
     "blazers": {
-      "mood": "Mixed and volatile",
-      "pulse": "Fans are navigating power ranking drops despite a 15-8 record. Tensions exist regarding ownership and arena negotiations.",
+      "mood": "frustrated and uncertain",
+      "pulse": "Fans are dealing with offensive struggles and recent losses. Tension exists regarding ownership disputes and arena renovations.",
       "storylines": [
-        "15-8 record, 6th in West",
-        "Lillard and Holiday recovering from injuries",
-        "Scoot Henderson's development under scrutiny",
-        "Senator Wyden threatening ownership over arena"
+        "Went 1-2 recently including a 102-88 loss to Memphis",
+        "Ja Morant averaging 17.4 points in 8 games",
+        "Damian Lillard and Jrue Holiday recovering from injuries",
+        "Branden Carlson assigned to Rip City Remix"
       ],
       "sources": [
         {
@@ -32,11 +32,11 @@
     },
     "timbers": {
       "mood": "Reflective and transitional",
-      "pulse": "Fans are looking back at 2026 before turning the page to 2027. There is focus on academy talent development.",
+      "pulse": "Fans are looking back at 2026 before turning the page to 2027. There is a focus on academy talent development.",
       "storylines": [
-        "Reviewing the 2026 season",
-        "New MLS competition format for 2027/28",
-        "Timbers2 lost 1-0 to Ventura County FC in playoffs"
+        "Timbers Fan Podcast reviews 2026 season",
+        "MLS announces new 2027/28 competition format",
+        "Eric Izoita signs first-team contract"
       ],
       "sources": [
         {
@@ -58,13 +58,12 @@
       ]
     },
     "f1": {
-      "mood": "Reflective and anticipatory",
-      "pulse": "Fans are reflecting on the season while looking toward upcoming testing. There is excitement for ticket sales and driver reveals.",
+      "mood": "reflective and anticipatory",
+      "pulse": "Fans are processing the season end and Verstappen's final win with Lambiase. Interest shifts to post-season testing and 2027 lineups.",
       "storylines": [
-        "Gasly finished P9 in his 200th Grand Prix",
-        "Haas secured P7 in the Teams' Championship over Audi",
-        "Arvid Lindblad retired after colliding with Pierre Gasly",
-        "Abu Dhabi post-season test features full-time and fresh faces"
+        "Verstappen wins Abu Dhabi Grand Prix",
+        "McLaren petitions Norris penalty",
+        "Hadjar fastest in Abu Dhabi test"
       ],
       "sources": [
         {
@@ -86,12 +85,13 @@
       ]
     },
     "ducks": {
-      "mood": "Anticipatory and mixed",
-      "pulse": "Fans are focused on the upcoming Alamo Bowl against Houston. Frustration exists regarding recent basketball losses.",
+      "mood": "Optimistic and expectant",
+      "pulse": "Fans are excited about the Alamo Bowl matchup against Houston. There is anticipation regarding 2027 recruiting class depth.",
       "storylines": [
-        "Ducks face Houston in Valero Alamo Bowl",
-        "Ranked 17th heading into bowl game",
-        "Offensive line identified as problematic unit"
+        "Ducks to face Houston in Valero Alamo Bowl",
+        "#17 ranked Ducks favored by a touchdown",
+        "Penei Sewell expected to miss at least six weeks with MCL sprain",
+        "Exploring options to honor Haloti Ngata"
       ],
       "sources": [
         {
@@ -113,12 +113,13 @@
       ]
     },
     "niners": {
-      "mood": "Optimistic and dominant",
-      "pulse": "Fans are excited after a strong road win against the Giants. The team is building momentum for a deep playoff run.",
+      "mood": "optimistic but cautious",
+      "pulse": "Fans are excited by five straight wins and Purdy's MVP form. However, injuries to Kittle and Mustapha cause concern.",
       "storylines": [
-        "Purdy's MVP case strengthened by four touchdowns",
-        "McCaffrey helped set NFL record for older players",
-        "CJ West expected to miss 3-4 weeks with MCL sprain"
+        "11th win of season against Giants",
+        "Super Bowl odds at +330",
+        "George Kittle recovering from Achilles injury",
+        "Malik Mustapha on IR"
       ],
       "sources": [
         {

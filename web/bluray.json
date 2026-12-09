@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "deals": [
     {
       "title": "Radiance Films US Black Friday sale (last day tomorrow)",
@@ -9,25 +9,11 @@
       "url": "https://www.radiancefilms.us/collections/black-friday-sale-2026"
     },
     {
-      "title": "The Killer's Game: Amazon Exclusive 4K UHD SteelBook",
+      "title": "Meet the Fockers (4K UHD)",
       "store": "Amazon",
-      "detail": "$7.49 for the 4K Ultra HD + Blu-ray + Digital SteelBook, per a Slickdeals post.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20467389-7-49-the-killer-s-game-amazon-exclusive-steelbook-4k-ultra-hd-blu-ray-digital-at-amazon"
-    },
-    {
-      "title": "Imaginary (4K UHD)",
-      "store": "Amazon",
-      "detail": "$9.61, about $3 under the $12.61 list, per Dealnews; listing valid through Dec. 28.",
-      "ends": "2026-12-28",
-      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
-    },
-    {
-      "title": "Weapons (4K UHD SteelBook)",
-      "store": "Amazon",
-      "detail": "4K UHD 2-disc SteelBook for $12.99, per Dealnews; listing expires Dec. 13.",
-      "ends": "2026-12-13",
-      "url": "https://www.dealnews.com/s313/Amazon/22390137.html"
+      "detail": "$12.99 per Dealnews; expires Dec. 12.",
+      "ends": "2026-12-12",
+      "url": "https://www.dealnews.com/s313/Amazon/22384718.html"
     },
     {
       "title": "Evil Dead Burn (4K UHD)",
@@ -37,18 +23,11 @@
       "url": "https://www.dealnews.com/s313/Amazon/22390124.html"
     },
     {
-      "title": "The Conjuring: Last Rites (4K UHD)",
+      "title": "The Cat and the Canary (4K UHD)",
       "store": "Amazon",
-      "detail": "$12.99, $8 under the $21 list price, per Dealnews; expires Dec. 18.",
-      "ends": "2026-12-18",
-      "url": "https://www.dealnews.com/s313/Amazon/22409232.html"
-    },
-    {
-      "title": "Meet the Fockers (4K UHD)",
-      "store": "Amazon",
-      "detail": "$12.99 per Dealnews; expires Dec. 12.",
-      "ends": "2026-12-12",
-      "url": "https://www.dealnews.com/s313/Amazon/22384718.html"
+      "detail": "$17.76 per Dealnews; expires Dec. 13.",
+      "ends": "2026-12-13",
+      "url": "https://www.dealnews.com/s313/Amazon/22389333.html"
     },
     {
       "title": "Passengers (4K UHD + Digital)",
@@ -56,6 +35,41 @@
       "detail": "$13.29 per Dealnews; listing expires Dec. 15.",
       "ends": "2026-12-15",
       "url": "https://www.dealnews.com/s313/Amazon/22398824.html"
+    },
+    {
+      "title": "A Knight of the Seven Kingdoms (4K UHD SteelBook)",
+      "store": "Amazon",
+      "detail": "$59.57, about $9 under the $68.32 list, per Dealnews; valid through Dec. 15.",
+      "ends": "2026-12-15",
+      "url": "https://www.dealnews.com/s313/Amazon/22402239.html"
+    },
+    {
+      "title": "The Conjuring: Last Rites (4K UHD)",
+      "store": "Amazon",
+      "detail": "$12.99, $8 under the $21 list price, per Dealnews; expires Dec. 18.",
+      "ends": "2026-12-18",
+      "url": "https://www.dealnews.com/s313/Amazon/22409232.html"
+    },
+    {
+      "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$18.49, about $3.50 under the $21.99 list, includes a digital copy, per Dealnews; expires Dec. 30.",
+      "ends": "2026-12-30",
+      "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
+    },
+    {
+      "title": "Arcane: League of Legends Season Two (4K UHD)",
+      "store": "Amazon",
+      "detail": "$30.49, about $4 under the $34.27 list, per Dealnews; listing runs to Jan. 7.",
+      "ends": "2027-01-07",
+      "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
+    },
+    {
+      "title": "The Killer's Game: Amazon Exclusive 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$7.49 for the 4K Ultra HD + Blu-ray + Digital SteelBook, per a Slickdeals post.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20467389-7-49-the-killer-s-game-amazon-exclusive-steelbook-4k-ultra-hd-blu-ray-digital-at-amazon"
     },
     {
       "title": "Starship Troopers: 20th Anniversary (4K UHD + Blu-ray + Digital)",
@@ -72,53 +86,11 @@
       "url": "https://slickdeals.net/f/20480487-gattaca-4k-blu-ray-digital-14-95-amazon-com"
     },
     {
-      "title": "Abbott and Costello Meet Dr. Jekyll and Mr. Hyde (4K UHD)",
-      "store": "Amazon",
-      "detail": "$15.93 per Dealnews; expires Dec. 12.",
-      "ends": "2026-12-12",
-      "url": "https://www.dealnews.com/s313/Amazon/22384554.html"
-    },
-    {
-      "title": "The Cat and the Canary (4K UHD)",
-      "store": "Amazon",
-      "detail": "$17.76 per Dealnews; expires Dec. 13.",
-      "ends": "2026-12-13",
-      "url": "https://www.dealnews.com/s313/Amazon/22389333.html"
-    },
-    {
-      "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
-      "store": "Amazon",
-      "detail": "$18.49, about $3.50 under the $21.99 list, includes a digital copy, per Dealnews; expires Dec. 30.",
-      "ends": "2026-12-30",
-      "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
-    },
-    {
       "title": "The Muppets Take Manhattan (4K UHD + Blu-ray + Digital)",
       "store": "Amazon",
       "detail": "$19.20 against a $35 reference price, per Slickdeals.",
       "ends": null,
       "url": "https://slickdeals.net/f/20481117-the-muppets-take-manhattan-4k-ultra-hd-blu-ray-digital-4k-blu-ray-digital-19-19-amazon-com"
-    },
-    {
-      "title": "Maurice (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$20.24 per Dealnews; listing valid through Dec. 13.",
-      "ends": "2026-12-13",
-      "url": "https://www.dealnews.com/s313/Amazon/22389318.html"
-    },
-    {
-      "title": "The Haunting Collector's Edition (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$23.49, $16 off the $40 list, per Dealnews; listing runs to Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477119.html"
-    },
-    {
-      "title": "Blow Out (Criterion 4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$26.36 per Dealnews, though the same page notes the price later rose to $29.50; expires Dec. 23. Dealnews flags it as a UK-region edition, so check the Blu-ray disc's region.",
-      "ends": "2026-12-23",
-      "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
     },
     {
       "title": "Motel Hell Limited Edition 4K UHD SteelBook",
@@ -128,13 +100,6 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477113.html"
     },
     {
-      "title": "Arcane: League of Legends Season Two (4K UHD)",
-      "store": "Amazon",
-      "detail": "$30.49, about $4 under the $34.27 list, per Dealnews; listing runs to Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
-    },
-    {
       "title": "Ghostbusters (4K UHD + Blu-ray 2-disc set)",
       "store": "Amazon",
       "detail": "$33.47 per Dealnews.",
@@ -142,18 +107,18 @@
       "url": "https://www.dealnews.com/s313/Amazon/22459086.html"
     },
     {
-      "title": "A Knight of the Seven Kingdoms (4K UHD SteelBook)",
-      "store": "Amazon",
-      "detail": "$59.57, about $9 under the $68.32 list, per Dealnews; valid through Dec. 15.",
-      "ends": "2026-12-15",
-      "url": "https://www.dealnews.com/s313/Amazon/22402239.html"
-    },
-    {
       "title": "The Wes Anderson Archive (Criterion 4K UHD box set)",
       "store": "Amazon",
       "detail": "Ten films on 20 discs for $249.98, half the $500 list and matching its Amazon all-time low, per Dealnews' price tracker.",
       "ends": null,
       "url": "https://www.dealnews.com/products/Criterion-Collection/The-Wes-Anderson-Archive-The-Criterion-Collection-4-K-UHD-Blu-ray-Box-Set/566650.html"
+    },
+    {
+      "title": "Final Fantasy VII: Advent Children Complete",
+      "store": "Amazon",
+      "detail": "4K + Blu-ray + Digital for $15.00",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20491677-final-fantasy-vii-advent-children-complete-4k-blu-ray-digital-15-00-free-shipping-w-prime-or-on-35"
     }
   ],
   "upcoming": [],

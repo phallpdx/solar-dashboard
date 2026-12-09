@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -80,6 +80,34 @@
         {
           "name": "Oregon Convention Center (Crafty Wonderland)",
           "url": "https://www.oregoncc.org/attend/events/2026/12/crafty-wonderland-holiday-art-craft-market-2026"
+        }
+      ]
+    },
+    {
+      "title": "Portland Winterhawks vs Calgary Hitmen",
+      "date": "2026-12-12",
+      "ends": null,
+      "venue": "Veterans Memorial Coliseum",
+      "kind": "Sports",
+      "why": "October through December is one of the busiest stretches.",
+      "sources": [
+        {
+          "name": "Web search: big Portland events",
+          "url": "https://www.ticketmaster.com/discover/portland?page=18"
+        }
+      ]
+    },
+    {
+      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
+      "date": "2026-12-13",
+      "ends": null,
+      "venue": "Keller Auditorium",
+      "kind": "Concert",
+      "why": "October through December is one of the busiest stretches.",
+      "sources": [
+        {
+          "name": "Web search: big Portland events",
+          "url": "https://www.ticketmaster.com/discover/portland?page=18"
         }
       ]
     },

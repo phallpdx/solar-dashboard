@@ -1,6 +1,74 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "restaurants": [
+    {
+      "name": "Robo Taco",
+      "neighborhood": "SE Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "2026-12-09",
+      "summary": "Returning to original Southeast Morrison Street location.",
+      "reviews": [
+        {
+          "outlet": "Wisevoter",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWXoySlhkWTBsY19GdkowT0VmcTFQZEo4NFcySFhFQUl4dWJIalNoRU5nUXVqSWlOZXc4VnFKRDBWQzR0a2ZDWTFmd0g1TTc5cmU3VS1IRC1WZDFTdFl0a3BtcF8tVjhOTHJleWQ1NGlaOUVRdGNvNG83NG1PUkdpV0gzOU8tMWtlbVVlbFh0bnVodnNDRTVRb2J6LU56QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Von Ebert Brewing",
+      "neighborhood": "Northeast Portland",
+      "cuisine": "beer hall",
+      "price": "",
+      "opened": "",
+      "summary": "Taking over a newly vacant NE Portland beer hall.",
+      "reviews": [
+        {
+          "outlet": "OregonLive.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDV2S0kzWHJDSWk3VWtrVTZEZWU4SUt6M1hjNWhLRmxnXzlLU05YY3EzNmJzTXlmU1VNZ0dqVXBzYml3emQzUkJ4bXh5bEdZRVFwOGlsdXpmem5Yd1BPVVV2dG5PcHZkcXBsbFRHVlZreXNKSzdTclZIeWZpQXl1MlRZbXhRV3ZCSDNtSmVRVTZhcGV5Zm9vRlBhc0locmMxWlNwTUpYRWRfczVONDRVVkNmY2ViS19SXzFTYV9IMkw3d3ZN?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Ha VL",
+      "neighborhood": "Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Small bites featuring Ha VL.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFhrTnZxVXlZa252NlFCSWlrUjQ5RS1FVUhUY0dNT0Q4Qjc2VGg5cUw2UE15b2hYY2dKSjV0RlpLVV9yNGVpRHI3eFZnVU9ORVE1RHBaeGpEZW4zREVndENoR1N4YUtiUHZ4THR0UlNiYlpwcXBNQ196NXN6S1JkLUQ4R1VMV08ySEhObkU1RFBmRUROWU9PUTFfRW1CQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Vincenzo’s",
+      "neighborhood": "Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Small bites including Vincenzo's.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFhrTnZxVXlZa252NlFCSWlrUjQ5RS1FVUhUY0dNT0Q4Qjc2VGg5cUw2UE15b2hYY2dKSjV0RlpLVV9yNGVpRHI3eFZnVU9ORVE1RHBaeGpEZW4zREVndENoR1N4YUtiUHZ4THR0UlNiYlpwcXBNQ196NXN6S1JkLUQ4R1VMV08ySEhObkU1RFBmRUROWU9PUTFfRW1CQQ?oc=5"
+        }
+      ]
+    },
     {
       "name": "Secret Coffee Lounge",
       "neighborhood": "",
@@ -338,74 +406,6 @@
           "verdict": "",
           "date": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3pIb25uVEthYWFWUzk3b0d6aXdQU1FYaFc0ZkR4emI0UEt3bUZJbUlmQ3ZKdjYzNXpqcko0MGlTMVlhTmpDUEowT0lzNGdsY05ncTJ2Z1hTUUFOTGwzZ2w5YWFaRURFYXZZcXhPc0M2Ykg2RGR4TUlCZVBrSVVPUmxGSlkzc2JGdWpqeWRNRmp2MGc3UjRvLQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Slabtown's newest restaurant",
-      "neighborhood": "Slabtown",
-      "cuisine": "comfort food",
-      "price": "",
-      "opened": "",
-      "summary": "Offers comfort food and mini martinis.",
-      "reviews": [
-        {
-          "outlet": "The Portland Tribune",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUxKVzFMR1BYUzVtYXdUblRNT0xPMWI3OVVpMmtLNURxME1lLXpSMlhQUnBQVHRTWUY3OWcwWU12RXZtVHlLdWZ5NllQdmlKVVdYTEg3cmNtc0p1NzNhYjJrbnBreDR3VnpDeWltNmY2eUkxYUItMWw0WlRLc2k2Z1dVLWc2ZEJwMkEtbFBPMTl4ci14RjVidEJxN3VkTmxPSFdjc3VIdXlyY2hxcnphVTVFXzFCb2sy?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Ship in A Bottle",
-      "neighborhood": "Southeast Division Street",
-      "cuisine": "Oyster Bar",
-      "price": "",
-      "opened": "",
-      "summary": "Planning an oyster bar on Southeast Division Street.",
-      "reviews": [
-        {
-          "outlet": "WhatNow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWdweWJZMWpIUFMzSlczaFRaV3BaWHNsVldldVVhdXJRRXc5aVpFcmJQV2NVVVB1RlRwYlZLN1JtQmpoWjZSVS1XeUYwQVdHNTF1aHhvZFEzV3lKYVRWMlZLVzl1UEVHVHQ5UC1JNkZWbHhDcFg4Y3NPN0UyenM1Yk5GWVhuQ3FoeHZQRVpoTWFTRElrWF9VM1NHU3QwQm40VkJtZC1uMGJodms?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Abigail Hall",
-      "neighborhood": "Portland",
-      "cuisine": "Vintage-inspired Christmas wonderland",
-      "price": "",
-      "opened": "",
-      "summary": "A bar inside The Woodlark Hotel turns into a winter wonderland for four weeks.",
-      "reviews": [
-        {
-          "outlet": "The Oregonian food",
-          "critic": "",
-          "verdict": "winter wonderland",
-          "date": "2026-12-04",
-          "url": "https://www.oregonlive.com/food/2026/12/this-portland-hotel-bar-becomes-a-vintage-winter-wonderland-for-just-four-weeks.html"
-        }
-      ]
-    },
-    {
-      "name": "Teardrop Lounge",
-      "neighborhood": "Pearl District",
-      "cuisine": "Hot boozy eggnog",
-      "price": "",
-      "opened": "",
-      "summary": "An annual favorite hot boozy eggnog at a Pearl District bar.",
-      "reviews": [
-        {
-          "outlet": "Portland Monthly",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-03",
-          "url": "https://www.pdxmonthly.com/eat-and-drink/wine-beer-cocktails-bars/tom-and-jerry-teardrop-lounge/"
         }
       ]
     }

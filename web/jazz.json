@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "shows": [
-    {
-      "artist": "Glenn Miller Orchestra: In the Christmas Mood",
-      "kind": "Big band",
-      "date": "2026-12-08",
-      "time": "7:00 pm",
-      "venue": "Newmark Theatre",
-      "price": null,
-      "what": "The touring Glenn Miller Orchestra's holiday program of classic swing and Christmas favorites; date confirmed by ticket listings, check Portland'5 for face-value tickets.",
-      "tickets": "https://portland5.com/newmark-theatre/events/glenn-miller-orchestra",
-      "sources": [
-        {
-          "name": "Portland'5: Newmark Theatre",
-          "url": "https://portland5.com/newmark-theatre/events/glenn-miller-orchestra"
-        },
-        {
-          "name": "TickPick event listing",
-          "url": "https://www.tickpick.com/buy-glenn-miller-orchestra-in-the-christmas-mood-tickets-newmark-theatre-12-8-26-7pm/7824759/"
-        }
-      ]
-    },
     {
       "artist": "Arietta Ward Birthday Show",
       "kind": "Vocal",

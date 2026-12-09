@@ -66,6 +66,20 @@
       ]
     },
     {
+      "title": "Oregon Ballet Theatre: George Balanchine's The Nutcracker",
+      "date": "2026-12-11",
+      "ends": "2026-12-24",
+      "venue": "Keller Auditorium, downtown Portland",
+      "kind": "Ballet",
+      "why": "Remaining performances of the 18-show holiday run are Dec. 11 to 13 and 19 to 24, mostly 2 p.m. and 7:30 p.m. with live orchestra, filling downtown garages near the Keller.",
+      "sources": [
+        {
+          "name": "Oregon Ballet Theatre",
+          "url": "https://www.obt.org/event/the-nutcracker-2026-27/"
+        }
+      ]
+    },
+    {
       "title": "Scan Fair 2026",
       "date": "2026-12-12",
       "ends": "2026-12-13",
@@ -84,30 +98,20 @@
       ]
     },
     {
-      "title": "Portland Winterhawks vs Calgary Hitmen",
-      "date": "2026-12-12",
-      "ends": null,
-      "venue": "Veterans Memorial Coliseum",
-      "kind": "Sports",
-      "why": "October through December is one of the busiest stretches.",
+      "title": "Peacock Lane holiday lights",
+      "date": "2026-12-15",
+      "ends": "2026-12-31",
+      "venue": "Peacock Lane, Southeast Portland (Sunnyside)",
+      "kind": "Holiday lights",
+      "why": "Free nightly 6 to 10 p.m. street of decorated homes; Dec. 15 and 16 are pedestrian-only nights, and the lane can close to cars any night when crowds get heavy, so expect SE Belmont and Stark backups.",
       "sources": [
         {
-          "name": "Web search: big Portland events",
-          "url": "https://www.ticketmaster.com/discover/portland?page=18"
-        }
-      ]
-    },
-    {
-      "title": "George Balanchine's The Nutcracker w/ Oregon Ballet Theatre Orchestra",
-      "date": "2026-12-13",
-      "ends": null,
-      "venue": "Keller Auditorium",
-      "kind": "Concert",
-      "why": "October through December is one of the busiest stretches.",
-      "sources": [
+          "name": "Peacock Lane FAQ",
+          "url": "https://www.peacocklane.org/faq"
+        },
         {
-          "name": "Web search: big Portland events",
-          "url": "https://www.ticketmaster.com/discover/portland?page=18"
+          "name": "Travel Portland",
+          "url": "https://www.travelportland.com/event/6914d58d72e9b80758eb9168/"
         }
       ]
     },
@@ -242,12 +246,38 @@
       "why": "Two 8 p.m. arena shows on her Look at My Life Tour with Del Water Gap opening, Sunday and Monday nights, so the Rose Quarter is busy two evenings in a row.",
       "sources": [
         {
+          "name": "KOIN",
+          "url": "https://www.koin.com/news/portland/gracie-abrams-bringing-the-look-at-my-life-tour-to-moda-center-for-two-nights/amp/"
+        },
+        {
+          "name": "Rose Quarter",
+          "url": "https://www.rosequarter.com/calendar-events/gracie-abrams-jan-31-2027"
+        },
+        {
           "name": "SiriusXM tour dates",
           "url": "https://www.siriusxm.com/blog/gracie-abrams-tour"
         },
         {
           "name": "Vice tour dates",
           "url": "https://www.vice.com/en/via/gracie-abrams-look-at-my-life-tour-2026-27/"
+        }
+      ]
+    },
+    {
+      "title": "Portland Winter Light Festival 2027",
+      "date": "2027-02-05",
+      "ends": "2027-02-13",
+      "venue": "Central City and neighborhoods citywide",
+      "kind": "Festival",
+      "why": "Portland's biggest free winter festival (about 262,000 visitors in 2026) returns as a spread-out run of pop-up light installations in parks, public spaces and storefronts; the organizer has announced the dates, with locations still to come.",
+      "sources": [
+        {
+          "name": "Portland Winter Light Festival",
+          "url": "https://pdxwlf.com/?p=5095"
+        },
+        {
+          "name": "Wikipedia (2026 attendance)",
+          "url": "https://en.wikipedia.org/wiki/Portland_Winter_Light_Festival"
         }
       ]
     }

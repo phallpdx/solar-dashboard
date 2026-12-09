@@ -1,146 +1,159 @@
 {
   "updated": "2026-12-09",
-  "updated_at": "2026-12-09T12:17:50Z",
+  "updated_at": "2026-12-09T13:10:21Z",
   "teams": {
     "blazers": {
-      "mood": "frustrated and uncertain",
-      "pulse": "Fans are dealing with offensive struggles and recent losses. Tension exists regarding ownership disputes and arena renovations.",
+      "mood": "Bummed but steady",
+      "pulse": "The NBA Cup run ended Saturday with a 102-88 quarterfinal loss in Memphis, with Portland cold from three and short-handed. Still, the Blazers are 15-8 and near the top five in the West, so the mood is more 'reality check' than panic. Health is the big worry.",
       "storylines": [
-        "Went 1-2 recently including a 102-88 loss to Memphis",
-        "Ja Morant averaging 17.4 points in 8 games",
-        "Damian Lillard and Jrue Holiday recovering from injuries",
-        "Branden Carlson assigned to Rip City Remix"
+        "NBA Cup exit: Grizzlies 102, Blazers 88 (Dec 5); Cam Spencer hit five threes and Ja Morant scored 26",
+        "Lillard has been out with right calf management (Nori calls it day-to-day); Holiday dealt with left shoulder soreness",
+        "Sharpe is out after meniscus surgery and Krejci has an ankle fracture",
+        "Avdija (27) and Henderson (26) carried the 118-109 win over Utah on Dec 3",
+        "Next up: at Dallas Thursday, Dec 10, 5:00 PM PT; home vs Atlanta Saturday"
       ],
       "sources": [
         {
-          "name": "Washington Post (AP)",
-          "url": "https://www.washingtonpost.com/sports/nba/2026/12/06/grizzlies-trail-blazers-score-nba-cup/64f291ba-f136-11f1-9a60-dca748881cec_story.html"
+          "name": "ESPN recap",
+          "url": "https://www.espn.com/nba/game/_/gameId/401909453/grizzlies-trail-blazers"
         },
         {
-          "name": "Blazer's Edge recap",
-          "url": "https://www.blazersedge.com/from-press-row/119410/portland-trail-blazers-memphis-grizzlies-nba-cup-quarterfinals-recap-ja-morant-micah-nori-damian-lillard-3-point-shooting-problem"
+          "name": "Blazer's Edge",
+          "url": "https://www.blazersedge.com/trail-blazers-injury-report/119352/portland-trail-blazers-memphis-grizzlies-injury-report-nba-cup-quarterfinals-damian-lillard-jrue-holiday"
         },
         {
-          "name": "Yahoo: 3 takeaways",
-          "url": "https://sports.yahoo.com/nba/articles/3-takeaways-trail-blazers-nba-060145761.html"
+          "name": "Athlon injury report",
+          "url": "https://athlonsports.com/nba/portland-trail-blazers/memphis-grizzlies-vs-portland-trail-blazers-injury-report-december-5-2026"
         },
         {
-          "name": "Rip City Project",
-          "url": "https://ripcityproject.com/blazers-nba-cup-loss-grizzlies-reality-check-portland-young-core"
+          "name": "ESPN recap (Jazz)",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910089"
+        },
+        {
+          "name": "Hoops Nightly preview",
+          "url": "https://hoopsnightly.com/games/2026-12-10-por-at-dal"
         }
       ]
     },
     "timbers": {
-      "mood": "Reflective and transitioning",
-      "pulse": "Fans are looking back at 2026 before turning the page to 2027. Focus is on academy talent development.",
+      "mood": "Patient",
+      "pulse": "It's a quiet offseason after another first-round playoff exit on penalties to FC Dallas. Fans and local writers like the late-season surge under Cifuentes and see this as a reset, not a rebuild. The big questions are goalkeeper and life after Chara.",
       "storylines": [
-        "Timbers Fan Podcast reviews 2026 season",
-        "MLS announces new competition format for 2027/28 season",
-        "Eric Izoita signs first-team contract"
+        "Season ended in Round One again: FC Dallas won Game 2 on penalties after a 2-2 draw at Providence Park",
+        "Options picked up on Surman, Lassiter, Guerra, Antony and Ian Smith",
+        "Pantemis is in contract talks; Chara plans to retire after the 2027 Sprint Season",
+        "Front office wants more young talent, keeping two DPs and four U22 slots"
       ],
       "sources": [
-        {
-          "name": "OurSports Central (club release)",
-          "url": "https://www.oursportscentral.com/services/releases/timbers-exit-audi-mls-cup-playoffs-following-penalty-shootout-defeat-to-fc-dallas-in-game-2/n-6427646"
-        },
         {
           "name": "MLSsoccer.com",
           "url": "https://mlssoccer.com/playoffs/2026/news/fc-dallas-down-portland-timbers-in-pks-to-complete-round-one-sweep"
         },
         {
-          "name": "Timbers roster status release",
-          "url": "https://www.oursportscentral.com/services/releases/timbers-announce-end-of-season-roster-status/n-6428024"
+          "name": "Spotrac",
+          "url": "https://www.spotrac.com/news/_/id/3661/2027-portland-timbers-roster-decisions-offseason-guide"
         },
         {
-          "name": "Yahoo: roster update",
-          "url": "https://sports.yahoo.com/soccer/articles/portland-timbers-roster-pantemis-talks-124000188.html"
+          "name": "I-5 Corridor",
+          "url": "https://www.i-5corridor.com/p/the-timbers-are-ready-for-a-rest"
+        },
+        {
+          "name": "Stumptown Footy",
+          "url": "https://stumptown-footy.ghost.io/portland-timbers-2026-exit-interviews-info-reaction/"
+        },
+        {
+          "name": "Timbers release",
+          "url": "https://www.oursportscentral.com/services/releases/timbers-announce-end-of-season-roster-status/n-6428024"
         }
       ]
     },
     "f1": {
-      "mood": "Mixed and anticipatory",
-      "pulse": "Fans are reacting to Verstappen's final win with Lambiase and McLaren's penalty petition. There is excitement for 2027 season developments.",
+      "mood": "Buzzing",
+      "pulse": "The season ended Sunday with Verstappen passing Piastri on the penultimate lap to win Abu Dhabi, an emotional send-off for his partnership with engineer Lambiase. Antonelli is the 2026 champion. The talking point now is McLaren fighting Norris's penalty that cost them P3 in the constructors'.",
       "storylines": [
-        "Verstappen won Abu Dhabi Grand Prix",
-        "McLaren petitioning Norris' penalty",
-        "Isack Hadjar fastest in Abu Dhabi test"
+        "Verstappen won Abu Dhabi, his fifth win of 2026, in Lambiase's last race as his engineer",
+        "Kimi Antonelli clinched the drivers' title; Verstappen second, Russell third",
+        "Norris got a five-second post-race penalty, dropping McLaren to fourth, one point behind Red Bull",
+        "McLaren lodged a right of review; it must show a significant new element to reopen it"
       ],
       "sources": [
         {
-          "name": "RACER",
-          "url": "https://racer.com/2026/12/05/hadjar-beats-antonelli-in-abu-dhabi-for-first-pole"
+          "name": "Formula1.com race report",
+          "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
+        },
+        {
+          "name": "RaceFans results",
+          "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/"
+        },
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/f1/news/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
         },
         {
           "name": "Autosport",
-          "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/"
-        },
-        {
-          "name": "Formula1.com grid",
-          "url": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-behind-hadjar-in-abu-dhabi.45jz29dYHIpffPGreDPuPk"
-        },
-        {
-          "name": "ESPN live",
-          "url": "https://www.espn.com/f1/story/_/id/50673302/abu-dhabi-grand-prix-2026-live-updates-results-analysis-commentary"
+          "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/"
         }
       ]
     },
     "ducks": {
-      "mood": "Optimistic and expectant",
-      "pulse": "Fans are excited about the Alamo Bowl matchup against Houston. There is anticipation regarding 2027 recruiting classes.",
+      "mood": "Mixed",
+      "pulse": "An 8-4 year is a letdown for a team that started with Playoff and Big Ten title hopes, and this is the first non-Playoff bowl since 2023. Fans take some comfort in the late four-game Big Ten win streak, including Ohio State and Michigan. Now it's an Alamo Bowl date with Houston.",
       "storylines": [
-        "Ducks to face Houston in Valero Alamo Bowl",
-        "#17 Ducks favored by a touchdown",
-        "Penei Sewell expected to miss at least six weeks with MCL sprain",
-        "Exploring options to honor Haloti Ngata"
+        "Next game: Alamo Bowl vs No. 18 Houston, Tuesday, Dec 29, 6:00 PM PT on ESPN (San Antonio)",
+        "No. 17 Oregon finished 8-4, 6-3 in the Big Ten",
+        "Late surge: four straight Big Ten wins over Northwestern, Ohio State, Michigan and Michigan State",
+        "Reunion angle: ex-Duck RB Makhi Hughes has 963 yards and 9 TDs for Houston",
+        "Oregon is favored by about a touchdown"
       ],
       "sources": [
         {
-          "name": "Yahoo: blame for OT loss",
-          "url": "https://sports.yahoo.com/college-football/articles/oregon-ducks-most-blame-season-161417918.html"
+          "name": "GoDucks.com",
+          "url": "https://goducks.com/news/2026/12/6/football-ducks-to-face-houston-in-valero-alamo-bowl"
         },
         {
-          "name": "FishDuck",
-          "url": "https://fishduck.com/2026/12/lanning-confirms-8-4-oregon-will-accept-a-bowl-bid-unlike-notre-dames-2025-opt-out/"
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/oregon-ducks-football-ducks-face-194333114.html"
         },
         {
-          "name": "Yahoo: opt-outs",
-          "url": "https://sports.yahoo.com/college-football/articles/oregon-dan-lanning-addresses-potential-150029280.html"
+          "name": "Lookout Eugene-Springfield",
+          "url": "https://lookouteugene-springfield.com/story/ducks/2026/12/06/oregon-ducks-return-to-the-alamo-bowl/"
         },
         {
-          "name": "SI: final bowl projections",
-          "url": "https://www.si.com/college/oregon/football/oregon-ducks-final-bowl-projections-selection-sunday"
+          "name": "247Sports",
+          "url": "https://247sports.com/college/oregon/article/alamo-bowl-know-the-foe-no-18-houston-cougars-294010485/"
         }
       ]
     },
     "niners": {
-      "mood": "Optimistic and dominant",
-      "pulse": "Fans are excited after five straight wins and improved Super Bowl odds. Concerns exist regarding injuries to Kittle and Malik Mustapha.",
+      "mood": "Rolling",
+      "pulse": "The 49ers are 11-1 after a 33-23 win at the Giants on Sunday, with Purdy throwing four touchdowns days after the birth of his second child. Writers say the Niners are starting to feel inevitable. The worry is a growing injury list heading into a big Rams game.",
       "storylines": [
-        "11th win of season against Giants",
-        "Brock Purdy is MVP favorite",
-        "George Kittle recovering from Achilles injury",
-        "Next game against Los Angeles Rams"
+        "Next game: vs Rams, Sunday, Dec 13, 1:25 PM PT on FOX (Levi's Stadium)",
+        "Won 33-23 at NY Giants: Purdy 25 of 34, 4 TDs, no picks; McCaffrey and Keenan Allen scored",
+        "Injuries: Mustapha (broken forearm), C.J. West (MCL), Pearsall on season-ending IR; Deebo sat out vs NY",
+        "Kittle is still on the injury report with his Achilles but has 9 TDs through 12 games",
+        "After that: at Chargers, Thursday, Dec 17, 5:15 PM PT on Prime Video"
       ],
       "sources": [
         {
-          "name": "49ers.com: Seahawks win",
-          "url": "https://www.49ers.com/news/49ers-storm-back-to-complete-season-sweep-of-seahawks-in-20-17-victory-takeaways-from-seavssf"
+          "name": "ESPN recap",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873095"
         },
         {
-          "name": "NBC Sports: Purdy will start",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/brock-purdy-ankle-will-start-in-wk-13-vs-giants"
+          "name": "49ers.com how to watch",
+          "url": "https://www.49ers.com/news/ways-to-watch-and-listen-rams-vs-49ers-week-14"
         },
         {
-          "name": "Niners Nation",
-          "url": "https://www.ninersnation.com/san-francisco-49ers-news/166744/san-francisco-49ers-news-brock-purdy-reveals-injury-details-recovery-process-new-york-giants-week-13"
+          "name": "Yahoo Sports injuries",
+          "url": "https://sports.yahoo.com/nfl/articles/san-francisco-49ers-week-14-023126903.html"
         },
         {
-          "name": "Giants.com: how to watch",
-          "url": "https://www.giants.com/news/giants-vs-49ers-how-to-watch-listen-live-stream-week-13"
+          "name": "49ers Webzone",
+          "url": "https://www.49erswebzone.com/articles/205970-49ers-rankings-niners-starting-inevitable/"
         },
         {
-          "name": "Yahoo: injury report",
-          "url": "https://sports.yahoo.com/general/articles/49ers-week-13-injury-report-161809643.html"
+          "name": "NFC West preview",
+          "url": "https://nfcwest.co/article/preview-2026-12-13-rams-49ers"
         }
       ]
     }

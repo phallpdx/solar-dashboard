@@ -30,13 +30,6 @@
       "url": "https://www.dealnews.com/s313/Amazon/22389318.html"
     },
     {
-      "title": "Paramount Essential Cinema Mix/Match (4K Digital)",
-      "store": "Fanflix",
-      "detail": "10 for $20 or less",
-      "ends": "2026-12-13",
-      "url": "https://slickdeals.net/f/20503053-fanflix-paramount-digital-movies-10-for-18"
-    },
-    {
       "title": "Passengers (4K UHD + Digital)",
       "store": "Amazon",
       "detail": "$13.29 per Dealnews; expires Dec. 15.",
@@ -56,6 +49,20 @@
       "detail": "$12.99, $8 under the $21 list price, per Dealnews; expires Dec. 18.",
       "ends": "2026-12-18",
       "url": "https://www.dealnews.com/s313/Amazon/22409232.html"
+    },
+    {
+      "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$26.36 for the Criterion 4K edition, per Dealnews; expires Dec. 23.",
+      "ends": "2026-12-23",
+      "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
+    },
+    {
+      "title": "Imaginary (4K UHD)",
+      "store": "Amazon",
+      "detail": "$9.61, about $3 under the $12.61 list, per Dealnews; expires Dec. 28.",
+      "ends": "2026-12-28",
+      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
     },
     {
       "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
@@ -86,109 +93,74 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
     },
     {
-      "title": "Logan",
+      "title": "ParaNorman (4K UHD + Blu-ray + Digital)",
       "store": "Amazon",
-      "detail": "$17.60 (4K Ultra HD + Blu-Ray + Digital)",
+      "detail": "$16.99, about $3 under the $20 list, per Dealnews.",
+      "ends": "2027-01-07",
+      "url": "https://www.dealnews.com/s313/Amazon/22477253.html"
+    },
+    {
+      "title": "WarGames (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$14.99 per Dealnews.",
+      "ends": "2027-01-07",
+      "url": "https://www.dealnews.com/s313/Amazon/22477715.html"
+    },
+    {
+      "title": "George Stevens: A Filmmaker's Journey (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$15.99 per Dealnews.",
+      "ends": "2027-01-07",
+      "url": "https://www.dealnews.com/s313/Amazon/22478066.html"
+    },
+    {
+      "title": "Krampus: The Naughty Cut Collector's Edition (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$21.49, about $3 under the $24.30 list, per Dealnews.",
+      "ends": "2027-01-07",
+      "url": "https://www.dealnews.com/s313/Amazon/22477756.html"
+    },
+    {
+      "title": "Logan (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$17.59 per Slickdeals. Posted on Slickdeals in early December; check the live price.",
       "ends": null,
       "url": "https://slickdeals.net/f/20503764-logan-4k-blu-ray-digital-17-59-amazon-com"
     },
     {
-      "title": "Zack Snyder's Justice League Trilogy",
-      "store": "VUDU/Fandango at Home or AppleTV",
-      "detail": "$10 (4K UHD Digital Films)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20496516-zack-snyder-s-justice-league-trilogy-4k-uhd-digital-films-ma-9-99-via-vudu-fandango-at-home-or-appletv"
-    },
-    {
-      "title": "The Sopranos: The Complete Series",
-      "store": "Fandango at home",
-      "detail": "$30 (4K UHD Digital TV Show)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20496447-the-sopranos-full-series-in-4k-for-just-29-at-fandango-at-home-29-99"
-    },
-    {
-      "title": "The Lord of the Rings or The Hobbit Trilogy Extended Editions",
-      "store": "AppleTV",
-      "detail": "$15 (4K Digital Films)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20495964-the-lord-of-the-rings-or-the-hobbit-trilogy-extended-editions-4k-digital-films-15"
-    },
-    {
-      "title": "A Nightmare on Elm Street 7-Film Collection",
+      "title": "A Nightmare on Elm Street 7-Film Collection (4K UHD + Digital)",
       "store": "Amazon",
-      "detail": "$52.99 + Free S&H (4K Ultra HD + Digital)",
+      "detail": "$52.99 + Free S&H (4K Ultra HD + Digital). Posted on Slickdeals in early December; check the live price.",
       "ends": null,
       "url": "https://slickdeals.net/f/20495715-a-nightmare-on-elm-street-7-film-collection-4k-uhd-digital-52-99-free-shipping"
     },
     {
-      "title": "Final Fantasy VII: Advent Children Complete",
+      "title": "Final Fantasy VII: Advent Children Complete (4K UHD + Blu-ray + Digital)",
       "store": "Amazon",
-      "detail": "$15 (4K Ultra HD + Blu-ray + Digital HD)",
+      "detail": "$15, down from $31, posted Dec. 7 and also reported at Walmart. Check the live price.",
       "ends": null,
       "url": "https://slickdeals.net/f/20491677-final-fantasy-vii-advent-children-complete-4k-blu-ray-digital-15-00-free-shipping-w-prime-or-on-35"
     },
     {
-      "title": "Jack Ryan 5-Film Collection",
-      "store": "AppleTV",
-      "detail": "$7.99 (Digital 4K UHD)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20484891-jack-ryan-5-movie-collection-bundle-digital-4k-for-7-99"
-    },
-    {
-      "title": "Starship Troopers: 20th Anniversary",
+      "title": "Starship Troopers: 20th Anniversary (4K UHD + Blu-ray + Digital)",
       "store": "Walmart",
-      "detail": "$13.65 (4K Ultra HD + Blu-ray + Digital HD)",
+      "detail": "$13.65 (4K Ultra HD + Blu-ray + Digital HD). Posted on Slickdeals in early December; check the live price.",
       "ends": null,
       "url": "https://slickdeals.net/f/20483808-starship-troopers-20th-anniversary-4k-ultra-hd-blu-ray-digital-hd-13-67-walmart-com"
     },
     {
-      "title": "The Muppets Take Manhattan",
+      "title": "The Muppets Take Manhattan (4K UHD + Blu-ray + Digital)",
       "store": "Amazon",
-      "detail": "$19.20 (4K Ultra HD + Blu-ray + Digital)",
+      "detail": "$19.20 (4K Ultra HD + Blu-ray + Digital). Posted on Slickdeals in early December; check the live price.",
       "ends": null,
       "url": "https://slickdeals.net/f/20481117-the-muppets-take-manhattan-4k-ultra-hd-blu-ray-digital-4k-blu-ray-digital-19-19-amazon-com"
     },
     {
-      "title": "Gattaca",
+      "title": "Gattaca (4K UHD + Blu-ray + Digital)",
       "store": "Amazon",
-      "detail": "$14.95 (4K Ultra HD + Blu-ray + Digital)",
+      "detail": "$14.95 (4K Ultra HD + Blu-ray + Digital). Posted on Slickdeals in early December; check the live price.",
       "ends": null,
       "url": "https://slickdeals.net/f/20480487-gattaca-4k-blu-ray-digital-14-95-amazon-com"
-    },
-    {
-      "title": "Gretel & Hansel - 4K Ultra HD + Blu-ray",
-      "store": "Amazon",
-      "detail": "$16.49",
-      "ends": null,
-      "url": "https://4kfind.com/deals"
-    },
-    {
-      "title": "Sing 2 [4K UHD] [Blu-ray]",
-      "store": "Amazon",
-      "detail": "$11.49",
-      "ends": null,
-      "url": "https://4kfind.com/deals"
-    },
-    {
-      "title": "Alligator - Collector's Edition 4K Ultra HD + Blu-ray",
-      "store": "Amazon",
-      "detail": "$16.49",
-      "ends": null,
-      "url": "https://4kfind.com/deals"
-    },
-    {
-      "title": "Horizon: An American Saga Chapter 1 (4K Ultra HD) [UHD]",
-      "store": "GRUV",
-      "detail": "$14.99",
-      "ends": null,
-      "url": "https://4kfind.com/deals"
-    },
-    {
-      "title": "Godzilla/Kong MV 5-Film Coll (4K Ultra HD) [UHD]",
-      "store": "Amazon",
-      "detail": "$49.99",
-      "ends": null,
-      "url": "https://4kfind.com/deals"
     }
   ],
   "upcoming": [],

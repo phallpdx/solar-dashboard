@@ -47,7 +47,7 @@
       "date": "2026-11-27",
       "ends": "2026-12-30",
       "where": "The Grotto, Northeast Portland",
-      "detail": "Quarter-mile paved walk through holiday lights, 5 to 9:30 p.m. nightly, closed Christmas Day. Online admission $17.95 for ages 12 and up; ages 2 and under free.",
+      "detail": "Quarter-mile paved walk through holiday lights, nightly except Christmas Day. Past seasons ran 5 to 9:30 p.m. with kids 2 and under free; check The Grotto's page for 2026 hours and tickets.",
       "url": "https://thegrotto.org/christmas"
     },
     {
@@ -55,8 +55,8 @@
       "date": "2026-11-27",
       "ends": "2026-12-27",
       "where": "Oregon Rail Heritage Center (next to OMSI), Portland",
-      "detail": "Holiday steam train rides on select dates Nov. 27 to Dec. 27. Adults (14+) $34, children 3 to 13 $25; arrive 20 minutes early. The foundation's day-by-day schedule wasn't showing in search results, so check dates when booking.",
-      "url": "https://orhf.org/holiday-express/"
+      "detail": "About 45-minute holiday steam train rides with Santa on Fridays, Saturdays and Sundays, Nov. 27 to Dec. 27, per event listings. Listed at $35 adults, $25 ages 3 to 13, lap infants free. The foundation's own 2026 schedule wasn't visible, so confirm at orhf.org when booking.",
+      "url": "https://ma.to/event/holiday-express-train-ride-11-dec-2026"
     },
     {
       "title": "Santa at Cedar Hills Crossing + Special Theme Days",
@@ -171,20 +171,28 @@
       "url": "https://pdxparent.com/series/little-explorers-toddler-pre-k-drop-in/"
     },
     {
-      "title": "CHAP Art Club",
-      "date": "2026-12-10",
+      "title": "Christmas Ships at the Vancouver waterfront",
+      "date": "2026-12-11",
       "ends": null,
-      "where": "Hillsboro",
-      "detail": "Art workshops for children with medical challenges from 12pm to 2pm.",
-      "url": "https://pdxparent.com/series/chap-art-club/"
+      "where": "Vancouver Waterfront / Hayden Bay, Vancouver WA",
+      "detail": "Visit Vancouver WA lists a Columbia River fleet pass by the Vancouver Waterfront and Hayden Bay on Friday, Dec. 11 at 7 p.m.; boats drift by between 7 and 9 p.m. Good viewing from Waterfront Park and the Grant Street Pier.",
+      "url": "https://www.visitvancouverwa.com/event/christmas-ships-parade/17940/"
+    },
+    {
+      "title": "Toddler Storytime at Kenton Library",
+      "date": "2026-12-11",
+      "ends": null,
+      "where": "Kenton Library, North Portland",
+      "detail": "Free toddler storytime, Friday 10:30 to 11 a.m.; space is limited, first come, first served.",
+      "url": "https://multcolib.org/kenton-library"
     },
     {
       "title": "ScanFair Nordic Christmas Market",
       "date": "2026-12-12",
       "ends": "2026-12-13",
-      "where": "Portland",
-      "detail": "Celebrate the season at ScanFair, Portland's beloved Nordic Christmas market.",
-      "url": "https://pdxparent.com/this-weekend-in-pdx"
+      "where": "Oregon Convention Center, Portland",
+      "detail": "Nordic Northwest's 42nd Old World Nordic Christmas Market with Scandinavian food, music, dancing and family activities. The organizer lists 9 a.m. to 5 p.m.; the convention center lists slightly shorter hours, so check before going.",
+      "url": "https://www.nordicnorthwest.org/event-details/scanfair-2026-2026-12-12-09-00"
     }
   ]
 }

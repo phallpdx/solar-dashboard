@@ -398,23 +398,6 @@
           "url": "https://portland.citycast.fm/food-drink/portland-oregon-new-restaurants-bars-openings"
         }
       ]
-    },
-    {
-      "name": "Timbuktu Lounge",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "2027-01-01",
-      "summary": "Planning a January opening.",
-      "reviews": [
-        {
-          "outlet": "WhatNow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWGNMNjNweXZ4TXNSR3R0RDEwc1FFSTlERzhDUjI5UXVrWEhNeHJ5Mk01ODFMU1BLbF9yUndxcnhuUmI3Mi1HM2dXcGY3c1NHTjl2cUNMLTNWVTJrM0tCMm1kbzF0ZERkQlMxU1BVZDY1MVJwR1h0N2tSdzNUVUR5MkM4MG5NUGVXQ3ROQ1otSEtlV1dlQVhNSnVlTm4?oc=5"
-        }
-      ]
     }
   ]
 }

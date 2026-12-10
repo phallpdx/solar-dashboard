@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-10",
-  "updated_at": "2026-12-10T08:34:56Z",
+  "updated_at": "2026-12-10T10:24:15Z",
   "teams": {
     "blazers": {
       "mood": "Cautiously optimistic",
-      "pulse": "Fans celebrate a 15-8 start and 5th Western Conference standing. Recent offensive struggles and injuries cause concern.",
+      "pulse": "Fans celebrate a 15-8 start and top five Western Conference standing. Recent offensive struggles and injuries cause concern.",
       "storylines": [
         "Team holds 15-8 record, 5th in West",
         "Lillard and Holiday out with injuries",
@@ -66,12 +66,13 @@
       ]
     },
     "f1": {
-      "mood": "Speculative and transitional",
-      "pulse": "Fans are looking toward 2027 as the season concludes. Discussions focus on driver contracts and post-season testing results.",
+      "mood": "Anticipatory and speculative",
+      "pulse": "Fans are focused on driver lineups and technical developments for 2027. Interest remains high regarding post-season testing results.",
       "storylines": [
-        "Verstappen won Abu Dhabi Grand Prix",
-        "Lambiase ends long-term partnership with Verstappen",
-        "Hadjar fastest in Abu Dhabi test"
+        "Max Verstappen won the Abu Dhabi Grand Prix.",
+        "McLaren is appealing a penalty against Lando Norris.",
+        "Isack Hadjar set the fastest time in Abu Dhabi testing.",
+        "Liam Lawson discussed contract delays with Racing Bulls."
       ],
       "sources": [
         {
@@ -126,7 +127,7 @@
         "Won 33-23 against Giants",
         "Malik Mustapha placed on IR",
         "Deebo Samuel and Mike Evans injured",
-        "Next game against Rams"
+        "Next game vs Rams"
       ],
       "sources": [
         {

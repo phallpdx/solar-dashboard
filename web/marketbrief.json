@@ -1,22 +1,27 @@
 {
   "updated": "2026-12-10",
-  "updated_at": "2026-12-10T08:39:49Z",
+  "updated_at": "2026-12-10T10:27:07Z",
   "analysis": {
-    "headline": "Markets reacted to the Fed raising interest rates and signaling more increases ahead.",
-    "summary": "Stocks saw mixed results with Nasdaq leading gains while Dow declined slightly. Bonds saw yields at 4.94% following a rate hike. Oil prices fell slightly despite significant yearly growth. Gold and Bitcoin both experienced declines today.",
+    "headline": "S&P 500 and Nasdaq saw marginal gains while the Dow edged down slightly.",
+    "summary": "S&P 500 and Nasdaq rose marginally, but the Dow declined slightly. Oil prices increased significantly, whereas gold and Bitcoin both fell. The 10-year Treasury yield fell despite remaining higher than year-start levels.",
     "sources": [
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XSnNJM2F1NXczSzhLeHJiZHZsVXhsREFhZzZza3RNUzFZdjF0ZEtvMVpBblFFaEZpc2FEdE5LMGxid1gybllqLVJxQkZZNWY5THZjS2pjV2xWemp4YVBXbVJxQm1QaDVKQ0ZfQ01lSjhKMnhSRkFmVWpTbUh1Zw?oc=5"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-09",
     "drivers": [
-      "Fed raised rates by quarter percentage point"
+      "Fed hike and hawkish signals",
+      "Nvidia gains"
     ],
     "watch": [
-      "CPI inflation report release [#16]"
+      "CPI inflation report release"
     ]
   },
   "helium": {
@@ -80,7 +85,7 @@
   },
   "realestate": {
     "headline": "Portland metro is a balanced market leaning toward buyers.",
-    "summary": "In October 2026, median sale price was $545,000 and inventory rose to 4.3 months. Closed sales fell 21.5%. Mortgage rates eased to 7.11%.",
+    "summary": "Median sale price was $545,000 in October 2026. Inventory rose to 4.3 months and closed sales fell 21.5%. Mortgage rates eased to 7.11%.",
     "sources": [
       {
         "name": "Web search: Portland housing data",
@@ -98,12 +103,6 @@
     "by": "local model",
     "items": [
       {
-        "title": "Home sales fall to lowest level in 16 years",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOE5QdUFRZmlVWGczY2RUUi1YRFJJYmdWRGZwWVMwbWR4TWNrbnpZT1pjQmRqYmpwcUdQZ0dCai13ajJuQUEyRi1qUG9FTG5FWXFLUUJfaTlGanIwZHB6Y0tPOVgyXy1wOFV5cm5JWGFoWC1hU2ZleEM2LWFKdlBmWWcwaFVMa3IwUTVYbHE1dUxHZXc?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
         "title": "Mortgage rates today, Dec. 10, 2026: Rates seem mostly stuck",
         "date": "2026-12-10",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQRU5wbkNGYzcxTDNEZldYaVJnSFhsUlhaa1NoVnQxdzJlSHZNTllORF9yaXhiTWpfelAxLVNoSXlUZGpEZmhMS0dWdkhMZkFmWXpsLWtBVi1XdU9hQmtxSTBTUnRTdUM0d25NYktaRQ?oc=5",
@@ -113,6 +112,12 @@
         "title": "Current ARM mortgage rates report for Dec. 10, 2026",
         "date": "2026-12-10",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1abTdQX2o2bi1QU0UwNzBjOG9PZ05sc2ZUbzhCalBpSTV4RktNekwzcGR0bzZaSV9DQy1mQWZqSzF5b3ExVlRUWUNhOEZHRXFuSldJcHg4R3ZHR2hFS3dEeGY1bVNrOUd4SVZZTERrRGxqQVlh?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current refi mortgage rates report for Dec. 10, 2026",
+        "date": "2026-12-10",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NbzJNMlNOblIxdGxEQ0RzZ2hUYVhxVWhRYnpBeFdNcHRQeUxMVEVTbWM5S3FpOUJGNEpsd2FOWHB5TWdobFV6WkhodHczaVBTbmhnN2JyVThEWUJRa1FHY3h4eVlQdGVJNVNLU1ByYWZUTEJL?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
@@ -137,18 +142,25 @@
         "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
       },
       {
+        "label": "Inventory (Portland metro, October)",
+        "value": "4.3 months",
+        "change": "rose to 4.3 months from 3.1",
+        "source": "momentouspnw.com",
+        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+      },
+      {
+        "label": "Closed sales (Portland metro, October)",
+        "value": "fell 21.5%",
+        "change": "fell 21.5%",
+        "source": "momentouspnw.com",
+        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+      },
+      {
         "label": "Days on market (Portland metro, October)",
         "value": "67 days",
         "change": "decreased 1.5%",
         "source": "greenbuckrealestate.com",
         "url": "https://greenbuckrealestate.com/blog/portland-metro-real-estate-october-2026-market-action-report"
-      },
-      {
-        "label": "Closed sales (Portland metro, October)",
-        "value": "fell 21.5%",
-        "change": "fell 21.5% as 30-year mortgage rates climbed to about 7.3%",
-        "source": "momentouspnw.com",
-        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
       },
       {
         "label": "Mortgage rate (Portland metro, October)",

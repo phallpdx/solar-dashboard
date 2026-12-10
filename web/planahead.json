@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -164,32 +164,6 @@
       ]
     },
     {
-      "title": "Jack White, Stumptown Music Hall (Apr 27 and 28, 2027)",
-      "kind": "Tickets",
-      "action": "Artist presale is today, Wed Dec 9 at 10 a.m., for fans registered on Laylo, and runs to Thu Dec 10 at 10 p.m.; general sale Fri Dec 11 on AXS.",
-      "starts": "2026-12-09",
-      "by": "2026-12-11",
-      "why": "Two Portland nights on a 12-show spring 2027 run in the new venue's first season; Third Man Vault members got a Dec 8 presale, and one outlet said no common on-sale time was given, so confirm on Laylo.",
-      "sources": [
-        {
-          "name": "Pollstar: Jack White spring 2027 headline run",
-          "url": "https://news.pollstar.com/2026/12/07/jack-white-announces-spring-2027-north-american-headline-run/"
-        },
-        {
-          "name": "mxdwn: Jack White spring 2027 tour dates",
-          "url": "https://music.mxdwn.com/2026/12/07/news/jack-white-announces-spring-2027-north-american-tour-dates/"
-        },
-        {
-          "name": "Exclaim!: Jack White 2027 North American tour",
-          "url": "https://exclaim.ca/music/article/jack-white-plots-2027-north-american-tour"
-        },
-        {
-          "name": "JamBase: Jack White spring 2027 tour",
-          "url": "https://www.jambase.com/article/jack-white-tour-dates-spring-2027"
-        }
-      ]
-    },
-    {
       "title": "Stumptown Music Hall first season: Decemberists, Shins, Fontaines D.C., Death Cab and more (Apr to Sep 2027)",
       "kind": "Tickets",
       "action": "General sale for the first shows is Fri Dec 11 on AXS; register on the venue's site for presale codes. AXS lists King Gizzard's artist presale through Thu Dec 10 at 10 p.m. and Two Door Cinema Club's presale from Thu Dec 10 at noon, with general sale at noon Dec 11 for those shows.",
@@ -224,6 +198,32 @@
       ]
     },
     {
+      "title": "Jack White, Stumptown Music Hall (Apr 27 and 28, 2027)",
+      "kind": "Tickets",
+      "action": "Artist presale is today, Wed Dec 9 at 10 a.m., for fans registered on Laylo, and runs to Thu Dec 10 at 10 p.m.; general sale Fri Dec 11 on AXS.",
+      "starts": "2026-12-09",
+      "by": "2026-12-11",
+      "why": "Two Portland nights on a 12-show spring 2027 run in the new venue's first season; Third Man Vault members got a Dec 8 presale, and one outlet said no common on-sale time was given, so confirm on Laylo.",
+      "sources": [
+        {
+          "name": "Pollstar: Jack White spring 2027 headline run",
+          "url": "https://news.pollstar.com/2026/12/07/jack-white-announces-spring-2027-north-american-headline-run/"
+        },
+        {
+          "name": "mxdwn: Jack White spring 2027 tour dates",
+          "url": "https://music.mxdwn.com/2026/12/07/news/jack-white-announces-spring-2027-north-american-tour-dates/"
+        },
+        {
+          "name": "Exclaim!: Jack White 2027 North American tour",
+          "url": "https://exclaim.ca/music/article/jack-white-plots-2027-north-american-tour"
+        },
+        {
+          "name": "JamBase: Jack White spring 2027 tour",
+          "url": "https://www.jambase.com/article/jack-white-tour-dates-spring-2027"
+        }
+      ]
+    },
+    {
       "title": "Ikon Pass final sales window",
       "kind": "Deadline",
       "action": "Last day to buy any 26/27 Ikon Pass, Base Pass or Session Pass is Thu, Dec 10; the Epic Pass deadline already passed Dec 6.",
@@ -242,6 +242,48 @@
         {
           "name": "Ikon Pass",
           "url": "https://www.ikonpass.com/en/shop-passes/ikon-pass"
+        }
+      ]
+    },
+    {
+      "title": "Foo Fighters tickets drop",
+      "kind": "Tickets",
+      "action": "Buy Foo Fighters tickets",
+      "starts": "2026-12-10",
+      "by": null,
+      "why": "Providence Park show #7",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTFSSUhOeTRrMkhGTXplY295WTN3d0RhNVFOanNYanlES2ZwSXBVMXRDWV9KMC0xc1dWWUk2QkVOcW4xMHhMMzBNXzJPN3pDdUlUN2RkM1Ztb2F0cmVfRWJhM0UzUGFmV3ZhdE4xNVB2b2JKemQ1VXduZUpRbkh2UVFVeVRJLTZSNzMzNUdFMWNfdw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Forrest Frank tickets on sale",
+      "kind": "Tickets",
+      "action": "Buy Forrest Frank tickets",
+      "starts": "2026-12-11",
+      "by": null,
+      "why": "Jesus Generation tour #26",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "Death Cab for Cutie onsale",
+      "kind": "Tickets",
+      "action": "Buy tickets for Stumptown Music Hall show",
+      "starts": "2026-12-11",
+      "by": null,
+      "why": "Stumptown Music Hall show on August 15",
+      "sources": [
+        {
+          "name": "Web search: Portland presales",
+          "url": "https://www.facebook.com/deathcabforcutie/posts/portland-oregon-just-added-a-new-show-at-stumptown-music-hall-on-august-15-presa/1724093285740343"
         }
       ]
     },

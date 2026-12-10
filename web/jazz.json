@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "shows": [
-    {
-      "artist": "Arietta Ward Birthday Show",
-      "kind": "Vocal",
-      "date": "2026-12-09",
-      "time": "06:30 pm",
-      "venue": "The 1905",
-      "price": "$25",
-      "what": "A birthday performance by vocalist Arietta Ward.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "George Fludas Trio with George Colligan and Robert Rodriguez",
       "kind": "Touring",

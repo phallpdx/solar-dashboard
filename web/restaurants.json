@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "restaurants": [
     {
       "name": "Galleria & Grotto",
@@ -9,6 +9,13 @@
       "opened": "2026-12-03",
       "summary": "A two-story destination for dining, drinks and nightlife.",
       "reviews": [
+        {
+          "outlet": "Your Oregon News",
+          "critic": "",
+          "verdict": "two-story destination",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaTNMR1BzTnlpTGJNNnNfZ3EtRHlZZEU4c290OHNCVzFNcUhseTdHWFpOLTRjS1hLWEhmR0RpRGhkMWNVVjN2WTVWOFRvdmFMRk1zdWZ1dVVFLTJjV25BZ0Y3UmFFOF9LSlViUnlfR1dGd0ZKSVgyNEtwbndudGx3TllBZ2lYbTVOcFVwSDdmdGlHTnR0bkhxcW1iNk54R3c2aW85N1hGbktGM0pCNmlQNUJRYVBEVnlCakkxdUM2VVc2SmI5N3Ew?oc=5"
+        },
         {
           "outlet": "newschoolbeer.com",
           "critic": "",

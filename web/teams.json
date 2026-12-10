@@ -1,16 +1,15 @@
 {
-  "updated": "2026-12-09",
-  "updated_at": "2026-12-09T13:10:21Z",
+  "updated": "2026-12-10",
+  "updated_at": "2026-12-10T08:34:56Z",
   "teams": {
     "blazers": {
-      "mood": "Bummed but steady",
-      "pulse": "The NBA Cup run ended Saturday with a 102-88 quarterfinal loss in Memphis, with Portland cold from three and short-handed. Still, the Blazers are 15-8 and near the top five in the West, so the mood is more 'reality check' than panic. Health is the big worry.",
+      "mood": "Cautiously optimistic",
+      "pulse": "Fans celebrate a 15-8 start and 5th Western Conference standing. Recent offensive struggles and injuries cause concern.",
       "storylines": [
-        "NBA Cup exit: Grizzlies 102, Blazers 88 (Dec 5); Cam Spencer hit five threes and Ja Morant scored 26",
-        "Lillard has been out with right calf management (Nori calls it day-to-day); Holiday dealt with left shoulder soreness",
-        "Sharpe is out after meniscus surgery and Krejci has an ankle fracture",
-        "Avdija (27) and Henderson (26) carried the 118-109 win over Utah on Dec 3",
-        "Next up: at Dallas Thursday, Dec 10, 5:00 PM PT; home vs Atlanta Saturday"
+        "Team holds 15-8 record, 5th in West",
+        "Lillard and Holiday out with injuries",
+        "Lost NBA Cup quarterfinals to Grizzlies",
+        "Next game against Mavericks"
       ],
       "sources": [
         {
@@ -36,13 +35,12 @@
       ]
     },
     "timbers": {
-      "mood": "Patient",
-      "pulse": "It's a quiet offseason after another first-round playoff exit on penalties to FC Dallas. Fans and local writers like the late-season surge under Cifuentes and see this as a reset, not a rebuild. The big questions are goalkeeper and life after Chara.",
+      "mood": "Mixed and reflective",
+      "pulse": "Fans are reflecting on a year of milestones. There is disappointment following Timbers2's playoff loss.",
       "storylines": [
-        "Season ended in Round One again: FC Dallas won Game 2 on penalties after a 2-2 draw at Providence Park",
-        "Options picked up on Surman, Lassiter, Guerra, Antony and Ian Smith",
-        "Pantemis is in contract talks; Chara plans to retire after the 2027 Sprint Season",
-        "Front office wants more young talent, keeping two DPs and four U22 slots"
+        "Timbers2 lost 1-0 to Ventura County FC in playoffs",
+        "Eric Izoita signed first-team contract",
+        "Leagues Cup 2027 schedule announced"
       ],
       "sources": [
         {
@@ -68,13 +66,12 @@
       ]
     },
     "f1": {
-      "mood": "Buzzing",
-      "pulse": "The season ended Sunday with Verstappen passing Piastri on the penultimate lap to win Abu Dhabi, an emotional send-off for his partnership with engineer Lambiase. Antonelli is the 2026 champion. The talking point now is McLaren fighting Norris's penalty that cost them P3 in the constructors'.",
+      "mood": "Speculative and transitional",
+      "pulse": "Fans are looking toward 2027 as the season concludes. Discussions focus on driver contracts and post-season testing results.",
       "storylines": [
-        "Verstappen won Abu Dhabi, his fifth win of 2026, in Lambiase's last race as his engineer",
-        "Kimi Antonelli clinched the drivers' title; Verstappen second, Russell third",
-        "Norris got a five-second post-race penalty, dropping McLaren to fourth, one point behind Red Bull",
-        "McLaren lodged a right of review; it must show a significant new element to reopen it"
+        "Verstappen won Abu Dhabi Grand Prix",
+        "Lambiase ends long-term partnership with Verstappen",
+        "Hadjar fastest in Abu Dhabi test"
       ],
       "sources": [
         {
@@ -96,14 +93,12 @@
       ]
     },
     "ducks": {
-      "mood": "Mixed",
-      "pulse": "An 8-4 year is a letdown for a team that started with Playoff and Big Ten title hopes, and this is the first non-Playoff bowl since 2023. Fans take some comfort in the late four-game Big Ten win streak, including Ohio State and Michigan. Now it's an Alamo Bowl date with Houston.",
+      "mood": "Mixed and reflective",
+      "pulse": "Fans are processing a disappointing season despite individual accolades. There is excitement for recruiting and upcoming bowl plans.",
       "storylines": [
-        "Next game: Alamo Bowl vs No. 18 Houston, Tuesday, Dec 29, 6:00 PM PT on ESPN (San Antonio)",
-        "No. 17 Oregon finished 8-4, 6-3 in the Big Ten",
-        "Late surge: four straight Big Ten wins over Northwestern, Ohio State, Michigan and Michigan State",
-        "Reunion angle: ex-Duck RB Makhi Hughes has 963 yards and 9 TDs for Houston",
-        "Oregon is favored by about a touchdown"
+        "Named 4th most disappointing CFB team in 2026",
+        "Alamo Bowl matchup against Houston announced",
+        "Penei Sewell expected to miss six weeks with MCL sprain"
       ],
       "sources": [
         {
@@ -125,14 +120,13 @@
       ]
     },
     "niners": {
-      "mood": "Rolling",
-      "pulse": "The 49ers are 11-1 after a 33-23 win at the Giants on Sunday, with Purdy throwing four touchdowns days after the birth of his second child. Writers say the Niners are starting to feel inevitable. The worry is a growing injury list heading into a big Rams game.",
+      "mood": "Super Bowl favorites",
+      "pulse": "Fans are focused on winning a championship over individual stats. They feel optimistic despite recent injuries.",
       "storylines": [
-        "Next game: vs Rams, Sunday, Dec 13, 1:25 PM PT on FOX (Levi's Stadium)",
-        "Won 33-23 at NY Giants: Purdy 25 of 34, 4 TDs, no picks; McCaffrey and Keenan Allen scored",
-        "Injuries: Mustapha (broken forearm), C.J. West (MCL), Pearsall on season-ending IR; Deebo sat out vs NY",
-        "Kittle is still on the injury report with his Achilles but has 9 TDs through 12 games",
-        "After that: at Chargers, Thursday, Dec 17, 5:15 PM PT on Prime Video"
+        "Won 33-23 against Giants",
+        "Malik Mustapha placed on IR",
+        "Deebo Samuel and Mike Evans injured",
+        "Next game against Rams"
       ],
       "sources": [
         {

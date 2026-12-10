@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-09",
-  "ran_at": "2026-12-09T12:28:34Z",
+  "date": "2026-12-10",
+  "ran_at": "2026-12-10T08:49:40Z",
   "lists": {
-    "jazz": "unchanged",
+    "jazz": "changed",
     "concerts": "changed",
     "events": "unchanged",
-    "kids": "unchanged",
-    "bluray": "unchanged",
+    "kids": "changed",
+    "bluray": "changed",
     "foodfinds": "unchanged",
     "planahead": "changed",
     "skioutlook": "changed",
@@ -14,7 +14,7 @@
     "marketbrief": "changed",
     "coast": "changed",
     "restaurants": "changed",
-    "localmusic": "unchanged",
+    "localmusic": "changed",
     "liquor": "unchanged",
     "alfred": "changed",
     "evening": "unchanged"

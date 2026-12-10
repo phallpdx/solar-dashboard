@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "note": "Artists playing the Portland area who are touring a well-reviewed new album. Scores are Metacritic where one exists; otherwise the strongest critic reviews found. Check the venue before buying.",
   "shows": [
     {
@@ -74,6 +74,30 @@
     }
   ],
   "missing": [
+    {
+      "artist": "Wavves",
+      "album": "Cherry Soda",
+      "score": 80,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
+      "why": "No Portland date found yet"
+    },
+    {
+      "artist": "Anna Butterss, John Raymond & Ben Lumsdaine",
+      "album": "Beginningless",
+      "score": 80,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
+      "why": "No Portland date found yet"
+    },
+    {
+      "artist": "Howlin Rain",
+      "album": "Watermelon",
+      "score": 84,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
+      "why": "No Portland date found yet"
+    },
     {
       "artist": "Shygirl",
       "album": "SWALLOW!",
@@ -181,6 +205,14 @@
       "why": "No Portland date announced"
     },
     {
+      "artist": "HappyDranker",
+      "album": "The Clean Up Crew - Volume 1",
+      "score": null,
+      "score_source": "Pitchfork Best New Music",
+      "score_url": "https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/",
+      "why": "No Portland date found yet"
+    },
+    {
       "artist": "Atlas Sound",
       "album": "Thanatos",
       "score": null,
@@ -234,14 +266,6 @@
       "score": null,
       "score_source": "Pitchfork Best New Music",
       "score_url": "https://pitchfork.com/reviews/albums/worldpeace-dmt-stick-around-for-tea/",
-      "why": "No Portland date found yet"
-    },
-    {
-      "artist": "Djrum",
-      "album": "DJ-Kicks",
-      "score": null,
-      "score_source": "Pitchfork Best New Music",
-      "score_url": "https://pitchfork.com/reviews/albums/djrum-dj-kicks/",
       "why": "No Portland date found yet"
     }
   ]

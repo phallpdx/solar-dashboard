@@ -1,54 +1,12 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "deals": [
-    {
-      "title": "Radiance Films US Black Friday sale (last day today)",
-      "store": "Radiance Films",
-      "detail": "AndersonVision's Black Friday 2026 guide lists 93 Radiance titles at 50% off through Dec. 9, with free US shipping on orders of $75 or more. Check each title for a 4K edition; specific 4K prices weren't visible in what could be read.",
-      "ends": "2026-12-09",
-      "url": "https://www.radiancefilms.us/collections/black-friday-sale-2026"
-    },
-    {
-      "title": "Amazon 3 for $33 4K UHD sale",
-      "store": "Amazon",
-      "detail": "Blu-ray Forum members reported on Nov. 23 that Amazon's 3-for-$33 sale on 4K discs is back (about $11 each), mostly Warner and Universal catalog titles; Amazon is matching Gruv's similar sale. No end date was posted, so check it's still running.",
-      "ends": null,
-      "url": "https://forum.blu-ray.com/showthread.php?t=416706"
-    },
-    {
-      "title": "The Wes Anderson Archive (Criterion 4K UHD box set)",
-      "store": "Amazon",
-      "detail": "$249.98 for the 10-film, 20-disc 4K box set, matching Amazon's all-time low and below its $328 90-day average, per Dealnews.",
-      "ends": null,
-      "url": "https://www.dealnews.com/products/Criterion-Collection/The-Wes-Anderson-Archive-The-Criterion-Collection-4-K-UHD-Blu-ray-Box-Set/566650.html"
-    },
-    {
-      "title": "Final Fantasy VII: Advent Children Complete (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$15.00 per a Slickdeals post from Dec. 7; free shipping with Prime or on $35+.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20491677-final-fantasy-vii-advent-children-complete-4k-blu-ray-digital-15-00-free-shipping-w-prime-or-on-35"
-    },
-    {
-      "title": "A Nightmare on Elm Street 7-Film Collection (4K UHD + Digital)",
-      "store": "Amazon",
-      "detail": "$52.99 for all seven films in 4K, per Slickdeals.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20495715-a-nightmare-on-elm-street-7-film-collection-4k-uhd-digital-52-99-free-shipping"
-    },
     {
       "title": "Meet the Fockers (4K UHD)",
       "store": "Amazon",
       "detail": "$12.99, $17 under the $30 list, per Dealnews; expires Dec. 12.",
       "ends": "2026-12-12",
       "url": "https://www.dealnews.com/s313/Amazon/22384718.html"
-    },
-    {
-      "title": "Abbott and Costello Meet Dr. Jekyll and Mr. Hyde (4K UHD)",
-      "store": "Amazon",
-      "detail": "$15.93 for the 4K restoration, per Dealnews; expires Dec. 12.",
-      "ends": "2026-12-12",
-      "url": "https://www.dealnews.com/s313/Amazon/22384554.html"
     },
     {
       "title": "Evil Dead Burn (4K UHD)",
@@ -72,6 +30,13 @@
       "url": "https://www.dealnews.com/s313/Amazon/22389318.html"
     },
     {
+      "title": "Paramount Essential Cinema Mix/Match (4K Digital)",
+      "store": "Fanflix",
+      "detail": "10 for $20 or less",
+      "ends": "2026-12-13",
+      "url": "https://slickdeals.net/f/20503053-fanflix-paramount-digital-movies-10-for-18"
+    },
+    {
       "title": "Passengers (4K UHD + Digital)",
       "store": "Amazon",
       "detail": "$13.29 per Dealnews; expires Dec. 15.",
@@ -91,13 +56,6 @@
       "detail": "$12.99, $8 under the $21 list price, per Dealnews; expires Dec. 18.",
       "ends": "2026-12-18",
       "url": "https://www.dealnews.com/s313/Amazon/22409232.html"
-    },
-    {
-      "title": "The Bride! (4K UHD)",
-      "store": "Amazon",
-      "detail": "$12.99 per Dealnews; expires Dec. 18.",
-      "ends": "2026-12-18",
-      "url": "https://www.dealnews.com/s313/Amazon/22409533.html"
     },
     {
       "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
@@ -121,39 +79,95 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477113.html"
     },
     {
-      "title": "Krampus: The Naughty Cut Collector's Edition (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$21.49, about $3 under the $24.30 list, per Dealnews; expires Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477756.html"
-    },
-    {
-      "title": "George Stevens: A Filmmaker's Journey (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$15.99, $14 under the $29.99 list, per Dealnews; expires Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22478066.html"
-    },
-    {
-      "title": "WarGames (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$14.99 per Dealnews; expires Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477715.html"
-    },
-    {
-      "title": "ParaNorman (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$16.99 per Dealnews; expires Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477253.html"
-    },
-    {
       "title": "Arcane: League of Legends Season Two (4K UHD)",
       "store": "Amazon",
       "detail": "$30.49, about $4 under the $34.27 list, per Dealnews; listing runs to Jan. 7.",
       "ends": "2027-01-07",
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
+    },
+    {
+      "title": "Zack Snyder's Justice League Trilogy (4K UHD Digital Films)",
+      "store": "Amazon Prime Video",
+      "detail": "$9.99",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20496516-zack-snyder-s-justice-league-trilogy-4k-uhd-digital-films-ma-9-99-via-vudu-fandango-at-home-or-appletv"
+    },
+    {
+      "title": "The Sopranos: The Complete Series (4K UHD Digital TV Show)",
+      "store": "Fandango at Home",
+      "detail": "$29.99",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20496447-the-sopranos-full-series-in-4k-for-just-29-at-fandango-at-home-29-99"
+    },
+    {
+      "title": "The Lord of the Rings or The Hobbit Trilogy Extended Editions (4K Digital Films)",
+      "store": "Apple TV",
+      "detail": "$14.99",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20495964-the-lord-of-the-rings-or-the-hobbit-trilogy-extended-editions-4k-digital-films-15"
+    },
+    {
+      "title": "A Nightmare on Elm Street 7-Film Collection (4K UHD + Digital)",
+      "store": "Amazon",
+      "detail": "$52.99",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20495715-a-nightmare-on-elm-street-7-film-collection-4k-uhd-digital-52-99-free-shipping"
+    },
+    {
+      "title": "Final Fantasy VII: Advent Children Complete (4K Ultra HD + Blu-ray + Digital HD)",
+      "store": "Amazon",
+      "detail": "$15.00",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20491677-final-fantasy-vii-advent-children-complete-4k-blu-ray-digital-15-00-free-shipping-w-prime-or-on-35"
+    },
+    {
+      "title": "Jack Ryan 5-Film Collection (Digital 4K)",
+      "store": "AppleTV",
+      "detail": "$7.99",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20484891-jack-ryan-5-movie-collection-bundle-digital-4k-for-7-99"
+    },
+    {
+      "title": "Starship Troopers: 20th Anniversary (4K Ultra HD + Blu-ray + Digital HD)",
+      "store": "Walmart via Please Rewind",
+      "detail": "$13.67",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20483808-starship-troopers-20th-anniversary-4k-ultra-hd-blu-ray-digital-hd-13-67-walmart-com"
+    },
+    {
+      "title": "Gretel & Hansel - 4K Ultra HD + Blu-ray",
+      "store": "Amazon",
+      "detail": "$16.49",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Sing 2 [4K UHD] [Blu-ray]",
+      "store": "Amazon",
+      "detail": "$11.49",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Alligator - Collector's Edition 4K Ultra HD + Blu-ray",
+      "store": "Amazon",
+      "detail": "$16.49",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Horizon: An American Saga Chapter 1 (4K Ultra HD) [UHD]",
+      "store": "GRUV",
+      "detail": "$14.99",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Godzilla/Kong MV 5-Film Coll (4K Ultra HD) [UHD]",
+      "store": "Amazon",
+      "detail": "$49.99",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
     }
   ],
   "upcoming": [],

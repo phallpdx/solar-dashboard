@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -10,28 +10,20 @@
       "url": "https://www.cannonbeach.org/haystackholidays/"
     },
     {
-      "name": "BSR Holiday Round Up",
-      "date": "2026-12-02",
-      "end": "2026-12-09",
-      "town": "Astoria",
-      "summary": "Holiday round up events.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRU9KMHJ5cXJMMkdFWTFZTzJDaHI5VnJyTzZNMnhJQ2pGcmxlRTRGeExnZ2RIZXZJNFRhSnQwZ3k2a0k0NlZDQUtweDRTbzg5R01NeUYzNmdrTWhyRW9RUzdHWThfVGxkMG9VWVdWVXdEbTdCZVNIY2dfOUJ0blJQZE5yaWotUE1BbUozUg?oc=5"
-    },
-    {
-      "name": "Seaside vs Away Boys Junior Varsity Basketball",
-      "date": "2026-12-09",
-      "end": null,
-      "town": "Seaside",
-      "summary": "Boys junior varsity basketball game.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaFlSRVRQSFZRMTlZVWdqdjc2MVd2d1RvUF9xZTdBTkN1aE80aUFtQXR3Vm45OEFwS0dwZWZ6VHRlcWxXOVFDQ18ydGpoa1IwaDMxTjhzemJlS0MwLUktbWxWY2J5UUEtZ3U2bUQ0YVE0Ykx5ZGVoZ2ZERlBkcDIxX1NtSmx2dw?oc=5"
-    },
-    {
       "name": "Let’s Go Birding! Battery Russell Bird Hike",
       "date": "2026-12-10",
       "end": null,
       "town": "Seaside",
       "summary": "Guided walk with a park ranger to identify birds.",
       "url": "https://www.seasideor.com/event/lets-go-birding-battery-russell-bird-hike-4/"
+    },
+    {
+      "name": "Kristmas Karaoke (Holiday Songs Edition) at The Lyons Den",
+      "date": "2026-12-10",
+      "end": "2026-12-10",
+      "town": "Seaside",
+      "summary": "Karaoke party from 7:00 pm to 10:00 pm; no cover.",
+      "url": "https://www.seasideor.com/event/kristmas-karaoke-holiday-songs-edition-at-the-lyons-den/"
     },
     {
       "name": "Boys Varsity Basketball: Seaside vs Away",
@@ -50,6 +42,14 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FTVAwNzBpYklSU0REdkJKNng2YzQxMDNxTERSWkVzbVlFRnJoOGFuVmF4NzlBbFprNjVIc1NsTTJsQTFjUGJycl9Ic3RUNnI3a1J2Sk5xTE1fcXJmOXNiU2dVVFE2YzNncG9uc1dGWHBfdEkxUFVzZA?oc=5"
     },
     {
+      "name": "Anni Piper live at The Lyons Den",
+      "date": "2026-12-11",
+      "end": "2026-12-11",
+      "town": "Seaside",
+      "summary": "Live music from 7:00 pm to 9:00 pm; $10 cover.",
+      "url": "https://www.seasideor.com/event/anni-piper-live-at-the-lyons-den/"
+    },
+    {
       "name": "Army vs Navy football game",
       "date": "2026-12-12",
       "end": "2026-12-12",
@@ -64,6 +64,14 @@
       "town": "Seaside",
       "summary": "Swimming and holiday games from 3:00 pm to 5:00 pm, free.",
       "url": "https://www.seasideor.com/event/holiday-swim-reindeer-games/"
+    },
+    {
+      "name": "Those Pale Stars live at The Lyons Den",
+      "date": "2026-12-12",
+      "end": "2026-12-12",
+      "town": "Seaside",
+      "summary": "Live music from 7:00 pm to 9:00 pm; $5 cover.",
+      "url": "https://www.seasideor.com/event/those-pale-stars-live-at-the-lyons-den/"
     },
     {
       "name": "Boys Varsity Basketball",

@@ -128,8 +128,8 @@
     {
       "title": "Foo Fighters, Providence Park (Aug 27, 2027)",
       "kind": "Tickets",
-      "action": "Artist presale is today, Wed Dec 9 (registration closed Dec 6), and general sale is Thu Dec 10; both start at 10 a.m. Pacific on Ticketmaster. The newsletter presale ran Dec 8.",
-      "starts": "2026-12-08",
+      "action": "General sale is today, Thu Dec 10, at 10 a.m. Pacific on Ticketmaster; the newsletter (Dec 8) and artist (Dec 9) presales are over.",
+      "starts": "2026-12-10",
       "by": "2026-12-10",
       "why": "Closing night of the Take Cover tour's North American leg, and the 2024 Providence Park show sold out. Openers aren't listed in Ticketmaster's or the Timbers' announcement, and Ticketmaster warns that tickets offered before the official sale may not be valid.",
       "sources": [
@@ -166,7 +166,7 @@
     {
       "title": "Stumptown Music Hall first season: Decemberists, Shins, Fontaines D.C., Death Cab and more (Apr to Sep 2027)",
       "kind": "Tickets",
-      "action": "General sale for the first shows is Fri Dec 11 on AXS; register on the venue's site for presale codes. AXS lists King Gizzard's artist presale through Thu Dec 10 at 10 p.m. and Two Door Cinema Club's presale from Thu Dec 10 at noon, with general sale at noon Dec 11 for those shows.",
+      "action": "General sale for the first shows is Fri Dec 11 on AXS; presales are running now (The Decemberists' opened Wed Dec 9 at 11 a.m.), and the venue's site gives presale codes to people who register. AXS lists King Gizzard's artist presale through Thu Dec 10 at 10 p.m. and Two Door Cinema Club's presale from Thu Dec 10 at noon.",
       "starts": "2026-12-08",
       "by": "2026-12-11",
       "why": "Portland's new 4,250-capacity venue at Lloyd Center announced 22 opening-season dates on Dec 7, including The Decemberists (two nights), The Shins, Fontaines D.C., Death Cab for Cutie (Aug 15), Leon Bridges and King Gizzard (Aug 19); outlets give 10 a.m. and noon on-sale times, so check each show's AXS page.",
@@ -174,6 +174,10 @@
         {
           "name": "Portland Tribune: Jack White, Sienna Spiro, Leon Bridges and more set for Stumptown Music Hall",
           "url": "https://portlandtribune.com/2026/12/07/jack-white-sienna-spiro-leon-bridges-and-more-set-for-portlands-new-stumptown-music-hall/"
+        },
+        {
+          "name": "Colin Meloy: Decemberists at Stumptown Music Hall",
+          "url": "https://colinmeloy.substack.com/p/decemberists-at-stumptown-music-hall"
         },
         {
           "name": "OPB: Stumptown Music Hall announces first shows",
@@ -200,7 +204,7 @@
     {
       "title": "Jack White, Stumptown Music Hall (Apr 27 and 28, 2027)",
       "kind": "Tickets",
-      "action": "Artist presale is today, Wed Dec 9 at 10 a.m., for fans registered on Laylo, and runs to Thu Dec 10 at 10 p.m.; general sale Fri Dec 11 on AXS.",
+      "action": "The artist presale for fans registered on Laylo runs until tonight, Thu Dec 10 at 10 p.m.; general sale is Fri Dec 11 on AXS.",
       "starts": "2026-12-09",
       "by": "2026-12-11",
       "why": "Two Portland nights on a 12-show spring 2027 run in the new venue's first season; Third Man Vault members got a Dec 8 presale, and one outlet said no common on-sale time was given, so confirm on Laylo.",
@@ -224,9 +228,27 @@
       ]
     },
     {
+      "title": "Phoebe Bridgers with Grouper, Moda Center (Feb 17, 2027)",
+      "kind": "Tickets",
+      "action": "Tickets have been on sale since Nov 20; buy face value through the official Ticketmaster page rather than resale before the show gets closer.",
+      "starts": "2026-11-20",
+      "by": "2027-02-17",
+      "why": "Moda Center announced the Lost Tour stop with Grouper as special guest and a Nov 20 public on-sale; resale listings already start around $124 to $145.",
+      "sources": [
+        {
+          "name": "Moda Center on X: Phoebe Bridgers just announced",
+          "url": "https://x.com/ModaCenter/status/2120898159711052149"
+        },
+        {
+          "name": "SeatGeek: Phoebe Bridgers with Grouper, Feb 17, 2027",
+          "url": "https://seatgeek.com/phoebe-bridgers-tickets/portland-oregon-moda-center-2027-02-17-7-30-pm/concert/18760617"
+        }
+      ]
+    },
+    {
       "title": "Ikon Pass final sales window",
       "kind": "Deadline",
-      "action": "Last day to buy any 26/27 Ikon Pass, Base Pass or Session Pass is Thu, Dec 10; the Epic Pass deadline already passed Dec 6.",
+      "action": "Today, Thu Dec 10, is the last day to buy any 26/27 Ikon Pass, Base Pass or Session Pass; the Epic Pass deadline already passed Dec 6.",
       "starts": null,
       "by": "2026-12-10",
       "why": "Alterra's own release says Dec 10 is the last day for all 26/27 Ikon products, and its Dec 3 release repeats that with no extension; the GIFT discount ended Nov 30.",
@@ -242,48 +264,6 @@
         {
           "name": "Ikon Pass",
           "url": "https://www.ikonpass.com/en/shop-passes/ikon-pass"
-        }
-      ]
-    },
-    {
-      "title": "Foo Fighters tickets drop",
-      "kind": "Tickets",
-      "action": "Buy Foo Fighters tickets",
-      "starts": "2026-12-10",
-      "by": null,
-      "why": "Providence Park show #7",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeTFSSUhOeTRrMkhGTXplY295WTN3d0RhNVFOanNYanlES2ZwSXBVMXRDWV9KMC0xc1dWWUk2QkVOcW4xMHhMMzBNXzJPN3pDdUlUN2RkM1Ztb2F0cmVfRWJhM0UzUGFmV3ZhdE4xNVB2b2JKemQ1VXduZUpRbkh2UVFVeVRJLTZSNzMzNUdFMWNfdw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Forrest Frank tickets on sale",
-      "kind": "Tickets",
-      "action": "Buy Forrest Frank tickets",
-      "starts": "2026-12-11",
-      "by": null,
-      "why": "Jesus Generation tour #26",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Death Cab for Cutie onsale",
-      "kind": "Tickets",
-      "action": "Buy tickets for Stumptown Music Hall show",
-      "starts": "2026-12-11",
-      "by": null,
-      "why": "Stumptown Music Hall show on August 15",
-      "sources": [
-        {
-          "name": "Web search: Portland presales",
-          "url": "https://www.facebook.com/deathcabforcutie/posts/portland-oregon-just-added-a-new-show-at-stumptown-music-hall-on-august-15-presa/1724093285740343"
         }
       ]
     },
@@ -358,7 +338,7 @@
     {
       "title": "Coast state park campsites",
       "kind": "Book",
-      "action": "Book Fort Stevens or Nehalem Bay exactly six months before your arrival date on the state's reservation site.",
+      "action": "Book Fort Stevens or Nehalem Bay exactly six months before your arrival date on the state's reservation site, so this week opens dates in mid-June 2027.",
       "starts": null,
       "by": null,
       "why": "Oregon State Parks takes reservations up to six months ahead, and Axios reports prime coast spots like Fort Stevens often sell out within minutes; Cape Lookout's campground has been closed for improvements since Aug 3, 2026.",

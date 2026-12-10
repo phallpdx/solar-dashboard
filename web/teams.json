@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-10",
-  "updated_at": "2026-12-10T10:24:15Z",
+  "updated_at": "2026-12-10T12:20:58Z",
   "teams": {
     "blazers": {
       "mood": "Cautiously optimistic",
-      "pulse": "Fans celebrate a 15-8 start and top five Western Conference standing. Recent offensive struggles and injuries cause concern.",
+      "pulse": "Fans celebrate a 15-8 start and 5th Western Conference standing. Recent offensive struggles and injuries cause concern.",
       "storylines": [
         "Team holds 15-8 record, 5th in West",
         "Lillard and Holiday out with injuries",
@@ -40,7 +40,7 @@
       "storylines": [
         "Timbers2 lost 1-0 to Ventura County FC in playoffs",
         "Eric Izoita signed first-team contract",
-        "Leagues Cup 2027 schedule announced"
+        "#26 Leagues Cup 2027 schedule announced"
       ],
       "sources": [
         {
@@ -66,13 +66,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and speculative",
-      "pulse": "Fans are focused on driver lineups and technical developments for 2027. Interest remains high regarding post-season testing results.",
+      "mood": "Anticipatory and reflective",
+      "pulse": "Fans are processing a challenging 2026 season while looking toward 2027. Interest is high regarding driver contracts and technical developments.",
       "storylines": [
-        "Max Verstappen won the Abu Dhabi Grand Prix.",
-        "McLaren is appealing a penalty against Lando Norris.",
-        "Isack Hadjar set the fastest time in Abu Dhabi testing.",
-        "Liam Lawson discussed contract delays with Racing Bulls."
+        "Verstappen won the Abu Dhabi Grand Prix.",
+        "McLaren is appealing Norris's Abu Dhabi penalty.",
+        "Lawson expressed frustration over contract delays.",
+        "Mercedes tested a new rear wing concept."
       ],
       "sources": [
         {
@@ -94,12 +94,13 @@
       ]
     },
     "ducks": {
-      "mood": "Mixed and reflective",
-      "pulse": "Fans are processing a disappointing season despite individual accolades. There is excitement for recruiting and upcoming bowl plans.",
+      "mood": "Mixed and contemplative",
+      "pulse": "Fans are processing a disappointing season despite individual accolades. There is excitement for upcoming bowl games and recruiting classes.",
       "storylines": [
         "Named 4th most disappointing CFB team in 2026",
         "Alamo Bowl matchup against Houston announced",
-        "Penei Sewell expected to miss six weeks with MCL sprain"
+        "Penei Sewell expected to miss six weeks with MCL sprain",
+        "Six Ducks named to AP All-B1G teams"
       ],
       "sources": [
         {
@@ -122,7 +123,7 @@
     },
     "niners": {
       "mood": "Super Bowl favorites",
-      "pulse": "Fans are focused on winning a championship over individual stats. They feel optimistic despite recent injuries.",
+      "pulse": "Fans prioritize winning a championship over individual stats. They feel optimistic despite recent injuries.",
       "storylines": [
         "Won 33-23 against Giants",
         "Malik Mustapha placed on IR",

@@ -86,53 +86,74 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
     },
     {
-      "title": "Zack Snyder's Justice League Trilogy (4K UHD Digital Films)",
+      "title": "Logan",
+      "store": "Amazon",
+      "detail": "$17.60 (4K Ultra HD + Blu-Ray + Digital)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20503764-logan-4k-blu-ray-digital-17-59-amazon-com"
+    },
+    {
+      "title": "Zack Snyder's Justice League Trilogy",
       "store": "VUDU/Fandango at Home or AppleTV",
-      "detail": "$10",
+      "detail": "$10 (4K UHD Digital Films)",
       "ends": null,
       "url": "https://slickdeals.net/f/20496516-zack-snyder-s-justice-league-trilogy-4k-uhd-digital-films-ma-9-99-via-vudu-fandango-at-home-or-appletv"
     },
     {
-      "title": "The Sopranos: The Complete Series (4K UHD Digital TV Show)",
+      "title": "The Sopranos: The Complete Series",
       "store": "Fandango at home",
-      "detail": "$30",
+      "detail": "$30 (4K UHD Digital TV Show)",
       "ends": null,
       "url": "https://slickdeals.net/f/20496447-the-sopranos-full-series-in-4k-for-just-29-at-fandango-at-home-29-99"
     },
     {
-      "title": "The Lord of the Rings or The Hobbit Trilogy Extended Editions (4K Digital Films)",
-      "store": "",
-      "detail": "$14.99",
+      "title": "The Lord of the Rings or The Hobbit Trilogy Extended Editions",
+      "store": "AppleTV",
+      "detail": "$15 (4K Digital Films)",
       "ends": null,
       "url": "https://slickdeals.net/f/20495964-the-lord-of-the-rings-or-the-hobbit-trilogy-extended-editions-4k-digital-films-15"
     },
     {
-      "title": "A Nightmare on Elm Street 7-Film Collection (4K Ultra HD + Digital)",
+      "title": "A Nightmare on Elm Street 7-Film Collection",
       "store": "Amazon",
-      "detail": "$52.99",
+      "detail": "$52.99 + Free S&H (4K Ultra HD + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20495715-a-nightmare-on-elm-street-7-film-collection-4k-uhd-digital-52-99-free-shipping"
     },
     {
-      "title": "Final Fantasy VII: Advent Children Complete (4K Ultra HD + Blu-ray + Digital HD)",
+      "title": "Final Fantasy VII: Advent Children Complete",
       "store": "Amazon",
-      "detail": "$15",
+      "detail": "$15 (4K Ultra HD + Blu-ray + Digital HD)",
       "ends": null,
       "url": "https://slickdeals.net/f/20491677-final-fantasy-vii-advent-children-complete-4k-blu-ray-digital-15-00-free-shipping-w-prime-or-on-35"
     },
     {
-      "title": "Jack Ryan 5-Film Collection (Digital 4K)",
+      "title": "Jack Ryan 5-Film Collection",
       "store": "AppleTV",
-      "detail": "$7.99",
+      "detail": "$7.99 (Digital 4K UHD)",
       "ends": null,
       "url": "https://slickdeals.net/f/20484891-jack-ryan-5-movie-collection-bundle-digital-4k-for-7-99"
     },
     {
-      "title": "Starship Troopers: 20th Anniversary (4K Ultra HD + Blu-ray + Digital HD)",
-      "store": "",
-      "detail": "$13.65",
+      "title": "Starship Troopers: 20th Anniversary",
+      "store": "Walmart",
+      "detail": "$13.65 (4K Ultra HD + Blu-ray + Digital HD)",
       "ends": null,
       "url": "https://slickdeals.net/f/20483808-starship-troopers-20th-anniversary-4k-ultra-hd-blu-ray-digital-hd-13-67-walmart-com"
+    },
+    {
+      "title": "The Muppets Take Manhattan",
+      "store": "Amazon",
+      "detail": "$19.20 (4K Ultra HD + Blu-ray + Digital)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20481117-the-muppets-take-manhattan-4k-ultra-hd-blu-ray-digital-4k-blu-ray-digital-19-19-amazon-com"
+    },
+    {
+      "title": "Gattaca",
+      "store": "Amazon",
+      "detail": "$14.95 (4K Ultra HD + Blu-ray + Digital)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20480487-gattaca-4k-blu-ray-digital-14-95-amazon-com"
     },
     {
       "title": "Gretel & Hansel - 4K Ultra HD + Blu-ray",

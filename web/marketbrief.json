@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-11",
-  "updated_at": "2026-12-11T12:23:00Z",
+  "updated_at": "2026-12-11T13:15:00Z",
   "analysis": {
     "headline": "Stocks slide as AI fears linger, boosting US bonds.",
     "summary": "Major indices fell sharply due to lingering AI concerns. Bonds rallied as yields dropped amid the equity slump. Oil prices plunged while gold saw a slight gain. Bitcoin experienced a minor uptick despite its yearly decline.",
@@ -16,6 +16,22 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+      },
+      {
+        "name": "Newsquawk Daily US Opening News, Dec 11, 2026",
+        "url": "https://stocknow.ai/en/breaking-news/ff243n4tvshfdxdneozuhfab/newsquawk-daily-us-opening-news-11th-december-2026"
+      },
+      {
+        "name": "Tiger Brokers: Week Ahead",
+        "url": "https://www.itiger.com/news/1134049799"
+      },
+      {
+        "name": "Market Digest, Thursday, December 10, 2026",
+        "url": "https://stockmarketwatch.com/digest/2026-12-10"
+      },
+      {
+        "name": "Economic calendar: Fed, CPI, PPI and key dates, December 2026",
+        "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
       }
     ],
     "by": "local model",
@@ -24,7 +40,12 @@
       "Mounting AI fears and tech sell-off",
       "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street"
     ],
-    "watch": []
+    "watch": [
+      "Today (Fri Dec 11): federal funding runs out at midnight unless Congress passes a stopgap; a lapse could delay next week's data",
+      "Today: Fed speakers return after the meeting, including Goolsbee and Barkin, then Governors Waller (2 pm ET) and Cook",
+      "Tue Dec 15: November producer prices (PPI)",
+      "Wed Dec 16: November retail sales"
+    ]
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
@@ -104,6 +125,22 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN0tOcEt1TlZZVy1LYUJJLUhIc3A4WGNIckw3bVZHMFJ0ZnJNUm5ES0VtZ2ZUUkxpblFQZG1Dc1ZSNWY4dEdRd3RJX2FKbm9MZEVoOXVPM2ZyS202UVV6RmtZNkhwVzVJeEUzQVU4TjlKeDBLcDRTbHNZbl9iVXEtX3pyNENkMHBwVEhBNXZmQzhmOUVxejh3RlFFQWhuV1BZUmV5emUwRUpPSldRZFVEdENGaG1BQ3J6Z2FxWUlyV0tBUnA0WVFUVHc4SkNnS3BELVZtRnlZQzNDUWRSa1BFNC14bFNzZmRDbHcxeTNwdFA4VVpXVE5aZ1d6MkY0ZHh0RUtCOHdHZ1lCbGdJWHFJ?oc=5"
+      },
+      {
+        "name": "Norada: Portland housing market sees sales plunge 21.5%",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
+      },
+      {
+        "name": "Carver Home Team: Portland housing market October 2026",
+        "url": "https://www.carverhometeam.com/post/portland-housing-market-october-2026"
+      },
+      {
+        "name": "By Owner Oregon: U.S. housing market news, December 2026",
+        "url": "https://byowneroregon.com/blog/us-housing-market-news-december-2026"
+      },
+      {
+        "name": "Altos Research: Portland market report (Nov 29, 2026)",
+        "url": "https://altos.re/r/da13514a-edba-4835-b3a4-23336581bbb9"
       }
     ],
     "by": "local model",
@@ -141,11 +178,39 @@
     ],
     "stats": [
       {
-        "label": "Closed sales (Portland, November)",
-        "value": "Plunge 21.5%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+        "label": "Median sale price (Portland metro, October, RMLS)",
+        "value": "$545,000",
+        "change": "+0.9% vs a year ago",
+        "source": "Norada Real Estate, citing RMLS",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
+      },
+      {
+        "label": "Closed sales (Portland metro, October, RMLS)",
+        "value": "1,622",
+        "change": "-21.5% vs a year ago (2,066)",
+        "source": "Norada Real Estate, citing RMLS",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
+      },
+      {
+        "label": "Pending sales (Portland metro, October, RMLS)",
+        "value": "1,587",
+        "change": "-20.2% vs a year ago (1,988)",
+        "source": "Carver Home Team, citing RMLS",
+        "url": "https://www.carverhometeam.com/post/portland-housing-market-october-2026"
+      },
+      {
+        "label": "Months of inventory (Portland metro, October, RMLS)",
+        "value": "4.3 months",
+        "change": "up from 3.1 a year ago",
+        "source": "By Owner Oregon, citing RMLS",
+        "url": "https://byowneroregon.com/blog/us-housing-market-news-december-2026"
+      },
+      {
+        "label": "Median list price, single-family (Portland, week of Nov 29)",
+        "value": "$599,900",
+        "change": "inventory 1,466 homes, down from 1,554 on Nov 10",
+        "source": "Altos Research market report",
+        "url": "https://altos.re/r/da13514a-edba-4835-b3a4-23336581bbb9"
       }
     ]
   }

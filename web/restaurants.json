@@ -2,6 +2,40 @@
   "updated": "2026-12-11",
   "restaurants": [
     {
+      "name": "Workout Cafe",
+      "neighborhood": "South Beach",
+      "cuisine": "",
+      "price": "",
+      "opened": "2026-12-10",
+      "summary": "Moving toward a new location on Washington Avenue.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOelBnZDl5Zzhqbnd0a1cyT04yQlJDRzZIbFpxLVN2SFBXaVRvM0dwbUt5R2xVSVAwbjI2MzBGcjlDeGFmWHpmVWstSEhTNTNZWlJ0ZzV6cVhwT1R1ekJtR01zUlM2MVNmQXR4U0dCc3IxVzdSOGVaRmFtaDlmQms1a1ZFVVVoY0ZtVEZGR1ZQcGNtTHBPLTc5T1Q5NWhNNnh5a05tZkhqWG1GT3F2UG9v?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Basement Pub",
+      "neighborhood": "Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "2026-12-10",
+      "summary": "A pub planning to reopen after being closed.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOEVXU1laVXNIdm1Vb0dES1Z0LVFFNUp4YUhSeUY5U2Rod2V3d2tYMkNaZVkxT0FUV2NkMmdZTGhkOERFWHg2b09CSjNZMWp2bmtmQmhSUzJabWNjRzh2ZXY2OHFFYkgxMHhKaWZ3UjZZZWVwZVpJd3lHWmVuRzVXT0twNDk0eGVhY2lDYXItVk9qTTZGZHpSanRmamlEZw?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Lulu",
       "neighborhood": "",
       "cuisine": "Hawaiian-inspired street food",
@@ -84,6 +118,13 @@
       "opened": "2026-12-09",
       "summary": "Returning to original Southeast Morrison Street location.",
       "reviews": [
+        {
+          "outlet": "Your Oregon News",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXRRTzJqRkszM3Z2eWZDNDktbTJNLW5iRTctMWxKY0NJNDljREVvbWlqVW5aNXlNMjVRbXMtMTE4aEIyRUd3TEExNmRvQXVJUUxMTURDTzQtNm9Rd1dxN3piOTJ4Z2N5aFV4TmFvLXRFcm1mZ2RJakdGZ3RHWC1UZFY2aGFPVkIxWlZaY05NRUxFYkpXbE9YeWNKbDJGWXJocFN0WHhhNnRoeHQ0d3R6anlTQUk0TV9yQkJlajBERVpCZ3lvY05SZzBGaw?oc=5"
+        },
         {
           "outlet": "OregonLive.com",
           "critic": "",
@@ -286,6 +327,13 @@
       "summary": "Taking over the kitchen at StormBreaker Brewing.",
       "reviews": [
         {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1A5NFk5dlBUZExKTkt5dUJoaER2eEhIT21GQ01mMFRKMi1GMnhBMldVaUVuU3c4VlNzWXh2VkhqdFJ4RHZzODcwY0lET0R6ZzF0bnFWV1d3WXpYb2o3UTl0NzhiZkFhczRqQXBNTDVzNHpaWlBWQml0SjhBWGpBWkRVdF9xME45czdXaUw3Sk9hQ3otcGtLVGtnT2tVWG1DcktMaEZSVmFlUS1JWWd1LTVR?oc=5"
+        },
+        {
           "outlet": "Bridgetown Bites",
           "critic": "",
           "verdict": "",
@@ -369,40 +417,6 @@
       "price": "",
       "opened": "2025-10-08",
       "summary": "A permanent home for Filipino brunch.",
-      "reviews": [
-        {
-          "outlet": "Portland Monthly",
-          "critic": "Alex Frane",
-          "verdict": "",
-          "date": "2026-12-05",
-          "url": "https://www.pdxmonthly.com/tags/restaurant-openings"
-        }
-      ]
-    },
-    {
-      "name": "Hey Luigi",
-      "neighborhood": "Slabtown",
-      "cuisine": "Italian cocktail bar",
-      "price": "",
-      "opened": "2025-10-16",
-      "summary": "A new addition to the growing Italian scene.",
-      "reviews": [
-        {
-          "outlet": "Portland Monthly",
-          "critic": "Alex Frane",
-          "verdict": "",
-          "date": "2026-12-05",
-          "url": "https://www.pdxmonthly.com/tags/restaurant-openings"
-        }
-      ]
-    },
-    {
-      "name": "Sunday Sauce",
-      "neighborhood": "Slabtown",
-      "cuisine": "New Jersey–style pasta",
-      "price": "",
-      "opened": "2025-10-28",
-      "summary": "Family recipes in a new Italian spot.",
       "reviews": [
         {
           "outlet": "Portland Monthly",

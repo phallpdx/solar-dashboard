@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-11",
-  "updated_at": "2026-12-11T08:33:49Z",
+  "updated_at": "2026-12-11T10:25:39Z",
   "analysis": {
-    "headline": "Major indexes tumbled as AI financing worries and rate hike realities triggered a broad sell-off.",
-    "summary": "Stocks plunged due to AI spending doubts and inflation concerns. Bonds rallied as yields fell amid the market rout. Oil and Bitcoin both declined significantly. Gold saw a slight decrease in value.",
+    "headline": "Stocks plunge as AI funding fears and rate hike realities trigger sell-off.",
+    "summary": "Equities tumbled due to mounting AI financing worries and interest rate concerns. Bonds rallied as yields fell amid the market decline. Oil prices dropped significantly while gold saw slight gains. Bitcoin declined alongside broader market weakness.",
     "sources": [
       {
         "name": "Google News: Business",
@@ -15,18 +15,18 @@
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-10",
     "drivers": [
-      "AI financing and spending doubts",
-      "Rate hike reality and Fed policy concerns"
+      "AI funding fears and financing worries",
+      "Rate hike reality and Fed policy impact"
     ],
     "watch": []
   },
@@ -94,8 +94,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland housing sales have plunged 21.5% while prices show downward trends.",
-    "summary": "Sales in Portland plummeted 21.5%. Home-sale prices ticked down for a fourth straight week. Mortgage rates remain stuck above 7.2%, with the 30-year rate at 7.43%. Builders are slashing prices to move inventory.",
+    "headline": "Portland housing sales have plunged 21.5% while prices tick down.",
+    "summary": "Home-sale prices are ticking down for a fourth straight week. Sales in Portland have plunged 21.5%. Mortgage rates remain stuck above 7.2%, with the average 30-year rate at 7.23%. Builders are slashing prices to move inventory.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -104,10 +104,6 @@
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3JRZHFET1VvM2Uxd3ZrdlFHay1LMm1yTDRTb0JXcENBd1lfemtLRk9IaEtIeXd3ME16YXllc1hncEZ2cFRaWms3eGxVUUdxNWxnb1BLMlM2UUtSSWZUOWVCd1JDbVdBT0JxbnR1dnhzWG5WTjhWVWN1aU1Wa0tqTml2ZVl0LTZtT2RyWA?oc=5"
       },
       {
         "name": "Google News: mortgage rates",

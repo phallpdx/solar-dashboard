@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-11",
-  "updated_at": "2026-12-11T08:31:04Z",
+  "updated_at": "2026-12-11T10:23:34Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and skeptical",
-      "pulse": "Fans are reeling from an embarrassing blowout loss to Dallas. There is debate over whether their 15-8 record equals future success.",
+      "pulse": "Fans are reeling from an embarrassing blowout loss to Dallas. There is skepticism regarding their true playoff potential despite a 15-8 record.",
       "storylines": [
-        "Lost 95-129 to Mavericks",
+        "Lost 129-95 to Mavericks",
         "Eliminated from NBA Cup by Grizzlies",
         "Current 15-8 record under scrutiny"
       ],
@@ -35,11 +35,10 @@
     },
     "timbers": {
       "mood": "Optimistic academy focus",
-      "pulse": "Fans are celebrating a record-breaking Timbers2 campaign. There is excitement regarding young talent moving to professional contracts.",
+      "pulse": "Fans are celebrating successful academy development and youth call-ups. However, Timbers2's season ended in a playoff loss.",
       "storylines": [
-        "Timbers2 lost 1-0 in MLS NEXT Pro playoffs",
-        "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to 2026 MLS NEXT All-Star Game"
+        "Timbers2 lost 1-0 to Ventura County FC in playoffs",
+        "Eric Izoita signed first-team contract"
       ],
       "sources": [
         {
@@ -66,12 +65,12 @@
     },
     "f1": {
       "mood": "Anticipatory and speculative",
-      "pulse": "Fans are focused on leadership changes and future driver lineups. Interest is high regarding the 2027 season launch.",
+      "pulse": "Fans are focused on upcoming driver lineups and technical shifts. Interest is high regarding the 2027 season launch.",
       "storylines": [
-        "Jonathan Wheatley appointed Aston Martin Team Principal.",
+        "FIA approved V8 power unit framework for 2030.",
+        "Aston Martin appointed Jonathan Wheatley as Team Principal.",
         "Williams finished the 2026 season in P9.",
-        "Mercedes tested a 'Macarena' rear wing concept.",
-        "Liam Lawson discussed his Racing Bulls contract delay."
+        "Mercedes tested a proof-of-concept rear wing in Abu Dhabi."
       ],
       "sources": [
         {
@@ -94,12 +93,11 @@
     },
     "ducks": {
       "mood": "Mixed and reflective",
-      "pulse": "Fans are processing a disappointing 2026 season. There is excitement regarding top-tier recruiting classes for 2027.",
+      "pulse": "Fans are processing being named 4th most disappointing team in CFB. Focus is on recruiting success and honoring legends.",
       "storylines": [
         "Six Ducks named to AP All-B1G teams",
         "Penei Sewell expected out six weeks with MCL sprain",
-        "Oregon ranked 4th most disappointing team in CFB",
-        "Exploring ways to honor Haloti Ngata"
+        "Oregon exploring Alamo Bowl honors for Haloti Ngata"
       ],
       "sources": [
         {
@@ -121,13 +119,13 @@
       ]
     },
     "niners": {
-      "mood": "optimistic and expectant",
-      "pulse": "Fans are excited about being Super Bowl favorites after an 11-1 start. There is high anticipation for returning players and potential offensive reinforcements.",
+      "mood": "Optimistic and excited",
+      "pulse": "Fans are celebrating clinching the division after a 33-23 win over the Giants. There is excitement regarding individual awards and returning players.",
       "storylines": [
-        "Beat Giants 33-23 last weekend",
-        "Fred Warner, Dre Greenlaw, Trent Williams, Christian McCaffrey returned to practice",
-        "De’Zhaun Stribling may return against Chiefs on Dec 23",
-        "Need to improve on 3rd & long situations"
+        "Clinched NFC West division title",
+        "Beat New York Giants 33-23",
+        "De’Zhaun Stribling expected to practice Dec 23",
+        "Fred Warner, Dre Greenlaw, Trent Williams returned to practice"
       ],
       "sources": [
         {

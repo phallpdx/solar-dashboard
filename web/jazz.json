@@ -442,6 +442,22 @@
       ]
     },
     {
+      "artist": "Early Show – Delfeayo Marsalis",
+      "kind": "Touring",
+      "date": "2027-02-20",
+      "time": "7:00 pm",
+      "venue": "Soul'd Out Presents",
+      "price": null,
+      "what": "An early show featuring Delfeayo Marsalis.",
+      "tickets": "https://www.jacklondonrevue.com/tm-event/early-show-delfeayo-marsalis/",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.jacklondonrevue.com/tm-event/early-show-delfeayo-marsalis/"
+        }
+      ]
+    },
+    {
       "artist": "Quube featuring Chad Wackerman, Jimmy Haslip, Alex Machacek and Steve Hunt",
       "kind": "Touring",
       "date": "2027-02-24",

@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-10",
-  "updated_at": "2026-12-10T12:20:58Z",
+  "updated": "2026-12-11",
+  "updated_at": "2026-12-11T08:31:04Z",
   "teams": {
     "blazers": {
-      "mood": "Cautiously optimistic",
-      "pulse": "Fans celebrate a 15-8 start and 5th Western Conference standing. Recent offensive struggles and injuries cause concern.",
+      "mood": "frustrated and skeptical",
+      "pulse": "Fans are reeling from an embarrassing blowout loss to Dallas. There is debate over whether their 15-8 record equals future success.",
       "storylines": [
-        "Team holds 15-8 record, 5th in West",
-        "Lillard and Holiday out with injuries",
-        "Lost NBA Cup quarterfinals to Grizzlies",
-        "Next game against Mavericks"
+        "Lost 95-129 to Mavericks",
+        "Eliminated from NBA Cup by Grizzlies",
+        "Current 15-8 record under scrutiny"
       ],
       "sources": [
         {
@@ -35,12 +34,12 @@
       ]
     },
     "timbers": {
-      "mood": "Mixed and reflective",
-      "pulse": "Fans are reflecting on a year of milestones. There is disappointment following Timbers2's playoff loss.",
+      "mood": "Optimistic academy focus",
+      "pulse": "Fans are celebrating a record-breaking Timbers2 campaign. There is excitement regarding young talent moving to professional contracts.",
       "storylines": [
-        "Timbers2 lost 1-0 to Ventura County FC in playoffs",
+        "Timbers2 lost 1-0 in MLS NEXT Pro playoffs",
         "Eric Izoita signed first-team contract",
-        "#26 Leagues Cup 2027 schedule announced"
+        "Kellen Tamblyn named to 2026 MLS NEXT All-Star Game"
       ],
       "sources": [
         {
@@ -66,13 +65,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and reflective",
-      "pulse": "Fans are processing a challenging 2026 season while looking toward 2027. Interest is high regarding driver contracts and technical developments.",
+      "mood": "Anticipatory and speculative",
+      "pulse": "Fans are focused on leadership changes and future driver lineups. Interest is high regarding the 2027 season launch.",
       "storylines": [
-        "Verstappen won the Abu Dhabi Grand Prix.",
-        "McLaren is appealing Norris's Abu Dhabi penalty.",
-        "Lawson expressed frustration over contract delays.",
-        "Mercedes tested a new rear wing concept."
+        "Jonathan Wheatley appointed Aston Martin Team Principal.",
+        "Williams finished the 2026 season in P9.",
+        "Mercedes tested a 'Macarena' rear wing concept.",
+        "Liam Lawson discussed his Racing Bulls contract delay."
       ],
       "sources": [
         {
@@ -94,13 +93,13 @@
       ]
     },
     "ducks": {
-      "mood": "Mixed and contemplative",
-      "pulse": "Fans are processing a disappointing season despite individual accolades. There is excitement for upcoming bowl games and recruiting classes.",
+      "mood": "Mixed and reflective",
+      "pulse": "Fans are processing a disappointing 2026 season. There is excitement regarding top-tier recruiting classes for 2027.",
       "storylines": [
-        "Named 4th most disappointing CFB team in 2026",
-        "Alamo Bowl matchup against Houston announced",
-        "Penei Sewell expected to miss six weeks with MCL sprain",
-        "Six Ducks named to AP All-B1G teams"
+        "Six Ducks named to AP All-B1G teams",
+        "Penei Sewell expected out six weeks with MCL sprain",
+        "Oregon ranked 4th most disappointing team in CFB",
+        "Exploring ways to honor Haloti Ngata"
       ],
       "sources": [
         {
@@ -122,13 +121,13 @@
       ]
     },
     "niners": {
-      "mood": "Super Bowl favorites",
-      "pulse": "Fans prioritize winning a championship over individual stats. They feel optimistic despite recent injuries.",
+      "mood": "optimistic and expectant",
+      "pulse": "Fans are excited about being Super Bowl favorites after an 11-1 start. There is high anticipation for returning players and potential offensive reinforcements.",
       "storylines": [
-        "Won 33-23 against Giants",
-        "Malik Mustapha placed on IR",
-        "Deebo Samuel and Mike Evans injured",
-        "Next game vs Rams"
+        "Beat Giants 33-23 last weekend",
+        "Fred Warner, Dre Greenlaw, Trent Williams, Christian McCaffrey returned to practice",
+        "De’Zhaun Stribling may return against Chiefs on Dec 23",
+        "Need to improve on 3rd & long situations"
       ],
       "sources": [
         {

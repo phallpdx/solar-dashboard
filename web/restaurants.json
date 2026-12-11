@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "restaurants": [
+    {
+      "name": "Lulu",
+      "neighborhood": "",
+      "cuisine": "Hawaiian-inspired street food",
+      "price": "",
+      "opened": "",
+      "summary": "Brings Hawaiian-inspired street food to Portland.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS2V0TnRZQUg1RThSR2NXZzFpWmhLSVYzYzh3dEl6NFhLMnAyNjhzTncxdmM1clpqREE0bDNCWUh2eWRuRnJKSmhiR3RzTy04bUdhNlBmYUZsRnBtX2dJYjFSVzR5TTRvRFRDaERYY3dzc1liN0c4VEYwdGNCWW5nTF9fNHVYZ2VFQkk5elNPX05fN1dHaHFLaDZZNA?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Edomae counter",
+      "neighborhood": "",
+      "cuisine": "Sushi",
+      "price": "",
+      "opened": "",
+      "summary": "Eight-seat counter focusing on seasonal, aged fish.",
+      "reviews": [
+        {
+          "outlet": "The Oregonian food",
+          "critic": "",
+          "verdict": "Portland's best sushi restaurant",
+          "date": "2026-12-10",
+          "url": "https://www.oregonlive.com/dining/2026/12/sushi-fukami-brings-edomae-tradition-dry-aged-tuna-to-downtown-portland.html"
+        }
+      ]
+    },
     {
       "name": "Galleria & Grotto",
       "neighborhood": "Jupiter Hotel",
@@ -74,6 +108,13 @@
       "opened": "",
       "summary": "Taking over a newly vacant NE Portland beer hall.",
       "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS193c1BLR21rd2oyQUhKVVRFUG9JWkZVNG1VeFdKbF81bkJSUllKNkFiRHllNUZzbzBmZ1F3LWlITjBTY3hmUTgwQzFIWkZDamlacEpscEJUYmJKVUJ2WmcyNURzYndTbFRrZjkzdHRYQzV6YldfOEhja0FoU01xSjF0UU50eGR5ZzBpc09yUE5JaFUtajE3NA?oc=5"
+        },
         {
           "outlet": "OregonLive.com",
           "critic": "",
@@ -369,40 +410,6 @@
           "verdict": "",
           "date": "2026-12-05",
           "url": "https://www.pdxmonthly.com/tags/restaurant-openings"
-        }
-      ]
-    },
-    {
-      "name": "Living Room Wines",
-      "neighborhood": "University Park",
-      "cuisine": "Wine bar",
-      "price": "",
-      "opened": "2024-11-01",
-      "summary": "A secret nook vibe for wine lovers.",
-      "reviews": [
-        {
-          "outlet": "City Cast Portland",
-          "critic": "",
-          "verdict": "Return for the vibe",
-          "date": "2026-12-05",
-          "url": "https://portland.citycast.fm/food-drink/portland-oregon-new-restaurants-bars-openings"
-        }
-      ]
-    },
-    {
-      "name": "Javelina",
-      "neighborhood": "Lil' Dame",
-      "cuisine": "Indigenous food",
-      "price": "",
-      "opened": "",
-      "summary": "Serving midday at Lil' Dame with a tasting menu venture coming soon.",
-      "reviews": [
-        {
-          "outlet": "City Cast Portland",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-05",
-          "url": "https://portland.citycast.fm/food-drink/portland-oregon-new-restaurants-bars-openings"
         }
       ]
     }

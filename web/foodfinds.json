@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "items": [
     {
       "name": "Wildwood",
@@ -25,6 +25,20 @@
       "sources": [
         {
           "name": "The Oregonian business",
+          "url": "https://www.oregonlive.com/retail/2026/12/a-4th-taproom-is-on-the-horizon-for-one-of-portlands-most-illustrious-breweries.html"
+        }
+      ]
+    },
+    {
+      "name": "Von Ebert Brewing beer hall",
+      "maker": "Von Ebert Brewing",
+      "kind": "New product",
+      "what": "Taking over a vacant NE Portland taproom",
+      "where_to_buy": [],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "Von Ebert Brewing is taking over a newly vacant NE Portland beer hall",
           "url": "https://www.oregonlive.com/retail/2026/12/a-4th-taproom-is-on-the-horizon-for-one-of-portlands-most-illustrious-breweries.html"
         }
       ]
@@ -298,29 +312,6 @@
         {
           "name": "Wine Industry Advisor: 00 Wines receives VinePair's 2026 Winery of the Year award",
           "url": "https://wineindustryadvisor.com/2026/10/23/00-wines-receives-vinepairs-2026-winery-of-the-year-award/"
-        }
-      ]
-    },
-    {
-      "name": "Peach Sour and Fresh Hop Hazy IPA",
-      "maker": "Public Coast Brewing Co. (Cannon Beach)",
-      "kind": "New product",
-      "what": "For its 10th anniversary, the Cannon Beach brewery rolled out new can labels designed in Portland plus two limited beers: a 6.5% Peach Sour with Willamette Valley peaches and a 7.1% Fresh Hop Hazy IPA made with Magnum and Cascade hops from its own Public Coast Farm.",
-      "where_to_buy": [
-        {
-          "store": "Public Coast Brewing Co., Cannon Beach",
-          "url": null
-        }
-      ],
-      "date": "2026-10-13",
-      "sources": [
-        {
-          "name": "Brewbound release: Public Coast Brewing announces new label design and seasonal beers for 10th anniversary",
-          "url": "https://www.brewbound.com/pr/2026/10/13/public-coast-brewing-co-announces-new-label-design-and-seasonal-beers-in-honor-of-10th-anniversary"
-        },
-        {
-          "name": "Nombase newswire: Public Coast Brewing Co. new label design and seasonal beers",
-          "url": "https://www.nombase.com/newswire/2026/10/13/public-coast-brewing-co-announces-new-label-design-and-seasonal-beers-in-honor-of-10th-anniversary"
         }
       ]
     }

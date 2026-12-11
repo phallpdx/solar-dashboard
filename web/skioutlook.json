@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "season": {
-    "summary": "A strong-to-very strong El Niño is strengthening and likely through January-March 2027. There are better than even odds for a historic event this winter. The next update is scheduled for 2026-12-10.",
+    "summary": "A strong-to-very strong El Niño is likely through January-March 2027 with over an 81% chance. The next update is scheduled for 2027-01-14. Stronger El Niño events increase the chances of experiencing typical El Niño impacts.",
     "sources": [
       {
         "name": "NOAA CPC ENSO discussion, Nov 2026",
@@ -32,9 +32,9 @@
   "openings": [
     {
       "resort": "Mt. Hood Meadows",
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "status": "Planned",
-      "note": "Opening date is a projection and subject to change.",
+      "note": "The date is a projection and subject to change.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",
@@ -52,9 +52,9 @@
     },
     {
       "resort": "Timberline",
-      "date": "2026-12-11",
+      "date": "2026-12-18",
       "status": "Planned",
-      "note": "Opening date is a projection and subject to change.",
+      "note": "The date is a projection and subject to change.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",
@@ -73,8 +73,8 @@
     {
       "resort": "Mt. Hood Skibowl",
       "date": "2026-12-11",
-      "status": "Planned",
-      "note": "Opening date is a projection and subject to change.",
+      "status": "Open",
+      "note": "",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",
@@ -94,7 +94,7 @@
       "resort": "Cooper Spur",
       "date": "2026-12-26",
       "status": "Planned",
-      "note": "Opening date is a projection and subject to change.",
+      "note": "The date is a projection and subject to change.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",

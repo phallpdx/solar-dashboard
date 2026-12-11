@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "shows": [
-    {
-      "artist": "George Fludas Trio with George Colligan and Robert Rodriguez",
-      "kind": "Touring",
-      "date": "2026-12-10",
-      "time": null,
-      "venue": "The 1905",
-      "price": "$35",
-      "what": "Chicago drummer George Fludas, praised by critics for his swing, with pianist George Colligan and bassist Robert Rodriguez; all ages.",
-      "tickets": "https://the1905.turntabletickets.com/shows/13295/2026-12-10",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/shows/13295/2026-12-10"
-        }
-      ]
-    },
-    {
-      "artist": "Mel Brown B3 Organ Group",
-      "kind": "Local",
-      "date": "2026-12-10",
-      "time": "7:00 pm",
-      "venue": "Jack London Revue",
-      "price": null,
-      "what": "Mel Brown's organ group in Jack London Revue's Jazz Titan Thursdays series.",
-      "tickets": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/14862433?pl=jacklondon&REFID=clientsitewp",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/14862433?pl=jacklondon&REFID=clientsitewp"
-        }
-      ]
-    },
     {
       "artist": "Mark Guiliana",
       "kind": "Touring",
@@ -98,6 +66,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.jacklondonrevue.com/tm-event/maria-mazzotta/"
+        }
+      ]
+    },
+    {
+      "artist": "Wyatt Button Trio",
+      "kind": "Local",
+      "date": "2026-12-13",
+      "time": "05:30 PM",
+      "venue": "The 1905",
+      "price": "$30",
+      "what": "Performing original music, holiday classics, and reimagined jazz standards.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
         }
       ]
     },
@@ -454,6 +438,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/an-evening-with-trio-subtonic-jack-london-revue-tickets/14422154?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
+      "artist": "Quube featuring Chad Wackerman, Jimmy Haslip, Alex Machacek and Steve Hunt",
+      "kind": "Touring",
+      "date": "2027-02-24",
+      "time": "8:00 pm",
+      "venue": "Soul'd Out Presents",
+      "price": null,
+      "what": "A performance by Quube.",
+      "tickets": "https://www.jacklondonrevue.com/tm-event/quube-featuring-chad-wackerman-jimmy-haslip-alex-machacek-and-steve-hunt/",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.jacklondonrevue.com/tm-event/quube-featuring-chad-wackerman-jimmy-haslip-alex-machacek-and-steve-hunt/"
         }
       ]
     }

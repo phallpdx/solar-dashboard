@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -34,6 +34,24 @@
         {
           "name": "Oregon Zoo",
           "url": "https://www.oregonzoo.org/lights"
+        }
+      ]
+    },
+    {
+      "title": "Phoebe Bridgers with Grouper, Moda Center (Feb 17, 2027)",
+      "kind": "Tickets",
+      "action": "Tickets have been on sale since Nov 20; buy face value through the official Ticketmaster page rather than resale before the show gets closer.",
+      "starts": "2026-11-20",
+      "by": "2027-02-17",
+      "why": "Moda Center announced the Lost Tour stop with Grouper as special guest and a Nov 20 public on-sale; resale listings already start around $124 to $145.",
+      "sources": [
+        {
+          "name": "Moda Center on X: Phoebe Bridgers just announced",
+          "url": "https://x.com/ModaCenter/status/2120898159711052149"
+        },
+        {
+          "name": "SeatGeek: Phoebe Bridgers with Grouper, Feb 17, 2027",
+          "url": "https://seatgeek.com/phoebe-bridgers-tickets/portland-oregon-moda-center-2027-02-17-7-30-pm/concert/18760617"
         }
       ]
     },
@@ -126,44 +144,6 @@
       ]
     },
     {
-      "title": "Foo Fighters, Providence Park (Aug 27, 2027)",
-      "kind": "Tickets",
-      "action": "General sale is today, Thu Dec 10, at 10 a.m. Pacific on Ticketmaster; the newsletter (Dec 8) and artist (Dec 9) presales are over.",
-      "starts": "2026-12-10",
-      "by": "2026-12-10",
-      "why": "Closing night of the Take Cover tour's North American leg, and the 2024 Providence Park show sold out. Openers aren't listed in Ticketmaster's or the Timbers' announcement, and Ticketmaster warns that tickets offered before the official sale may not be valid.",
-      "sources": [
-        {
-          "name": "Ticketmaster on X: Foo Fighters presale and on-sale info",
-          "url": "https://x.com/Ticketmaster/status/2128155485438087535"
-        },
-        {
-          "name": "Portland Timbers: Foo Fighters return to Providence Park",
-          "url": "https://www.timbers.com/news/foo-fighters-announce-return-to-providence-park-on-aug-27-2027"
-        },
-        {
-          "name": "That Oregon Life: Foo Fighters at Providence Park",
-          "url": "https://thatoregonlife.com/2026/12/foo-fighters-providence-park-portland-august-27-2027/"
-        },
-        {
-          "name": "KPIC: Foo Fighters returning to Providence Park",
-          "url": "https://kpic.com/news/entertainment/foo-fighters-returning-to-portland-rose-city-next-summer-for-show-at-providence-parktake-cover-world-tour-dave-grohl-pat-smear-oregon-"
-        },
-        {
-          "name": "Ticket News: Foo Fighters 2027 North American tour",
-          "url": "https://www.ticketnews.com/2026/12/foo-fighters-2027-north-american-tour/"
-        },
-        {
-          "name": "Yahoo: Providence Park to welcome back Foo Fighters",
-          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/providence-park-welcome-back-foo-192114914.html"
-        },
-        {
-          "name": "Pollstar: Foo Fighters 2027 Take Cover tour dates",
-          "url": "https://news.pollstar.com/2026/12/03/foo-fighters-announce-2027-north-american-take-cover-tour-dates/"
-        }
-      ]
-    },
-    {
       "title": "Stumptown Music Hall first season: Decemberists, Shins, Fontaines D.C., Death Cab and more (Apr to Sep 2027)",
       "kind": "Tickets",
       "action": "General sale for the first shows is Fri Dec 11 on AXS; presales are running now (The Decemberists' opened Wed Dec 9 at 11 a.m.), and the venue's site gives presale codes to people who register. AXS lists King Gizzard's artist presale through Thu Dec 10 at 10 p.m. and Two Door Cinema Club's presale from Thu Dec 10 at noon.",
@@ -228,42 +208,16 @@
       ]
     },
     {
-      "title": "Phoebe Bridgers with Grouper, Moda Center (Feb 17, 2027)",
+      "title": "Forrest Frank Jesus Generation tour",
       "kind": "Tickets",
-      "action": "Tickets have been on sale since Nov 20; buy face value through the official Ticketmaster page rather than resale before the show gets closer.",
-      "starts": "2026-11-20",
-      "by": "2027-02-17",
-      "why": "Moda Center announced the Lost Tour stop with Grouper as special guest and a Nov 20 public on-sale; resale listings already start around $124 to $145.",
+      "action": "Presales Dec 9, on sale Dec 11",
+      "starts": "2026-12-09",
+      "by": "2026-12-11",
+      "why": "Nacionale #30",
       "sources": [
         {
-          "name": "Moda Center on X: Phoebe Bridgers just announced",
-          "url": "https://x.com/ModaCenter/status/2120898159711052149"
-        },
-        {
-          "name": "SeatGeek: Phoebe Bridgers with Grouper, Feb 17, 2027",
-          "url": "https://seatgeek.com/phoebe-bridgers-tickets/portland-oregon-moda-center-2027-02-17-7-30-pm/concert/18760617"
-        }
-      ]
-    },
-    {
-      "title": "Ikon Pass final sales window",
-      "kind": "Deadline",
-      "action": "Today, Thu Dec 10, is the last day to buy any 26/27 Ikon Pass, Base Pass or Session Pass; the Epic Pass deadline already passed Dec 6.",
-      "starts": null,
-      "by": "2026-12-10",
-      "why": "Alterra's own release says Dec 10 is the last day for all 26/27 Ikon products, and its Dec 3 release repeats that with no extension; the GIFT discount ended Nov 30.",
-      "sources": [
-        {
-          "name": "Alterra: Dec 10 is the last day to buy a 26/27 Ikon Pass",
-          "url": "https://www.alterramtn.co/en/news/december-10-is-the-last-day-to-buy-a-2627-ikon-pass"
-        },
-        {
-          "name": "Business Wire: One week left to buy, Ikon Pass on sale until Dec 10",
-          "url": "https://www.businesswire.com/news/home/20261203416229/en/One-Week-Left-to-Buy-Ikon-Pass-on-Sale-Until-December-10"
-        },
-        {
-          "name": "Ikon Pass",
-          "url": "https://www.ikonpass.com/en/shop-passes/ikon-pass"
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
         }
       ]
     },

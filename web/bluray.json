@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "deals": [
+    {
+      "title": "Double Jeopardy (1999)",
+      "store": "Amazon",
+      "detail": "$12.50, 4K Ultra HD + Blu-Ray + Digital",
+      "ends": "2026-12-11",
+      "url": "https://slickdeals.net/f/20501460-double-jeopardy-4k-uhd-blu-ray-digital-code-12-50-amazon-com"
+    },
     {
       "title": "Meet the Fockers (4K UHD)",
       "store": "Amazon",
@@ -91,76 +98,6 @@
       "detail": "$30.49, about $4 under the $34.27 list, per Dealnews; listing runs to Jan. 7.",
       "ends": "2027-01-07",
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
-    },
-    {
-      "title": "ParaNorman (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$16.99, about $3 under the $20 list, per Dealnews.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477253.html"
-    },
-    {
-      "title": "WarGames (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$14.99 per Dealnews.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477715.html"
-    },
-    {
-      "title": "George Stevens: A Filmmaker's Journey (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$15.99 per Dealnews.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22478066.html"
-    },
-    {
-      "title": "Krampus: The Naughty Cut Collector's Edition (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$21.49, about $3 under the $24.30 list, per Dealnews.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477756.html"
-    },
-    {
-      "title": "Logan (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$17.59 per Slickdeals. Posted on Slickdeals in early December; check the live price.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20503764-logan-4k-blu-ray-digital-17-59-amazon-com"
-    },
-    {
-      "title": "A Nightmare on Elm Street 7-Film Collection (4K UHD + Digital)",
-      "store": "Amazon",
-      "detail": "$52.99 + Free S&H (4K Ultra HD + Digital). Posted on Slickdeals in early December; check the live price.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20495715-a-nightmare-on-elm-street-7-film-collection-4k-uhd-digital-52-99-free-shipping"
-    },
-    {
-      "title": "Final Fantasy VII: Advent Children Complete (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$15, down from $31, posted Dec. 7 and also reported at Walmart. Check the live price.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20491677-final-fantasy-vii-advent-children-complete-4k-blu-ray-digital-15-00-free-shipping-w-prime-or-on-35"
-    },
-    {
-      "title": "Starship Troopers: 20th Anniversary (4K UHD + Blu-ray + Digital)",
-      "store": "Walmart",
-      "detail": "$13.65 (4K Ultra HD + Blu-ray + Digital HD). Posted on Slickdeals in early December; check the live price.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20483808-starship-troopers-20th-anniversary-4k-ultra-hd-blu-ray-digital-hd-13-67-walmart-com"
-    },
-    {
-      "title": "The Muppets Take Manhattan (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$19.20 (4K Ultra HD + Blu-ray + Digital). Posted on Slickdeals in early December; check the live price.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20481117-the-muppets-take-manhattan-4k-ultra-hd-blu-ray-digital-4k-blu-ray-digital-19-19-amazon-com"
-    },
-    {
-      "title": "Gattaca (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$14.95 (4K Ultra HD + Blu-ray + Digital). Posted on Slickdeals in early December; check the live price.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20480487-gattaca-4k-blu-ray-digital-14-95-amazon-com"
     }
   ],
   "upcoming": [],

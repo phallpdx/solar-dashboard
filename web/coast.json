@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -8,22 +8,6 @@
       "town": "Cannon Beach",
       "summary": "Holiday events in Cannon Beach.",
       "url": "https://www.cannonbeach.org/haystackholidays/"
-    },
-    {
-      "name": "Let’s Go Birding! Battery Russell Bird Hike",
-      "date": "2026-12-10",
-      "end": null,
-      "town": "Seaside",
-      "summary": "Guided walk with a park ranger to identify birds.",
-      "url": "https://www.seasideor.com/event/lets-go-birding-battery-russell-bird-hike-4/"
-    },
-    {
-      "name": "Kristmas Karaoke (Holiday Songs Edition) at The Lyons Den",
-      "date": "2026-12-10",
-      "end": "2026-12-10",
-      "town": "Seaside",
-      "summary": "Karaoke party from 7:00 pm to 10:00 pm; no cover.",
-      "url": "https://www.seasideor.com/event/kristmas-karaoke-holiday-songs-edition-at-the-lyons-den/"
     },
     {
       "name": "Boys Varsity Basketball: Seaside vs Away",
@@ -48,6 +32,22 @@
       "town": "Seaside",
       "summary": "Live music from 7:00 pm to 9:00 pm; $10 cover.",
       "url": "https://www.seasideor.com/event/anni-piper-live-at-the-lyons-den/"
+    },
+    {
+      "name": "Tree Lighting In Astoria Park",
+      "date": "2026-12-11",
+      "end": null,
+      "town": "Astoria",
+      "summary": "Tree lighting event at Astoria Park.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2QVk1cE1Ec0ZSc3pnTmJWLVdGM1ZacU9QcUFjQVgwRU1CYmphWVdaTHJGSlRSR0RoUm5XUmtHWlVwZUpreEFNdzFLMW11emRKakFDOWpYYXh0d1lHdUJNUFZBeDNWa1ptcWNBZmFYdlYzZw?oc=5"
+    },
+    {
+      "name": "Astoria Second Saturday Artwalk",
+      "date": "2026-12-11",
+      "end": null,
+      "town": "Astoria",
+      "summary": "Artwalk as holiday nears with galleries ramping up creativity.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjRtY1hZLUhLQkpxT3Bud1lYbVN6VU5BUDRqVjlDcFFXWEkwdG16cXdEdnZ5YkRZYklLdGdDQkQxWGlJeXM5U21hSHZnV0VYUnZvNENCNnBiSnFTYmtEcWg3WEhudjhkQnVCbGFCTEZpUExfMnBlQ0ZsRzRBVDE2Z3p4TkhzMUYyYTlINTJhUGRJbjE2SDRVMTh6X05GRmZCUjJjMVhhZEtvVTJPcmU5MkN2aDI5c0tXbG0zQnpkRFlRMTdB?oc=5"
     },
     {
       "name": "Army vs Navy football game",
@@ -82,6 +82,14 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTEVHUTRPYURyU21kRVctbU1VZ1paTkVpejcyeEtPLVk4VS1lQkZrRDY2N0NRaXp6T2RVeE9DNE5uSERkVW9RYzNxVDdIODFDTEpndmxTYUlvVnMwS2lVbzlnajF5MWNPajZVbW1UZE9tRS1xcHY4eWNIeUxZRmtqLWVJY0ZKZw?oc=5"
     },
     {
+      "name": "Jingle Jangle Bingo, Seaside Middle School Fundraiser",
+      "date": "2026-12-15",
+      "end": null,
+      "town": "Seaside",
+      "summary": "Fundraiser with games and prizes from 5:30 pm to 7:30 pm.",
+      "url": "https://www.seasideor.com/event/jingle-jangle-bingo-seaside-middle-school-fundraiser/"
+    },
+    {
       "name": "Seaside vs Baker Boys Varsity Basketball",
       "date": "2026-12-17",
       "end": null,
@@ -106,6 +114,14 @@
       "url": "https://www.seasideor.com/event/history-hops-7/"
     },
     {
+      "name": "Holiday Dining",
+      "date": "2026-12-25",
+      "end": null,
+      "town": "Gearhart",
+      "summary": "Christmas dinner served at various locations.",
+      "url": "https://www.seasideor.com/event/holiday-dining-2/"
+    },
+    {
       "name": "Winter Whale Watch Week 2026",
       "date": "2026-12-27",
       "end": "2026-12-31",
@@ -122,6 +138,14 @@
       "url": "https://www.seasideor.com/event/the-brewers-ball/"
     },
     {
+      "name": "New Years Eve Parties",
+      "date": "2026-12-31",
+      "end": null,
+      "town": "Seaside",
+      "summary": "Various parties to ring in 2027.",
+      "url": "https://www.seasideor.com/event/new-years-eve-parties/"
+    },
+    {
       "name": "Treasure the Beach: Community Beach Cleanup",
       "date": "2027-01-02",
       "end": null,
@@ -136,14 +160,6 @@
       "town": "Seaside",
       "summary": "Cat show and costume contest.",
       "url": "https://www.seasideor.com/event/emerald-cat-club-cat-show/"
-    },
-    {
-      "name": "Treasure the Beach: Community Beach Cleanup",
-      "date": "2027-02-06",
-      "end": null,
-      "town": "Seaside",
-      "summary": "Monthly volunteer beach cleanup from 9:00 am to 11:00 am.",
-      "url": "https://www.seasideor.com/series/treasure-the-beach-community-beach-cleanup/"
     }
   ]
 }

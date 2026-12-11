@@ -146,8 +146,8 @@
     {
       "title": "Stumptown Music Hall first season: Decemberists, Shins, Fontaines D.C., Death Cab and more (Apr to Sep 2027)",
       "kind": "Tickets",
-      "action": "General sale for the first shows is Fri Dec 11 on AXS; presales are running now (The Decemberists' opened Wed Dec 9 at 11 a.m.), and the venue's site gives presale codes to people who register. AXS lists King Gizzard's artist presale through Thu Dec 10 at 10 p.m. and Two Door Cinema Club's presale from Thu Dec 10 at noon.",
-      "starts": "2026-12-08",
+      "action": "General sale for the first shows is today, Fri Dec 11, on AXS (outlets give 10 a.m. and noon start times, so check each show's page); the artist and venue presales have ended.",
+      "starts": "2026-12-11",
       "by": "2026-12-11",
       "why": "Portland's new 4,250-capacity venue at Lloyd Center announced 22 opening-season dates on Dec 7, including The Decemberists (two nights), The Shins, Fontaines D.C., Death Cab for Cutie (Aug 15), Leon Bridges and King Gizzard (Aug 19); outlets give 10 a.m. and noon on-sale times, so check each show's AXS page.",
       "sources": [
@@ -184,8 +184,8 @@
     {
       "title": "Jack White, Stumptown Music Hall (Apr 27 and 28, 2027)",
       "kind": "Tickets",
-      "action": "The artist presale for fans registered on Laylo runs until tonight, Thu Dec 10 at 10 p.m.; general sale is Fri Dec 11 on AXS.",
-      "starts": "2026-12-09",
+      "action": "The Laylo artist presale ended Thu Dec 10 at 10 p.m.; general sale is today, Fri Dec 11, on AXS.",
+      "starts": "2026-12-11",
       "by": "2026-12-11",
       "why": "Two Portland nights on a 12-show spring 2027 run in the new venue's first season; Third Man Vault members got a Dec 8 presale, and one outlet said no common on-sale time was given, so confirm on Laylo.",
       "sources": [
@@ -204,20 +204,6 @@
         {
           "name": "JamBase: Jack White spring 2027 tour",
           "url": "https://www.jambase.com/article/jack-white-tour-dates-spring-2027"
-        }
-      ]
-    },
-    {
-      "title": "Forrest Frank Jesus Generation tour",
-      "kind": "Tickets",
-      "action": "Presales Dec 9, on sale Dec 11",
-      "starts": "2026-12-09",
-      "by": "2026-12-11",
-      "why": "Nacionale #30",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWY2TGpaUm9jUXQ2Y1plRjVFekZka1RwZkZWdnZsdE1iSnUwSHJWSXhzTGlkU3Jwcnk1OUNVYWl0eW1rRVdIQU1lRHA5Qkh4SmtHVlBTcnllYjFhSFUzN081Mm9KMm5oVUFzOGJFWUkyR3hzb2FOb3U1RzZhVFV2MHQzQjlOUDhTaTJDc2h5OC1ROGJZTnQzaUN4aWNKSHBrX2xRRHBEWDJJaHBzUkdObFN1TDJoUXdLeURyOA?oc=5"
         }
       ]
     },

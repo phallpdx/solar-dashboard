@@ -2,6 +2,23 @@
   "updated": "2026-12-11",
   "restaurants": [
     {
+      "name": "Pip Mediterranean Bar + Kitchen",
+      "neighborhood": "",
+      "cuisine": "Mediterranean",
+      "price": "",
+      "opened": "2026-12-10",
+      "summary": "A new Mediterranean bar and kitchen opening.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMl9RWVdqanRUN0JWZ0pydm9ublV4dzVNSnFRVGtnd2hQMUZBcWt0ZTBnbnFyWjRRTThrY2l5TnJwYVZUT2hhS3hfd3hwMlVWWWhvY2tzeUV2RHVKMldxOElRc2ZYVVE2UnZhVGp1a0ZXeDlRdmM4RF81MXR0OElzVGxmZWJISGpxY3c?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Workout Cafe",
       "neighborhood": "South Beach",
       "cuisine": "",
@@ -149,6 +166,13 @@
       "opened": "",
       "summary": "Taking over a newly vacant NE Portland beer hall.",
       "reviews": [
+        {
+          "outlet": "Brewpublic",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS05EWEV6Y05xSDNrRGxuNTg1enhEUlA0VmwyMXV1Z0syaHYtZWh1OVlfa1lFcW9HQVZQUnZnbEhCTjUzdFZBZHZaMS1xOXJOeVk5S0VRZUFTdnk1N1FxZ2RwQkpzcDNodFoyZzBQT0ltOVRLd2JSQkpHWGhRYWNOaGJ6RlpIMkQweWF3bVo3ZGx3ZEFjNlZsd01CVE5LUQ?oc=5"
+        },
         {
           "outlet": "Whatnow",
           "critic": "",
@@ -407,23 +431,6 @@
           "verdict": "",
           "date": "2026-12-05",
           "url": "https://bridgetownbites.com/portland-oregon-restaurants-openings-and-closings-news"
-        }
-      ]
-    },
-    {
-      "name": "Sun Rice",
-      "neighborhood": "",
-      "cuisine": "Filipino brunch",
-      "price": "",
-      "opened": "2025-10-08",
-      "summary": "A permanent home for Filipino brunch.",
-      "reviews": [
-        {
-          "outlet": "Portland Monthly",
-          "critic": "Alex Frane",
-          "verdict": "",
-          "date": "2026-12-05",
-          "url": "https://www.pdxmonthly.com/tags/restaurant-openings"
         }
       ]
     }

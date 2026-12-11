@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-11",
-  "updated_at": "2026-12-11T10:23:34Z",
+  "updated_at": "2026-12-11T12:18:55Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and skeptical",
-      "pulse": "Fans are reeling from an embarrassing blowout loss to Dallas. There is skepticism regarding their true playoff potential despite a 15-8 record.",
+      "pulse": "Fans are reeling from an embarrassing blowout loss to Dallas. There is debate over whether their 15-8 record equals future success.",
       "storylines": [
-        "Lost 129-95 to Mavericks",
+        "Lost 95-129 to Mavericks",
         "Eliminated from NBA Cup by Grizzlies",
         "Current 15-8 record under scrutiny"
       ],
@@ -34,11 +34,13 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic academy focus",
-      "pulse": "Fans are celebrating successful academy development and youth call-ups. However, Timbers2's season ended in a playoff loss.",
+      "mood": "Optimistic academy growth",
+      "pulse": "Fans are focused on youth development and academy success. There is excitement regarding new professional contracts for homegrown players.",
       "storylines": [
-        "Timbers2 lost 1-0 to Ventura County FC in playoffs",
-        "Eric Izoita signed first-team contract"
+        "Timbers2 lost 1-0 to Ventura County in playoffs",
+        "Eric Izoita signed first-team contract",
+        "Kellen Tamblyn named to MLS NEXT All-Star Game",
+        "Preseason schedule set for February 2027"
       ],
       "sources": [
         {
@@ -64,13 +66,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and speculative",
-      "pulse": "Fans are focused on upcoming driver lineups and technical shifts. Interest is high regarding the 2027 season launch.",
+      "mood": "Anticipatory and reflective",
+      "pulse": "Fans are looking ahead to future regulations and driver lineups. There is excitement for upcoming season launches.",
       "storylines": [
-        "FIA approved V8 power unit framework for 2030.",
-        "Aston Martin appointed Jonathan Wheatley as Team Principal.",
-        "Williams finished the 2026 season in P9.",
-        "Mercedes tested a proof-of-concept rear wing in Abu Dhabi."
+        "Norris won the 2025 championship.",
+        "FIA approved V8 engines for 2030.",
+        "Jonathan Wheatley joins Aston Martin as Team Principal.",
+        "Williams finished the 2026 season in P9."
       ],
       "sources": [
         {
@@ -93,11 +95,12 @@
     },
     "ducks": {
       "mood": "Mixed and reflective",
-      "pulse": "Fans are processing being named 4th most disappointing team in CFB. Focus is on recruiting success and honoring legends.",
+      "pulse": "Fans are processing being named the 4th most disappointing team. Focus is on recruiting and honoring legends.",
       "storylines": [
         "Six Ducks named to AP All-B1G teams",
-        "Penei Sewell expected out six weeks with MCL sprain",
-        "Oregon exploring Alamo Bowl honors for Haloti Ngata"
+        "Penei Sewell expected to miss six weeks with MCL sprain",
+        "Oregon exploring ways to honor Haloti Ngata",
+        "Named 4th most disappointing team in CFB for 2026"
       ],
       "sources": [
         {
@@ -119,8 +122,8 @@
       ]
     },
     "niners": {
-      "mood": "Optimistic and excited",
-      "pulse": "Fans are celebrating clinching the division after a 33-23 win over the Giants. There is excitement regarding individual awards and returning players.",
+      "mood": "optimistic and excited",
+      "pulse": "Fans are celebrating clinching the NFC West after beating the Giants 33-23. There is excitement regarding returning players and potential offensive reinforcements.",
       "storylines": [
         "Clinched NFC West division title",
         "Beat New York Giants 33-23",

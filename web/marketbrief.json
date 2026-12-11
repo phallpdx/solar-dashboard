@@ -1,13 +1,13 @@
 {
   "updated": "2026-12-11",
-  "updated_at": "2026-12-11T10:25:39Z",
+  "updated_at": "2026-12-11T12:23:00Z",
   "analysis": {
-    "headline": "Stocks plunge as AI funding fears and rate hike realities trigger sell-off.",
-    "summary": "Equities tumbled due to mounting AI financing worries and interest rate concerns. Bonds rallied as yields fell amid the market decline. Oil prices dropped significantly while gold saw slight gains. Bitcoin declined alongside broader market weakness.",
+    "headline": "Stocks slide as AI fears linger, boosting US bonds.",
+    "summary": "Major indices fell sharply due to lingering AI concerns. Bonds rallied as yields dropped amid the equity slump. Oil prices plunged while gold saw a slight gain. Bitcoin experienced a minor uptick despite its yearly decline.",
     "sources": [
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
       },
       {
         "name": "Google News: stock market",
@@ -15,24 +15,20 @@
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-10",
     "drivers": [
-      "AI funding fears and financing worries",
-      "Rate hike reality and Fed policy impact"
+      "Mounting AI fears and tech sell-off",
+      "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street"
     ],
     "watch": []
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
+    "summary": "The company opened Canada's largest helium purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -94,8 +90,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland housing sales have plunged 21.5% while prices tick down.",
-    "summary": "Home-sale prices are ticking down for a fourth straight week. Sales in Portland have plunged 21.5%. Mortgage rates remain stuck above 7.2%, with the average 30-year rate at 7.23%. Builders are slashing prices to move inventory.",
+    "headline": "Portland housing sales plunge 21.5% as prices tick down.",
+    "summary": "Home-sale prices have ticked down for four straight weeks. Sales in Portland plunged 21.5%. Mortgage rates remain stuck above 7.2%. Builders are slashing prices to move inventory.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -119,9 +115,21 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current ARM mortgage rates report for Dec. 11, 2026",
+        "title": "Mortgage Rates Today: December 11, 2026 – Rates Slide",
         "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBydGZzX3pNYjI0MzFMYlZQOG1zbThhYUZJLVFSNmJHZ3g5U3F5TnpSNDBwZTd6NXhHTVJhVUt5ZHVRdGZORm54WVZFaW9aUFhWX2pLWndDeHplRURmb3JXZFZEUWp0R3BxZUxHZHFZX0JUUEQz?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5aWhyeG9vcDNlb0JJQ1dmcXM4NUp6UE5aU1l6ZlcxRDJNUks1cTQ3c2VUVDNUV0V6aGdyc3ZESDJKVW04bG9LT25adU5BNWEySFBUUU10SHBzM3NqdWNjbTVidWRIa2pQNVBwOXgxR09UZDQ?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Mortgage and refinance interest rates today, Friday, December 11, 2026: Mortgage rates mixed following Fed decision; still down compared to last week",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNT1lIalc4d2pINWp4d0l3TWtSMXRsZS1TWmE3ZDlpckdSc085WnlSQV9EN21La2J4MTVpc2t6RGxCWV9YRGRjNElLSDRPVzRmdUxBTlNrOGZyTjhsTXZ3VW83QVJfQ09OWE4xNVAya2l0X2x3WHcwWDBqOXNTM29JSnpDQTllWkk1S0N4aVl2WElERExjT0I2d2JMZjFSNWZDckxQYS1fN0lHR0duVXNsSXJNbHJjd1JucXBoSTZOem9CN3hZN0VPUjBhNHpjY3ZrdnFpS09EY1J2WlBNa2FSNXp2a3JPWVJRMXJlU1Z0bTdjOGQ1NHg1ZEkxTGs2MDVpZnJpN0JIWVlpUFJzbDIwUHJqdUk2VDFNaW1paEJYRi1CN1doZ1d2NHVjMkhaVHFPNlY4eDVjNlRnQU5NTmlhT1FB?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current Mortgage Refinance Rates: December 11, 2026 – Rates Decline",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFhoaHYzbkF1dm5SODBjM2VTVkJRekdKcVV0SzRPTGZRRlNiNEE3YldGWnlqMGc3VHFFSW50eS1YSUNlanNTSW5QbG1zUGdmNmtaT1dJN2hvMXh0NzBFTHcwaVVncTZzc1FmcmZjdk5oWjVyZEF5THJpMW01eGZoRUJDZ2ZfclRqOU5mcC1n?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
@@ -129,18 +137,6 @@
         "date": "2026-12-11",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5V3pCTGJsd1lyS21wQlBkMjZJekFQTWJldXc4WjA4WDhBSlplUTdWMkZhX1VBcWVrblE4TERXVzJJazc0QXNqTFNoSlVrTzB0bzdldi1EYkV1QmFUQW9HX3pnUk0yaWRmdFNVYm5NNUQtSlBRaFE?oc=5",
         "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s home equity loan and HELOC rates, Dec. 11, 2026",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CZlRpSmlfR01idWdIRW5KcDFnRmNkVXhWcFNHaUItUzhWNnNfWVgyTUtocXpfcGlrQmNtcFU1bG5acmN2d2dlOHlZODV0aDl4UEdOelpzWHBQUGx0R0R4X2F3c0JUamdz?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Home shoppers have options for taking some of the sting out of sharply higher mortgage rates",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbkJDNHRrUE1hWjBfc202Z0dYbkVpZ1lFNkFzWUNQYl9ldGJQZ2VFSVZmVzFnRkZJZ2RwUnJCdUJqbkl2YUpjbnZpS0RROUIwbzkzbEVBWGFlNTZJWGhkbXRnOURySXNOQ3UwQlpUdlJVRkRBazcwR1hnX0JPUk5YSWtiN1FkakxTOUc5bk4teVRubTJ5eUQ0S2I3QTN5S0pScG03cDRQWUJpMFFMT2FEVXJmSDNkZFBDRFRXY0ZBaHRtRnJSdFRn?oc=5",
-        "source": "Google News: Portland housing"
       }
     ],
     "stats": [
@@ -150,13 +146,6 @@
         "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
-      },
-      {
-        "label": "Mortgage rate (US, December)",
-        "value": "7.43%",
-        "change": "Climb to 7.43%",
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3JRZHFET1VvM2Uxd3ZrdlFHay1LMm1yTDRTb0JXcENBd1lfemtLRk9IaEtIeXd3ME16YXllc1hncEZ2cFRaWms3eGxVUUdxNWxnb1BLMlM2UUtSSWZUOWVCd1JDbVdBT0JxbnR1dnhzWG5WTjhWVWN1aU1Wa0tqTml2ZVl0LTZtT2RyWA?oc=5"
       }
     ]
   }

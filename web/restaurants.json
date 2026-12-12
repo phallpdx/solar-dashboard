@@ -1,6 +1,74 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "restaurants": [
+    {
+      "name": "Overflow Coffee",
+      "neighborhood": "Multnomah Village",
+      "cuisine": "Coffee and baked goods",
+      "price": "",
+      "opened": "2025-10-27",
+      "summary": "A neighborhood coffee shop offering signature lattes and Jen's Pastries.",
+      "reviews": [
+        {
+          "outlet": "Web search: new Portland restaurants",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-12",
+          "url": "https://www.yahoo.com/news/articles/restaurant-openings-know-portland-215926699.html"
+        }
+      ]
+    },
+    {
+      "name": "Coquelico",
+      "neighborhood": "Downtown",
+      "cuisine": "French-inspired bistro",
+      "price": "",
+      "opened": "2025-10",
+      "summary": "A bright museum cafe serving crepes, sandwiches, and cake.",
+      "reviews": [
+        {
+          "outlet": "City Cast Portland",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-12",
+          "url": "https://portland.citycast.fm/food-drink/portland-oregon-new-restaurants-bars-openings"
+        }
+      ]
+    },
+    {
+      "name": "Mesob Ethiopian Restaurant and Bar",
+      "neighborhood": "",
+      "cuisine": "Ethiopian",
+      "price": "",
+      "opened": "2027-01-01",
+      "summary": "An Ethiopian restaurant and bar planning a January opening.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3NuT0d3RkV3amcwaE1Ea2hUTjlYWU5QN2UtUnhkV3BYX0ppSjNvR1JMa0FhTWktZFhNeU4xbnV6Z1ltaHlXZ0FKR1EyejZ0alltMWNGS1BYbzNtWEsxSWNNcDlpLUhmSTl5MkhaZlhPQlNaMDBLWTF0NmJhdXR3RjB0STQ3UF9XNjR4OTdsZnJqd1VSN0xjdWFVWHJsQlE?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "No Sabo",
+      "neighborhood": "",
+      "cuisine": "Chicano Comfort Food",
+      "price": "",
+      "opened": "",
+      "summary": "The pop-up found a permanent home at Living Haus Beer Company.",
+      "reviews": [
+        {
+          "outlet": "Willamette Week",
+          "critic": "Matthew Korfhage",
+          "verdict": "",
+          "date": "2026-12-11",
+          "url": "https://www.wweek.com/food/2026/12/11/no-sabos-chicano-comfort-food-is-nothing-but-socal-mexican-american-hits/"
+        }
+      ]
+    },
     {
       "name": "Pip Mediterranean Bar + Kitchen",
       "neighborhood": "",
@@ -363,74 +431,6 @@
           "verdict": "",
           "date": "2026-12-07",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3V3OTdMZW9HLU5zcWxmanlHX3JyZnlpcThNQThfNUFPbzRHUXNjZkVPUVRXRUJkQWdNaGtvb3RfMkprMjlteEtCSW5HLVZMQ1JFSHpPaWQzQ1pOV1V2MTBLaEd3cGRDQjJ0THVoNFFSY3hRbk1QNFJ3ZDd4aUd4a1IwQlkxYVZScFpmY3pwLWw3aElSVmJ1M0NPTjhkOFR6RkJmNS1wQU5jOFQ5Q2VVMjdGOFdLdkR4dC1VN0VfLU1mdEF6eGpIMFZ3?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Takota Coffee",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Small bites featuring Takota Coffee.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFhrTnZxVXlZa252NlFCSWlrUjQ5RS1FVUhUY0dNT0Q4Qjc2VGg5cUw2UE15b2hYY2dKSjV0RlpLVV9yNGVpRHI3eFZnVU9ORVE1RHBaeGpEZW4zREVndENoR1N4YUtiUHZ4THR0UlNiYlpwcXBNQ196NXN6S1JkLUQ4R1VMV08ySEhObkU1RFBmRUROWU9PUTFfRW1CQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Ponto",
-      "neighborhood": "NE",
-      "cuisine": "",
-      "price": "",
-      "opened": "2026-03-03",
-      "summary": "New opening in Northeast Portland.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-05",
-          "url": "https://bridgetownbites.com/portland-oregon-restaurants-openings-and-closings-news"
-        }
-      ]
-    },
-    {
-      "name": "Bun Bandits",
-      "neighborhood": "SW",
-      "cuisine": "",
-      "price": "",
-      "opened": "2026-03-04",
-      "summary": "A new establishment in Southwest Portland.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-05",
-          "url": "https://bridgetownbites.com/portland-oregon-restaurants-openings-and-closings-news"
-        }
-      ]
-    },
-    {
-      "name": "Speakeasy Saloon",
-      "neighborhood": "N",
-      "cuisine": "",
-      "price": "",
-      "opened": "2026-03-20",
-      "summary": "A new saloon with a grand opening.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-05",
-          "url": "https://bridgetownbites.com/portland-oregon-restaurants-openings-and-closings-news"
         }
       ]
     }

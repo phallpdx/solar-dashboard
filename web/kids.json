@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and the north coast, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -123,68 +123,12 @@
       "url": "https://pdxparent.com/event-single/finding-zen-a-free-portland-family-scavenger-hunt/2026-12-08/"
     },
     {
-      "title": "Toddler Storytime at Kenton Library",
+      "title": "The Polar Express",
       "date": "2026-12-11",
-      "ends": null,
-      "where": "Kenton Library, North Portland",
-      "detail": "Free toddler storytime, Friday 10:30 to 11 a.m.; space is limited, first come, first served.",
-      "url": "https://multcolib.org/kenton-library"
-    },
-    {
-      "title": "Winter Village at Orenco Station",
-      "date": "2026-12-11",
-      "ends": null,
-      "where": "Hillsboro",
-      "detail": "Outdoor ice-skating rink with seasonal cheer and lessons.",
-      "url": "https://pdxparent.com/series/winter-village-orenco-station/"
-    },
-    {
-      "title": "OMSI On Ice",
-      "date": "2026-12-11",
-      "ends": null,
+      "ends": "2026-12-16",
       "where": "Portland, OR",
-      "detail": "Indoor synthetic ice skating in the OMSI auditorium. $8-$10.",
-      "url": "https://pdxparent.com/series/omsi-on-ice/"
-    },
-    {
-      "title": "Mountainside Christmas Market",
-      "date": "2026-12-11",
-      "ends": null,
-      "where": "Beaverton, OR",
-      "detail": "Local vendor market where kids can play on the farm. Free to attend.",
-      "url": "https://pdxparent.com/series/mountainside-christmas-market-2/"
-    },
-    {
-      "title": "Southeast Indoor Playground",
-      "date": "2026-12-11",
-      "ends": null,
-      "where": "Portland, OR",
-      "detail": "Indoor play park for toddlers with coffee for caregivers. $5 drop in.",
-      "url": "https://pdxparent.com/series/southeast-indoor-playground/"
-    },
-    {
-      "title": "Open Play at Laurelhurst Studio!",
-      "date": "2026-12-11",
-      "ends": null,
-      "where": "Portland, OR",
-      "detail": "Drop-in playtime for families to settle in and play. $10 per person.",
-      "url": "https://pdxparent.com/series/open-play-at-laurelhurst-studio/"
-    },
-    {
-      "title": "Laser Holiday Magic",
-      "date": "2026-12-11",
-      "ends": null,
-      "where": "Portland, OR",
-      "detail": "A holiday laser show with daily showings at 2:30 pm and 4:30 pm.",
-      "url": "https://tickets.omsi.edu/oregonmuseumofscienceandindustry/events/9b6e277d-fb1a-c617-02bf-c51e8ecdb441"
-    },
-    {
-      "title": "ZooLights Snow Globes",
-      "date": "2026-12-11",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Add winter whimsy to your ZooLights experience with a cozy private Snow Globe.",
-      "url": "https://www.oregonzoo.org/snow-globe"
+      "detail": "A special event for children and families.",
+      "url": "https://omsi.edu/events/the-polar-express/"
     },
     {
       "title": "ScanFair Nordic Christmas Market",
@@ -193,6 +137,46 @@
       "where": "Oregon Convention Center, Portland",
       "detail": "Nordic Northwest's 42nd Old World Nordic Christmas Market with Scandinavian food, music, dancing and family activities. The organizer lists 9 a.m. to 5 p.m.; the convention center lists slightly shorter hours, so check before going.",
       "url": "https://www.nordicnorthwest.org/event-details/scanfair-2026-2026-12-12-09-00"
+    },
+    {
+      "title": "Storytime at Washington County Libraries",
+      "date": "2026-12-12",
+      "ends": null,
+      "where": "Washington County",
+      "detail": "Free storytimes including toddler and family sessions are available.",
+      "url": "https://pdxparent.com/event-single/storytime-at-washington-county-libraries/2026-12-12/"
+    },
+    {
+      "title": "CHAP Art Club",
+      "date": "2026-12-12",
+      "ends": null,
+      "where": "Hillsboro",
+      "detail": "Art workshops for children with medical challenges are held Saturdays from 10am to 12pm.",
+      "url": "https://pdxparent.com/event-single/chap-art-club/2026-12-12/"
+    },
+    {
+      "title": "Spanish Story & Play Time with Adventures in Spanish",
+      "date": "2026-12-12",
+      "ends": null,
+      "where": "Portland area",
+      "detail": "A joyful hour of stories, songs, and play in Spanish for young children.",
+      "url": "https://pdxparent.com/event-single/spanish-story-play-time/2026-12-12/"
+    },
+    {
+      "title": "Winter Village at Orenco Station",
+      "date": "2026-12-12",
+      "ends": null,
+      "where": "Hillsboro",
+      "detail": "An outdoor ice-skating rink with seasonal cheer and special events.",
+      "url": "https://pdxparent.com/event-single/winter-village-orenco-station/2026-12-12/"
+    },
+    {
+      "title": "OMSI On Ice",
+      "date": "2026-12-12",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Experience an indoor synthetic ice rink in the OMSI auditorium. Price is $8–$10.",
+      "url": "https://pdxparent.com/event-single/omsi-on-ice/2026-12-12/"
     }
   ]
 }

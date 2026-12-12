@@ -1,34 +1,6 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "deals": [
-    {
-      "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
-      "store": "Kino Lorber",
-      "detail": "Over 700 titles on sale, with many 4K UHD discs around $17 to $19: Airport 4K $17.99, The Apartment 4K $17.99, Serpico 4K $17.99, Sea of Love 4K $17.99, and Airport: The Complete 4-Film Collection 4K $59.99. The Dec. 22 end date comes from a Blu-ray Forum thread.",
-      "ends": "2026-12-22",
-      "url": "https://kinolorber.com/collection/winter-wonderland-sale-2026"
-    },
-    {
-      "title": "Zavvi US 4K Ultra HD sale",
-      "store": "Zavvi",
-      "detail": "Zavvi's 4K sale page lists Aliens 4K at $26.99 (RRP $37.99) and The Dark Knight 4K at $27.99 (was $41.99). No end date is shown, so check prices on the page.",
-      "ends": null,
-      "url": "https://us.zavvi.com/c/offers/sale/4k/"
-    },
-    {
-      "title": "Best Buy 4K UHD discs back on sale",
-      "store": "Best Buy",
-      "detail": "Best Buy has started selling 4K discs again; a Dec. 3 report listed The Godfather 4K at $19.99 ($6 off), The Odyssey 4K at $29.99 ($5 off) and Masters of the Universe 4K at $29.99 ($8 off). Prices may have changed since.",
-      "ends": null,
-      "url": "https://hothardware.com/news/best-buy-4k-blu-ray-comeback-major-win-physical-media-fans"
-    },
-    {
-      "title": "Double Jeopardy (1999)",
-      "store": "Amazon",
-      "detail": "$12.50, 4K Ultra HD + Blu-Ray + Digital",
-      "ends": "2026-12-11",
-      "url": "https://slickdeals.net/f/20501460-double-jeopardy-4k-uhd-blu-ray-digital-code-12-50-amazon-com"
-    },
     {
       "title": "Meet the Fockers (4K UHD)",
       "store": "Amazon",
@@ -107,18 +79,18 @@
       "url": "https://www.dealnews.com/s313/Amazon/22409232.html"
     },
     {
+      "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
+      "store": "Kino Lorber",
+      "detail": "Over 700 titles on sale, with many 4K UHD discs around $17 to $19: Airport 4K $17.99, The Apartment 4K $17.99, Serpico 4K $17.99, Sea of Love 4K $17.99, and Airport: The Complete 4-Film Collection 4K $59.99. The Dec. 22 end date comes from a Blu-ray Forum thread.",
+      "ends": "2026-12-22",
+      "url": "https://kinolorber.com/collection/winter-wonderland-sale-2026"
+    },
+    {
       "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
       "store": "Amazon",
       "detail": "$26.36 for the Criterion 4K edition, per Dealnews; expires Dec. 23.",
       "ends": "2026-12-23",
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
-    },
-    {
-      "title": "Imaginary (4K UHD)",
-      "store": "Amazon",
-      "detail": "$9.61, about $3 under the $12.61 list, per Dealnews; expires Dec. 28.",
-      "ends": "2026-12-28",
-      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
     },
     {
       "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
@@ -147,6 +119,20 @@
       "detail": "$30.49, about $4 under the $34.27 list, per Dealnews; listing runs to Jan. 7.",
       "ends": "2027-01-07",
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
+    },
+    {
+      "title": "Zavvi US 4K Ultra HD sale",
+      "store": "Zavvi",
+      "detail": "Zavvi's 4K sale page lists Aliens 4K at $26.99 (RRP $37.99) and The Dark Knight 4K at $27.99 (was $41.99). No end date is shown, so check prices on the page.",
+      "ends": null,
+      "url": "https://us.zavvi.com/c/offers/sale/4k/"
+    },
+    {
+      "title": "Best Buy 4K UHD discs back on sale",
+      "store": "Best Buy",
+      "detail": "Best Buy has started selling 4K discs again; a Dec. 3 report listed The Godfather 4K at $19.99 ($6 off), The Odyssey 4K at $29.99 ($5 off) and Masters of the Universe 4K at $29.99 ($8 off). Prices may have changed since.",
+      "ends": null,
+      "url": "https://hothardware.com/news/best-buy-4k-blu-ray-comeback-major-win-physical-media-fans"
     },
     {
       "title": "Bullitt Limited Edition (Arrow 4K UHD)",

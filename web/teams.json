@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-11",
-  "updated_at": "2026-12-11T12:18:55Z",
+  "updated": "2026-12-12",
+  "updated_at": "2026-12-12T08:31:40Z",
   "teams": {
     "blazers": {
-      "mood": "frustrated and skeptical",
-      "pulse": "Fans are reeling from an embarrassing blowout loss to Dallas. There is debate over whether their 15-8 record equals future success.",
+      "mood": "uncertain and frustrated",
+      "pulse": "Fans are discouraged following an embarrassing loss to the Mavericks. Uncertainty grows due to injuries and upcoming trade deadlines.",
       "storylines": [
-        "Lost 95-129 to Mavericks",
-        "Eliminated from NBA Cup by Grizzlies",
-        "Current 15-8 record under scrutiny"
+        "Damian Lillard is doubtful against Hawks",
+        "Jrue Holiday remains out",
+        "Trade market opens 2026-12-15",
+        "Moda Center lease negotiations ongoing"
       ],
       "sources": [
         {
@@ -34,13 +35,13 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic academy growth",
-      "pulse": "Fans are focused on youth development and academy success. There is excitement regarding new professional contracts for homegrown players.",
+      "mood": "Optimistic academy focus",
+      "pulse": "Fans are celebrating successful academy development and youth call-ups. There is excitement regarding the 2027 preseason schedule.",
       "storylines": [
         "Timbers2 lost 1-0 to Ventura County in playoffs",
         "Eric Izoita signed first-team contract",
         "Kellen Tamblyn named to MLS NEXT All-Star Game",
-        "Preseason schedule set for February 2027"
+        "2027 Coachella Valley Invitational schedule set"
       ],
       "sources": [
         {
@@ -66,10 +67,10 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and reflective",
-      "pulse": "Fans are looking ahead to future regulations and driver lineups. There is excitement for upcoming season launches.",
+      "mood": "Speculative and transitioning",
+      "pulse": "Fans are reacting to major technical shifts and leadership changes. Interest is high regarding future engine regulations and team reshuffles.",
       "storylines": [
-        "Norris won the 2025 championship.",
+        "Norris clinched the 2025 title.",
         "FIA approved V8 engines for 2030.",
         "Jonathan Wheatley joins Aston Martin as Team Principal.",
         "Williams finished the 2026 season in P9."
@@ -94,13 +95,12 @@
       ]
     },
     "ducks": {
-      "mood": "Mixed and reflective",
-      "pulse": "Fans are processing being named the 4th most disappointing team. Focus is on recruiting and honoring legends.",
+      "mood": "Optimistic and expectant",
+      "pulse": "Fans are celebrating a top 5 recruiting class and academic success. There is excitement regarding Dante Moore's upcoming NFL draft decision.",
       "storylines": [
-        "Six Ducks named to AP All-B1G teams",
-        "Penei Sewell expected to miss six weeks with MCL sprain",
-        "Oregon exploring ways to honor Haloti Ngata",
-        "Named 4th most disappointing team in CFB for 2026"
+        "Top 5 ranked 2027 defensive recruiting class",
+        "Dante Moore's upcoming 2027 NFL Draft decision",
+        "Six Ducks named to AP All-Big Ten teams"
       ],
       "sources": [
         {
@@ -122,13 +122,12 @@
       ]
     },
     "niners": {
-      "mood": "optimistic and excited",
-      "pulse": "Fans are celebrating clinching the NFC West after beating the Giants 33-23. There is excitement regarding returning players and potential offensive reinforcements.",
+      "mood": "Optimistic but cautious",
+      "pulse": "Fans can clinch the NFC West against the Rams. Injury concerns for key players create anxiety.",
       "storylines": [
-        "Clinched NFC West division title",
-        "Beat New York Giants 33-23",
-        "De’Zhaun Stribling expected to practice Dec 23",
-        "Fred Warner, Dre Greenlaw, Trent Williams returned to practice"
+        "Chance to clinch NFC West title",
+        "Deebo Samuel is officially questionable",
+        "Mike Evans may miss rest of season"
       ],
       "sources": [
         {

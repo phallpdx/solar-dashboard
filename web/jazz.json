@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "shows": [
-    {
-      "artist": "Mark Guiliana",
-      "kind": "Touring",
-      "date": "2026-12-11",
-      "time": "8:00 pm",
-      "venue": "Jack London Revue",
-      "price": null,
-      "what": "Drummer and composer Mark Guiliana brings his Beat Music ensemble ahead of the album Beat Music 2.0; Soul'd Out presents, 21+.",
-      "tickets": null,
-      "sources": [
-        {
-          "name": "Jack London Revue: soul jazz listings",
-          "url": "https://www.jacklondonrevue.com/tm_genre/soul-jazz/"
-        },
-        {
-          "name": "Eventworld ticket listing",
-          "url": "https://www.eventworld.com/mark-guiliana-portland-tickets-12-11-2026/event/512087"
-        }
-      ]
-    },
-    {
-      "artist": "Zach Connolly Quartet - 'Season's Greetings'",
-      "kind": "Local",
-      "date": "2026-12-11",
-      "time": "06:30 PM",
-      "venue": "The 1905",
-      "price": "$25",
-      "what": "A holiday set featuring jazz vocalist Zach Connolly.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "Trio Subtonic",
       "kind": "Local",
@@ -98,6 +62,22 @@
         {
           "name": "Portland Center Stage",
           "url": "https://www.pcs.org/events/the-brown-branch-big-band"
+        }
+      ]
+    },
+    {
+      "artist": "Farnell Newton's The Soul of Jazz",
+      "kind": "Touring",
+      "date": "2026-12-16",
+      "time": "06:30 pm",
+      "venue": "The 1905",
+      "price": "$25",
+      "what": "Trumpeter Farnell Newton brings a blend of jazz, soul, and R&B.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
         }
       ]
     },
@@ -470,6 +450,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.jacklondonrevue.com/tm-event/quube-featuring-chad-wackerman-jimmy-haslip-alex-machacek-and-steve-hunt/"
+        }
+      ]
+    },
+    {
+      "artist": "MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays",
+      "kind": "Local",
+      "date": "2027-02-25",
+      "time": "7:00 pm",
+      "venue": "Soul'd Out Presents",
+      "price": null,
+      "what": "Organ group jazz performance.",
+      "tickets": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066783?pl=jacklondon&REFID=clientsitewp",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066783?pl=jacklondon&REFID=clientsitewp"
         }
       ]
     }

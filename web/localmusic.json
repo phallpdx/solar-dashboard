@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "releases": [
+    {
+      "artist": "Tessa Violet",
+      "title": "unnamed acoustic album",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Artist is hosting a pre-sale for an upcoming acoustic album release show.",
+      "links": [
+        {
+          "name": "Web search: Portland album releases",
+          "url": "https://www.facebook.com/TessaViolet/posts/portland-oregon-pre-sale-for-my-acoustic-album-release-show-goes-on-sale-right-n/1706804710813058"
+        }
+      ]
+    },
+    {
+      "artist": "BLOSSOM",
+      "title": "MAYBE",
+      "type": "Album",
+      "local": true,
+      "genre": "R&B",
+      "label": "",
+      "date": "",
+      "why": "Portland-based R&B artist celebrating the release of her latest album.",
+      "links": [
+        {
+          "name": "Web search: Portland album releases",
+          "url": "https://www.pcs.org/events/blossom-album-release-concert"
+        }
+      ]
+    },
     {
       "artist": "The Decemberists",
       "title": "The Better Part of Bravery",
@@ -350,38 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHFFZldEaXFQR2JXNU5DbFFqM1J6cURUVlFMcHNSOWdLR1ItVHpQMS1FbzlBcHdjN3dZR3VmMV96d2Zab1JtcW5qbnpXYUhBb0lVNXprWHd5a2ZCZ2ZWV0NGV043RDUwTWJ0Tm0xbUw0SU5LTlk3eTByd3lTN2JzU1F6MDZ2a3ItT2xueE1Mbk5tOXBJ?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Sallie Ford & the Sound Outside",
-      "title": "unnamed record",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Reunion mentioned in music picks.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc0Y3QkJ2WnVkbUx2QWhZdU80VGFDS2xKdGM1M2JfVV8wS18wM3VFYXdJMGpXMmc1X3oxdkluNmVJRFVrZldrMWNxTE93cnpHT0xSX21aSmMyeHNuMEhoQ1BoenZ5bGVCLU1rekRZeGtUN2I0b0w4MjVFLTVwQ2plQUJhaG5hdDZ1djBEdDB6Tl9kUHBhMmxaLUo1X3IwdzN4d0FKVkpwQjE3bzJNMHZyTlkxa3VtV1d6aUhaMldiU0dVWHp6UWE2UXA1UnU3N0h6OGg2SkJJNG1UXzN6SWZKbjBhZ3ZZelN5Q2kyLVFlSTVpNHd2dTU3ZTJB?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Whitmer Thomas",
-      "title": "Green Room Blues",
-      "type": "EP",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Announces new EP and title track.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzJLeWdYeDZOSXRGZ2R0dl80c2R5cVhULTlNU2I0Ul9XNXR6cEdMckxkenJ0YkdJRHNLMzVGY0EyT0FRekNHUHJGQjRZSDJxaU9Ea2lhYzd5OXB0bTVFaXFyRi1vdWZFbFBvWGtJTFgwemdXVHdtLVJNNUVVd19LTHc4bzc5Z2hZU3d6aUh4WGtsNEVCaXp2ODhYZE0wb0xOVGhHa1VQQkw?oc=5"
         }
       ]
     }

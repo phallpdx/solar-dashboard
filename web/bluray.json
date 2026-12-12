@@ -2,6 +2,20 @@
   "updated": "2026-12-12",
   "deals": [
     {
+      "title": "Arrow Video Winter Sale 2026 (4K UHD and Blu-ray)",
+      "store": "Arrow Video (US store)",
+      "detail": "Up to 50% off hundreds of titles, plus an extra 10% off sale items on orders of $90 or more. Listed picks include Robin Hood: Prince of Thieves $25 and Trick 'r Treat $25 (each $49.99 list), Falling Down Limited Edition $30 and Soylent Green Limited Edition $30. No end date is shown.",
+      "ends": null,
+      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
+    },
+    {
+      "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
+      "store": "Kino Lorber",
+      "detail": "About 700 titles on sale, with many 4K UHD discs around $17 to $19: Airport 4K $17.99, The Apartment 4K $17.99, Serpico 4K $17.99, Sea of Love 4K $17.99, and Airport: The Complete 4-Film Collection 4K $59.99. Free US shipping on $60+. The Dec. 22 end date comes from a Kino staff post on the Blu-ray.com forum.",
+      "ends": "2026-12-22",
+      "url": "https://kinolorber.com/collection/winter-wonderland-sale-2026"
+    },
+    {
       "title": "Meet the Fockers (4K UHD)",
       "store": "Amazon",
       "detail": "$12.99, $17 under the $30 list, per Dealnews; expires Dec. 12.",
@@ -58,6 +72,20 @@
       "url": "https://www.blu-ray.com/news/?id=39429"
     },
     {
+      "title": "Weapons (4K UHD)",
+      "store": "Amazon",
+      "detail": "$12.99 per Dealnews; expires Dec. 13.",
+      "ends": "2026-12-13",
+      "url": "https://www.dealnews.com/s313/Amazon/22390137.html"
+    },
+    {
+      "title": "KPop Demon Hunters (4K UHD)",
+      "store": "Blu-ray.com deal listing",
+      "detail": "$24.99, 50% off, in Blu-ray.com's Dec. 7 to 13 weekly deals list.",
+      "ends": "2026-12-13",
+      "url": "https://www.blu-ray.com/news/?id=39429"
+    },
+    {
       "title": "Passengers (4K UHD + Digital)",
       "store": "Amazon",
       "detail": "$13.29 per Dealnews; expires Dec. 15.",
@@ -67,7 +95,7 @@
     {
       "title": "A Knight of the Seven Kingdoms (4K UHD SteelBook)",
       "store": "Amazon",
-      "detail": "$59.57, about $9 under the $68.32 list, per Dealnews; valid through Dec. 15.",
+      "detail": "$59.57, about $9 under the $68.32 list, per Dealnews, which notes the price has changed since posting; check before buying. Valid through Dec. 15.",
       "ends": "2026-12-15",
       "url": "https://www.dealnews.com/s313/Amazon/22402239.html"
     },
@@ -79,18 +107,18 @@
       "url": "https://www.dealnews.com/s313/Amazon/22409232.html"
     },
     {
-      "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
-      "store": "Kino Lorber",
-      "detail": "Over 700 titles on sale, with many 4K UHD discs around $17 to $19: Airport 4K $17.99, The Apartment 4K $17.99, Serpico 4K $17.99, Sea of Love 4K $17.99, and Airport: The Complete 4-Film Collection 4K $59.99. The Dec. 22 end date comes from a Blu-ray Forum thread.",
-      "ends": "2026-12-22",
-      "url": "https://kinolorber.com/collection/winter-wonderland-sale-2026"
-    },
-    {
       "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
       "store": "Amazon",
-      "detail": "$26.36 for the Criterion 4K edition, per Dealnews; expires Dec. 23.",
+      "detail": "Listed at $26.36 for the Criterion 4K edition per Dealnews, which later noted the price rose to $29.50; expires Dec. 23.",
       "ends": "2026-12-23",
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
+    },
+    {
+      "title": "Imaginary (4K UHD)",
+      "store": "Amazon",
+      "detail": "$9.61, $3 under the $12.61 list, per Dealnews; expires Dec. 28.",
+      "ends": "2026-12-28",
+      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
     },
     {
       "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
@@ -121,81 +149,18 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
     },
     {
-      "title": "Paramount Build Your Own Christmas Movie Marathon Mix/Match (4K/HD Digital)",
-      "store": "Fanflix",
-      "detail": "3 for $10 or less",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20508639-fanflix-paramount-digital-holiday-titles-3-for-9"
-    },
-    {
-      "title": "Crawl (4K UHD Blu-ray + Digital)",
+      "title": "Logan (4K UHD + Blu-ray + Digital)",
       "store": "Amazon",
-      "detail": "$12.75",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20503917-crawl-4k-uhd-digital-12-73-amazon-com"
-    },
-    {
-      "title": "Logan (2017) (4K Ultra HD + Blu-Ray + Digital)",
-      "store": "Amazon",
-      "detail": "$17.60",
+      "detail": "$17.59, down from $30.99, per a Slickdeals post from this week.",
       "ends": null,
       "url": "https://slickdeals.net/f/20503764-logan-4k-blu-ray-digital-17-59-amazon-com"
     },
     {
-      "title": "Paramount Essential Cinema Mix/Match (4K Digital)",
-      "store": "Fanflix",
-      "detail": "10 for $20 or less",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20503053-fanflix-paramount-digital-movies-10-for-18"
-    },
-    {
-      "title": "The Martian - Extended Edition (4K UHD + Blu-Ray + Digital)",
+      "title": "Crawl (4K UHD + Digital)",
       "store": "Amazon",
-      "detail": "$17.60",
+      "detail": "$12.73 against a $14.99 list, per a Slickdeals post from this week.",
       "ends": null,
-      "url": "https://slickdeals.net/f/20502681-the-martian-4k-blu-ray-digital-17-59-amazon-com"
-    },
-    {
-      "title": "Double Jeopardy (1999) (4K Ultra HD + Blu-Ray + Digital)",
-      "store": "Amazon",
-      "detail": "$12.50; free shipping with Prime or $25-$35+ orders",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20501460-double-jeopardy-4k-uhd-blu-ray-digital-code-12-50-amazon-com"
-    },
-    {
-      "title": "Zack Snyder's Justice League Trilogy (4K UHD Digital Films)",
-      "store": "VUDU/Fandango at Home or AppleTV",
-      "detail": "$10",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20496516-zack-snyder-s-justice-league-trilogy-4k-uhd-digital-films-ma-9-99-via-vudu-fandango-at-home-or-appletv"
-    },
-    {
-      "title": "The Sopranos: The Complete Series (1999) (4K UHD Digital TV Show)",
-      "store": "Fandango at Home",
-      "detail": "$29.99",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20496447-the-sopranos-full-series-in-4k-for-just-29-at-fandango-at-home-29-99"
-    },
-    {
-      "title": "The Lord of the Rings or The Hobbit Trilogy Extended Editions (4K Digital Films)",
-      "store": "AppleTV",
-      "detail": "$15; $14.99 each",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20495964-the-lord-of-the-rings-or-the-hobbit-trilogy-extended-editions-4k-digital-films-15"
-    },
-    {
-      "title": "A Nightmare on Elm Street 7-Film Collection (1984-1994) (4K Ultra HD + Digital)",
-      "store": "Amazon",
-      "detail": "$52.99; free shipping",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20495715-a-nightmare-on-elm-street-7-film-collection-4k-uhd-digital-52-99-free-shipping"
-    },
-    {
-      "title": "Final Fantasy VII: Advent Children Complete (4K Ultra HD + Blu-ray + Digital HD)",
-      "store": "Amazon",
-      "detail": "$15.00; free shipping with Prime or $35+",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20491677-final-fantasy-vii-advent-children-complete-4k-blu-ray-digital-15-00-free-shipping-w-prime-or-on-35"
+      "url": "https://slickdeals.net/f/20503917-crawl-4k-uhd-digital-12-73-amazon-com"
     }
   ],
   "upcoming": [],

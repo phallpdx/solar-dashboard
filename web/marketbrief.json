@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-12",
-  "updated_at": "2026-12-12T08:33:55Z",
+  "updated_at": "2026-12-12T10:26:54Z",
   "analysis": {
     "headline": "Stocks slide as AI fears linger, boosting US bonds.",
     "summary": "Major indices fell sharply due to lingering AI concerns. Bonds rallied as yields dropped amid the equity slump. Oil prices plunged while gold saw a slight gain. Bitcoin experienced a minor uptick despite its yearly decline.",
@@ -93,7 +93,7 @@
       {
         "title": "REV Announces Special Dividend of MAX Power Shares to Rev Shareholders",
         "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV2lBcXNacXJkXzN6b2luUERrZGZ2cEdpaDBBSGxSbkVjZVByckw5X2pmc1ZKVlgxTEY0NDJicDRNMHFJMnU3b3BFYW5TcFBRbklLU1p0VDFpTTB2VjRqNWJlTmJMb05QQ0dsb2h4aWdBV0l3OFo2MVNUWTk2a051OEo3dDNlLUY5cjUtU3ZjbUtZaW5xX1Z6WE1SYWthenpTcEpoVHFGdFVwbjRRVnlPSG16SUlfS1hhYVk2T0x0VG45a00tZFdxMWh1aGt2Ul9mWlpiS0cyS0VqZw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWVNjM0lLTW56ZU16OGxBVDl2ekdpal9UMDB2SkxsM3dxYUVhdHkwUUVOWGhjSTRRZGZiaTAzM0pnbWRvS2RKcWFkZ0Q4RFVGV1JjdWs0cEV1MXFLeG82OTh1b1JnYml4dERWTEFTbjU2VzJkdk9Ib3VkZjZJb284VlhORUt0R3VzYWVlTURoVUZOR1BCdDliY3Z1N3RneGVTOHAxVlFfZUpMMFhJTTdTU0xLOGNoNDNEbWs1Y19aQi1zZmNa?oc=5",
         "source": "Google News: helium market"
       },
       {
@@ -111,16 +111,28 @@
     ]
   },
   "realestate": {
-    "headline": "Portland housing sales have plunged.",
-    "summary": "Sales in Portland dropped 21.5%. Builders are slashing prices to move inventory. Mortgage rates remain near 2026 highs, with 30-year rates at 7.33%.",
+    "headline": "Portland housing market sales have plunged.",
+    "summary": "Sales in Portland dropped 21.5%. Home prices are slipping as sales fall to lowest level in over a decade. Mortgage rates remain stuck above 7.2%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
       },
       {
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1ZDQjgwSnppOE1LUzBtYWgxb2RYZEhPcEs3NWExeHRXQjFXblQ1UUtvYUt3Vl9UcUlwQ2x0UFdXMjltMDR1ZFdVNkpoWnp0Zzc5NjZpX3hqNDQ1UWJaemRXNzdTaVFTN0g2MkdtY0tmRGtFLUtLd185OFdkaXZPZ1RkN2hJVkh2Q21uSEo3MlAwcTdzQnE5UTdWTm1TeGhiNk9PNmtmUzJFLVp1R3FjWHk2OVNKODNzdEJtTS1TU0d5Zw?oc=5"
+      },
+      {
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXhOR0dILThaT1B3UWVtV3pZVTFGS3UtLWhPSGdDUWZkR19rNHJ2UkpjZThfS0trNTB2RVByS1k1YWRETTd2TE5NaFZSb0l2Qi1uQ3c1X2hKcEx6ZVRRVTRReHREYWVmM0ZXWEhrV3dQZklnS1ppX2xZSDRrdGp1VkVJOWNveTh3Q1dCQjNWUmUzbVFJVm5rU3FR?oc=5"
+      },
+      {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOS1EOHBvaUJXU2xwS055RE1OZ0NFTzQ1UG0ybERBejVZbld4S0pYYlJKUWJEZkhLRGFHaEEwSHhLMVlwcGZKd1ZYTkQ2eUkwazVSUUVUdmxlQkVhY3dsdXRMVTl5V3h2YXByZ29XcE5wcWRSal9veDB2eFB0aTIzc2hXaUtMbEdlNlNzbl9R?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN0tOcEt1TlZZVy1LYUJJLUhIc3A4WGNIckw3bVZHMFJ0ZnJNUm5ES0VtZ2ZUUkxpblFQZG1Dc1ZSNWY4dEdRd3RJX2FKbm9MZEVoOXVPM2ZyS202UVV6RmtZNkhwVzVJeEUzQVU4TjlKeDBLcDRTbHNZbl9iVXEtX3pyNENkMHBwVEhBNXZmQzhmOUVxejh3RlFFQWhuV1BZUmV5emUwRUpPSldRZFVEdENGaG1BQ3J6Z2FxWUlyV0tBUnA0WVFUVHc4SkNnS3BELVZtRnlZQzNDUWRSa1BFNC14bFNzZmRDbHcxeTNwdFA4VVpXVE5aZ1d6MkY0ZHh0RUtCOHdHZ1lCbGdJWHFJ?oc=5"
       }
     ],
     "by": "local model",
@@ -150,26 +162,19 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current Mortgage Refinance Rates: December 11, 2026 – Rates Decline",
+        "title": "Today's Mortgage Rates Slip to 7.392%: Dec. 11, 2026",
         "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFhoaHYzbkF1dm5SODBjM2VTVkJRekdKcVV0SzRPTGZRRlNiNEE3YldGWnlqMGc3VHFFSW50eS1YSUNlanNTSW5QbG1zUGdmNmtaT1dJN2hvMXh0NzBFTHcwaVVncTZzc1FmcmZjdk5oWjVyZEF5THJpMW01eGZoRUJDZ2ZfclRqOU5mcC1n?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWFLQ2R4cFpUckk3TnQyUjV6ZUYzcHp0TUFQSl9mdGREN2NMUG52RW9yMEczakVGWi1tNzRDSUNoTEdHd2VoSDY2aTN0UkR6VXcyZUhnQS02dHpUeWNpcTV6Y1k4TGs4ZHNaV0x0V1NrMUNwNGptQkcwWHhvVHFQTExCTnR0SHZSb1BlRW9wVGY?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Closed sales (Portland metro, November)",
+        "label": "Closed sales (Portland, November)",
         "value": "Plunge 21.5%",
         "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
-      },
-      {
-        "label": "Mortgage rate (US, December)",
-        "value": "7.33%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOS1EOHBvaUJXU2xwS055RE1OZ0NFTzQ1UG0ybERBejVZbld4S0pYYlJKUWJEZkhLRGFHaEEwSHhLMVlwcGZKd1ZYTkQ2eUkwazVSUUVUdmxlQkVhY3dsdXRMVTl5V3h2YXByZ29XcE5wcWRSal9veDB2eFB0aTIzc2hXaUtMbEdlNlNzbl9R?oc=5"
       }
     ]
   }

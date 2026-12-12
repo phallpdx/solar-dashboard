@@ -134,6 +134,22 @@
       ]
     },
     {
+      "artist": "LILLA'S SOULFUL CHRISTMAS",
+      "kind": "Local",
+      "date": "2026-12-19",
+      "time": "8:00 pm",
+      "venue": "Soul'd Out Presents",
+      "price": null,
+      "what": "A soulful Christmas performance by Lilla.",
+      "tickets": "https://www.ticketweb.com/event/lillas-soulful-christmas-jack-london-revue-tickets/14372644?pl=jacklondon&REFID=clientsitewp",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.ticketweb.com/event/lillas-soulful-christmas-jack-london-revue-tickets/14372644?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
       "artist": "The Sam Harris Band Performing Charlie Brown Christmas, and more",
       "kind": "Local",
       "date": "2026-12-20",

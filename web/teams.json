@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-12",
-  "updated_at": "2026-12-12T08:31:40Z",
+  "updated_at": "2026-12-12T10:24:49Z",
   "teams": {
     "blazers": {
       "mood": "uncertain and frustrated",
-      "pulse": "Fans are discouraged following an embarrassing loss to the Mavericks. Uncertainty grows due to injuries and upcoming trade deadlines.",
+      "pulse": "Fans are discouraged following an embarrassing 129-95 loss to Dallas. Uncertainty grows as Damian Lillard is doubtful due to injury.",
       "storylines": [
-        "Damian Lillard is doubtful against Hawks",
-        "Jrue Holiday remains out",
-        "Trade market opens 2026-12-15",
-        "Moda Center lease negotiations ongoing"
+        "Lillard upgraded to doubtful against Hawks",
+        "Mavericks defeated Blazers by 34 points",
+        "Trade market opens December 15th",
+        "Sabonis trade rumors circulating"
       ],
       "sources": [
         {
@@ -35,13 +35,12 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic academy focus",
-      "pulse": "Fans are celebrating successful academy development and youth call-ups. There is excitement regarding the 2027 preseason schedule.",
+      "mood": "Academy focus",
+      "pulse": "Fans are celebrating academy development and youth call-ups. There is excitement regarding the 2027 preseason schedule.",
       "storylines": [
         "Timbers2 lost 1-0 to Ventura County in playoffs",
         "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to MLS NEXT All-Star Game",
-        "2027 Coachella Valley Invitational schedule set"
+        "Kellen Tamblyn named to MLS NEXT All-Star Game"
       ],
       "sources": [
         {
@@ -67,13 +66,13 @@
       ]
     },
     "f1": {
-      "mood": "Speculative and transitioning",
-      "pulse": "Fans are reacting to major technical shifts and leadership changes. Interest is high regarding future engine regulations and team reshuffles.",
+      "mood": "Reflective and anticipatory",
+      "pulse": "Fans are celebrating Norris's championship while looking toward future technical changes. There is excitement regarding upcoming engine regulations and team leadership shifts.",
       "storylines": [
-        "Norris clinched the 2025 title.",
-        "FIA approved V8 engines for 2030.",
-        "Jonathan Wheatley joins Aston Martin as Team Principal.",
-        "Williams finished the 2026 season in P9."
+        "Norris clinched the 2025 title",
+        "FIA approved V8 engines for 2030",
+        "Jonathan Wheatley joins Aston Martin",
+        "McLaren sold a 2027 car for over $9m"
       ],
       "sources": [
         {
@@ -96,9 +95,9 @@
     },
     "ducks": {
       "mood": "Optimistic and expectant",
-      "pulse": "Fans are celebrating a top 5 recruiting class and academic success. There is excitement regarding Dante Moore's upcoming NFL draft decision.",
+      "pulse": "Fans are celebrating a top 5 recruiting class and academic success. There is excitement regarding upcoming NFL draft decisions.",
       "storylines": [
-        "Top 5 ranked 2027 defensive recruiting class",
+        "Top 5 ranked 2027 recruiting class announced",
         "Dante Moore's upcoming 2027 NFL Draft decision",
         "Six Ducks named to AP All-Big Ten teams"
       ],
@@ -123,11 +122,12 @@
     },
     "niners": {
       "mood": "Optimistic but cautious",
-      "pulse": "Fans can clinch the NFC West against the Rams. Injury concerns for key players create anxiety.",
+      "pulse": "Fans are excited about offensive line dominance and potential division clinching. However, injury concerns create anxiety.",
       "storylines": [
-        "Chance to clinch NFC West title",
+        "Chance to clinch NFC West against Rams",
         "Deebo Samuel is officially questionable",
-        "Mike Evans may miss rest of season"
+        "Mike Evans may miss rest of season",
+        "Dominick Puni returns to practice"
       ],
       "sources": [
         {

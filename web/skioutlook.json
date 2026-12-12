@@ -34,7 +34,7 @@
       "resort": "Mt. Hood Meadows",
       "date": "2026-12-12",
       "status": "Open",
-      "note": "Opening date is projected and subject to change.",
+      "note": "Opening date is a projection.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",
@@ -54,7 +54,7 @@
       "resort": "Timberline",
       "date": "2026-12-18",
       "status": "Planned",
-      "note": "Opening date is projected and subject to change.",
+      "note": "Opening date is a projection.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",
@@ -94,7 +94,7 @@
       "resort": "Cooper Spur",
       "date": "2026-12-26",
       "status": "Planned",
-      "note": "Opening date is projected and subject to change.",
+      "note": "Opening date is a projection.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-12",
-  "updated_at": "2026-12-12T12:22:16Z",
+  "updated_at": "2026-12-12T13:14:58Z",
   "analysis": {
     "headline": "Stocks slide as AI fears linger, boosting US bonds.",
     "summary": "Major indices fell sharply due to lingering AI concerns. Bonds rallied as yields dropped amid the equity slump. Oil prices plunged while gold saw a slight gain. Bitcoin experienced a minor uptick despite its yearly decline.",
@@ -112,8 +112,28 @@
   },
   "realestate": {
     "headline": "Portland housing market sales have plunged.",
-    "summary": "Sales in the Portland housing market fell 21.5%. Mortgage rates remain near 2026 highs, with 30-year rates at 7.33%.",
+    "summary": "RMLS Market Action figures reported by local brokerages show 1,228 closed sales in the Portland metro in November, down about 19% from November 2025, with the median sale price at $525,000, down 1.9% from a year ago. Inventory rose to 5.3 months and homes took an average of 76 days to sell. Freddie Mac's weekly survey put the 30-year fixed rate at 7.23% on December 10, above 7% for weeks and up from about 6.2% a year earlier.",
     "sources": [
+      {
+        "name": "Cano Real Estate: Portland Metro market report, November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "name": "McCreith Team: November 2026 Market Action Report",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "name": "Lovejoy Real Estate blog (RMLS November 2026)",
+        "url": "https://lovejoyrealestate.com/blog/"
+      },
+      {
+        "name": "Redfin: Portland housing market",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "name": "Yahoo Finance: Mortgage rates remain in narrow range at 7.23%",
+        "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-remain-narrow-range-170000718.html"
+      },
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
@@ -158,18 +178,46 @@
     ],
     "stats": [
       {
-        "label": "Closed sales (Portland, November)",
-        "value": "Plunge 21.5%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+        "label": "Median sale price (Portland metro, November)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago",
+        "source": "RMLS via Lovejoy Real Estate",
+        "url": "https://lovejoyrealestate.com/blog/"
       },
       {
-        "label": "30-Year mortgage rate (US, December)",
-        "value": "7.33%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOS1EOHBvaUJXU2xwS055RE1OZ0NFTzQ1UG0ybERBejVZbld4S0pYYlJKUWJEZkhLRGFHaEEwSHhLMVlwcGZKd1ZYTkQ2eUkwazVSUUVUdmxlQkVhY3dsdXRMVTl5V3h2YXByZ29XcE5wcWRSal9veDB2eFB0aTIzc2hXaUtMbEdlNlNzbl9R?oc=5"
+        "label": "Closed sales (Portland metro, November)",
+        "value": "1,228",
+        "change": "-19.2% vs November 2025 (1,520)",
+        "source": "RMLS via Cano Real Estate",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Inventory (Portland metro, November)",
+        "value": "5.3 months",
+        "change": "+1.0 month vs October",
+        "source": "RMLS via Cano Real Estate",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Average days on market (Portland metro, November)",
+        "value": "76 days",
+        "change": "up from 67 in October",
+        "source": "RMLS via Cano Real Estate",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Median sale price (City of Portland, November)",
+        "value": "$509,630",
+        "change": "-1.0% vs a year ago",
+        "source": "Redfin",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "label": "30-year fixed mortgage rate (US, Dec 10)",
+        "value": "7.23%",
+        "change": "up from 7.21% the week before",
+        "source": "Freddie Mac via Yahoo Finance",
+        "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-remain-narrow-range-170000718.html"
       }
     ]
   }

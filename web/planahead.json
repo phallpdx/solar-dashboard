@@ -146,9 +146,9 @@
     {
       "title": "Oregon Symphony Holiday Pops Spectacular (Dec 12 and 13)",
       "kind": "Tickets",
-      "action": "Buy face-value seats on orsymphony.org for the Arlene Schnitzer Concert Hall shows rather than resale.",
+      "action": "Last two shows are tonight and Sunday; buy face-value seats on orsymphony.org for the Arlene Schnitzer Concert Hall rather than resale.",
       "starts": null,
-      "by": "2026-12-12",
+      "by": "2026-12-13",
       "why": "The symphony lists the Holiday Pops Spectacular for Dec 12 and 13, 2026, and says single tickets for the 2026/27 season are on sale now.",
       "sources": [
         {
@@ -190,6 +190,64 @@
         {
           "name": "Ritz-Carlton Portland holiday events",
           "url": "https://www.ritzcarlton.com/en/hotels/pdxrz-the-ritz-carlton-portland/experiences/holidays"
+        }
+      ]
+    },
+    {
+      "title": "Trail Blazers vs. Lakers, Moda Center (Jan 13, 2027)",
+      "kind": "Tickets",
+      "action": "Buy through Ticketmaster or the Blazers' official game page; Ticketmaster lists seats from about $41 to $277 for the 7 p.m. tip.",
+      "starts": null,
+      "by": "2027-01-13",
+      "why": "The Blazers' own game page and Ticketmaster both list the Wednesday, Jan 13 home game against the Lakers at 7 p.m. at Moda Center.",
+      "sources": [
+        {
+          "name": "NBA.com: Lakers vs. Blazers, Jan 13, 2027",
+          "url": "https://www.nba.com/blazers/game/0022600584-lakers-vs-blazers-portland-or-01-13-2027/event-details"
+        },
+        {
+          "name": "Ticketmaster: Blazers vs. Lakers, Jan 13, 2027",
+          "url": "https://www.ticketmaster.com/portland-trail-blazers-vs-los-angeles-portland-oregon-01-13-2027/event/0F0065049D238F60"
+        },
+        {
+          "name": "Rose Quarter: Trail Blazers vs. Lakers",
+          "url": "https://www.rosequarter.com/trail-blazers/trail-blazers-vs-lakers-jan-13-2027"
+        }
+      ]
+    },
+    {
+      "title": "Mt. Hood Meadows day tickets: buy ahead for holiday break",
+      "kind": "Buy",
+      "action": "Buy dated lift tickets online as soon as you pick your ski days, especially for the holiday break; prices rise as a date sells.",
+      "starts": null,
+      "by": null,
+      "why": "Meadows says daily tickets are dynamically priced with a limited number per date, and that buying in advance gets the lowest price; the FAQ found is on the resort's archive site, so confirm current terms on the live ticket page.",
+      "sources": [
+        {
+          "name": "Mt. Hood Meadows: Daily lift tickets",
+          "url": "https://www.skihood.com/product/daily-lift-tickets"
+        },
+        {
+          "name": "Mt. Hood Meadows FAQ (archive)",
+          "url": "https://archive.skihood.com/en/about-us/faq"
+        }
+      ]
+    },
+    {
+      "title": "Ikon Pass 2027-28 launch (watch for March)",
+      "kind": "Deadline",
+      "action": "Plan to buy next season's Ikon Pass right when it launches; 2027-28 dates and prices aren't announced yet.",
+      "starts": null,
+      "by": null,
+      "why": "Last season's Ikon Pass went on sale March 12, 2026 at its lowest price of the year, and prices rose after mid-April.",
+      "sources": [
+        {
+          "name": "SnowBrains: 2026-27 Ikon Pass goes on sale March 12",
+          "url": "https://snowbrains.com/2026-27-ikon-pass-goes-on-sale-march-12-with-new-benefits-new-offers-and-new-discounts/"
+        },
+        {
+          "name": "SnowBrains: Ikon Pass extends lowest price to April 19",
+          "url": "https://snowbrains.com/april-16-ikon-pass-2026-27/"
         }
       ]
     },

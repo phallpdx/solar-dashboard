@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-12",
-  "updated_at": "2026-12-12T10:26:54Z",
+  "updated_at": "2026-12-12T12:22:16Z",
   "analysis": {
     "headline": "Stocks slide as AI fears linger, boosting US bonds.",
     "summary": "Major indices fell sharply due to lingering AI concerns. Bonds rallied as yields dropped amid the equity slump. Oil prices plunged while gold saw a slight gain. Bitcoin experienced a minor uptick despite its yearly decline.",
@@ -49,7 +49,7 @@
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company opened Canada's largest helium purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -112,31 +112,31 @@
   },
   "realestate": {
     "headline": "Portland housing market sales have plunged.",
-    "summary": "Sales in Portland dropped 21.5%. Home prices are slipping as sales fall to lowest level in over a decade. Mortgage rates remain stuck above 7.2%.",
+    "summary": "Sales in the Portland housing market fell 21.5%. Mortgage rates remain near 2026 highs, with 30-year rates at 7.33%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
       },
       {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1ZDQjgwSnppOE1LUzBtYWgxb2RYZEhPcEs3NWExeHRXQjFXblQ1UUtvYUt3Vl9UcUlwQ2x0UFdXMjltMDR1ZFdVNkpoWnp0Zzc5NjZpX3hqNDQ1UWJaemRXNzdTaVFTN0g2MkdtY0tmRGtFLUtLd185OFdkaXZPZ1RkN2hJVkh2Q21uSEo3MlAwcTdzQnE5UTdWTm1TeGhiNk9PNmtmUzJFLVp1R3FjWHk2OVNKODNzdEJtTS1TU0d5Zw?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXhOR0dILThaT1B3UWVtV3pZVTFGS3UtLWhPSGdDUWZkR19rNHJ2UkpjZThfS0trNTB2RVByS1k1YWRETTd2TE5NaFZSb0l2Qi1uQ3c1X2hKcEx6ZVRRVTRReHREYWVmM0ZXWEhrV3dQZklnS1ppX2xZSDRrdGp1VkVJOWNveTh3Q1dCQjNWUmUzbVFJVm5rU3FR?oc=5"
-      },
-      {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOS1EOHBvaUJXU2xwS055RE1OZ0NFTzQ1UG0ybERBejVZbld4S0pYYlJKUWJEZkhLRGFHaEEwSHhLMVlwcGZKd1ZYTkQ2eUkwazVSUUVUdmxlQkVhY3dsdXRMVTl5V3h2YXByZ29XcE5wcWRSal9veDB2eFB0aTIzc2hXaUtMbEdlNlNzbl9R?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN0tOcEt1TlZZVy1LYUJJLUhIc3A4WGNIckw3bVZHMFJ0ZnJNUm5ES0VtZ2ZUUkxpblFQZG1Dc1ZSNWY4dEdRd3RJX2FKbm9MZEVoOXVPM2ZyS202UVV6RmtZNkhwVzVJeEUzQVU4TjlKeDBLcDRTbHNZbl9iVXEtX3pyNENkMHBwVEhBNXZmQzhmOUVxejh3RlFFQWhuV1BZUmV5emUwRUpPSldRZFVEdENGaG1BQ3J6Z2FxWUlyV0tBUnA0WVFUVHc4SkNnS3BELVZtRnlZQzNDUWRSa1BFNC14bFNzZmRDbHcxeTNwdFA4VVpXVE5aZ1d6MkY0ZHh0RUtCOHdHZ1lCbGdJWHFJ?oc=5"
       }
     ],
     "by": "local model",
     "items": [
+      {
+        "title": "Mortgage and refinance interest rates today, Saturday, December 12, 2026: Mortgage rates move lower",
+        "date": "2026-12-12",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORk01cEdHYWpVQmdtSlpPWk83NDR5OF9HZmdFc21HbGtGc3pkQjdKTlhXSkZIckx3UnpFQ0ZsXzFLM3JfckliZnp0cWt2ZUVjWFVUaGxpQXZzLWx0SmdQTGZ0LXQ3Zy12b1pOQjlyR0hENlhwb2tOak5UVmExOXlYdDFKdzFYbDVsUnNmRDg3RExBV1BpLThGOVllTk15b3RtWXh6eDRLRGU5NERVYkEza0xFaFhXNXNtZHZqem0xZVpJeWg2emU1Sks4UGg0T2NzNEw1Zl9Kb3FQcWNqRnE4SWlTQmw5R1JDUVBXaXdKMVM1OFNRZ0hNQmRPTWFjODh3?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Mortgage Rates Today, December 12, 2026: 30-Year Refinance Rate Drops 35 Basis Points",
+        "date": "2026-12-12",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT21EUk5ZWjE1VlY4cmxiLUNGZjVGWV9wNFlhbnNlc0drWGRiQUg4UUg0Y1hhTUxvekZlTGVZQVVkbUxXeGVwTDJCc29XYlg1ZXE3LTJndVh0cVJGQmk5UFdSQWRLN2hLWVFsZkRiSFhVb0hPeEpURXhuX3VUdzhqX182NjJMY3VKcjA5NzdNaw?oc=5",
+        "source": "Google News: mortgage rates"
+      },
       {
         "title": "Mortgage Rates Rise in Weekly Survey After Fed Raises Rates | Today, December 11, 2026",
         "date": "2026-12-11",
@@ -154,18 +154,6 @@
         "date": "2026-12-11",
         "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNT1lIalc4d2pINWp4d0l3TWtSMXRsZS1TWmE3ZDlpckdSc085WnlSQV9EN21La2J4MTVpc2t6RGxCWV9YRGRjNElLSDRPVzRmdUxBTlNrOGZyTjhsTXZ3VW83QVJfQ09OWE4xNVAya2l0X2x3WHcwWDBqOXNTM29JSnpDQTllWkk1S0N4aVl2WElERExjT0I2d2JMZjFSNWZDckxQYS1fN0lHR0duVXNsSXJNbHJjd1JucXBoSTZOem9CN3hZN0VPUjBhNHpjY3ZrdnFpS09EY1J2WlBNa2FSNXp2a3JPWVJRMXJlU1Z0bTdjOGQ1NHg1ZEkxTGs2MDVpZnJpN0JIWVlpUFJzbDIwUHJqdUk2VDFNaW1paEJYRi1CN1doZ1d2NHVjMkhaVHFPNlY4eDVjNlRnQU5NTmlhT1FB?oc=5",
         "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Rates Today: December 11, 2026 – Rates Slide",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5aWhyeG9vcDNlb0JJQ1dmcXM4NUp6UE5aU1l6ZlcxRDJNUks1cTQ3c2VUVDNUV0V6aGdyc3ZESDJKVW04bG9LT25adU5BNWEySFBUUU10SHBzM3NqdWNjbTVidWRIa2pQNVBwOXgxR09UZDQ?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today's Mortgage Rates Slip to 7.392%: Dec. 11, 2026",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWFLQ2R4cFpUckk3TnQyUjV6ZUYzcHp0TUFQSl9mdGREN2NMUG52RW9yMEczakVGWi1tNzRDSUNoTEdHd2VoSDY2aTN0UkR6VXcyZUhnQS02dHpUeWNpcTV6Y1k4TGs4ZHNaV0x0V1NrMUNwNGptQkcwWHhvVHFQTExCTnR0SHZSb1BlRW9wVGY?oc=5",
-        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
@@ -175,6 +163,13 @@
         "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+      },
+      {
+        "label": "30-Year mortgage rate (US, December)",
+        "value": "7.33%",
+        "change": null,
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOS1EOHBvaUJXU2xwS055RE1OZ0NFTzQ1UG0ybERBejVZbld4S0pYYlJKUWJEZkhLRGFHaEEwSHhLMVlwcGZKd1ZYTkQ2eUkwazVSUUVUdmxlQkVhY3dsdXRMVTl5V3h2YXByZ29XcE5wcWRSal9veDB2eFB0aTIzc2hXaUtMbEdlNlNzbl9R?oc=5"
       }
     ]
   }

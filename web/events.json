@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-13",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -162,6 +162,20 @@
         {
           "name": "TickPick",
           "url": "https://www.tickpick.com/buy-portland-boat-show-tickets-portland-expo-center-1-14-27-3am/7833902/"
+        }
+      ]
+    },
+    {
+      "title": "Rose City Classic Dog Show",
+      "date": "2027-01-21",
+      "ends": "2027-01-24",
+      "venue": "Portland Expo Center, North Portland",
+      "kind": "Expo",
+      "why": "Four-day all-breed dog show filling every Expo Center hall with judging from 8 a.m. daily, the week after the Boat Show, so expect busy I-5 exits near Delta Park and MAX Yellow Line trains.",
+      "sources": [
+        {
+          "name": "Portland Expo Center",
+          "url": "https://www.expocenter.org/events/rose-city-classic-dog-show-0"
         }
       ]
     },

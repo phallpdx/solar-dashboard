@@ -1,103 +1,110 @@
 {
-  "updated": "2026-12-12",
-  "updated_at": "2026-12-12T12:18:56Z",
+  "updated": "2026-12-13",
+  "updated_at": "2026-12-13T13:11:31Z",
   "teams": {
     "blazers": {
-      "mood": "uncertain and frustrated",
-      "pulse": "Fans are discouraged following an embarrassing 129-95 loss to Dallas. Uncertainty grows as Damian Lillard is doubtful due to injury.",
+      "mood": "Frustrated",
+      "pulse": "Another one slipped away. Portland jumped out to a 39-24 first quarter on Saturday, then let Atlanta come all the way back for a 121-114 win, and that's three straight losses. Deni Avdija is carrying a lot of the load while Lillard and Holiday sit.",
       "storylines": [
-        "Lillard upgraded to doubtful against Hawks",
-        "Mavericks defeated Blazers by 34 points"
+        "Hawks 121, Blazers 114: Atlanta erased a 16-point deficit for its first win in Portland since 2017",
+        "Three straight losses and four of the last five",
+        "Avdija: 25 points, 11 assists, 8 rebounds",
+        "Lillard and Jrue Holiday out hurt, and Scoot Henderson fouled out in the third quarter",
+        "Portland turned it over 18 times and gave up 19 fast-break points to Atlanta's 5"
       ],
       "sources": [
         {
           "name": "ESPN recap",
-          "url": "https://www.espn.com/nba/game/_/gameId/401909453/grizzlies-trail-blazers"
+          "url": "https://www.espn.com/nba/recap?gameId=401910097"
         },
         {
-          "name": "Blazer's Edge",
-          "url": "https://www.blazersedge.com/trail-blazers-injury-report/119352/portland-trail-blazers-memphis-grizzlies-injury-report-nba-cup-quarterfinals-damian-lillard-jrue-holiday"
+          "name": "AP via ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/news/2026/12/13/hawks-overcome-a-16-point-deficit-to-beat-the-trail-blazers-121-114/"
         },
         {
-          "name": "Athlon injury report",
-          "url": "https://athlonsports.com/nba/portland-trail-blazers/memphis-grizzlies-vs-portland-trail-blazers-injury-report-december-5-2026"
+          "name": "Field Level Media",
+          "url": "https://fieldlevelmedia.com/nba/nba-roundup-hawks-rally-for-first-win-in-portland-since-2017/"
         },
         {
-          "name": "ESPN recap (Jazz)",
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910089"
+          "name": "Archyde",
+          "url": "https://www.archyde.com/hawks-outscore-blazers-121-114-for-portlands-third-consecutive-loss/"
         },
         {
-          "name": "Hoops Nightly preview",
-          "url": "https://hoopsnightly.com/games/2026-12-10-por-at-dal"
+          "name": "Blazers On SI",
+          "url": "https://www.si.com/nba/trailblazers/onsi/blazers-record-third-consecutive-loss-cannot-overcome-hawks"
         }
       ]
     },
     "timbers": {
-      "mood": "Academy focus",
-      "pulse": "Fans are celebrating academy development and youth call-ups. There is excitement regarding the 2027 preseason schedule.",
+      "mood": "Offseason mode",
+      "pulse": "It's quiet roster-building season. The club set its 2027 roster on December 1, and fans are mostly watching the goalkeeper spot after a report that James Pantemis is about to get a long-term deal.",
       "storylines": [
-        "Timbers2 lost 1-0 to Ventura County in playoffs",
-        "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to MLS NEXT All-Star Game"
+        "Report (Stumptown Footy, Dec 12): Timbers finalizing a long-term extension for GK James Pantemis, plus a first-team deal for Sam Joseph. Not official yet",
+        "Options declined for Alexander Aravena, Omir Fernandez, Zac McGraw and Kamal Miller",
+        "16 players under contract for 2027 plus five options picked up, including Ariel Lassiter",
+        "Players and staff held end-of-season press conferences on Dec 2"
       ],
       "sources": [
         {
-          "name": "MLSsoccer.com",
-          "url": "https://mlssoccer.com/playoffs/2026/news/fc-dallas-down-portland-timbers-in-pks-to-complete-round-one-sweep"
+          "name": "Timbers.com",
+          "url": "https://www.timbers.com/news/timbers-announce-end-of-season-roster-status"
         },
         {
-          "name": "Spotrac",
-          "url": "https://www.spotrac.com/news/_/id/3661/2027-portland-timbers-roster-decisions-offseason-guide"
-        },
-        {
-          "name": "I-5 Corridor",
-          "url": "https://www.i-5corridor.com/p/the-timbers-are-ready-for-a-rest"
+          "name": "Stumptown Footy",
+          "url": "https://stumptown-footy.ghost.io/report-portland-timbers-and-james-pantemis-agree-to-multi-year-contract-extension/"
         },
         {
           "name": "Stumptown Footy",
           "url": "https://stumptown-footy.ghost.io/portland-timbers-2026-exit-interviews-info-reaction/"
         },
         {
-          "name": "Timbers release",
-          "url": "https://www.oursportscentral.com/services/releases/timbers-announce-end-of-season-roster-status/n-6428024"
+          "name": "KPTV",
+          "url": "https://www.kptv.com/video/2026/12/02/timbers-hold-end-of-season-press-conferences/"
         }
       ]
     },
     "f1": {
-      "mood": "Excited and speculative",
-      "pulse": "Fans are celebrating Kimi Antonelli's championship win and Norris's title legacy. Interest grows regarding future technical regulations and team leadership changes.",
+      "mood": "Winding down",
+      "pulse": "The season is over and Kimi Antonelli is the 2026 champion. Verstappen won the Abu Dhabi finale, but the last big argument was a late Norris penalty that handed Red Bull third in the constructors' standings over McLaren by a single point. Drivers mostly seem glad to see this year's cars go.",
       "storylines": [
-        "Kimi Antonelli clinched the World Championship in Mexico City.",
-        "McLaren sold a 2027 car at auction for over $9m.",
-        "FIA approved V8 power unit framework for 2030.",
-        "Jonathan Wheatley appointed as Aston Martin Team Principal."
+        "Verstappen won Abu Dhabi ahead of Piastri, and Antonelli was third in his first race as champion",
+        "Norris got a 5-second penalty for gaining an advantage off track at Turn 6, dropping him from 4th to 5th",
+        "That penalty put Red Bull a point ahead of McLaren for P3. McLaren asked for a right of review, and the FIA turned it down",
+        "Drivers say good riddance to the unloved 2026 regulations (Washington Post)",
+        "Aston Martin staff reportedly quit over a sponsorship with an Israeli military drone supplier (GrandPrix247)"
       ],
       "sources": [
         {
-          "name": "Formula1.com race report",
-          "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"
-        },
-        {
-          "name": "RaceFans results",
-          "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/"
-        },
-        {
           "name": "Sky Sports",
-          "url": "https://www.skysports.com/f1/news/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
+          "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
         },
         {
-          "name": "Autosport",
-          "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/"
+          "name": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25541962-abu-dhabi-f1-grand-prix-2026-results-winner-standings-highlights-reaction"
+        },
+        {
+          "name": "PlanetF1",
+          "url": "https://www.planetf1.com/news/lando-norris-punishment-fia-investigation-2026-abu-dhabi-grand-prix"
+        },
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/sports/auto-racing/2026/12/07/f1-cars-regulations-verstappen/ec8de42e-f205-11f1-86fa-1c77a3d526b5_story.html"
+        },
+        {
+          "name": "GrandPrix247",
+          "url": "https://grandprix247.com/formula-1-news/aston-martin-formula-1-staff-quit-over-sponsorship-deal-with-israeli-military-drone-supplier"
         }
       ]
     },
     "ducks": {
-      "mood": "Optimistic and expectant",
-      "pulse": "Fans are celebrating a top 5 recruiting class and academic success. There is excitement regarding upcoming NFL draft decisions.",
+      "mood": "Deflated",
+      "pulse": "An 8-4 season and no playoff this year. The double-overtime loss to Washington knocked Oregon out, so it's the Alamo Bowl, its first non-playoff bowl since 2023. Bringing Chip Kelly back as offensive coordinator has given fans something to be excited about.",
       "storylines": [
-        "Top 5 ranked 2027 defensive recruiting class",
-        "Dante Moore's upcoming 2027 NFL Draft decision",
-        "Six Ducks named to AP All-Big Ten teams"
+        "NEXT GAME: Alamo Bowl vs No. 18 Houston, Tuesday Dec 29, 6:00 PM PT on ESPN (San Antonio)",
+        "Double-overtime loss to Washington ended the playoff hopes",
+        "Chip Kelly is back as offensive coordinator. Lanning calls him a 'perfect fit'",
+        "Dante Moore (out since a September concussion) still undecided on returning or going pro",
+        "Dylan Raiola has been the starting QB since Moore went down"
       ],
       "sources": [
         {
@@ -105,48 +112,57 @@
           "url": "https://goducks.com/news/2026/12/6/football-ducks-to-face-houston-in-valero-alamo-bowl"
         },
         {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/oregon-ducks-football-ducks-face-194333114.html"
+          "name": "Valero Alamo Bowl",
+          "url": "https://www.alamobowl.com/18-houston-to-face-17-oregon-in-2026-valero-alamo-bowl/"
         },
         {
-          "name": "Lookout Eugene-Springfield",
-          "url": "https://lookouteugene-springfield.com/story/ducks/2026/12/06/oregon-ducks-return-to-the-alamo-bowl/"
+          "name": "FishDuck",
+          "url": "https://fishduck.com/2026/12/oregon-draws-no-18-houston-in-alamo-bowl-its-first-non-playoff-bowl-since-2023/"
         },
         {
-          "name": "247Sports",
-          "url": "https://247sports.com/college/oregon/article/alamo-bowl-know-the-foe-no-18-houston-cougars-294010485/"
+          "name": "Daily Emerald",
+          "url": "https://dailyemerald.com/196100/sports/oregons-dan-lanning-reflects-on-alamo-bowl-selection-chip-kelly-hire/"
+        },
+        {
+          "name": "Particle",
+          "url": "https://particle.news/story/dante-moore-remains-undecided-as-he-weighs-return-to-college"
+        },
+        {
+          "name": "Ducks On SI",
+          "url": "https://www.si.com/college/oregon/football/six-oregon-ducks-most-prove-alamo-bowl-dylan-raiola"
         }
       ]
     },
     "niners": {
-      "mood": "Optimistic but cautious",
-      "pulse": "Fans are excited about offensive line dominance and potential division clinching. However, injury concerns for key players create anxiety.",
+      "mood": "Fired up",
+      "pulse": "Life is good. The Niners are 11-1, on a five-game win streak and unbeaten at home, and they can lock up the NFC West today against the Rams. The only worry is a long questionable list.",
       "storylines": [
-        "Deebo Samuel is officially questionable",
-        "Mike Evans may miss rest of season",
-        "Dominick Puni returned to practice",
-        "Niners can clinch NFC West against Rams"
+        "NEXT GAME: TODAY, Sunday Dec 13 vs Rams, 1:25 PM PT on FOX (Levi's Stadium)",
+        "A win clinches the NFC West. LA comes in 7-5",
+        "Questionable: Mike Evans, Deebo Samuel, Dominick Puni and Upton Stout. Samuel and Evans were back at practice Friday",
+        "Rams' Myles Garrett is questionable but trending toward playing",
+        "The Niners beat LA 27-7 in the Week 1 opener in Melbourne"
       ],
       "sources": [
         {
-          "name": "ESPN recap",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873095"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/49ers-can-clinch-nfc-west-title-with-win-over-rams/"
         },
         {
-          "name": "49ers.com how to watch",
-          "url": "https://www.49ers.com/news/ways-to-watch-and-listen-rams-vs-49ers-week-14"
-        },
-        {
-          "name": "Yahoo Sports injuries",
-          "url": "https://sports.yahoo.com/nfl/articles/san-francisco-49ers-week-14-023126903.html"
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/49ers-clinch-nfc-west-playoff-120336111.html"
         },
         {
           "name": "49ers Webzone",
-          "url": "https://www.49erswebzone.com/articles/205970-49ers-rankings-niners-starting-inevitable/"
+          "url": "https://www.49erswebzone.com/articles/206067-49ers-final-injury-report-questionable/"
         },
         {
-          "name": "NFC West preview",
-          "url": "https://nfcwest.co/article/preview-2026-12-13-rams-49ers"
+          "name": "Rams.com",
+          "url": "https://www.therams.com/news/rams-injury-report-week-14-2026-at-49ers-myles-garrett-josh-wallace-coleman-shelton"
+        },
+        {
+          "name": "Goal.com",
+          "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-san-francisco-49ers-v-los-angeles-rams/bltdf3bd170e789e26f"
         }
       ]
     }

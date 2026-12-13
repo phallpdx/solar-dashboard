@@ -1,223 +1,195 @@
 {
-  "updated": "2026-12-12",
-  "updated_at": "2026-12-12T13:14:58Z",
+  "updated": "2026-12-13",
+  "updated_at": "2026-12-13T13:16:06Z",
   "analysis": {
-    "headline": "Stocks slide as AI fears linger, boosting US bonds.",
-    "summary": "Major indices fell sharply due to lingering AI concerns. Bonds rallied as yields dropped amid the equity slump. Oil prices plunged while gold saw a slight gain. Bitcoin experienced a minor uptick despite its yearly decline.",
-    "sources": [
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
-      },
-      {
-        "name": "Newsquawk Daily US Opening News, Dec 11, 2026",
-        "url": "https://stocknow.ai/en/breaking-news/ff243n4tvshfdxdneozuhfab/newsquawk-daily-us-opening-news-11th-december-2026"
-      },
-      {
-        "name": "Tiger Brokers: Week Ahead",
-        "url": "https://www.itiger.com/news/1134049799"
-      },
-      {
-        "name": "Market Digest, Thursday, December 10, 2026",
-        "url": "https://stockmarketwatch.com/digest/2026-12-10"
-      },
-      {
-        "name": "Economic calendar: Fed, CPI, PPI and key dates, December 2026",
-        "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
-      }
-    ],
-    "by": "local model",
-    "session": "2026-12-10",
+    "headline": "Stocks ended a rough week mixed on Friday, with the S&P 500 up 0.28% to 7,066 and the Nasdaq up 1.1% while the Dow slipped 0.3%; it is Sunday, so US stock futures don't reopen until Sunday evening.",
+    "summary": "Friday's bounce was led by chip stocks after Thursday's slide, and a sharp drop in oil eased inflation worries, though falling energy shares held the Dow back. It wasn't enough to save the week: the S&P 500 lost about 3.2%, the Dow 3.5%, the Nasdaq 2.5% and the Russell 2000 about 4.6%, as worries about how AI data centers will be financed hit Nvidia and other AI names and the Fed raised rates. The Fed lifted its target range a quarter point to 4.00%-4.25% on Wednesday, its second hike of 2026, and its officials' median projection now points to about 4.6% by the end of 2027, which signals more hikes ahead. Brent crude fell about 6% Friday to $84.77, its lowest settle since early August, on hopes the Iran conflict is easing; gold rebounded Friday to around $3,730 but still fell about 2% on the week, and Bitcoin hovered in the high $40,000s, roughly a third lower than a month ago.",
     "drivers": [
-      "Mounting AI fears and tech sell-off",
-      "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street"
+      "Fed hiked a quarter point to 4.00%-4.25% on Dec 9 (unanimous) and its projections point to more hikes in 2027",
+      "AI financing worries: Nscale paused a West Virginia data center while seeking funding, and Nvidia fell about 8% on the week",
+      "Oil plunged on Iran de-escalation hopes: Brent -7.5% and WTI -7.2% for the week, with WTI settling at $77.20 Friday",
+      "Congress passed a stopgap Friday night (Senate 82-14) funding the government through March 19, hours before the shutdown deadline"
     ],
     "watch": [
-      "Today (Fri Dec 11): federal funding runs out at midnight unless Congress passes a stopgap; a lapse could delay next week's data",
-      "Today: Fed speakers return after the meeting, including Goolsbee and Barkin, then Governors Waller (2 pm ET) and Cook",
-      "Tue Dec 15: November producer prices (PPI)",
-      "Wed Dec 16: November retail sales"
+      "Tue Dec 15: November producer prices (PPI) and the Empire State manufacturing survey, 8:30 am ET",
+      "Wed Dec 16: November retail sales, industrial production and flash PMIs",
+      "Thu Dec 17: ECB rate decision, housing starts, jobless claims and the Philly Fed survey; Micron, Oracle, Nike and Accenture report this week",
+      "Fri Dec 18: triple-witching options expiration and final University of Michigan consumer sentiment"
+    ],
+    "sources": [
+      {
+        "name": "Portfolio Terminal: Stock market close, December 11, 2026",
+        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+      },
+      {
+        "name": "CEO Economy: S&P 500 rises 0.28% Friday but posts 3.16% weekly loss",
+        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+      },
+      {
+        "name": "Eurasia Business News: Stock market at close, December 11, 2026",
+        "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+      },
+      {
+        "name": "USNN: Rate fears and AI-financing worries drive weekly selloff",
+        "url": "https://usnn.news/wall-street-review-rate-fears-and-ai-financing-worries-drive-weekly-selloff-in-stocks/"
+      },
+      {
+        "name": "tastylive: The Weekly Recap",
+        "url": "https://tastylive.substack.com/p/the-weekly-recap-the-fed-hiked-and"
+      },
+      {
+        "name": "Chase: Fed raises rates 25 basis points at December meeting",
+        "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+      },
+      {
+        "name": "Advisor Perspectives: Fed's interest rate decision, December 9, 2026",
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026"
+      },
+      {
+        "name": "EnergyNow: Oil prices plunge on Iran peace hopes",
+        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+      },
+      {
+        "name": "FinanceFeeds: Oil price today, Brent $84.77 after a 7.5% weekly drop",
+        "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+      },
+      {
+        "name": "FX Leaders: Gold rebounds to $3,730 ahead of central bank week",
+        "url": "https://www.fxleaders.com/news/2026/12/12/gold-price-forecast-xau-usd-rebounds-to-3730-ahead-of-central-bank-week/"
+      },
+      {
+        "name": "QNC News: Gold rebounds from one-week low but stays on course for weekly loss",
+        "url": "https://qncnews.com/2026/12/12/gold-rebounds-from-one-week-low-but-stays-on-course-for-weekly-loss/"
+      },
+      {
+        "name": "NPR: Senate passes stopgap bill, averting a shutdown",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+      },
+      {
+        "name": "Schaeffer's: The week ahead, inflation data and final triple-witching of 2026",
+        "url": "https://www.schaeffersresearch.com/content/news/2026/12/10/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+      },
+      {
+        "name": "TradingKey: Week ahead, November PPI and retail sales, Micron and Oracle earnings",
+        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262346788-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey"
+      }
     ]
   },
   "helium": {
-    "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
-    "sources": [
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNUJ4VHZCSkFUZFFDY0pmVFRMV0pOaDN0ZnBWcXUzVXl5SEUwRzJtQk52MV8yZW9nQkt0aGo0NUNfZnBCZldFMUYzTlc2UUdnRUdVVnNKdXpDMFR4QTZ1X01XSi1TS3M5WG1zbWZJc0taTUl4d2YxLVlGQmhVYUdVazFHb2d0cFVnZGQydTFEUFFRTzF3V0FZQWZfWUM0bkRnel9hdzFTNnZMb3lHZEttbUx3?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWFNN09zMzdJSWZ3aFpGSkdyeEktb1VLLTZwY0FBMVAtaE45dHR4M0I3Y0dzVWptV2FoMHZqNWoxTzBIREkzemtBS1EwRV9kOTdPZTJEUVIzdEF1dzU0UldMOE54bnhWeEs4bHZIN0kyUmlPQkRQR2hNcG15ZVYyRTFrOF9VTUhjSVRWcHV4UlFDZ1lYamYwNHhzZWVsYjdLRVE2ZFBub0dWTmdMUjJlRGdEdWhDY0M1bzVieS0xTk8?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSWxzVW44ZnY1ck84b2VzX0JhYWUtUEJvazBhMlJuR3o1RG9GZFVuQjVUbzB6UFNLZWthRE1MTnhXbE42OVQ1dm8xTjJSQURIVUJ6M3BfcTZISG5NOXJTdkFPOGFrTm41aUZIN21fV1M2VFNxUGwzV3d4NjBjQi1vSzE3NWV2c3VWLUNQWFNRUklIa0VVSmJoSU5sTXY2U2VXVUhGcWFzMXNwSm5XRUpxSVdvZFRKMGNXakxlYlJyeWpuZV80Zl9SNTZDSE9jcWkwTVE?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZWdDdrVHktZnZEcENsbElIR0FJMWtaZTFXclg2eWM3M0xRMWRaVUx6cnJsLWwzdXNNR3dSR0JqZTlfakpEZ2VuZjdoTkNmQlBxaS1Sd3Z0N3JnbzFxTDg0MzVEWE5hdnhCZEJIenU5Y3BNNm5idXZLZzZPdEc5MFdMZWV0THdQdzFOMHdtMElHaUhocnZN?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnFBVUJoYlVCakpnQVJab3paQmc4MlJnc0NyZEVob3hMRGlPOHV2aTNLSjh1aWdFbVVLV0lCMWZHS0s3ZGYwcFJBZ2lRbEs2QXZIbm8xNTlPZVBmUEpVa21Dbzc4TlJCYnZTUGpkLU1fSHhKMzFidkFWcWhCN0dZRHhYVDRwQzBVeVVQVXlxczRHV0YycHAtNThCaXQwOGlhVW9hZTgxZnpsWFVCQ3VqVml4cEpfTGc?oc=5"
-      },
-      {
-        "name": "Google News: helium market",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5"
-      }
-    ],
-    "by": "local model",
+    "headline": "No new North American Helium news in the last 30 days; the latest is that its Stewart Valley plant, Canada's largest helium purification facility, officially opened on October 15, 2026.",
+    "summary": "North American Helium says its Stewart Valley facility in southwest Saskatchewan has been producing since September 20, 2026 at about 73 million cubic feet of helium a year, and it held the official opening on October 15. CEO Nicolas Snyder told local media the output justifies Canada's first helium liquefier, likely in Swift Current, at roughly $100 million and possibly running within two years of starting, but it still needs a final investment decision; the helium is now trucked to the US to be liquefied. The company operates a pooled Mankota/Grasslands land position with Helium Evolution (NAH 51%) where it has been permitting up to 10 well sites. It sells into a tight market: Qatar, about a third of world supply, halted helium exports in March after attacks on Ras Laffan, and spot prices roughly doubled, per reports at the time.",
     "items": [
       {
-        "title": "Global Helium Supply Concerns Grow as Qatar Expansion Faces Delays",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5",
-        "source": "Google News: helium market"
+        "date": "2026-10-16",
+        "title": "Swift Current could be home to $100 million helium liquefier",
+        "what": "NAH's CEO says Stewart Valley output supports a roughly $100 million liquefier in Swift Current, pending a final investment decision.",
+        "url": "https://www.ckom.com/2026/10/16/swift-current-could-be-home-to-100-million-helium-liquefier/"
       },
       {
-        "title": "Helium Evolution Incorporated (HEVI.V) Stock Price, News, Quote & History",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WcDdvVnNhWnctWFFTemY3TE5XS0RDZ3ZsSEtjNmQwZU9iZ1JhSHNMU3E1TFZEcUp5ZjR0YTA4OWV1d2RtbjRsdThoUG5TYmFvalNtOQ?oc=5",
-        "source": "Google News: helium market"
+        "date": "2026-10-15",
+        "title": "Canada's largest helium purification facility opens in southwest Sask.",
+        "what": "North American Helium officially opened its Stewart Valley purification plant.",
+        "url": "https://www.cbc.ca/news/canada/saskatchewan/canada-s-largest-helium-purification-facility-opens-in-southwest-sask-9.7382739"
       },
       {
-        "title": "REV Announces Special Dividend of MAX Power Shares to Rev Shareholders",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWVNjM0lLTW56ZU16OGxBVDl2ekdpal9UMDB2SkxsM3dxYUVhdHkwUUVOWGhjSTRRZGZiaTAzM0pnbWRvS2RKcWFkZ0Q4RFVGV1JjdWs0cEV1MXFLeG82OTh1b1JnYml4dERWTEFTbjU2VzJkdk9Ib3VkZjZJb284VlhORUt0R3VzYWVlTURoVUZOR1BCdDliY3Z1N3RneGVTOHAxVlFfZUpMMFhJTTdTU0xLOGNoNDNEbWs1Y19aQi1zZmNa?oc=5",
-        "source": "Google News: helium market"
+        "date": "2026-09-22",
+        "title": "North American Helium starts production at Canada's largest helium field",
+        "what": "The company said Stewart Valley came onstream September 20 at about 73 million cubic feet a year.",
+        "url": "https://nahelium.com/uploads/files/NAH%20Press%20Release%20-%20Stewart%20Valley%20-%20FINAL.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "name": "North American Helium press release: Stewart Valley production",
+        "url": "https://nahelium.com/uploads/files/NAH%20Press%20Release%20-%20Stewart%20Valley%20-%20FINAL.pdf"
       },
       {
-        "title": "Helium Evolution Provides Corporate Update",
-        "date": "2026-12-09",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUhQZVU0LTlpMjQ3T3FhQndFS3ZDT192RmR3T2dqMTZZV2E5d1ZMZk5wMUJhYUhIRTdLYjRiVXhEcDMyQmVLNTI1Nk1nX1JHZDlLVjlPYXhaWDZvaklQRHVSLXdsV0pZVWZDcUFrVE1IOHY3ZlI1VWhKbER1cms4YVRlYkkzaS16TERaY3BhS2JENnlFbWVzeDVjVmtpMTVUb0FVWHJ2cG1fN01iXzNhMzR5RlZCRmfSAbwBQVVfeXFMTlhUS3RPUWtQUUM3dUN0dzhLMlZPb1l5dzcxYVVRS1ZGN3czNjVYOG80XzJ5Y3NHQjExTXRJUVFENmg2SWkxTWYtWVV4SGVmNGYwRDVlTzF3WmJoSXNpbEtULTA4dnRoU014aGhpOGlFa24wVWRlMG8tYW1ReTRKMWpsQUI1MjVFTnFRTFVEUk80LWJPV0QtS3U4WThOS3BSeXZrdk1KNFNCenFMdHJyc0VrYmhkOE93LTFINF8?oc=5",
-        "source": "Google News: helium market"
+        "name": "CBC Saskatchewan: Canada's largest helium purification facility opens",
+        "url": "https://www.cbc.ca/news/canada/saskatchewan/canada-s-largest-helium-purification-facility-opens-in-southwest-sask-9.7382739"
       },
       {
-        "title": "Helix Exploration Shares Rise 15% as Ollie #1 Well Flows Helium and Hydrogen",
-        "date": "2026-12-07",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNVpBVHY2ckh3VkFqS2VJUGdvOHc4XzduUkY2Q2huZGVQN0pUZWNsWjA1M0k0cVk1WHd3NkhhdjBCMm9OaElaOVN3RHhxZnJpbFdPWHZ6RlRRUnoyMmhYS1JIaTZxNnVlNGx5aUVkYWdZbFhJb2RwdDhXN3JlU2k5TFVFdjhvU205eTJaWkM0UnZ3TUVYbEZCRGJFeUY1Tjc4eDBSTw?oc=5",
-        "source": "Google News: helium market"
+        "name": "CKOM: Swift Current could be home to $100 million helium liquefier",
+        "url": "https://www.ckom.com/2026/10/16/swift-current-could-be-home-to-100-million-helium-liquefier/"
+      },
+      {
+        "name": "Pipeline Online: Stewart Valley plant paving the way for liquefaction facility",
+        "url": "https://pipelineonline.ca/north-american-helium-stewart-valley-liquefaction-facility/"
+      },
+      {
+        "name": "Mugglehead: Helium stocks (Helium Evolution and NAH Mankota project)",
+        "url": "https://mugglehead.com/helium-stocks/"
+      },
+      {
+        "name": "The National: Iran war puts helium supplies at risk as Qatar halts exports (Mar 18, 2026)",
+        "url": "https://www.thenationalnews.com/business/2026/03/18/iran-war-puts-endangered-helium-supplies-at-risk-as-qatar-halts-exports"
+      },
+      {
+        "name": "Zawya: Helium prices soar as Qatar LNG halt exposes fragile supply chain",
+        "url": "https://www.zawya.com/en/business/commodities/helium-prices-soar-as-qatar-lng-halt-exposes-fragile-supply-chain-p45jv5ph"
       }
     ]
   },
   "realestate": {
-    "headline": "Portland housing market sales have plunged.",
-    "summary": "RMLS Market Action figures reported by local brokerages show 1,228 closed sales in the Portland metro in November, down about 19% from November 2025, with the median sale price at $525,000, down 1.9% from a year ago. Inventory rose to 5.3 months and homes took an average of 76 days to sell. Freddie Mac's weekly survey put the 30-year fixed rate at 7.23% on December 10, above 7% for weeks and up from about 6.2% a year earlier.",
-    "sources": [
+    "headline": "Portland-area home prices are slipping year over year for the first time in more than a decade as sales drop and mortgage rates stay above 7%.",
+    "summary": "RMLS November figures, as summarized by local brokerages, put the Portland metro median sale price at $525,000, down 1.9% from a year earlier, with about 1,228 closed sales, roughly 19% fewer than November 2025 and down about a quarter from October. Redfin shows a similar picture inside city limits, with a November median of $509,630, down 1.0% from a year ago. Freddie Mac's 30-year fixed rate averaged 7.23% on December 10, the fourth straight week in a narrow range and up from 6.22% a year earlier. No source in the last couple of months broke out North Portland, St. Johns or Sauvie Island.",
+    "stats": [
       {
-        "name": "Cano Real Estate: Portland Metro market report, November 2026",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "name": "McCreith Team: November 2026 Market Action Report",
+        "label": "Median sale price (Portland metro, November, RMLS)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago",
+        "source": "The McCreith Team: November 2026 Market Action Report",
         "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
       },
       {
-        "name": "Lovejoy Real Estate blog (RMLS November 2026)",
-        "url": "https://lovejoyrealestate.com/blog/"
+        "label": "Closed sales (Portland metro, November, RMLS)",
+        "value": "1,228",
+        "change": "about -19% vs a year ago",
+        "source": "CANO Real Estate: Portland Metro market report, November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Median sale price (city of Portland, November)",
+        "value": "$509,630",
+        "change": "-1.0% vs a year ago",
+        "source": "Redfin: Portland housing market",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "label": "30-year fixed mortgage rate (US, week of Dec 10)",
+        "value": "7.23%",
+        "change": "up from 6.22% a year ago",
+        "source": "Freddie Mac Primary Mortgage Market Survey",
+        "url": "https://www.freddiemac.com/pmms"
+      }
+    ],
+    "items": [
+      {
+        "date": "2026-12-10",
+        "title": "Mortgage rates remain in narrow range at 7.23%",
+        "what": "Freddie Mac's weekly survey put the 30-year fixed at 7.23%, up from 7.21% the week before.",
+        "url": "https://www.morningstar.com/news/globe-newswire/9893877/mortgage-rates-remain-in-narrow-range-at-723"
+      }
+    ],
+    "sources": [
+      {
+        "name": "The McCreith Team: November 2026 Market Action Report",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "name": "CANO Real Estate: Portland Metro market report, November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
         "name": "Redfin: Portland housing market",
         "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
       },
       {
-        "name": "Yahoo Finance: Mortgage rates remain in narrow range at 7.23%",
-        "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-remain-narrow-range-170000718.html"
+        "name": "Freddie Mac: Primary Mortgage Market Survey",
+        "url": "https://www.freddiemac.com/pmms"
       },
       {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOS1EOHBvaUJXU2xwS055RE1OZ0NFTzQ1UG0ybERBejVZbld4S0pYYlJKUWJEZkhLRGFHaEEwSHhLMVlwcGZKd1ZYTkQ2eUkwazVSUUVUdmxlQkVhY3dsdXRMVTl5V3h2YXByZ29XcE5wcWRSal9veDB2eFB0aTIzc2hXaUtMbEdlNlNzbl9R?oc=5"
-      }
-    ],
-    "by": "local model",
-    "items": [
-      {
-        "title": "Mortgage and refinance interest rates today, Saturday, December 12, 2026: Mortgage rates move lower",
-        "date": "2026-12-12",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORk01cEdHYWpVQmdtSlpPWk83NDR5OF9HZmdFc21HbGtGc3pkQjdKTlhXSkZIckx3UnpFQ0ZsXzFLM3JfckliZnp0cWt2ZUVjWFVUaGxpQXZzLWx0SmdQTGZ0LXQ3Zy12b1pOQjlyR0hENlhwb2tOak5UVmExOXlYdDFKdzFYbDVsUnNmRDg3RExBV1BpLThGOVllTk15b3RtWXh6eDRLRGU5NERVYkEza0xFaFhXNXNtZHZqem0xZVpJeWg2emU1Sks4UGg0T2NzNEw1Zl9Kb3FQcWNqRnE4SWlTQmw5R1JDUVBXaXdKMVM1OFNRZ0hNQmRPTWFjODh3?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Rates Today, December 12, 2026: 30-Year Refinance Rate Drops 35 Basis Points",
-        "date": "2026-12-12",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT21EUk5ZWjE1VlY4cmxiLUNGZjVGWV9wNFlhbnNlc0drWGRiQUg4UUg0Y1hhTUxvekZlTGVZQVVkbUxXeGVwTDJCc29XYlg1ZXE3LTJndVh0cVJGQmk5UFdSQWRLN2hLWVFsZkRiSFhVb0hPeEpURXhuX3VUdzhqX182NjJMY3VKcjA5NzdNaw?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Rates Rise in Weekly Survey After Fed Raises Rates | Today, December 11, 2026",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFp5Y0VXZk9JdHlmOHZlNE11TUhPcW9tekxqNXJXRHpzN3o2Y2FaM21YS3Q3djVma3VMblNLUng4bWgzTVRUWHQ4N3pNMlRHOWlrd2VqM0VXY0dGaF9CV2hpZl9EdERNTEd3T2U1UmJCQW9wMkg5X29qSnlGU0EwaTZ6TkhQLURXbDZ3Z0VrN0E?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage rates today, Dec. 11, 2026: Tiny fluctuations downward",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00OVVfUmVaX1d1RTZlMkxoZ1g5T2pidS1rSFlxX3hmMmFXbzZabl9VV0s5OEwxVDZoVWNoM2IxQmUtZm1kYnMxTEhmb29YeTZsREFqdHQ2bnRFMHhuc0oxWDc0U0VvQWx6OTE0cG95cw?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage and refinance interest rates today, Friday, December 11, 2026: Mortgage rates mixed following Fed decision; still down compared to last week",
-        "date": "2026-12-11",
-        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNT1lIalc4d2pINWp4d0l3TWtSMXRsZS1TWmE3ZDlpckdSc085WnlSQV9EN21La2J4MTVpc2t6RGxCWV9YRGRjNElLSDRPVzRmdUxBTlNrOGZyTjhsTXZ3VW83QVJfQ09OWE4xNVAya2l0X2x3WHcwWDBqOXNTM29JSnpDQTllWkk1S0N4aVl2WElERExjT0I2d2JMZjFSNWZDckxQYS1fN0lHR0duVXNsSXJNbHJjd1JucXBoSTZOem9CN3hZN0VPUjBhNHpjY3ZrdnFpS09EY1J2WlBNa2FSNXp2a3JPWVJRMXJlU1Z0bTdjOGQ1NHg1ZEkxTGs2MDVpZnJpN0JIWVlpUFJzbDIwUHJqdUk2VDFNaW1paEJYRi1CN1doZ1d2NHVjMkhaVHFPNlY4eDVjNlRnQU5NTmlhT1FB?oc=5",
-        "source": "Google News: mortgage rates"
-      }
-    ],
-    "stats": [
-      {
-        "label": "Median sale price (Portland metro, November)",
-        "value": "$525,000",
-        "change": "-1.9% vs a year ago",
-        "source": "RMLS via Lovejoy Real Estate",
-        "url": "https://lovejoyrealestate.com/blog/"
-      },
-      {
-        "label": "Closed sales (Portland metro, November)",
-        "value": "1,228",
-        "change": "-19.2% vs November 2025 (1,520)",
-        "source": "RMLS via Cano Real Estate",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "label": "Inventory (Portland metro, November)",
-        "value": "5.3 months",
-        "change": "+1.0 month vs October",
-        "source": "RMLS via Cano Real Estate",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "label": "Average days on market (Portland metro, November)",
-        "value": "76 days",
-        "change": "up from 67 in October",
-        "source": "RMLS via Cano Real Estate",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "label": "Median sale price (City of Portland, November)",
-        "value": "$509,630",
-        "change": "-1.0% vs a year ago",
-        "source": "Redfin",
-        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
-      },
-      {
-        "label": "30-year fixed mortgage rate (US, Dec 10)",
-        "value": "7.23%",
-        "change": "up from 7.21% the week before",
-        "source": "Freddie Mac via Yahoo Finance",
-        "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-remain-narrow-range-170000718.html"
+        "name": "Morningstar/GlobeNewswire: Mortgage rates remain in narrow range at 7.23%",
+        "url": "https://www.morningstar.com/news/globe-newswire/9893877/mortgage-rates-remain-in-narrow-range-at-723"
       }
     ]
   }

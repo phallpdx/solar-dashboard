@@ -102,6 +102,22 @@
       ]
     },
     {
+      "artist": "Kerry Politzer and Bossa PDX",
+      "kind": "Local",
+      "date": "2026-12-17",
+      "time": "06:30 PM",
+      "venue": "The 1905",
+      "price": "$25",
+      "what": "Brazilian jazz and bossa nova ensemble led by pianist Kerry Politzer.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
+        }
+      ]
+    },
+    {
       "artist": "Cyrus Nabipoor's Crescent City Christmas Card",
       "kind": "Local",
       "date": "2026-12-18",

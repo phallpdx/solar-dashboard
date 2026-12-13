@@ -56,36 +56,6 @@
       ]
     },
     {
-      "title": "Jack White (Apr 27-28) and The Shins (Apr 29), new Stumptown Music Hall",
-      "kind": "Tickets",
-      "action": "General sale opened Fri Dec 11 on AXS; buy face value there for the opening-week shows rather than resale.",
-      "starts": "2026-12-11",
-      "by": "2027-04-29",
-      "why": "Jack White opens AEG and Monqui's new 4,250-capacity Lloyd District venue with two nights; presales ran Dec 8 to 10, and resale listings were already starting around $203 with fees on Dec 9.",
-      "sources": [
-        {
-          "name": "Ticket News: AEG, Monqui unveil Stumptown Music Hall",
-          "url": "https://www.ticketnews.com/2026/12/aeg-monqui-stumptown-music-hall-portland/"
-        },
-        {
-          "name": "Pollstar: Jack White spring 2027 headline run",
-          "url": "https://news.pollstar.com/2026/12/07/jack-white-announces-spring-2027-north-american-headline-run/"
-        },
-        {
-          "name": "Monqui: Jack White, Apr 27, 2027",
-          "url": "https://monqui.com/event/jack-white-2/stumptown-music-hall/portland-oregon/"
-        },
-        {
-          "name": "AXS: The Shins, Apr 29, 2027",
-          "url": "https://www.axs.com/events/1731014/the-shins-tickets?skin=stumptown"
-        },
-        {
-          "name": "Stumptown Music Hall calendar",
-          "url": "https://stumptownmusichall.com/calendar/"
-        }
-      ]
-    },
-    {
       "title": "Holiday Express steam train, Oregon Rail Heritage Center (Nov 27 to Dec 27)",
       "kind": "Tickets",
       "action": "Book a dated ride on orhf.org now; adults $35, kids 3 to 13 $25, under 3 free on a lap, family pass $105.",
@@ -174,6 +144,36 @@
       ]
     },
     {
+      "title": "Jack White (Apr 27-28) and The Shins (Apr 29), new Stumptown Music Hall",
+      "kind": "Tickets",
+      "action": "General sale opened Fri Dec 11 on AXS; buy face value there for the opening-week shows rather than resale.",
+      "starts": "2026-12-11",
+      "by": "2027-04-29",
+      "why": "Jack White opens AEG and Monqui's new 4,250-capacity Lloyd District venue with two nights; presales ran Dec 8 to 10, and resale listings were already starting around $203 with fees on Dec 9.",
+      "sources": [
+        {
+          "name": "Ticket News: AEG, Monqui unveil Stumptown Music Hall",
+          "url": "https://www.ticketnews.com/2026/12/aeg-monqui-stumptown-music-hall-portland/"
+        },
+        {
+          "name": "Pollstar: Jack White spring 2027 headline run",
+          "url": "https://news.pollstar.com/2026/12/07/jack-white-announces-spring-2027-north-american-headline-run/"
+        },
+        {
+          "name": "Monqui: Jack White, Apr 27, 2027",
+          "url": "https://monqui.com/event/jack-white-2/stumptown-music-hall/portland-oregon/"
+        },
+        {
+          "name": "AXS: The Shins, Apr 29, 2027",
+          "url": "https://www.axs.com/events/1731014/the-shins-tickets?skin=stumptown"
+        },
+        {
+          "name": "Stumptown Music Hall calendar",
+          "url": "https://stumptownmusichall.com/calendar/"
+        }
+      ]
+    },
+    {
       "title": "Oregon Symphony Holiday Pops Spectacular (Dec 12 and 13)",
       "kind": "Tickets",
       "action": "Last two shows are tonight and Sunday; buy face-value seats on orsymphony.org for the Arlene Schnitzer Concert Hall rather than resale.",
@@ -246,6 +246,24 @@
       ]
     },
     {
+      "title": "Timbers 2027 Sprint Season home opener vs. San Jose (Feb 20)",
+      "kind": "Tickets",
+      "action": "Sprint Season tickets and 2027-28 memberships are on sale now at timbers.com; watch for single-game tickets, which the club says come in the coming weeks.",
+      "starts": null,
+      "by": "2027-02-20",
+      "why": "The Timbers open the short 2027 Sprint Season at Providence Park on Feb 20 with seven home games through May 8; no single-game on-sale date was found.",
+      "sources": [
+        {
+          "name": "Timbers: 2027 MLS Sprint Season schedule",
+          "url": "https://www.timbers.com/news/timbers-unveil-2027-mls-sprint-season-schedule"
+        },
+        {
+          "name": "Timbers tickets",
+          "url": "https://www.timbers.com/tickets?lsource=body"
+        }
+      ]
+    },
+    {
       "title": "Mt. Hood Meadows day tickets: buy ahead for holiday break",
       "kind": "Buy",
       "action": "Buy dated lift tickets online as soon as you pick your ski days, especially for the holiday break; prices rise as a date sells.",
@@ -278,24 +296,6 @@
         {
           "name": "SnowBrains: Ikon Pass extends lowest price to April 19",
           "url": "https://snowbrains.com/april-16-ikon-pass-2026-27/"
-        }
-      ]
-    },
-    {
-      "title": "Timbers 2027 Sprint Season home opener vs. San Jose (Feb 20)",
-      "kind": "Tickets",
-      "action": "Sprint Season tickets and 2027-28 memberships are on sale now at timbers.com; watch for single-game tickets, which the club says come in the coming weeks.",
-      "starts": null,
-      "by": "2027-02-20",
-      "why": "The Timbers open the short 2027 Sprint Season at Providence Park on Feb 20 with seven home games through May 8; no single-game on-sale date was found.",
-      "sources": [
-        {
-          "name": "Timbers: 2027 MLS Sprint Season schedule",
-          "url": "https://www.timbers.com/news/timbers-unveil-2027-mls-sprint-season-schedule"
-        },
-        {
-          "name": "Timbers tickets",
-          "url": "https://www.timbers.com/tickets?lsource=body"
         }
       ]
     },

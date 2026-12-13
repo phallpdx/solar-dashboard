@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-13",
   "season": {
-    "summary": "NOAA's Dec 10 update keeps an El Niño Advisory in place: a strong-to-very strong El Niño is likely through January to March 2027 (over 81% chance), though the odds of a record event have dropped to about 1 in 4. El Niño winters usually tilt the Pacific Northwest warmer and drier, and NOAA's winter outlook leans warmer than normal for the northern U.S., so Mt. Hood snow may be less reliable at lower elevations. The next NOAA update is Jan 14, 2027.",
+    "summary": "A strong-to-very strong El Niño is likely through January-March 2027 with over an 81% chance. The next update is scheduled for 2027-01-14. Stronger El Niño events increase the chances of experiencing its associated impacts.",
     "sources": [
       {
         "name": "NOAA CPC ENSO diagnostic discussion",
@@ -30,8 +30,12 @@
       "resort": "Mt. Hood Meadows",
       "date": "2026-12-12",
       "status": "Open",
-      "note": "Opened Sat Dec 12 after a storm, with Buttercup, Easy Rider and the Ballroom Carpet; more lifts as snow allows.",
+      "note": "The date is a projection.",
       "sources": [
+        {
+          "name": "OnTheSnow Oregon projected openings",
+          "url": "https://www.onthesnow.com/oregon/projected-openings"
+        },
         {
           "name": "KATU: Meadows, Timberline opening Saturday",
           "url": "https://katu.com/news/local/mt-hood-meadows-timberline-opening-ski-season-saturday-after-winter-storm-brings-snow-snowfall-ski-snowboard-lifts-status-open-day-government-camp-oregon"
@@ -68,10 +72,14 @@
     },
     {
       "resort": "Mt. Hood Skibowl",
-      "date": null,
-      "status": "Depends on snow",
-      "note": "Snow tubing is open; no ski and snowboard opening date had been announced in the sources found.",
+      "date": "2026-12-18",
+      "status": "Planned",
+      "note": "The date is a projection.",
       "sources": [
+        {
+          "name": "OnTheSnow Oregon projected openings",
+          "url": "https://www.onthesnow.com/oregon/projected-openings"
+        },
         {
           "name": "KGW: Skibowl opens snowtubing",
           "url": "https://www.kgw.com/article/sports/mt-hood-skibowl-opens-snowtubing-brief-delay/283-d6191a72-8d6e-4287-9e7e-c0a18ac55371"
@@ -85,9 +93,13 @@
     {
       "resort": "Cooper Spur",
       "date": "2026-12-26",
-      "status": "Depends on snow",
-      "note": "Dec 26 is OnTheSnow's projection; the resort hasn't posted a date and a tentative Dec 12 target was snow-dependent.",
+      "status": "Planned",
+      "note": "The date is a projection.",
       "sources": [
+        {
+          "name": "OnTheSnow Oregon projected openings",
+          "url": "https://www.onthesnow.com/oregon/projected-openings"
+        },
         {
           "name": "OnTheSnow: Cooper Spur",
           "url": "https://www.onthesnow.com/oregon/cooper-spur/ski-resort"

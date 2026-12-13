@@ -1,16 +1,14 @@
 {
   "updated": "2026-12-13",
-  "updated_at": "2026-12-13T13:11:31Z",
+  "updated_at": "2026-12-13T21:47:28Z",
   "teams": {
     "blazers": {
-      "mood": "Frustrated",
-      "pulse": "Another one slipped away. Portland jumped out to a 39-24 first quarter on Saturday, then let Atlanta come all the way back for a 121-114 win, and that's three straight losses. Deni Avdija is carrying a lot of the load while Lillard and Holiday sit.",
+      "mood": "frustrated and struggling",
+      "pulse": "Fans are discouraged by three consecutive losses and poor offensive performance. Injuries to Lillard and Holiday are hurting the team.",
       "storylines": [
-        "Hawks 121, Blazers 114: Atlanta erased a 16-point deficit for its first win in Portland since 2017",
-        "Three straight losses and four of the last five",
-        "Avdija: 25 points, 11 assists, 8 rebounds",
-        "Lillard and Jrue Holiday out hurt, and Scoot Henderson fouled out in the third quarter",
-        "Portland turned it over 18 times and gave up 19 fast-break points to Atlanta's 5"
+        "Lost 121-114 to Atlanta Hawks on 2026-12-13",
+        "Damian Lillard and Jrue Holiday sidelined with injuries",
+        "Team seeking a bounce-back game after recent blowouts"
       ],
       "sources": [
         {
@@ -36,13 +34,13 @@
       ]
     },
     "timbers": {
-      "mood": "Offseason mode",
-      "pulse": "It's quiet roster-building season. The club set its 2027 roster on December 1, and fans are mostly watching the goalkeeper spot after a report that James Pantemis is about to get a long-term deal.",
+      "mood": "Optimistic about youth",
+      "pulse": "Fans are focused on academy success and player development. There is excitement regarding new professional contracts for homegrown talent.",
       "storylines": [
-        "Report (Stumptown Footy, Dec 12): Timbers finalizing a long-term extension for GK James Pantemis, plus a first-team deal for Sam Joseph. Not official yet",
-        "Options declined for Alexander Aravena, Omir Fernandez, Zac McGraw and Kamal Miller",
-        "16 players under contract for 2027 plus five options picked up, including Ariel Lassiter",
-        "Players and staff held end-of-season press conferences on Dec 2"
+        "Timbers2 lost 1-0 to Ventura County in playoffs",
+        "Eric Izoita signed first-team contract",
+        "Kellen Tamblyn named to MLS NEXT All-Star Game",
+        "Preseason schedule set for February 2027"
       ],
       "sources": [
         {
@@ -64,14 +62,13 @@
       ]
     },
     "f1": {
-      "mood": "Winding down",
-      "pulse": "The season is over and Kimi Antonelli is the 2026 champion. Verstappen won the Abu Dhabi finale, but the last big argument was a late Norris penalty that handed Red Bull third in the constructors' standings over McLaren by a single point. Drivers mostly seem glad to see this year's cars go.",
+      "mood": "celebratory and speculative",
+      "pulse": "Fans are celebrating Kimi Antonelli's championship win. There is also focus on future team lineups and regulations.",
       "storylines": [
-        "Verstappen won Abu Dhabi ahead of Piastri, and Antonelli was third in his first race as champion",
-        "Norris got a 5-second penalty for gaining an advantage off track at Turn 6, dropping him from 4th to 5th",
-        "That penalty put Red Bull a point ahead of McLaren for P3. McLaren asked for a right of review, and the FIA turned it down",
-        "Drivers say good riddance to the unloved 2026 regulations (Washington Post)",
-        "Aston Martin staff reportedly quit over a sponsorship with an Israeli military drone supplier (GrandPrix247)"
+        "Kimi Antonelli and Mercedes crowned 2026 World Champions.",
+        "McLaren's Abu Dhabi Right of Review verdict delivered.",
+        "FIA approves V8 power unit framework for 2030.",
+        "Jonathan Wheatley appointed Aston Martin Team Principal."
       ],
       "sources": [
         {
@@ -97,14 +94,12 @@
       ]
     },
     "ducks": {
-      "mood": "Deflated",
-      "pulse": "An 8-4 season and no playoff this year. The double-overtime loss to Washington knocked Oregon out, so it's the Alamo Bowl, its first non-playoff bowl since 2023. Bringing Chip Kelly back as offensive coordinator has given fans something to be excited about.",
+      "mood": "Optimistic and expectant",
+      "pulse": "Fans are celebrating a top 5 recruiting class. There is excitement regarding Dante Moore's upcoming NFL Draft decision.",
       "storylines": [
-        "NEXT GAME: Alamo Bowl vs No. 18 Houston, Tuesday Dec 29, 6:00 PM PT on ESPN (San Antonio)",
-        "Double-overtime loss to Washington ended the playoff hopes",
-        "Chip Kelly is back as offensive coordinator. Lanning calls him a 'perfect fit'",
-        "Dante Moore (out since a September concussion) still undecided on returning or going pro",
-        "Dylan Raiola has been the starting QB since Moore went down"
+        "Top 5 2026-2027 recruiting class secured",
+        "Dante Moore's upcoming 2027 NFL Draft decision",
+        "A.J. Pugliano entered the portal"
       ],
       "sources": [
         {
@@ -134,14 +129,10 @@
       ]
     },
     "niners": {
-      "mood": "Fired up",
-      "pulse": "Life is good. The Niners are 11-1, on a five-game win streak and unbeaten at home, and they can lock up the NFC West today against the Rams. The only worry is a long questionable list.",
+      "mood": "Anticipatory and focused",
+      "pulse": "Fans face a virtual must-win game against the Rams to clinch the NFC West. Excitement grows over player availability and offensive line performance.",
       "storylines": [
-        "NEXT GAME: TODAY, Sunday Dec 13 vs Rams, 1:25 PM PT on FOX (Levi's Stadium)",
-        "A win clinches the NFC West. LA comes in 7-5",
-        "Questionable: Mike Evans, Deebo Samuel, Dominick Puni and Upton Stout. Samuel and Evans were back at practice Friday",
-        "Rams' Myles Garrett is questionable but trending toward playing",
-        "The Niners beat LA 27-7 in the Week 1 opener in Melbourne"
+        "Must-win game vs Los Angeles Rams"
       ],
       "sources": [
         {

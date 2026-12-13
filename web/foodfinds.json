@@ -25,6 +25,20 @@
       ]
     },
     {
+      "name": "Wildwood",
+      "maker": "Laika",
+      "kind": "Award",
+      "what": "Stop-motion film nominated for Golden Globes",
+      "where_to_buy": [],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "Portland's own 'Wildwood' has already scored 6 award nominations — and you can watch it at home now",
+          "url": "https://www.oregonlive.com/entertainment/2026/12/portlands-wildwood-film-now-streaming-as-award-nominations-roll-in.html"
+        }
+      ]
+    },
+    {
       "name": "NYT Cooking Cookie Week ice creams",
       "maker": "Salt & Straw (Portland)",
       "kind": "Seasonal",

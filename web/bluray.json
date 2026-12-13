@@ -2,34 +2,6 @@
   "updated": "2026-12-13",
   "deals": [
     {
-      "title": "Radiance Films Black Friday Sale, extended (4K UHD and Blu-ray)",
-      "store": "Radiance Films US",
-      "detail": "Radiance's store says its Black Friday sale is extended to Dec. 15, with free US shipping on $75+. Miami Blues Limited Edition 4K UHD + Blu-ray is $24.98 (reg. $49.95). Radiance's distributor MVD runs a matching label sale through Dec. 15 with Gozu Limited Edition 4K $32.47 and Cutter's Way 4K $19.98; a few Radiance product pages list an earlier Dec. 9 end, so check each title.",
-      "ends": "2026-12-15",
-      "url": "https://www.radiancefilms.us/collections/black-friday-sale-2026"
-    },
-    {
-      "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
-      "store": "Kino Lorber",
-      "detail": "About 700 titles on sale, with many 4K UHD discs around $17 to $19: Airport 4K $17.99, The Apartment 4K $17.99, Serpico 4K $17.99, Sea of Love 4K $17.99, and Airport: The Complete 4-Film Collection 4K $59.99. Free US shipping on $60+. The Dec. 22 end date comes from a Kino staff post on the Blu-ray.com forum.",
-      "ends": "2026-12-22",
-      "url": "https://kinolorber.com/collection/winter-wonderland-sale-2026"
-    },
-    {
-      "title": "Arrow Video Winter Sale 2026 (4K UHD and Blu-ray)",
-      "store": "Arrow Video (US store)",
-      "detail": "Up to 50% off hundreds of titles, plus an extra 10% off sale items on orders of $90 or more. Listed picks include Robin Hood: Prince of Thieves $25 and Trick 'r Treat $25 (each $49.99 list), Falling Down Limited Edition $30 and Soylent Green Limited Edition $30. No end date is shown. Arrow also runs 2 for $60 on selected 4K UHDs.",
-      "ends": null,
-      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
-    },
-    {
-      "title": "Deep Discount Special Sale 4K",
-      "store": "Deep Discount",
-      "detail": "Ongoing 4K sale section with many discs roughly 35 to 47% off, including The Great Silence 4K $26.73 (was $49.98) and Excalibur 4K $39.15 (was $59.95). No end date is shown; prices are as indexed and can change.",
-      "ends": null,
-      "url": "https://www.deepdiscount.com/collections/special-sale-4k"
-    },
-    {
       "title": "Evil Dead Burn (4K UHD)",
       "store": "Amazon",
       "detail": "$12.99, roughly half the $28 list price, per Dealnews; expires Dec. 13.",
@@ -42,13 +14,6 @@
       "detail": "$17.76 per Dealnews; expires Dec. 13.",
       "ends": "2026-12-13",
       "url": "https://www.dealnews.com/s313/Amazon/22389333.html"
-    },
-    {
-      "title": "Maurice (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$20.24 for the Merchant Ivory film in 4K, per Dealnews; expires Dec. 13.",
-      "ends": "2026-12-13",
-      "url": "https://www.dealnews.com/s313/Amazon/22389318.html"
     },
     {
       "title": "Avatar: Fire and Ash (4K UHD)",
@@ -79,11 +44,11 @@
       "url": "https://www.blu-ray.com/news/?id=39429"
     },
     {
-      "title": "Weapons (4K UHD)",
-      "store": "Amazon",
-      "detail": "$12.99 per Dealnews; expires Dec. 13.",
-      "ends": "2026-12-13",
-      "url": "https://www.dealnews.com/s313/Amazon/22390137.html"
+      "title": "Radiance Films Black Friday Sale, extended (4K UHD and Blu-ray)",
+      "store": "Radiance Films US",
+      "detail": "Radiance's store says its Black Friday sale is extended to Dec. 15, with free US shipping on $75+. Miami Blues Limited Edition 4K UHD + Blu-ray is $24.98 (reg. $49.95). Radiance's distributor MVD runs a matching label sale through Dec. 15 with Gozu Limited Edition 4K $32.47 and Cutter's Way 4K $19.98; a few Radiance product pages list an earlier Dec. 9 end, so check each title.",
+      "ends": "2026-12-15",
+      "url": "https://www.radiancefilms.us/collections/black-friday-sale-2026"
     },
     {
       "title": "Passengers (4K UHD + Digital)",
@@ -107,18 +72,18 @@
       "url": "https://www.dealnews.com/s313/Amazon/22409232.html"
     },
     {
+      "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
+      "store": "Kino Lorber",
+      "detail": "About 700 titles on sale, with many 4K UHD discs around $17 to $19: Airport 4K $17.99, The Apartment 4K $17.99, Serpico 4K $17.99, Sea of Love 4K $17.99, and Airport: The Complete 4-Film Collection 4K $59.99. Free US shipping on $60+. The Dec. 22 end date comes from a Kino staff post on the Blu-ray.com forum.",
+      "ends": "2026-12-22",
+      "url": "https://kinolorber.com/collection/winter-wonderland-sale-2026"
+    },
+    {
       "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
       "store": "Amazon",
       "detail": "Listed at $26.36 for the Criterion 4K edition per Dealnews, which later noted the price rose to $29.50; expires Dec. 23.",
       "ends": "2026-12-23",
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
-    },
-    {
-      "title": "Imaginary (4K UHD)",
-      "store": "Amazon",
-      "detail": "$9.61, $3 under the $12.61 list, per Dealnews; expires Dec. 28.",
-      "ends": "2026-12-28",
-      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
     },
     {
       "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
@@ -149,6 +114,20 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
     },
     {
+      "title": "Arrow Video Winter Sale 2026 (4K UHD and Blu-ray)",
+      "store": "Arrow Video (US store)",
+      "detail": "Up to 50% off hundreds of titles, plus an extra 10% off sale items on orders of $90 or more. Listed picks include Robin Hood: Prince of Thieves $25 and Trick 'r Treat $25 (each $49.99 list), Falling Down Limited Edition $30 and Soylent Green Limited Edition $30. No end date is shown. Arrow also runs 2 for $60 on selected 4K UHDs.",
+      "ends": null,
+      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
+    },
+    {
+      "title": "Deep Discount Special Sale 4K",
+      "store": "Deep Discount",
+      "detail": "Ongoing 4K sale section with many discs roughly 35 to 47% off, including The Great Silence 4K $26.73 (was $49.98) and Excalibur 4K $39.15 (was $59.95). No end date is shown; prices are as indexed and can change.",
+      "ends": null,
+      "url": "https://www.deepdiscount.com/collections/special-sale-4k"
+    },
+    {
       "title": "Logan (4K UHD + Blu-ray + Digital)",
       "store": "Amazon",
       "detail": "$17.59, down from $30.99, per a Slickdeals post from this week.",
@@ -177,11 +156,11 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477715.html"
     },
     {
-      "title": "Krampus: The Naughty Cut Collector's Edition (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$21.49 for the Scream Factory 4K edition, about $3 under $24.30, per Dealnews. Target lists it at $24.33.",
+      "title": "Paramount Build Your Own Christmas Movie Marathon Mix/Match (4K/HD Digital)",
+      "store": "Fanflix",
+      "detail": "3 for $10 or less; includes UHD titles",
       "ends": null,
-      "url": "https://www.dealnews.com/s313/Amazon/22477756.html"
+      "url": "https://slickdeals.net/f/20508639-fanflix-paramount-digital-holiday-titles-3-for-9"
     }
   ],
   "upcoming": [

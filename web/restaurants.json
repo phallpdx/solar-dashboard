@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "restaurants": [
     {
       "name": "Stumptown Music Hall",
@@ -424,30 +424,6 @@
           "verdict": "",
           "date": "2026-11-28",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRzJqZ3FaTnFnM3o0a0pvdVBkaXk2M1FnMWpINzRkRWxFdUZXdjlibklRSGFocDdzNVBfTjRnQTAtWTJ0UHMzX25udjRvcWozeXdEaXAySEh1UVI3S3hGYjgzeXVhd2tkSk5ZdXR5d2laSVJsLVRXeWhOVU5mNDB3MEFFcmJHSXZkQ2FBeHoxV0p6cEtkeVR1aWN2d2publNnbHBGaFFvMkF0Y2VCVFdkRFNSU3U?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Sizzle & Shio",
-      "neighborhood": "Mississippi",
-      "cuisine": "",
-      "price": "",
-      "opened": "2026-12-07",
-      "summary": "Taking over the kitchen at StormBreaker Brewing.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1A5NFk5dlBUZExKTkt5dUJoaER2eEhIT21GQ01mMFRKMi1GMnhBMldVaUVuU3c4VlNzWXh2VkhqdFJ4RHZzODcwY0lET0R6ZzF0bnFWV1d3WXpYb2o3UTl0NzhiZkFhczRqQXBNTDVzNHpaWlBWQml0SjhBWGpBWkRVdF9xME45czdXaUw3Sk9hQ3otcGtLVGtnT2tVWG1DcktMaEZSVmFlUS1JWWd1LTVR?oc=5"
-        },
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-07",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3V3OTdMZW9HLU5zcWxmanlHX3JyZnlpcThNQThfNUFPbzRHUXNjZkVPUVRXRUJkQWdNaGtvb3RfMkprMjlteEtCSW5HLVZMQ1JFSHpPaWQzQ1pOV1V2MTBLaEd3cGRDQjJ0THVoNFFSY3hRbk1QNFJ3ZDd4aUd4a1IwQlkxYVZScFpmY3pwLWw3aElSVmJ1M0NPTjhkOFR6RkJmNS1wQU5jOFQ5Q2VVMjdGOFdLdkR4dC1VN0VfLU1mdEF6eGpIMFZ3?oc=5"
         }
       ]
     }

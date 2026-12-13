@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "shows": [
-    {
-      "artist": "Trio Subtonic",
-      "kind": "Local",
-      "date": "2026-12-12",
-      "time": null,
-      "venue": "The 1905",
-      "price": "$30",
-      "what": "A power trio blending funk, experimental soundscapes, and soul jazz.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "MARIA MAZZOTTA",
       "kind": "Local",
@@ -450,6 +434,30 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.jacklondonrevue.com/tm-event/early-show-delfeayo-marsalis/"
+        }
+      ]
+    },
+    {
+      "artist": "José James",
+      "kind": "Vocal",
+      "date": "2027-02-20",
+      "time": "6 pm and 9 pm",
+      "venue": "Star Theater",
+      "price": null,
+      "what": "Listed by ticket sites as \"José James Sings Sinatra,\" with early and late shows; reported by ticket aggregators, not yet confirmed on the venue's own page.",
+      "tickets": "https://app.discotech.me/events/38287452-jose-james-sings-sinatra-at-star-theater",
+      "sources": [
+        {
+          "name": "Discotech: José James Sings Sinatra (show listing 1)",
+          "url": "https://app.discotech.me/events/38287452-jose-james-sings-sinatra-at-star-theater"
+        },
+        {
+          "name": "Discotech: José James Sings Sinatra (show listing 2)",
+          "url": "https://app.discotech.me/events/38287453-jose-james-sings-sinatra-at-star-theater"
+        },
+        {
+          "name": "EventWorld: José James, Portland, Feb 20 2027",
+          "url": "https://www.eventworld.com/jose-james-portland-tickets-02-20-2027/event/578174"
         }
       ]
     },

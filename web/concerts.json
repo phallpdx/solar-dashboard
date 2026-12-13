@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "note": "Artists playing the Portland area who are touring a well-reviewed new album. Scores are Metacritic where one exists; otherwise the strongest critic reviews found. Check the venue before buying.",
   "shows": [
     {
@@ -63,6 +63,16 @@
       "tickets": "https://www.aladdin-theater.com/"
     },
     {
+      "artist": "Jack White",
+      "album": "Frozen Charlotte",
+      "score": 84,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/music/frozen-charlotte/jack-white",
+      "date": "2027-04-27",
+      "venue": "Stumptown Music Hall (also Apr 28)",
+      "tickets": "https://monqui.com/event/jack-white/stumptown-music-hall/portland-oregon/"
+    },
+    {
       "artist": "Slayyyter",
       "album": "wor$t man in america",
       "score": 88,
@@ -74,54 +84,6 @@
     }
   ],
   "missing": [
-    {
-      "artist": "Wavves",
-      "album": "Cherry Soda",
-      "score": 80,
-      "score_source": "Metacritic",
-      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
-      "why": "No Portland date found yet"
-    },
-    {
-      "artist": "Anna Butterss, John Raymond & Ben Lumsdaine",
-      "album": "Beginningless",
-      "score": 80,
-      "score_source": "Metacritic",
-      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
-      "why": "No Portland date found yet"
-    },
-    {
-      "artist": "Howlin Rain",
-      "album": "Watermelon",
-      "score": 84,
-      "score_source": "Metacritic",
-      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
-      "why": "No Portland date found yet"
-    },
-    {
-      "artist": "Shygirl",
-      "album": "SWALLOW!",
-      "score": 83,
-      "score_source": "Metacritic",
-      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
-      "why": "No Portland date found yet"
-    },
-    {
-      "artist": "Kings of Leon",
-      "album": "O My Beloved",
-      "score": 75,
-      "score_source": "Metacritic",
-      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
-      "why": "No Portland date found yet"
-    },
-    {
-      "artist": "Royal Blood",
-      "album": "Dead Company",
-      "score": 75,
-      "score_source": "Metacritic",
-      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
-      "why": "No Portland date found yet"
-    },
     {
       "artist": "Shovel Dance Collective",
       "album": "Everything In Readiness",
@@ -135,28 +97,32 @@
       "album": "Rooming House",
       "score": 92,
       "score_url": "https://www.metacritic.com/music/rooming-house/charlie-parr/",
-      "why": "Fall tour is Midwest and East Coast only"
+      "why": "Fall tour is Midwest and East Coast only",
+      "score_source": "Metacritic"
     },
     {
       "artist": "Radie Peat",
       "album": "No Human Tongue Can Tell",
       "score": 92,
       "score_url": "https://www.metacritic.com/music/no-human-tongue-can-tell/radie-peat/",
-      "why": "Only Amsterdam and London dates announced for 2027"
+      "why": "Only Amsterdam and London dates announced for 2027",
+      "score_source": "Metacritic"
     },
     {
       "artist": "Tinashe",
       "album": "Popstar",
       "score": 91,
       "score_url": "https://www.metacritic.com/music/popstar/tinashe/",
-      "why": "Portland is on the spring 2027 tour (May 8) but the venue isn't announced yet"
+      "why": "Portland is on the spring 2027 tour (May 8) but the venue isn't announced yet",
+      "score_source": "Metacritic"
     },
     {
       "artist": "Billy Strings",
       "album": "So Much For Goodbyes",
       "score": 90,
       "score_url": "https://www.metacritic.com/music/so-much-for-goodbyes/billy-strings",
-      "why": "No Portland date on the 2027 run yet"
+      "why": "No Portland date on the 2027 run yet",
+      "score_source": "Metacritic"
     },
     {
       "artist": "The Olivia Tremor Control",
@@ -179,7 +145,8 @@
       "album": "Cry Baby",
       "score": 88,
       "score_url": "https://www.metacritic.com/music/cry-baby/vince-staples",
-      "why": "Played Pioneer Courthouse Square Aug 20; tour skips Portland"
+      "why": "Played Pioneer Courthouse Square Aug 20; tour skips Portland",
+      "score_source": "Metacritic"
     },
     {
       "artist": "Django Django",
@@ -194,7 +161,8 @@
       "album": "Nothing's About to Happen to Me",
       "score": 87,
       "score_url": "https://www.metacritic.com/music/nothings-about-to-happen-to-me/mitski",
-      "why": "No Portland date announced"
+      "why": "No Portland date announced",
+      "score_source": "Metacritic"
     },
     {
       "artist": "Kim Deal",

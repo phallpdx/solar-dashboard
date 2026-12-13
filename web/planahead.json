@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -52,6 +52,36 @@
         {
           "name": "SeatGeek: Phoebe Bridgers with Grouper, Feb 17, 2027",
           "url": "https://seatgeek.com/phoebe-bridgers-tickets/portland-oregon-moda-center-2027-02-17-7-30-pm/concert/18760617"
+        }
+      ]
+    },
+    {
+      "title": "Jack White (Apr 27-28) and The Shins (Apr 29), new Stumptown Music Hall",
+      "kind": "Tickets",
+      "action": "General sale opened Fri Dec 11 on AXS; buy face value there for the opening-week shows rather than resale.",
+      "starts": "2026-12-11",
+      "by": "2027-04-29",
+      "why": "Jack White opens AEG and Monqui's new 4,250-capacity Lloyd District venue with two nights; presales ran Dec 8 to 10, and resale listings were already starting around $203 with fees on Dec 9.",
+      "sources": [
+        {
+          "name": "Ticket News: AEG, Monqui unveil Stumptown Music Hall",
+          "url": "https://www.ticketnews.com/2026/12/aeg-monqui-stumptown-music-hall-portland/"
+        },
+        {
+          "name": "Pollstar: Jack White spring 2027 headline run",
+          "url": "https://news.pollstar.com/2026/12/07/jack-white-announces-spring-2027-north-american-headline-run/"
+        },
+        {
+          "name": "Monqui: Jack White, Apr 27, 2027",
+          "url": "https://monqui.com/event/jack-white-2/stumptown-music-hall/portland-oregon/"
+        },
+        {
+          "name": "AXS: The Shins, Apr 29, 2027",
+          "url": "https://www.axs.com/events/1731014/the-shins-tickets?skin=stumptown"
+        },
+        {
+          "name": "Stumptown Music Hall calendar",
+          "url": "https://stumptownmusichall.com/calendar/"
         }
       ]
     },

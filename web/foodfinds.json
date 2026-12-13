@@ -1,73 +1,26 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "items": [
     {
-      "name": "Wildwood",
-      "maker": "Laika",
-      "kind": "Award",
-      "what": "6 award nominations",
-      "where_to_buy": [],
-      "date": "2026-12-08",
-      "sources": [
+      "name": "Winter seasonals: Pecan Praline Stout, White Chocolate Vanilla Imperial Blonde Ale and zero-proof Butterscotch Soda",
+      "maker": "Public Coast Brewing Co. (Cannon Beach)",
+      "kind": "Seasonal",
+      "what": "Three new limited-time winter drinks from the Oregon coast brewery: a pecan praline stout, a white chocolate vanilla imperial blonde ale, and a non-alcoholic butterscotch soda, sold in 16-ounce four-packs.",
+      "where_to_buy": [
         {
-          "name": "The Oregonian business",
-          "url": "https://www.oregonlive.com/entertainment/2026/12/portlands-wildwood-film-now-streaming-as-award-nominations-roll-in.html"
+          "store": "Public Coast Brewing Co., Cannon Beach",
+          "url": null
         }
-      ]
-    },
-    {
-      "name": "Von Ebert Brewing taproom",
-      "maker": "Von Ebert Brewing",
-      "kind": "New product",
-      "what": "Taking over a vacant NE Portland beer hall",
-      "where_to_buy": [],
-      "date": "2026-12-07",
+      ],
+      "date": "2026-12-10",
       "sources": [
         {
-          "name": "The Oregonian business",
-          "url": "https://www.oregonlive.com/retail/2026/12/a-4th-taproom-is-on-the-horizon-for-one-of-portlands-most-illustrious-breweries.html"
-        }
-      ]
-    },
-    {
-      "name": "Von Ebert Brewing beer hall",
-      "maker": "Von Ebert Brewing",
-      "kind": "New product",
-      "what": "Taking over a vacant NE Portland taproom",
-      "where_to_buy": [],
-      "date": "2026-12-07",
-      "sources": [
+          "name": "Brewbound: Public Coast Brewing Co. announces three new seasonal beverages for winter",
+          "url": "https://www.brewbound.com/pr/2026/12/10/public-coast-brewing-co-announces-three-new-seasonal-beverages-for-winter"
+        },
         {
-          "name": "Von Ebert Brewing is taking over a newly vacant NE Portland beer hall",
-          "url": "https://www.oregonlive.com/retail/2026/12/a-4th-taproom-is-on-the-horizon-for-one-of-portlands-most-illustrious-breweries.html"
-        }
-      ]
-    },
-    {
-      "name": "Willamette Valley creamery cheese recipes",
-      "maker": "Willamette Valley creamery",
-      "kind": "New product",
-      "what": "award-winning cheese recipes for sale",
-      "where_to_buy": [],
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "name": "A beloved Oregon creamery closed this year, and its award-winning cheese recipes are for sale",
-          "url": "https://www.oregonlive.com/retail/2026/12/a-prize-winning-oregon-creamery-shut-down-this-year-now-the-property-equipment-and-recipes-are-for-sale.html"
-        }
-      ]
-    },
-    {
-      "name": "Award-winning cheese recipes",
-      "maker": "Willamette Valley creamery",
-      "kind": "New product",
-      "what": "Cheese recipes for sale after closure",
-      "where_to_buy": [],
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "name": "The Oregonian business",
-          "url": "https://www.oregonlive.com/retail/2026/12/a-prize-winning-oregon-creamery-shut-down-this-year-now-the-property-equipment-and-recipes-are-for-sale.html"
+          "name": "Totally the Bomb: Public Coast winter drinks, explained",
+          "url": "https://totallythebomb.com/public-coast-winter-drinks/"
         }
       ]
     },

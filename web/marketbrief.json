@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-14",
-  "updated_at": "2026-12-14T12:23:31Z",
+  "updated_at": "2026-12-14T13:14:59Z",
   "analysis": {
     "headline": "Global stocks mostly gain as AI and central bank news drive mixed movement.",
     "summary": "Stocks rose with Nasdaq leading, while Dow fell slightly. Gold prices dropped due to rising oil prices stoking rate hike fears. Oil saw significant gains, whereas Bitcoin and gold faced declines. The broader trend shows markets reacting to inflation data and upcoming central bank decisions.",
@@ -146,37 +146,37 @@
       {
         "label": "Median sale price (Portland metro, October)",
         "value": "$545,000",
-        "change": "+0.9% vs a year ago",
-        "source": "#18-20",
-        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+        "change": "+0.9% vs a year ago ($540,000)",
+        "source": "Carver Home Team, from RMLS Market Action",
+        "url": "https://www.carverhometeam.com/post/portland-housing-market-october-2026"
       },
       {
-        "label": "Homes for sale (Portland metro, October)",
-        "value": "4.3 months",
-        "change": "up from 3.1 a year ago",
-        "source": "#18-20",
-        "url": "https://www.facebook.com/61591923670695/posts/portland-metro-had-43-months-of-homes-for-sale-in-october-a-year-ago-it-was-31th/122130749445397455"
-      },
-      {
-        "label": "Days on market (Portland metro, October)",
-        "value": "67 days",
-        "change": null,
-        "source": "#19-20",
-        "url": "https://www.facebook.com/61591923670695/posts/portland-metro-had-43-months-of-homes-for-sale-in-october-a-year-ago-it-was-31th/122130749445397455"
+        "label": "Inventory (Portland metro, October)",
+        "value": "4.3 months of supply",
+        "change": "up from 3.1 months a year ago",
+        "source": "Carver Home Team, from RMLS Market Action",
+        "url": "https://www.carverhometeam.com/post/portland-housing-market-october-2026"
       },
       {
         "label": "Closed sales (Portland metro, October)",
-        "value": "fell 21.5%",
-        "change": "-21.5% vs a year ago",
-        "source": "momentouspnw.com",
-        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+        "value": "1,622 homes",
+        "change": "-21.5% vs a year ago (2,066)",
+        "source": "Norada Real Estate, from RMLS Market Action",
+        "url": "https://www.noradarealestate.com/blog/portland-housing-market-sees-sales-plunge-21-5-percent/"
       },
       {
-        "label": "Mortgage rate (Portland metro, October)",
-        "value": "about 7.3%",
-        "change": null,
-        "source": "momentouspnw.com",
-        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+        "label": "Pending sales (Portland metro, October)",
+        "value": "down about 20%",
+        "change": "-20.2% vs a year ago",
+        "source": "Carver Home Team, from RMLS Market Action",
+        "url": "https://www.carverhometeam.com/post/portland-housing-market-october-2026"
+      },
+      {
+        "label": "30-year fixed mortgage rate (U.S., week of Dec. 10)",
+        "value": "7.23%",
+        "change": "up from 6.22% a year ago",
+        "source": "Freddie Mac PMMS via Yahoo Finance",
+        "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-remain-narrow-range-170000718.html"
       }
     ]
   }

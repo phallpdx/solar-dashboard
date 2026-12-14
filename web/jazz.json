@@ -234,22 +234,6 @@
       ]
     },
     {
-      "artist": "HENRY IVIE-GARDNER",
-      "kind": "Local",
-      "date": "2027-01-08",
-      "time": "08:00 PM",
-      "venue": "Jack London Revue, Portland, OR",
-      "price": null,
-      "what": "Jazz performance at Jack London Revue.",
-      "tickets": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE",
-      "sources": [
-        {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE"
-        }
-      ]
-    },
-    {
       "artist": "MEL BROWN B3 ORGAN GROUP",
       "kind": "Local",
       "date": "2027-01-14",
@@ -269,15 +253,15 @@
       "artist": "BIG G and THE FUNKY FELLAS",
       "kind": "Local",
       "date": "2027-01-15",
-      "time": "08:00 PM",
-      "venue": "Jack London Revue, Portland, OR",
-      "price": null,
+      "time": "8:00 pm",
+      "venue": "Jack London Revue",
+      "price": "from $26.24 with fees",
       "what": "Funky jazz performance.",
-      "tickets": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE",
+      "tickets": "https://www.ticketweb.com/event/big-g-and-the-funky-jack-london-revue-tickets/15095103",
       "sources": [
         {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE"
+          "name": "TicketWeb: Big G and the Funky Fellas, Jack London Revue",
+          "url": "https://www.ticketweb.com/event/big-g-and-the-funky-jack-london-revue-tickets/15095103"
         }
       ]
     },
@@ -353,12 +337,8 @@
       "venue": "Jack London Revue",
       "price": null,
       "what": "An early show performance.",
-      "tickets": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE",
+      "tickets": null,
       "sources": [
-        {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE"
-        },
         {
           "name": "Extra Chill event listing (late show)",
           "url": "https://events.extrachill.com/events/late-show-black-tie-white-noise-low-with-the-christopher-brown-quartet"

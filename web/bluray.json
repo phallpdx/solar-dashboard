@@ -2,6 +2,13 @@
   "updated": "2026-12-14",
   "deals": [
     {
+      "title": "Glory",
+      "store": "Amazon",
+      "detail": "$13.30 (4K Ultra HD + Blu-ray)",
+      "ends": "2026-12-14",
+      "url": "https://slickdeals.net/f/20524803-glory-4k-blu-ray-13-29-amazon-com"
+    },
+    {
       "title": "Radiance Films Black Friday Sale, extended (4K UHD and Blu-ray)",
       "store": "Radiance Films US",
       "detail": "Radiance's store says its Black Friday sale is extended to Dec. 15, with free US shipping on $75+. Miami Blues Limited Edition 4K UHD + Blu-ray is $24.98 (reg. $49.95). Radiance's distributor MVD runs a matching label sale through Dec. 15 with Gozu Limited Edition 4K $32.47 and Cutter's Way 4K $19.98; a few Radiance product pages list an earlier Dec. 9 end, so check each title.",
@@ -72,48 +79,6 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
     },
     {
-      "title": "Predator: Badlands",
-      "store": "Amazon",
-      "detail": "4K Ultra HD + Blu-ray + Digital, $18.35",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20520363-predator-badlands-4k-blu-ray-digital-18-35-amazon-com"
-    },
-    {
-      "title": "Crawl",
-      "store": "Amazon",
-      "detail": "4K UHD Blu-ray + Digital, $12.75",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20503917-crawl-4k-uhd-digital-12-73-amazon-com"
-    },
-    {
-      "title": "Logan (2017)",
-      "store": "Amazon",
-      "detail": "4K Ultra HD + Blu-Ray + Digital, $17.60",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20503764-logan-4k-blu-ray-digital-17-59-amazon-com"
-    },
-    {
-      "title": "The Martian - Extended Edition",
-      "store": "Amazon",
-      "detail": "4K UHD + Blu-Ray + Digital, $17.60",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20502681-the-martian-4k-blu-ray-digital-17-59-amazon-com"
-    },
-    {
-      "title": "Double Jeopardy (1999)",
-      "store": "Amazon",
-      "detail": "4K Ultra HD + Blu-ray + Digital, $12.50",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20501460-double-jeopardy-4k-uhd-blu-ray-digital-code-12-50-amazon-com"
-    },
-    {
-      "title": "Hard Boiled: Deluxe Limited Edition",
-      "store": "Amazon",
-      "detail": "$34.49 (4K Ultra HD + Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20513058-hard-boiled-deluxe-4k-ultra-hd-limited-edition-34-49-amazon-com"
-    },
-    {
       "title": "Alien: Covenant",
       "store": "Best Buy",
       "detail": "$14.99 sale on certain UHD BDs",
@@ -122,6 +87,13 @@
     },
     {
       "title": "Kingsman: The Golden Circle",
+      "store": "Best Buy",
+      "detail": "$14.99 sale on certain UHD BDs",
+      "ends": null,
+      "url": "https://forum.dvdtalk.com/blu-ray-bargains/633425-4k-ultra-hd-blu-ray-discounts-deals-15-printthread.html"
+    },
+    {
+      "title": "Logan",
       "store": "Best Buy",
       "detail": "$14.99 sale on certain UHD BDs",
       "ends": null,

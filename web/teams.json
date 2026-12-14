@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-14",
-  "updated_at": "2026-12-14T10:22:07Z",
+  "updated_at": "2026-12-14T12:19:38Z",
   "teams": {
     "blazers": {
       "mood": "frustrated but hopeful",
@@ -8,7 +8,7 @@
       "storylines": [
         "Three-game losing streak including loss to Hawks",
         "Damian Lillard and Jrue Holiday sidelined by injuries",
-        "Deni Avdija named to NBA Cup All-Tournament Team",
+        "Deni Avdija named NBA Cup All-Tournament Team",
         "Donovan Clingan extension discussions underway"
       ],
       "sources": [
@@ -39,7 +39,8 @@
       "pulse": "Fans are celebrating successful academy development and youth call-ups. There is excitement regarding new player contracts and preseason schedules.",
       "storylines": [
         "Timbers2 lost 1-0 to Ventura County in playoffs",
-        "Eric Izoita signed first-team contract"
+        "Eric Izoita signed first-team contract",
+        "Kellen Tamblyn named to MLS NEXT All-Star Game"
       ],
       "sources": [
         {
@@ -62,12 +63,12 @@
     },
     "f1": {
       "mood": "Shocked and celebratory",
-      "pulse": "Fans are reeling from Fred Vasseur's sudden departure from Ferrari. Excitement surrounds Kimi Antonelli's championship win.",
+      "pulse": "Fans are reacting to Kimi Antonelli's championship win. There is also shock regarding Fred Vasseur's resignation from Ferrari.",
       "storylines": [
         "Kimi Antonelli crowned 2026 World Champion with Mercedes",
         "Fred Vasseur resigns as Ferrari Team Principal",
-        "McLaren sold future 2027 car for over $9m",
-        "FIA approves return to V8 engines for 2030"
+        "McLaren sold a future 2027 car for over $9m",
+        "Stewards delivered verdict on McLaren's Abu Dhabi appeal"
       ],
       "sources": [
         {
@@ -94,11 +95,11 @@
     },
     "ducks": {
       "mood": "Optimistic and focused",
-      "pulse": "Fans are celebrating a top 5 recruiting class for 2027. Interest is high regarding Dante Moore's upcoming NFL Draft decision.",
+      "pulse": "Fans are excited about top-tier recruiting success. There is anticipation regarding Dante Moore's upcoming NFL draft decision.",
       "storylines": [
-        "Top 5 ranked 2027 defensive recruiting class announced",
+        "Top 5 ranked 2027 defensive recruiting class",
         "Dante Moore's upcoming 2027 NFL Draft decision",
-        "Poncho and Matayo named Polynesian Player of the Year finalists"
+        "Poncho and Matayo named Polynesian Award finalists"
       ],
       "sources": [
         {
@@ -128,13 +129,12 @@
       ]
     },
     "niners": {
-      "mood": "dominant but cautious",
-      "pulse": "Fans are celebrating clinching the NFC West after a dominant win over the Rams. Concerns exist regarding Deommodore Lenoir's knee injury.",
+      "mood": "celebratory and dominant",
+      "pulse": "Fans are ecstatic after clinching the NFC West and maintaining the top seed. There is concern regarding Deommodore Lenoir's knee injury.",
       "storylines": [
         "Clinched NFC West title",
         "Maintained No. 1 NFC seed",
-        "Deommodore Lenoir suffered a left knee injury",
-        "Upton Stout fined $7,501 for unnecessary roughness"
+        "Beat Rams 27-12"
       ],
       "sources": [
         {

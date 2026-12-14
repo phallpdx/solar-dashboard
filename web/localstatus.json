@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-13",
-  "ran_at": "2026-12-13T21:56:59Z",
+  "date": "2026-12-14",
+  "ran_at": "2026-12-14T08:40:22Z",
   "lists": {
     "jazz": "changed",
-    "concerts": "unchanged",
-    "events": "unchanged",
+    "concerts": "changed",
+    "events": "changed",
     "kids": "changed",
     "bluray": "changed",
     "foodfinds": "changed",

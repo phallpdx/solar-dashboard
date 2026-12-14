@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "note": "Artists playing the Portland area who are touring a well-reviewed new album. Scores are Metacritic where one exists; otherwise the strongest critic reviews found. Check the venue before buying.",
   "shows": [
     {
@@ -84,6 +84,22 @@
     }
   ],
   "missing": [
+    {
+      "artist": "U2",
+      "album": "Carnaval De Luz",
+      "score": 76,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
+      "why": "No Portland date found yet"
+    },
+    {
+      "artist": "Aesop Rock & Blockhead",
+      "album": "Trouble Mountain",
+      "score": 80,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/browse/music/all/all/all-time/new",
+      "why": "No Portland date found yet"
+    },
     {
       "artist": "Shovel Dance Collective",
       "album": "Everything In Readiness",
@@ -173,6 +189,14 @@
       "why": "No Portland date announced"
     },
     {
+      "artist": "Able Baker",
+      "album": "Able Baker",
+      "score": null,
+      "score_source": "Pitchfork Best New Music",
+      "score_url": "https://pitchfork.com/reviews/albums/able-baker-able-baker/",
+      "why": "No Portland date found yet"
+    },
+    {
       "artist": "HappyDranker",
       "album": "The Clean Up Crew - Volume 1",
       "score": null,
@@ -226,14 +250,6 @@
       "score": null,
       "score_source": "Pitchfork Best New Music",
       "score_url": "https://pitchfork.com/reviews/albums/alchemical-sisters-alchemical-sisters/",
-      "why": "No Portland date found yet"
-    },
-    {
-      "artist": "Worldpeace DMT",
-      "album": "Stick Around for Tea",
-      "score": null,
-      "score_source": "Pitchfork Best New Music",
-      "score_url": "https://pitchfork.com/reviews/albums/worldpeace-dmt-stick-around-for-tea/",
       "why": "No Portland date found yet"
     }
   ]

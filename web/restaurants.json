@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "restaurants": [
+    {
+      "name": "Sizzle & Shio at StormBreaker Brewing Mississippi",
+      "neighborhood": "Mississippi",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Takes over the kitchen at StormBreaker Brewing.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1A5NFk5dlBUZExKTkt5dUJoaER2eEhIT21GQ01mMFRKMi1GMnhBMldVaUVuU3c4VlNzWXh2VkhqdFJ4RHZzODcwY0lET0R6ZzF0bnFWV1d3WXpYb2o3UTl0NzhiZkFhczRqQXBNTDVzNHpaWlBWQml0SjhBWGpBWkRVdF9xME45czdXaUw3Sk9hQ3otcGtLVGtnT2tVWG1DcktMaEZSVmFlUS1JWWd1LTVR?oc=5"
+        }
+      ]
+    },
     {
       "name": "Stumptown Music Hall",
       "neighborhood": "Lloyd District",
@@ -390,40 +407,6 @@
           "verdict": "",
           "date": "2026-12-04",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcjQxN3dSNXBsMi1Ndy10NWJSWW9KZGVTbzJudWo2ZERqZ0x3NHM5RTZ1d0lZMmdaQ0hEYU95c0h4WkJwYlYwOGZVY2JEcFFpMURQUGNPR3A3S1VIOUFaY1VWbjlNX0J6cXlRR3Zhd1JYNkpqWkJJM3loM0dYczh3cDNCUGczVmFvZG1mNHowNjg0SlhZVW5qai1LeENfUW5ybzhJdThn?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Nonna’s Pasta House",
-      "neighborhood": "",
-      "cuisine": "Pasta",
-      "price": "",
-      "opened": "2026-12-03",
-      "summary": "Taking over the Iron Horse Tavern's Folsom space.",
-      "reviews": [
-        {
-          "outlet": "WhatNow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkxrNEo1Sy1aRDEzRUJIa0trSEgxV1BqYURRRjVXb0tieTNVMWp6V2Z3UzFCYUxKellrRzJudEpPN2hjT1hEYXkzaXpqMUtwRC11Tm5VeWhubllQWkotY1BEbTgyN0JZZlo0aFFhM3JjdnVDSkpZemxWbEc5aUJsMnE2MXdId1Q4UVd1MGtOQTltZVNEUmJ0WDdLbFYwU3hYcklDYlhjS1U5d2I3?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Timber Hall",
-      "neighborhood": "Milwaukie",
-      "cuisine": "Dark folkloric bar & restaurant",
-      "price": "",
-      "opened": "2026-11-27",
-      "summary": "A dark folkloric new bar and restaurant.",
-      "reviews": [
-        {
-          "outlet": "newschoolbeer.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-28",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRzJqZ3FaTnFnM3o0a0pvdVBkaXk2M1FnMWpINzRkRWxFdUZXdjlibklRSGFocDdzNVBfTjRnQTAtWTJ0UHMzX25udjRvcWozeXdEaXAySEh1UVI3S3hGYjgzeXVhd2tkSk5ZdXR5d2laSVJsLVRXeWhOVU5mNDB3MEFFcmJHSXZkQ2FBeHoxV0p6cEtkeVR1aWN2d2publNnbHBGaFFvMkF0Y2VCVFdkRFNSU3U?oc=5"
         }
       ]
     }

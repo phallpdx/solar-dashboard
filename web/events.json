@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -52,20 +52,6 @@
       ]
     },
     {
-      "title": "Crafty Wonderland Holiday Art + Craft Market 2026",
-      "date": "2026-12-11",
-      "ends": "2026-12-13",
-      "venue": "Hall D, Oregon Convention Center",
-      "kind": "Festival",
-      "why": "Hundreds of local artists sell handmade goods in Hall D, with a ticketed preview night Friday 5 to 9 p.m. and timed-entry tickets Saturday and Sunday 10 a.m. to 6 p.m., so Lloyd District parking and MAX will be busy.",
-      "sources": [
-        {
-          "name": "Oregon Convention Center",
-          "url": "https://www.oregoncc.org/attend/events/2026/12/crafty-wonderland-holiday-art-craft-market-2026"
-        }
-      ]
-    },
-    {
       "title": "Oregon Ballet Theatre: George Balanchine's The Nutcracker",
       "date": "2026-12-11",
       "ends": "2026-12-24",
@@ -76,24 +62,6 @@
         {
           "name": "Oregon Ballet Theatre",
           "url": "https://www.obt.org/event/the-nutcracker-2026-27/"
-        }
-      ]
-    },
-    {
-      "title": "Scan Fair 2026",
-      "date": "2026-12-12",
-      "ends": "2026-12-13",
-      "venue": "Halls A and A1, Oregon Convention Center",
-      "kind": "Festival",
-      "why": "Scandinavian holiday fair with food, entertainment and crafts, the same weekend as Crafty Wonderland in Hall D, so the convention center and Lloyd District parking will be packed both days.",
-      "sources": [
-        {
-          "name": "Oregon Convention Center",
-          "url": "https://www.oregoncc.org/attend/events/2026/12/scan-fair-2026"
-        },
-        {
-          "name": "Oregon Convention Center (Crafty Wonderland)",
-          "url": "https://www.oregoncc.org/attend/events/2026/12/crafty-wonderland-holiday-art-craft-market-2026"
         }
       ]
     },

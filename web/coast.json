@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -90,6 +90,14 @@
       "url": "https://www.seasideor.com/event/new-years-eve-parties/"
     },
     {
+      "name": "First Day Hike 2027 at Fort Stevens State Park",
+      "date": "2027-01-01",
+      "end": "2027-01-01",
+      "town": "Seaside",
+      "summary": "Guided hike through natural beauty from 10:00 am to 11:00 am.",
+      "url": "https://www.seasideor.com/event/first-day-hike-2027-at-fort-steven-state-park/"
+    },
+    {
       "name": "Treasure the Beach: Community Beach Cleanup",
       "date": "2027-01-02",
       "end": null,
@@ -104,6 +112,14 @@
       "town": "Seaside",
       "summary": "Cat show and costume contest.",
       "url": "https://www.seasideor.com/event/emerald-cat-club-cat-show/"
+    },
+    {
+      "name": "Film Screening – The Night of the Hunter (1955)",
+      "date": "2027-01-23",
+      "end": "2027-01-23",
+      "town": "Seaside",
+      "summary": "Film screening with a film historian from 2:00 pm to 4:00 pm. Free.",
+      "url": "https://www.seasideor.com/event/film-screening-the-night-of-the-hunter-1955/"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "updated_at": "2026-12-13T21:49:15Z",
+  "updated": "2026-12-14",
+  "updated_at": "2026-12-14T08:30:31Z",
   "analysis": {
     "headline": "Stocks ended a rough week mixed on Friday, with the S&P 500 up 0.28% to 7,066 and the Nasdaq up 1.1% while the Dow slipped 0.3%; it is Sunday, so US stock futures don't reopen until Sunday evening.",
     "summary": "Friday's bounce was led by chip stocks after Thursday's slide, and a sharp drop in oil eased inflation worries, though falling energy shares held the Dow back. It wasn't enough to save the week: the S&P 500 lost about 3.2%, the Dow 3.5%, the Nasdaq 2.5% and the Russell 2000 about 4.6%, as worries about how AI data centers will be financed hit Nvidia and other AI names and the Fed raised rates. The Fed lifted its target range a quarter point to 4.00%-4.25% on Wednesday, its second hike of 2026, and its officials' median projection now points to about 4.6% by the end of 2027, which signals more hikes ahead. Brent crude fell about 6% Friday to $84.77, its lowest settle since early August, on hopes the Iran conflict is easing; gold rebounded Friday to around $3,730 but still fell about 2% on the week, and Bitcoin hovered in the high $40,000s, roughly a third lower than a month ago.",
@@ -76,8 +76,8 @@
     ]
   },
   "helium": {
-    "headline": "North American Helium has brought Canada's largest helium field online.",
-    "summary": "The company opened Canada's largest helium purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "headline": "North American Helium brings Canada's largest helium field online.",
+    "summary": "The Stewart Valley purification facility is producing 73 million cubic feet annually. A $100 million liquefaction facility is planned for Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -111,7 +111,7 @@
       {
         "title": "REV Announces Special Dividend of MAX Power Shares to Rev Shareholders",
         "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV2lBcXNacXJkXzN6b2luUERrZGZ2cEdpaDBBSGxSbkVjZVByckw5X2pmc1ZKVlgxTEY0NDJicDRNMHFJMnU3b3BFYW5TcFBRbklLU1p0VDFpTTB2VjRqNWJlTmJMb05QQ0dsb2h4aWdBV0l3OFo2MVNUWTk2a051OEo3dDNlLUY5cjUtU3ZjbUtZaW5xX1Z6WE1SYWthenpTcEpoVHFGdFVwbjRRVnlPSG16SUlfS1hhYVk2T0x0VG45a00tZFdxMWh1aGt2Ul9mWlpiS0cyS0VqZw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWVNjM0lLTW56ZU16OGxBVDl2ekdpal9UMDB2SkxsM3dxYUVhdHkwUUVOWGhjSTRRZGZiaTAzM0pnbWRvS2RKcWFkZ0Q4RFVGV1JjdWs0cEV1MXFLeG82OTh1b1JnYml4dERWTEFTbjU2VzJkdk9Ib3VkZjZJb284VlhORUt0R3VzYWVlTURoVUZOR1BCdDliY3Z1N3RneGVTOHAxVlFfZUpMMFhJTTdTU0xLOGNoNDNEbWs1Y19aQi1zZmNa?oc=5",
         "source": "Google News: helium market"
       },
       {
@@ -135,32 +135,42 @@
     ]
   },
   "realestate": {
-    "headline": "Portland home sales plunge while prices face conflicting trends.",
-    "summary": "Sales in Portland area are expected to slow in 2027, though some reports show a 21.5% plunge. Builders are slashing prices to move inventory. Mortgage rates remain near 2026 highs despite tiny fluctuations.",
+    "headline": "The Portland housing market is balanced and leaning toward buyers with steady prices but slowing sales.",
+    "summary": "In October 2026, the median sale price was $545,000. Inventory rose to 4.3 months from 3.1 a year ago. Closed sales fell 21.5% as mortgage rates climbed to about 7.3%.",
     "sources": [
       {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX3JzSi1GM3hVdVN6UjhnWURrMlZpWWR5TENZVnI2SVZrcU5OUFNONTEtbnF3WmJsQ19aZjFVZWZsQXJMdHlGaW5jQURrSGpUckhPQ0ZVQmRRYVNhWE5BSzY4ZmZsRjJBb0tOYjlOVHNJODVHMlBpT1R4NmZGN0VBZWxhNi1JaDVMcWc?oc=5"
+        "name": "Web search: Portland housing data",
+        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
       },
       {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU1wWVZYZTlzRHV4MDVOUmk0ZEJ3bmZpajJnOFQwcmZNMEFuSXVSTXk4UlJ3UUNaOWlxTDkwcGYxd3B5aXJaYjh5TWp5UVB5Q2g2SXNGaEdNN1B2dnJ3aWdCcXV1Z2QwQkZkNUVUMVhTUVl6NEF1U2p4Zy0wRWt2aVQ3ckxrcS05QUw5VjVxcU50aWc1ZTZCXzJHSzhaUUhIUzdTYVlzTVhaRVIzenY5Y1JpZV9YX0JHbTJfaVJOQlJxVFNCRUlNR05B?oc=5"
+        "name": "Web search: Portland housing data",
+        "url": "https://www.facebook.com/61591923670695/posts/portland-metro-had-43-months-of-homes-for-sale-in-october-a-year-ago-it-was-31th/122130749445397455"
       },
       {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNXhOR0dILThaT1B3UWVtV3pZVTFGS3UtLWhPSGdDUWZkR19rNHJ2UkpjZThfS0trNTB2RVByS1k1YWRETTd2TE5NaFZSb0l2Qi1uQ3c1X2hKcEx6ZVRRVTRReHREYWVmM0ZXWEhrV3dQZklnS1ppX2xZSDRrdGp1VkVJOWNveTh3Q1dCQjNWUmUzbVFJVm5rU3FR?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00OVVfUmVaX1d1RTZlMkxoZ1g5T2pidS1rSFlxX3hmMmFXbzZabl9VV0s5OEwxVDZoVWNoM2IxQmUtZm1kYnMxTEhmb29YeTZsREFqdHQ2bnRFMHhuc0oxWDc0U0VvQWx6OTE0cG95cw?oc=5"
+        "name": "Web search: Portland housing data",
+        "url": "https://www.instagram.com/p/DfirSIYFz9N"
       }
     ],
     "by": "local model",
     "items": [
+      {
+        "title": "Mortgage rates today, Dec. 14, 2026",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YZGJIWE5sU2VfbHdpTVpsM2xlb3lFSkp3bUp3Rmx0dWxMOXV5bGpOdkk2QzBzZ3owcUlwbkhnUjU1RkZUX3NPWUhvQW5YSFdtUlliLTBYenYxUmtubHJGMUZranhERngwNDJHQ3BXRQ?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Today’s home equity loan and HELOC rates, Dec. 14, 2026",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wQVYtYW9NRnkxS1lQTHg2R0RGeERPcVlzc1RoTmJOTnhZQU9POS1oYV83clNaeUE4bzloNmhSNnhPQVZrdEU4Z2R6Z3VPTExaLXhjN1k4Y05qUjJ1SWMwc1VjMjdzZHpW?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Mortgage Digest: Last week’s rate hike and what to watch this week",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbUxWQWhYTFZ3YmZpSXBjYmVMWWZFeEFEaC1WSWtRbzg2SW01M1NPWFRFZTVqRFJpbzg3Vlh4QUFDdEhLQkFkTVZnRjkzWEJVcTBaTjNNUjd1N2NVWUU0RGlaVmVFbnlFOXZ2M25VbXdSMnBNOGRleHZDLUl3WW12YlFWQkNCdWgwZEhsVDVsS3B2OEZXdVJ5YmFLRWNJcmh1ZnBjU3dfWExXZnBmWS1CU29B?oc=5",
+        "source": "Google News: mortgage rates"
+      },
       {
         "title": "Home sales in Portland area expected to slow in 2027, while prices rise",
         "date": "2026-12-13",
@@ -168,37 +178,40 @@
         "source": "Google News: Portland housing"
       },
       {
-        "title": "Portland Home Sales Forecast to Dip in 2027 as Prices Edge Up",
-        "date": "2026-12-13",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQXVQbU1ObUVVQjhtZ29RNnM4Z1hFazRuZUUtS19JTmxNM3g1VEc4QndVb3laRUZYV1A2LWlZZ2oyMFR3YWZrVkJtUmNEV21vOThXNTBDd1FZaU9tSzBvOVh5ZzR0azJqYk9zR1dtdEx5YXlLN3Z5dEJWbGJHQ2g5NWx2RExBZjQwTi1JWTI1NFM?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
         "title": "Mortgage and refinance interest rates today, Sunday, December 13, 2026: Purchase and refinance rates down significantly from last week",
         "date": "2026-12-13",
         "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOSmVVbE9BYl9JY0oyQVpPc2pCWWt6VnNnU1FVVnRRVE1IcVdPNFZHcDR4QWVWRTBIVDVkdWk3RUxDcnJsSzhUZi1YUVlGQVhqeGhhOTNjdU5MX1lKd0xTT3dSYl9PWU9scWpHRW04aWh2Qnh0V25hVktxRmVMQjUwVmxiaW9UV1dNbVNxUWp0T2U2WjlUOWZFUS1qOWxfeFBhc213elVUUmpBSkFWS1hnUEF2blBsT2dEOHE5VUNLdFFnRlNYZWNDUWxQUTBYeElIVHVtcFRJMHdSMzNTODdXVXhWc1ZibHFoSFZ1WlAxY3lkRHJzMGlzQ1pFdG1vaHV3em1WSXdON1I2QkFkN3hVZzlKLS1aNmllQVRweGpDdjVJRGJlZXZ3cngwZ0FNYVU?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s Mortgage Rates, December 13: 30-Year Fixed Rate Down 27 Basis Points",
-        "date": "2026-12-13",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTcycXJkanBIbmVfSXFjMTJHMENqOHFvaGJOc1JqbEpwTEkxYVdVbm9BTjIxd0hBSE9VeUxzamZzVWFqd2E3WUNWelNjck9PdXhKSGp1UVd1dGR6YXVLZzdJekpJdlJuamFuVndpRUZpMlJDTXpUc19meDhoSTVMZU1qVXFLNWFZazcycA?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "The Fed Just Raised Rates. 5 Economic Reports This Week Could Shake Wall Street",
-        "date": "2026-12-13",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmlrekJOZXp3Zi1TWnNnWXN2LXh3QVgwRVJrTXJwc2pQVF9CZHdrWW13SzlFVkFpbldZZWQ2bW0tcXZqbVg5cUIxTW54cGxXYm5CNmZfZDM5SHlBS0NScjJUcEJEN3ZKa3AzNnExOEQ3ckVzbzIwZDdUQWlWV1ZDUW9lQUdIZ3dkR1lZeXpaa0tpdzVVVl9QNGYtTHl3NW1icTQ2Y1h5WmxSTGh0VHM1UUhPeDBJVVFDQjF0VHZ2SQ?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Closed sales (Portland, November)",
-        "value": "Plunge 21.5%",
-        "change": null,
+        "label": "Median sale price (Portland metro, October)",
+        "value": "$545,000",
+        "change": "+0.9% vs a year ago",
+        "source": "momentouspnw.com",
+        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+      },
+      {
+        "label": "Closed sales (Portland metro, October)",
+        "value": "21.5%",
+        "change": "-21.5%",
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+      },
+      {
+        "label": "Mortgage rate (Portland metro, October)",
+        "value": "about 7.3%",
+        "change": null,
+        "source": "momentouspnw.com",
+        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+      },
+      {
+        "label": "Days on market (Portland metro, October)",
+        "value": "67 days",
+        "change": null,
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/61591923670695/posts/portland-metro-had-43-months-of-homes-for-sale-in-october-a-year-ago-it-was-31th/122130749445397455"
       }
     ]
   }

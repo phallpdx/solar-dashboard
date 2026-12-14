@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-13",
-  "updated_at": "2026-12-13T21:47:28Z",
+  "updated": "2026-12-14",
+  "updated_at": "2026-12-14T08:27:59Z",
   "teams": {
     "blazers": {
-      "mood": "frustrated and struggling",
-      "pulse": "Fans are discouraged by three consecutive losses and poor offensive performance. Injuries to Lillard and Holiday are hurting the team.",
+      "mood": "frustrated but hopeful",
+      "pulse": "Fans are struggling with a three-game losing streak and offensive sputtering. Deni Avdija's NBA Cup honors provide a bright spot.",
       "storylines": [
-        "Lost 121-114 to Atlanta Hawks on 2026-12-13",
-        "Damian Lillard and Jrue Holiday sidelined with injuries",
-        "Team seeking a bounce-back game after recent blowouts"
+        "Three-game losing streak including loss to Hawks",
+        "Damian Lillard and Jrue Holiday sidelined by injuries",
+        "Deni Avdija named NBA Cup All-Tournament Team",
+        "Donovan Clingan extension discussions underway"
       ],
       "sources": [
         {
@@ -34,13 +35,12 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic about youth",
-      "pulse": "Fans are focused on academy success and player development. There is excitement regarding new professional contracts for homegrown talent.",
+      "mood": "Optimistic academy growth",
+      "pulse": "Fans are focused on youth development and academy success. There is excitement regarding new professional contracts for homegrown players.",
       "storylines": [
         "Timbers2 lost 1-0 to Ventura County in playoffs",
         "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to MLS NEXT All-Star Game",
-        "Preseason schedule set for February 2027"
+        "Kellen Tamblyn named to MLS NEXT All-Star Game"
       ],
       "sources": [
         {
@@ -66,9 +66,9 @@
       "pulse": "Fans are celebrating Kimi Antonelli's championship win. There is also focus on future team lineups and regulations.",
       "storylines": [
         "Kimi Antonelli and Mercedes crowned 2026 World Champions.",
-        "McLaren's Abu Dhabi Right of Review verdict delivered.",
-        "FIA approves V8 power unit framework for 2030.",
-        "Jonathan Wheatley appointed Aston Martin Team Principal."
+        "McLaren faces verdict on Abu Dhabi Right of Review.",
+        "Aston Martin appoints Jonathan Wheatley as Team Principal.",
+        "FIA approves V8 power unit framework for 2030."
       ],
       "sources": [
         {
@@ -94,12 +94,12 @@
       ]
     },
     "ducks": {
-      "mood": "Optimistic and expectant",
-      "pulse": "Fans are celebrating a top 5 recruiting class. There is excitement regarding Dante Moore's upcoming NFL Draft decision.",
+      "mood": "Optimistic and focused",
+      "pulse": "Fans are celebrating a top 5 recruiting class for 2027. Interest is high regarding Dante Moore's upcoming NFL Draft decision.",
       "storylines": [
-        "Top 5 2026-2027 recruiting class secured",
+        "Top 5 ranked 2027 defensive recruiting class",
         "Dante Moore's upcoming 2027 NFL Draft decision",
-        "A.J. Pugliano entered the portal"
+        "Poncho and Matayo named Polynesian Award finalists"
       ],
       "sources": [
         {
@@ -129,10 +129,13 @@
       ]
     },
     "niners": {
-      "mood": "Anticipatory and focused",
-      "pulse": "Fans face a virtual must-win game against the Rams to clinch the NFC West. Excitement grows over player availability and offensive line performance.",
+      "mood": "dominant but cautious",
+      "pulse": "Fans are celebrating clinching the NFC West after a 27-12 win over the Rams. Concerns exist regarding Deommodore Lenoir's knee injury.",
       "storylines": [
-        "Must-win game vs Los Angeles Rams"
+        "Clinched NFC West title",
+        "Maintained No. 1 seed in NFC",
+        "Deommodore Lenoir suffered a left knee injury",
+        "Upton Stout fined $7,501"
       ],
       "sources": [
         {

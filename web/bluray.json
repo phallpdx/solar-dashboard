@@ -1,48 +1,6 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "deals": [
-    {
-      "title": "Evil Dead Burn (4K UHD)",
-      "store": "Amazon",
-      "detail": "$12.99, roughly half the $28 list price, per Dealnews; expires Dec. 13.",
-      "ends": "2026-12-13",
-      "url": "https://www.dealnews.com/s313/Amazon/22390124.html"
-    },
-    {
-      "title": "The Cat and the Canary (4K UHD)",
-      "store": "Amazon",
-      "detail": "$17.76 per Dealnews; expires Dec. 13.",
-      "ends": "2026-12-13",
-      "url": "https://www.dealnews.com/s313/Amazon/22389333.html"
-    },
-    {
-      "title": "Avatar: Fire and Ash (4K UHD)",
-      "store": "Blu-ray.com deal listing",
-      "detail": "$24.99, 50% off, in Blu-ray.com's Dec. 7 to 13 weekly deals list.",
-      "ends": "2026-12-13",
-      "url": "https://www.blu-ray.com/news/?id=39429"
-    },
-    {
-      "title": "Harry Potter: 8-Film Collection (4K UHD)",
-      "store": "Blu-ray.com deal listing",
-      "detail": "$69.60, 61% off, in Blu-ray.com's Dec. 7 to 13 weekly deals list.",
-      "ends": "2026-12-13",
-      "url": "https://www.blu-ray.com/news/?id=39429"
-    },
-    {
-      "title": "Project Hail Mary (4K UHD)",
-      "store": "Blu-ray.com deal listing",
-      "detail": "$49.99, 47% off, in Blu-ray.com's Dec. 7 to 13 weekly deals list.",
-      "ends": "2026-12-13",
-      "url": "https://www.blu-ray.com/news/?id=39429"
-    },
-    {
-      "title": "Sergio Leone Masterworks (4K UHD)",
-      "store": "Blu-ray.com deal listing",
-      "detail": "$83.54, the top 'Best Deals' pick in Blu-ray.com's Dec. 7 to 13 weekly list.",
-      "ends": "2026-12-13",
-      "url": "https://www.blu-ray.com/news/?id=39429"
-    },
     {
       "title": "Radiance Films Black Friday Sale, extended (4K UHD and Blu-ray)",
       "store": "Radiance Films US",
@@ -114,53 +72,109 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
     },
     {
-      "title": "Arrow Video Winter Sale 2026 (4K UHD and Blu-ray)",
-      "store": "Arrow Video (US store)",
-      "detail": "Up to 50% off hundreds of titles, plus an extra 10% off sale items on orders of $90 or more. Listed picks include Robin Hood: Prince of Thieves $25 and Trick 'r Treat $25 (each $49.99 list), Falling Down Limited Edition $30 and Soylent Green Limited Edition $30. No end date is shown. Arrow also runs 2 for $60 on selected 4K UHDs.",
-      "ends": null,
-      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
-    },
-    {
-      "title": "Deep Discount Special Sale 4K",
-      "store": "Deep Discount",
-      "detail": "Ongoing 4K sale section with many discs roughly 35 to 47% off, including The Great Silence 4K $26.73 (was $49.98) and Excalibur 4K $39.15 (was $59.95). No end date is shown; prices are as indexed and can change.",
-      "ends": null,
-      "url": "https://www.deepdiscount.com/collections/special-sale-4k"
-    },
-    {
-      "title": "Logan (4K UHD + Blu-ray + Digital)",
+      "title": "Predator: Badlands",
       "store": "Amazon",
-      "detail": "$17.59, down from $30.99, per a Slickdeals post from this week.",
+      "detail": "$18.35 for 4K Ultra HD + Blu-ray + Digital",
       "ends": null,
-      "url": "https://slickdeals.net/f/20503764-logan-4k-blu-ray-digital-17-59-amazon-com"
+      "url": "https://slickdeals.net/f/20520363-predator-badlands-4k-blu-ray-digital-18-35-amazon-com"
     },
     {
-      "title": "Crawl (4K UHD + Digital)",
+      "title": "Crawl",
       "store": "Amazon",
-      "detail": "$12.73 against a $14.99 list, per a Slickdeals post from this week.",
+      "detail": "$12.75 for 4K UHD Blu-ray + Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20503917-crawl-4k-uhd-digital-12-73-amazon-com"
     },
     {
-      "title": "ParaNorman (4K UHD + Blu-ray + Digital)",
+      "title": "Logan (2017)",
       "store": "Amazon",
-      "detail": "$16.99, $3 under the $20 list, per Dealnews; includes a 4K disc, Blu-ray and digital code.",
+      "detail": "$17.60 for 4K Ultra HD + Blu-Ray + Digital",
       "ends": null,
-      "url": "https://www.dealnews.com/s313/Amazon/22477253.html"
+      "url": "https://slickdeals.net/f/20503764-logan-4k-blu-ray-digital-17-59-amazon-com"
     },
     {
-      "title": "WarGames (4K UHD + Blu-ray)",
+      "title": "The Martian - Extended Edition",
       "store": "Amazon",
-      "detail": "$14.99 against a $17 list, per a Dealnews listing from Dec. 8.",
+      "detail": "$17.60 for 4K UHD + Blu-Ray + Digital",
       "ends": null,
-      "url": "https://www.dealnews.com/s313/Amazon/22477715.html"
+      "url": "https://slickdeals.net/f/20502681-the-martian-4k-blu-ray-digital-17-59-amazon-com"
     },
     {
-      "title": "Paramount Build Your Own Christmas Movie Marathon Mix/Match (4K/HD Digital)",
-      "store": "Fanflix",
-      "detail": "3 for $10 or less; includes UHD titles",
+      "title": "Double Jeopardy (1999)",
+      "store": "Amazon",
+      "detail": "$12.50 for 4K Ultra HD + Blu-Ray + Digital",
       "ends": null,
-      "url": "https://slickdeals.net/f/20508639-fanflix-paramount-digital-holiday-titles-3-for-9"
+      "url": "https://slickdeals.net/f/20501460-double-jeopardy-4k-uhd-blu-ray-digital-code-12-50-amazon-com"
+    },
+    {
+      "title": "Hard Boiled: Deluxe Limited Edition",
+      "store": "Amazon",
+      "detail": "$34.50 (4K Ultra HD + Blu-ray)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20513058-hard-boiled-deluxe-4k-ultra-hd-limited-edition-34-49-amazon-com"
+    },
+    {
+      "title": "A Nightmare on Elm Street 7-Film Collection (1984-1994)",
+      "store": "Amazon",
+      "detail": "$52.99 (4K Ultra HD + Digital)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20495715-a-nightmare-on-elm-street-7-film-collection-4k-uhd-digital-52-99-free-shipping"
+    },
+    {
+      "title": "Alien: Covenant",
+      "store": "Best Buy",
+      "detail": "$14.99 sale on certain UHD BDs",
+      "ends": null,
+      "url": "https://forum.dvdtalk.com/blu-ray-bargains/633425-4k-ultra-hd-blu-ray-discounts-deals-15-printthread.html"
+    },
+    {
+      "title": "Kingsman: The Golden Circle",
+      "store": "Best Buy",
+      "detail": "$14.99 sale on certain UHD BDs",
+      "ends": null,
+      "url": "https://forum.dvdtalk.com/blu-ray-bargains/633425-4k-ultra-hd-blu-ray-discounts-deals-15-printthread.html"
+    },
+    {
+      "title": "War for the Planet of the Apes",
+      "store": "Best Buy",
+      "detail": "$14.99 sale on certain UHD BDs",
+      "ends": null,
+      "url": "https://forum.dvdtalk.com/blu-ray-bargains/633425-4k-ultra-hd-blu-ray-discounts-deals-15-printthread.html"
+    },
+    {
+      "title": "Gretel & Hansel - 4K Ultra HD + Blu-ray",
+      "store": "Amazon",
+      "detail": "$16.49",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Sing 2 [4K UHD] [Blu-ray]",
+      "store": "Amazon",
+      "detail": "$11.49",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Alligator - Collector's Edition 4K Ultra HD + Blu-ray",
+      "store": "Amazon",
+      "detail": "$16.49",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Horizon: An American Saga Chapter 1 (4K Ultra HD) [UHD]",
+      "store": "GRUV",
+      "detail": "$14.99",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Godzilla/Kong MV 5-Film Coll (4K Ultra HD) [UHD]",
+      "store": "Amazon",
+      "detail": "$49.99",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
     }
   ],
   "upcoming": [

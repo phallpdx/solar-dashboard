@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "shows": [
-    {
-      "artist": "MARIA MAZZOTTA",
-      "kind": "Local",
-      "date": "2026-12-13",
-      "time": "7:30 pm",
-      "venue": "Jack London Revue",
-      "price": null,
-      "what": "Performance by Maria Mazzotta.",
-      "tickets": "https://www.jacklondonrevue.com/tm-event/maria-mazzotta/",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.jacklondonrevue.com/tm-event/maria-mazzotta/"
-        }
-      ]
-    },
-    {
-      "artist": "Wyatt Button Trio",
-      "kind": "Local",
-      "date": "2026-12-13",
-      "time": "05:30 PM",
-      "venue": "The 1905",
-      "price": "$30",
-      "what": "Performing original music, holiday classics, and reimagined jazz standards.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "Sixth Annual Brown Branch Big Band Holiday Show",
       "kind": "Big band",
@@ -130,6 +98,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/cyrus-nabipoors-crescent-city-christmas-jack-london-revue-tickets/14397894?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
+      "artist": "Austin Ford Quintet Featuring Noah Myers",
+      "kind": "Local",
+      "date": "2026-12-18",
+      "time": "06:30 PM",
+      "venue": "The 1905",
+      "price": "$35",
+      "what": "Jazz trumpet player Austin Ford joined by guitarist Noah Myers.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
         }
       ]
     },
@@ -250,6 +234,22 @@
       ]
     },
     {
+      "artist": "HENRY IVIE-GARDNER",
+      "kind": "Local",
+      "date": "2027-01-08",
+      "time": "08:00 PM",
+      "venue": "Jack London Revue, Portland, OR",
+      "price": null,
+      "what": "Jazz performance at Jack London Revue.",
+      "tickets": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE",
+      "sources": [
+        {
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE"
+        }
+      ]
+    },
+    {
       "artist": "MEL BROWN B3 ORGAN GROUP",
       "kind": "Local",
       "date": "2027-01-14",
@@ -262,6 +262,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066733?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
+      "artist": "BIG G and THE FUNKY FELLAS",
+      "kind": "Local",
+      "date": "2027-01-15",
+      "time": "08:00 PM",
+      "venue": "Jack London Revue, Portland, OR",
+      "price": null,
+      "what": "Funky jazz performance.",
+      "tickets": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE",
+      "sources": [
+        {
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://www.ticketmaster.com/discover/portland-or?categoryId=KZFzniwnSyZfZ7v7nJ&classificationId=KnvZfZ7vAvE"
         }
       ]
     },
@@ -490,22 +506,6 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.jacklondonrevue.com/tm-event/quube-featuring-chad-wackerman-jimmy-haslip-alex-machacek-and-steve-hunt/"
-        }
-      ]
-    },
-    {
-      "artist": "MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays",
-      "kind": "Local",
-      "date": "2027-02-25",
-      "time": "7:00 pm",
-      "venue": "Soul'd Out Presents",
-      "price": null,
-      "what": "Organ group jazz performance.",
-      "tickets": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066783?pl=jacklondon&REFID=clientsitewp",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/15066783?pl=jacklondon&REFID=clientsitewp"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and the north coast, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -83,22 +83,6 @@
       "url": "https://portlandlivingonthecheap.com/decemberville/"
     },
     {
-      "title": "Santa visits and Christmas trees at Topaz Farm",
-      "date": "2026-11-28",
-      "ends": "2026-12-13",
-      "where": "Topaz Farm, Sauvie Island",
-      "detail": "Holiday market and Christmas trees, with free Santa visits listed for Nov. 28 to 29, Dec. 5 to 6 and Dec. 12 to 13. Community listings give slightly different Santa times, so check with the farm before going.",
-      "url": "https://ma.to/event/santa-visits-at-topaz-farm-05-dec-2026"
-    },
-    {
-      "title": "Breakfast with Santa at McMenamins",
-      "date": "2026-11-28",
-      "ends": "2026-12-13",
-      "where": "Various locations",
-      "detail": "Enjoy breakfast and photos with Santa for $36.",
-      "url": "https://pdxparent.com/series/breakfast-with-santa-at-mcmenamins/"
-    },
-    {
       "title": "Holiday Marquee & Entertainment at Bridgeport Village",
       "date": "2026-11-28",
       "ends": "2026-12-20",
@@ -123,68 +107,44 @@
       "url": "https://omsi.edu/events/the-polar-express/"
     },
     {
-      "title": "ScanFair Nordic Christmas Market",
-      "date": "2026-12-12",
-      "ends": "2026-12-13",
-      "where": "Oregon Convention Center, Portland",
-      "detail": "Nordic Northwest's 42nd Old World Nordic Christmas Market with Scandinavian food, music, dancing and family activities. The organizer lists 9 a.m. to 5 p.m.; the convention center lists slightly shorter hours, so check before going.",
-      "url": "https://www.nordicnorthwest.org/event-details/scanfair-2026-2026-12-12-09-00"
-    },
-    {
       "title": "Storytime at Washington County Libraries",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ends": null,
       "where": "Washington County",
-      "detail": "Free storytimes including Toddler Times are available.",
-      "url": "https://pdxparent.com/series/storytime-at-washington-county-libraries/"
-    },
-    {
-      "title": "ScanFair",
-      "date": "2026-12-13",
-      "ends": null,
-      "where": "Portland",
-      "detail": "A Nordic Christmas market with food, music, and family activities. Price: Free – $15.",
-      "url": "https://pdxparent.com/series/scanfair/"
+      "detail": "Various storytimes including Toddler Times are available. Free.",
+      "url": "https://pdxparent.com/event-single/storytime-at-washington-county-libraries/2026-12-14/"
     },
     {
       "title": "Winter Village at Orenco Station",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "ends": null,
       "where": "Hillsboro",
-      "detail": "Outdoor ice-skating rink with seasonal cheer and special events. Price: Not specified.",
-      "url": "https://pdxparent.com/series/winter-village-orenco-station/"
+      "detail": "An outdoor ice-skating rink with seasonal cheer and lessons. No price listed.",
+      "url": "https://pdxparent.com/event-single/winter-village-orenco-station/2026-12-14/"
     },
     {
-      "title": "Mountainside Christmas Market",
-      "date": "2026-12-13",
-      "ends": null,
-      "where": "Beaverton",
-      "detail": "Local vendor market where kids can play on the farm. Price: Free to attend.",
-      "url": "https://pdxparent.com/series/mountainside-christmas-market-2/"
-    },
-    {
-      "title": "Mike Bennett’s Dead Media Holiday Special",
-      "date": "2026-12-13",
+      "title": "Elephants Delicatessen Holiday Pop-Up Market",
+      "date": "2026-12-14",
       "ends": null,
       "where": "Portland",
-      "detail": "VHS-themed holiday pop up with lights and photo ops. Price: Free.",
-      "url": "https://pdxparent.com/series/mike-bennetts-holiday-pop-up/"
+      "detail": "Shop for ornaments, gifts, and seasonal foods at a pop-up market. Free.",
+      "url": "https://pdxparent.com/event-single/elephants-delicatessen-holiday-pop-up-market/2026-12-14/"
     },
     {
-      "title": "Christmas Trees & Santa at Topaz Farm",
-      "date": "2026-12-13",
+      "title": "Monday Mingle",
+      "date": "2026-12-14",
       "ends": null,
       "where": "Portland",
-      "detail": "Santa photos, s'mores, and farm animal visits on Sauvie Island. Price: Free admission.",
-      "url": "https://pdxparent.com/series/christmas-trees-santa-at-topaz-farm-2/"
+      "detail": "Community gathering with coffee and play equipment for littles. Free.",
+      "url": "https://pdxparent.com/event-single/monday-mingle/2026-12-14/"
     },
     {
-      "title": "ZooLights Snow Globes",
-      "date": "2026-12-13",
+      "title": "Southeast Indoor Playground",
+      "date": "2026-12-14",
       "ends": null,
-      "where": "Portland, OR",
-      "detail": "Add winter whimsy to your ZooLights experience with a cozy private Snow Globe.",
-      "url": "https://www.oregonzoo.org/snow-globe"
+      "where": "Portland",
+      "detail": "An indoor play park for toddlers with free coffee. $5 drop in.",
+      "url": "https://pdxparent.com/event-single/southeast-indoor-playground/2026-12-14/"
     }
   ]
 }

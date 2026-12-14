@@ -1,83 +1,44 @@
 {
   "updated": "2026-12-14",
-  "updated_at": "2026-12-14T08:30:31Z",
+  "updated_at": "2026-12-14T10:24:33Z",
   "analysis": {
-    "headline": "Stocks ended a rough week mixed on Friday, with the S&P 500 up 0.28% to 7,066 and the Nasdaq up 1.1% while the Dow slipped 0.3%; it is Sunday, so US stock futures don't reopen until Sunday evening.",
-    "summary": "Friday's bounce was led by chip stocks after Thursday's slide, and a sharp drop in oil eased inflation worries, though falling energy shares held the Dow back. It wasn't enough to save the week: the S&P 500 lost about 3.2%, the Dow 3.5%, the Nasdaq 2.5% and the Russell 2000 about 4.6%, as worries about how AI data centers will be financed hit Nvidia and other AI names and the Fed raised rates. The Fed lifted its target range a quarter point to 4.00%-4.25% on Wednesday, its second hike of 2026, and its officials' median projection now points to about 4.6% by the end of 2027, which signals more hikes ahead. Brent crude fell about 6% Friday to $84.77, its lowest settle since early August, on hopes the Iran conflict is easing; gold rebounded Friday to around $3,730 but still fell about 2% on the week, and Bitcoin hovered in the high $40,000s, roughly a third lower than a month ago.",
-    "drivers": [
-      "Fed hiked a quarter point to 4.00%-4.25% on Dec 9 (unanimous) and its projections point to more hikes in 2027",
-      "AI financing worries: Nscale paused a West Virginia data center while seeking funding, and Nvidia fell about 8% on the week",
-      "Oil plunged on Iran de-escalation hopes: Brent -7.5% and WTI -7.2% for the week, with WTI settling at $77.20 Friday",
-      "Congress passed a stopgap Friday night (Senate 82-14) funding the government through March 19, hours before the shutdown deadline"
-    ],
-    "watch": [
-      "Tue Dec 15: November producer prices (PPI) and the Empire State manufacturing survey, 8:30 am ET",
-      "Wed Dec 16: November retail sales, industrial production and flash PMIs",
-      "Thu Dec 17: ECB rate decision, housing starts, jobless claims and the Philly Fed survey; Micron, Oracle, Nike and Accenture report this week",
-      "Fri Dec 18: triple-witching options expiration and final University of Michigan consumer sentiment"
-    ],
+    "headline": "Global stocks rise as investors position for year-end rallies and central bank meetings.",
+    "summary": "S&P 500 and Nasdaq climbed while Dow declined slightly. Oil prices increased significantly. Gold and Bitcoin both saw declines. Investors are positioning for a year-end rally.",
     "sources": [
       {
-        "name": "Portfolio Terminal: Stock market close, December 11, 2026",
-        "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026"
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5"
       },
       {
-        "name": "CEO Economy: S&P 500 rises 0.28% Friday but posts 3.16% weekly loss",
-        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5"
       },
       {
-        "name": "Eurasia Business News: Stock market at close, December 11, 2026",
-        "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5"
       },
       {
-        "name": "USNN: Rate fears and AI-financing worries drive weekly selloff",
-        "url": "https://usnn.news/wall-street-review-rate-fears-and-ai-financing-worries-drive-weekly-selloff-in-stocks/"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeWwwN2xtbFltaEVLMldoNTdZb2wxZ3pfenotWnBKbDJJaFlNOExMdlk2TUtPdmN0dHMyZnFfc0RZUnFoWEh4djVYMHlCcDY4eF9BMktsa191T3hHeTFtekpiNTFKMy1Ec1c0UkwtbjlfcGJTWjZieFBfSnA3Wlh3STFaUnZBUm1DLXVaZFJLLWxjSzc0R1RBOGFJTXlYd3ZrLUwxVjNEeXgxVlJoczFPUFkxeTd3WFRlS3BLYlRUNEljVGpWUjZNTW45RmljSElVNE1BclR6N29zdzJZeDFtWVl4U0lmcC1aYmNmVWZ3SXBrR3pkdVJiczZmbm5OQTlvN1JQY1dZOWdNS1lLRHc?oc=5"
       },
       {
-        "name": "tastylive: The Weekly Recap",
-        "url": "https://tastylive.substack.com/p/the-weekly-recap-the-fed-hiked-and"
-      },
-      {
-        "name": "Chase: Fed raises rates 25 basis points at December meeting",
-        "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
-      },
-      {
-        "name": "Advisor Perspectives: Fed's interest rate decision, December 9, 2026",
-        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026"
-      },
-      {
-        "name": "EnergyNow: Oil prices plunge on Iran peace hopes",
-        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
-      },
-      {
-        "name": "FinanceFeeds: Oil price today, Brent $84.77 after a 7.5% weekly drop",
-        "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
-      },
-      {
-        "name": "FX Leaders: Gold rebounds to $3,730 ahead of central bank week",
-        "url": "https://www.fxleaders.com/news/2026/12/12/gold-price-forecast-xau-usd-rebounds-to-3730-ahead-of-central-bank-week/"
-      },
-      {
-        "name": "QNC News: Gold rebounds from one-week low but stays on course for weekly loss",
-        "url": "https://qncnews.com/2026/12/12/gold-rebounds-from-one-week-low-but-stays-on-course-for-weekly-loss/"
-      },
-      {
-        "name": "NPR: Senate passes stopgap bill, averting a shutdown",
-        "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
-      },
-      {
-        "name": "Schaeffer's: The week ahead, inflation data and final triple-witching of 2026",
-        "url": "https://www.schaeffersresearch.com/content/news/2026/12/10/the-week-ahead-inflation-data-final-triple-witching-of-2026"
-      },
-      {
-        "name": "TradingKey: Week ahead, November PPI and retail sales, Micron and Oracle earnings",
-        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262346788-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYW5tYjNyRURDM1pTSzl1S09pSGlvc1hkRlNBbGRFV1RMZFdWbGFtUnphM3hXN2t5S012RHhZemRtNHhLZ2RkbWlzT1J0NHlHUVBGOFhoREN6NHQxbUtwWHViT200WFBZcE5yZEJrVEJTZHA5MUpxaHIzbUQ4eGJQNXJnalJNUFREQl9UQmM0LUFsZFdPbDluTkZoOXE1VjA?oc=5"
       }
+    ],
+    "by": "local model",
+    "session": "2026-12-11",
+    "drivers": [
+      "Central bank rate decisions",
+      "AI sector sentiment"
+    ],
+    "watch": [
+      "Central bank meetings"
     ]
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The Stewart Valley purification facility is producing 73 million cubic feet annually. A $100 million liquefaction facility is planned for Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
+    "summary": "The Stewart Valley purification facility produces approximately 73 million cubic feet annually. The company plans a $100 million liquefaction facility in Swift Current. This development increases provincial output by over 40%.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -96,8 +57,12 @@
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZWdDdrVHktZnZEcENsbElIR0FJMWtaZTFXclg2eWM3M0xRMWRaVUx6cnJsLWwzdXNNR3dSR0JqZTlfakpEZ2VuZjdoTkNmQlBxaS1Sd3Z0N3JnbzFxTDg0MzVEWE5hdnhCZEJIenU5Y3BNNm5idXZLZzZPdEc5MFdMZWV0THdQdzFOMHdtMElHaUhocnZN?oc=5"
       },
       {
-        "name": "Google News: helium market",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5"
+        "name": "Web search: North American Helium",
+        "url": "https://www.linkedin.com/posts/helium-evolution_canadas-largest-helium-purification-facility-activity-7518685905176399872-Jv0x"
+      },
+      {
+        "name": "Web search: North American Helium",
+        "url": "https://nahelium.com"
       }
     ],
     "by": "local model",
@@ -111,7 +76,7 @@
       {
         "title": "REV Announces Special Dividend of MAX Power Shares to Rev Shareholders",
         "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWVNjM0lLTW56ZU16OGxBVDl2ekdpal9UMDB2SkxsM3dxYUVhdHkwUUVOWGhjSTRRZGZiaTAzM0pnbWRvS2RKcWFkZ0Q4RFVGV1JjdWs0cEV1MXFLeG82OTh1b1JnYml4dERWTEFTbjU2VzJkdk9Ib3VkZjZJb284VlhORUt0R3VzYWVlTURoVUZOR1BCdDliY3Z1N3RneGVTOHAxVlFfZUpMMFhJTTdTU0xLOGNoNDNEbWs1Y19aQi1zZmNa?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV2lBcXNacXJkXzN6b2luUERrZGZ2cEdpaDBBSGxSbkVjZVByckw5X2pmc1ZKVlgxTEY0NDJicDRNMHFJMnU3b3BFYW5TcFBRbklLU1p0VDFpTTB2VjRqNWJlTmJMb05QQ0dsb2h4aWdBV0l3OFo2MVNUWTk2a051OEo3dDNlLUY5cjUtU3ZjbUtZaW5xX1Z6WE1SYWthenpTcEpoVHFGdFVwbjRRVnlPSG16SUlfS1hhYVk2T0x0VG45a00tZFdxMWh1aGt2Ul9mWlpiS0cyS0VqZw?oc=5",
         "source": "Google News: helium market"
       },
       {
@@ -121,22 +86,22 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Helix strikes new helium and natural hydrogen in Montana",
-        "date": "2026-12-08",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1BFV2s1eVdFUFQ0NW1uTV9uOVpSYktZNnlUUUVOM0t4MEtfbFZLSzhkSGlBd25RZUQ4NFNhMWNPRGwwNGJ5d3R4aUYzWkxPT0xJa1dlYWRsNUUydUFqaHRodHdaRERMenpyQzhRVXMtejZudmN2bkc4WDAwVUhBVDRITVlBN3UyUTMwWUludEFIaVBRSHUtcEU3ZDV1eEh2bkk4UHVucw?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
         "title": "Helix Exploration Shares Rise 15% as Ollie #1 Well Flows Helium and Hydrogen",
         "date": "2026-12-07",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNVpBVHY2ckh3VkFqS2VJUGdvOHc4XzduUkY2Q2huZGVQN0pUZWNsWjA1M0k0cVk1WHd3NkhhdjBCMm9OaElaOVN3RHhxZnJpbFdPWHZ6RlRRUnoyMmhYS1JIaTZxNnVlNGx5aUVkYWdZbFhJb2RwdDhXN3JlU2k5TFVFdjhvU205eTJaWkM0UnZ3TUVYbEZCRGJFeUY1Tjc4eDBSTw?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Helium Market Size, Share & Forecast 2035",
+        "date": "2026-11-25",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RRnIxazFFSTM4ZFhaVktUaEpmMjI1bjFFd0czY0xRNzViWnduUmNlUXRvQmZ3d25MN0hGVVpEWjJqLXdCQ3FMNk93M0xBUEJkWnJjNXBlOTFtY2JVQnVSb0xKZm85ZkFhRmtCQWtrams?oc=5",
         "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
     "headline": "The Portland housing market is balanced and leaning toward buyers with steady prices but slowing sales.",
-    "summary": "In October 2026, the median sale price was $545,000. Inventory rose to 4.3 months from 3.1 a year ago. Closed sales fell 21.5% as mortgage rates climbed to about 7.3%.",
+    "summary": "In October 2026, the median sale price was $545,000. Closed sales fell 21.5% while inventory rose to 4.3 months. Mortgage rates were approximately 7.3%.",
     "sources": [
       {
         "name": "Web search: Portland housing data",
@@ -189,12 +154,26 @@
         "label": "Median sale price (Portland metro, October)",
         "value": "$545,000",
         "change": "+0.9% vs a year ago",
-        "source": "momentouspnw.com",
+        "source": "#18-20",
         "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
       },
       {
+        "label": "Homes for sale (Portland metro, October)",
+        "value": "4.3 months",
+        "change": "up from 3.1",
+        "source": "#18-20",
+        "url": "https://www.facebook.com/61591923670695/posts/portland-metro-had-43-months-of-homes-for-sale-in-october-a-year-ago-it-was-31th/122130749445397455"
+      },
+      {
+        "label": "Days on market (Portland metro, October)",
+        "value": "67 days",
+        "change": null,
+        "source": "#19-20",
+        "url": "https://www.facebook.com/61591923670695/posts/portland-metro-had-43-months-of-homes-for-sale-in-october-a-year-ago-it-was-31th/122130749445397455"
+      },
+      {
         "label": "Closed sales (Portland metro, October)",
-        "value": "21.5%",
+        "value": "fell 21.5%",
         "change": "-21.5%",
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
@@ -205,13 +184,6 @@
         "change": null,
         "source": "momentouspnw.com",
         "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
-      },
-      {
-        "label": "Days on market (Portland metro, October)",
-        "value": "67 days",
-        "change": null,
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/61591923670695/posts/portland-metro-had-43-months-of-homes-for-sale-in-october-a-year-ago-it-was-31th/122130749445397455"
       }
     ]
   }

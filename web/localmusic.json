@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "releases": [
+    {
+      "artist": "Yoke Lore",
+      "title": "HOT YOUNG DEATH",
+      "type": "Single",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "2026-12-01",
+      "why": "Releases single HOT YOUNG DEATH and announces new album.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKYXhCSVc5Yk91aHBNSVBLV2RJeUVWN3M5a1FDTmJoOHNkY0M1LWh2b0phNy1wYlBYLTVVSWE4VGV4NEZsMXZWd0lUVTlieHN4ZW04RTBqRnJPNTNhMGpOSlZndWVqMnJHWktz?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Tessa Violet",
       "title": "unnamed acoustic album",
@@ -366,22 +382,6 @@
         {
           "name": "Web search: Portland album releases",
           "url": "https://www.showdownpdx.com/tm-event/over-the-mountain-aan-album-release-show-featuring-abronia"
-        }
-      ]
-    },
-    {
-      "artist": "Cptn Over",
-      "title": "unnamed album",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Holding album release in Bend.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHFFZldEaXFQR2JXNU5DbFFqM1J6cURUVlFMcHNSOWdLR1ItVHpQMS1FbzlBcHdjN3dZR3VmMV96d2Zab1JtcW5qbnpXYUhBb0lVNXprWHd5a2ZCZ2ZWV0NGV043RDUwTWJ0Tm0xbUw0SU5LTlk3eTByd3lTN2JzU1F6MDZ2a3ItT2xueE1Mbk5tOXBJ?oc=5"
         }
       ]
     }

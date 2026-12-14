@@ -30,7 +30,7 @@
       "resort": "Mt. Hood Meadows",
       "date": "2026-12-12",
       "status": "Open",
-      "note": "Opening date is a projection.",
+      "note": "Opened Sat Dec 12 on a limited basis.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",
@@ -72,21 +72,17 @@
     },
     {
       "resort": "Mt. Hood Skibowl",
-      "date": "2026-12-18",
-      "status": "Open",
-      "note": "Opening date is a projection.",
+      "date": null,
+      "status": "Depends on snow",
+      "note": "Ski lifts still closed waiting for more snow as of Dec 13; snow tubing runs on weekend days and cosmic sessions.",
       "sources": [
         {
-          "name": "OnTheSnow Oregon projected openings",
-          "url": "https://www.onthesnow.com/oregon/projected-openings"
+          "name": "KATU: Mountain snow recap, what lifts are open",
+          "url": "https://katu.com/news/local/mountain-snow-recap-what-lifts-are-open-how-much-snow-resorts-have-received"
         },
         {
-          "name": "KGW: Skibowl opens snowtubing",
-          "url": "https://www.kgw.com/article/sports/mt-hood-skibowl-opens-snowtubing-brief-delay/283-d6191a72-8d6e-4287-9e7e-c0a18ac55371"
-        },
-        {
-          "name": "Portland Tribune: tentative openings",
-          "url": "https://portlandtribune.com/2026/11/09/mount-hood-ski-resorts-set-tentative-openings-for-respectful-season/"
+          "name": "KGW: Timberline and Meadows open this weekend",
+          "url": "https://www.kgw.com/article/news/local/timberline-mt-hood-meadows-open-this-weekend-ski-season/283-d7c0086f-3405-4774-9af3-184707665f99"
         }
       ]
     },

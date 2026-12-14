@@ -152,16 +152,24 @@
       ]
     },
     {
-      "title": "Foo Fighters Portland tickets",
+      "title": "Foo Fighters with Viagra Boys and Sprints, Providence Park (Aug 27, 2027)",
       "kind": "Tickets",
-      "action": "on sale today",
-      "starts": "2026-12-14",
-      "by": null,
-      "why": "Respect My Region",
+      "action": "General sale opened Thu Dec 10 at 10 a.m.; buy face value through the official ticket link rather than resale.",
+      "starts": "2026-12-10",
+      "by": "2027-08-27",
+      "why": "The Portland stadium date closes the U.S. leg of the Take Cover tour; the general artist presale ran Dec 9 and prices hadn't been announced in the reports found.",
       "sources": [
         {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAya3ZiOUNGNlpjOUNzc0UtUFYtR3gxM2Q2TlY3RjFYMGQ0ODdpOXMzNm5oaW56cEVyemZfbWZ3SGgyY1ZzOGFSNk10aWU1TDVWeTc4Z0xVYXJBQTdSRU9pblhNSmxla1ZLOXpGZUxxTTNHaWxkS2EtdmdaQlllZnc?oc=5"
+          "name": "KVAL: Foo Fighters returning to Providence Park next summer",
+          "url": "https://kval.com/news/entertainment/foo-fighters-returning-to-portland-rose-city-next-summer-for-show-at-providence-parktake-cover-world-tour-dave-grohl-pat-smear-oregon-"
+        },
+        {
+          "name": "Ticket News: Foo Fighters 2027 North American tour",
+          "url": "https://www.ticketnews.com/2026/12/foo-fighters-2027-north-american-tour/"
+        },
+        {
+          "name": "That Oregon Life: Foo Fighters at Providence Park, Aug 27, 2027",
+          "url": "https://thatoregonlife.com/2026/12/foo-fighters-providence-park-portland-august-27-2027/"
         }
       ]
     },

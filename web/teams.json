@@ -1,163 +1,92 @@
-{
-  "updated": "2026-12-14",
-  "updated_at": "2026-12-14T12:19:38Z",
-  "teams": {
-    "blazers": {
-      "mood": "frustrated but hopeful",
-      "pulse": "Fans are struggling with a three-game losing streak and offensive sputtering. Deni Avdija's NBA Cup honors provide a bright spot.",
-      "storylines": [
-        "Three-game losing streak including loss to Hawks",
-        "Damian Lillard and Jrue Holiday sidelined by injuries",
-        "Deni Avdija named NBA Cup All-Tournament Team",
-        "Donovan Clingan extension discussions underway"
-      ],
-      "sources": [
-        {
-          "name": "ESPN recap",
-          "url": "https://www.espn.com/nba/recap?gameId=401910097"
-        },
-        {
-          "name": "AP via ClickOnDetroit",
-          "url": "https://www.clickondetroit.com/news/2026/12/13/hawks-overcome-a-16-point-deficit-to-beat-the-trail-blazers-121-114/"
-        },
-        {
-          "name": "Field Level Media",
-          "url": "https://fieldlevelmedia.com/nba/nba-roundup-hawks-rally-for-first-win-in-portland-since-2017/"
-        },
-        {
-          "name": "Archyde",
-          "url": "https://www.archyde.com/hawks-outscore-blazers-121-114-for-portlands-third-consecutive-loss/"
-        },
-        {
-          "name": "Blazers On SI",
-          "url": "https://www.si.com/nba/trailblazers/onsi/blazers-record-third-consecutive-loss-cannot-overcome-hawks"
-        }
-      ]
-    },
-    "timbers": {
-      "mood": "Optimistic academy focus",
-      "pulse": "Fans are celebrating successful academy development and youth call-ups. There is excitement regarding new player contracts and preseason schedules.",
-      "storylines": [
-        "Timbers2 lost 1-0 to Ventura County in playoffs",
-        "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to MLS NEXT All-Star Game"
-      ],
-      "sources": [
-        {
-          "name": "Timbers.com",
-          "url": "https://www.timbers.com/news/timbers-announce-end-of-season-roster-status"
-        },
-        {
-          "name": "Stumptown Footy",
-          "url": "https://stumptown-footy.ghost.io/report-portland-timbers-and-james-pantemis-agree-to-multi-year-contract-extension/"
-        },
-        {
-          "name": "Stumptown Footy",
-          "url": "https://stumptown-footy.ghost.io/portland-timbers-2026-exit-interviews-info-reaction/"
-        },
-        {
-          "name": "KPTV",
-          "url": "https://www.kptv.com/video/2026/12/02/timbers-hold-end-of-season-press-conferences/"
-        }
-      ]
-    },
-    "f1": {
-      "mood": "Shocked and celebratory",
-      "pulse": "Fans are reacting to Kimi Antonelli's championship win. There is also shock regarding Fred Vasseur's resignation from Ferrari.",
-      "storylines": [
-        "Kimi Antonelli crowned 2026 World Champion with Mercedes",
-        "Fred Vasseur resigns as Ferrari Team Principal",
-        "McLaren sold a future 2027 car for over $9m",
-        "Stewards delivered verdict on McLaren's Abu Dhabi appeal"
-      ],
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"
-        },
-        {
-          "name": "Bleacher Report",
-          "url": "https://bleacherreport.com/articles/25541962-abu-dhabi-f1-grand-prix-2026-results-winner-standings-highlights-reaction"
-        },
-        {
-          "name": "PlanetF1",
-          "url": "https://www.planetf1.com/news/lando-norris-punishment-fia-investigation-2026-abu-dhabi-grand-prix"
-        },
-        {
-          "name": "Washington Post",
-          "url": "https://www.washingtonpost.com/sports/auto-racing/2026/12/07/f1-cars-regulations-verstappen/ec8de42e-f205-11f1-86fa-1c77a3d526b5_story.html"
-        },
-        {
-          "name": "GrandPrix247",
-          "url": "https://grandprix247.com/formula-1-news/aston-martin-formula-1-staff-quit-over-sponsorship-deal-with-israeli-military-drone-supplier"
-        }
-      ]
-    },
-    "ducks": {
-      "mood": "Optimistic and focused",
-      "pulse": "Fans are excited about top-tier recruiting success. There is anticipation regarding Dante Moore's upcoming NFL draft decision.",
-      "storylines": [
-        "Top 5 ranked 2027 defensive recruiting class",
-        "Dante Moore's upcoming 2027 NFL Draft decision",
-        "Poncho and Matayo named Polynesian Award finalists"
-      ],
-      "sources": [
-        {
-          "name": "GoDucks.com",
-          "url": "https://goducks.com/news/2026/12/6/football-ducks-to-face-houston-in-valero-alamo-bowl"
-        },
-        {
-          "name": "Valero Alamo Bowl",
-          "url": "https://www.alamobowl.com/18-houston-to-face-17-oregon-in-2026-valero-alamo-bowl/"
-        },
-        {
-          "name": "FishDuck",
-          "url": "https://fishduck.com/2026/12/oregon-draws-no-18-houston-in-alamo-bowl-its-first-non-playoff-bowl-since-2023/"
-        },
-        {
-          "name": "Daily Emerald",
-          "url": "https://dailyemerald.com/196100/sports/oregons-dan-lanning-reflects-on-alamo-bowl-selection-chip-kelly-hire/"
-        },
-        {
-          "name": "Particle",
-          "url": "https://particle.news/story/dante-moore-remains-undecided-as-he-weighs-return-to-college"
-        },
-        {
-          "name": "Ducks On SI",
-          "url": "https://www.si.com/college/oregon/football/six-oregon-ducks-most-prove-alamo-bowl-dylan-raiola"
-        }
-      ]
-    },
-    "niners": {
-      "mood": "celebratory and dominant",
-      "pulse": "Fans are ecstatic after clinching the NFC West and maintaining the top seed. There is concern regarding Deommodore Lenoir's knee injury.",
-      "storylines": [
-        "Clinched NFC West title",
-        "Maintained No. 1 NFC seed",
-        "Beat Rams 27-12"
-      ],
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/49ers-can-clinch-nfc-west-title-with-win-over-rams/"
-        },
-        {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/49ers-clinch-nfc-west-playoff-120336111.html"
-        },
-        {
-          "name": "49ers Webzone",
-          "url": "https://www.49erswebzone.com/articles/206067-49ers-final-injury-report-questionable/"
-        },
-        {
-          "name": "Rams.com",
-          "url": "https://www.therams.com/news/rams-injury-report-week-14-2026-at-49ers-myles-garrett-josh-wallace-coleman-shelton"
-        },
-        {
-          "name": "Goal.com",
-          "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-san-francisco-49ers-v-los-angeles-rams/bltdf3bd170e789e26f"
-        }
-      ]
-    }
+{"updated": "2026-12-14", "updated_at": "2026-12-14T13:11:09Z", "teams": {
+  "blazers": {
+    "mood": "Frustrated",
+    "pulse": "Portland blew a 16-point lead and lost 121-114 to the Hawks on Saturday, its third straight loss and four of the last five. The bench got outscored 54-25 and even the beat coverage admits morale is down, though Deni Avdija's NBA Cup honor gives fans something to smile about.",
+    "storylines": [
+      "Hawks rallied from 16 down to win 121-114 at Moda; Avdija had 25 points and 10 assists, Blazers now 15-10",
+      "Avdija made the NBA Cup All-Tournament Team (tied with Stephon Castle for the last spot) after averaging 27.6 points in Cup games",
+      "Ja Morant's frustrated moment during the loss is getting attention",
+      "Lillard (right calf) has been in and out, and Holiday sat with left shoulder soreness",
+      "Next up: the Denver Nuggets"
+    ],
+    "sources": [
+      {"name": "OPB (AP recap)", "url": "https://www.opb.org/article/2026/12/13/hawks-overcome-a-16-point-deficit-to-beat-the-trail-blazers-121-114/"},
+      {"name": "Blazer's Edge", "url": "https://www.blazersedge.com/gameday-coverage/119696/portland-trail-blazers-atlanta-hawks-final-score-boxscore-stats-scoot-henderson-alexander-walker"},
+      {"name": "Blazers On SI", "url": "https://www.si.com/nba/trailblazers/onsi/3-winners-and-losers-from-blazers-defeat-vs-hawks"},
+      {"name": "NBA.com Blazers", "url": "https://www.nba.com/blazers/news/deni-avdija-named-to-emirates-nba-cup-2026-all-tournament-team"},
+      {"name": "Yahoo Sports", "url": "https://sports.yahoo.com/nba/articles/trail-blazers-star-ja-morant-025318657.html"},
+      {"name": "Blazer's Edge", "url": "https://www.blazersedge.com/trail-blazers-injury-report/119533/portland-trail-blazers-nba-injury-report-dallas-mavericks-damian-lillard-jrue-holiday-out-yang-hansen"}
+    ]
+  },
+  "timbers": {
+    "mood": "Offseason mode",
+    "pulse": "It's roster-shuffle season after a first-round playoff sweep by FC Dallas. The big news is that goalkeeper James Pantemis is reportedly locking in a long-term deal, while longtime defender Zac McGraw retired. Rival Vancouver plays New England in MLS Cup, which Timbers fans will love to hate.",
+    "storylines": [
+      "Pantemis finalizing a long-term extension, per Tom Bogert (reported around $800K a year, not yet official)",
+      "Zac McGraw retires after seven MLS seasons in Portland",
+      "Kamal Miller's option declined and Aravena's purchase option passed on; Antony and Finn Surman had options picked up",
+      "Whitecaps face the Revolution in MLS Cup"
+    ],
+    "sources": [
+      {"name": "Stumptown Footy", "url": "https://stumptown-footy.ghost.io/report-portland-timbers-and-james-pantemis-agree-to-multi-year-contract-extension/"},
+      {"name": "Waking The Red", "url": "https://wakingthered.com/2026/12/12/27865/canada-goalkeeper-james-pantemis-finalizing-long-term-contract-extension-with-portland-timbers-bogert/"},
+      {"name": "Waking The Red", "url": "https://wakingthered.com/2026/12/13/27875/portland-timbers-canadian-defender-zac-mcgraw-retires"},
+      {"name": "Yahoo Sports", "url": "https://sports.yahoo.com/soccer/articles/portland-timbers-roster-pantemis-talks-124000188.html"},
+      {"name": "Waking The Red", "url": "https://wakingthered.com/2026/12/13/27863/new-england-revolution-dominate-charlotte-in-east-final-will-play-vancouver-whitecaps-in-mls-cup"}
+    ]
+  },
+  "f1": {
+    "mood": "Stunned",
+    "pulse": "The season is over with Kimi Antonelli as champion, but the off-season just got loud: Fred Vasseur quit as Ferrari team principal today, effective immediately. McLaren also lost its fight to undo Lando Norris's Abu Dhabi penalty, so Red Bull keeps third by a single point.",
+    "storylines": [
+      "Vasseur resigns from Ferrari citing personal reasons; CEO Benedetto Vigna steps in on an interim basis",
+      "Stewards rejected McLaren's review of Norris's 5-second penalty; Red Bull 485, McLaren 484, and it's final",
+      "Verstappen won the Abu Dhabi finale, passing Piastri late, with champion Antonelli third",
+      "Antonelli finished on 442 points with 10 wins, 101 clear of Verstappen"
+    ],
+    "sources": [
+      {"name": "ESPN", "url": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton"},
+      {"name": "The Race", "url": "https://www.the-race.com/formula-1/vasseur-resigns-as-ferrari-team-principal/"},
+      {"name": "The Race", "url": "https://www.the-race.com/formula-1/mclarens-bid-to-overturn-norriss-penalty-fails/"},
+      {"name": "ESPN", "url": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull"},
+      {"name": "RaceFans", "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/"},
+      {"name": "Formula1.com", "url": "https://www.formula1.com/en/latest/article/abu-dhabi-lowdown-all-the-key-moments-as-verstappen-seals-sublime-victory-and-mclaren-lose-teams-p3.7CvenqkACoQ1P8XXZoxWhE"}
+    ]
+  },
+  "ducks": {
+    "mood": "Mixed",
+    "pulse": "After an 8-4 year and no playoff spot, fans are looking ahead more than back. Chip Kelly coming home as offensive coordinator has people buzzing, and everyone's waiting on Dante Moore's draft decision, with ESPN's Pete Thamel saying he's now seriously considering another college season.",
+    "storylines": [
+      "Next game: Alamo Bowl vs. No. 18 Houston, Tuesday Dec. 29, 6:00 PM PT on ESPN",
+      "Chip Kelly returns as offensive coordinator under Dan Lanning",
+      "Dante Moore says he hasn't decided; Thamel reported (Dec. 12) he's seriously weighing a return. Deadline is Jan. 13",
+      "First non-playoff bowl since 2023 after a home loss to Washington to end the season"
+    ],
+    "sources": [
+      {"name": "GoDucks.com", "url": "https://goducks.com/news/2026/12/6/football-ducks-to-face-houston-in-valero-alamo-bowl"},
+      {"name": "Valero Alamo Bowl", "url": "https://www.alamobowl.com/18-houston-to-face-17-oregon-in-2026-valero-alamo-bowl/"},
+      {"name": "ESPN", "url": "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator"},
+      {"name": "Covers", "url": "https://www.covers.com/ncaaf/exclusive-interview-dante-moore-talks-nfl-decision-chip-kelly-121026"},
+      {"name": "Yahoo Sports", "url": "https://sports.yahoo.com/nfl/articles/oregon-qb-dante-moore-speaks-135421123.html"},
+      {"name": "FishDuck", "url": "https://fishduck.com/2026/12/oregon-draws-no-18-houston-in-alamo-bowl-its-first-non-playoff-bowl-since-2023/"}
+    ]
+  },
+  "niners": {
+    "mood": "Fired up",
+    "pulse": "The Niners stomped the Rams 27-12 Sunday night to clinch the NFC West with four weeks to go, and they're the first team in the league to lock up a playoff spot. At 12-1 the focus is the NFC's top seed, with one worry: cornerback Deommodore Lenoir's knee.",
+    "storylines": [
+      "Next game: at the Chargers, Thursday Dec. 17, 5:15 PM PT on Prime Video",
+      "Beat the Rams 27-12; Purdy threw two TDs and the defense picked off Stafford twice",
+      "Clinched the NFC West at 12-1, now chasing the No. 1 seed",
+      "Shanahan says there's 'some concern' Lenoir has an MCL sprain; imaging pending"
+    ],
+    "sources": [
+      {"name": "News4Jax (AP recap)", "url": "https://www.news4jax.com/sports/2026/12/14/the-49ers-clinch-the-nfc-west-with-a-27-12-victory-over-the-rams/"},
+      {"name": "ABC7 San Francisco", "url": "https://abc7news.com/post/san-francisco-49ers-play-los-angeles-rams-levis-stadium-santa-clara/20158391/"},
+      {"name": "Niners Nation", "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167205/there-is-concern-about-deommodore-lenoirs-potential-injury"},
+      {"name": "NBC Sports", "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/shanahan-some-concern-lenoir-has-mcl-sprain"},
+      {"name": "SI", "url": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"},
+      {"name": "NFL Schedule", "url": "https://www.nfl-schedule.com/games/san-francisco-49ers-at-los-angeles-chargers-2026-week-15"}
+    ]
   }
-}
+}}

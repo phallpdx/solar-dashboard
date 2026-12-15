@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-15",
-  "updated_at": "2026-12-15T12:17:53Z",
+  "updated_at": "2026-12-15T13:09:25Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and uncertain",
@@ -107,11 +107,12 @@
     },
     "ducks": {
       "mood": "Optimistic yet mixed",
-      "pulse": "Fans focus on recruiting and NFL prospects. Recent losses in basketball and volleyball add tension.",
+      "pulse": "Fans are mostly talking recruiting and NFL futures while the No. 17 Ducks (8-4) get ready for No. 18 Houston (9-3) in the Alamo Bowl. Dante Moore's NFL-or-return decision and Chip Kelly's return as offensive coordinator are the big talking points.",
       "storylines": [
-        "Top 5 defensive recruiting class for 2027",
-        "Dante Moore considering return to college",
-        "Upcoming season kickoff against Washington"
+        "Next game: Alamo Bowl vs Houston, Tue Dec 29, 6:00 PM PT, ESPN (Alamodome, San Antonio)",
+        "Oregon's first non-playoff bowl since 2023",
+        "Chip Kelly returning as offensive coordinator",
+        "Dante Moore weighing the NFL draft vs another year"
       ],
       "sources": [
         {
@@ -146,7 +147,7 @@
       "storylines": [
         "Clinched NFC West division title",
         "Beat Rams 27-12 to secure division",
-        "Next game vs Chargers on Thursday night",
+        "Next game: at Chargers, Thu Dec 17, 5:15 PM PT, Prime Video only (SoFi Stadium)",
         "Mike Evans and Deommodore Lenoir on injury report"
       ],
       "sources": [
@@ -167,12 +168,12 @@
           "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/shanahan-some-concern-lenoir-has-mcl-sprain"
         },
         {
-          "name": "SI",
-          "url": "https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026"
-        },
-        {
           "name": "NFL Schedule",
           "url": "https://www.nfl-schedule.com/games/san-francisco-49ers-at-los-angeles-chargers-2026-week-15"
+        },
+        {
+          "name": "49ers.com schedule",
+          "url": "https://www.49ers.com/schedule/"
         }
       ]
     }

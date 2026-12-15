@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-15",
-  "updated_at": "2026-12-15T08:35:32Z",
+  "updated_at": "2026-12-15T10:19:41Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and uncertain",
-      "pulse": "Fans are frustrated by a three-game losing streak and poor offensive production. Uncertainty surrounds ownership decisions and arena financing negotiations.",
+      "pulse": "Fans are frustrated by a three-game losing streak and poor offensive production. Uncertainty grows due to ownership disputes regarding Moda Center financing.",
       "storylines": [
         "Damian Lillard is doubtful for the Nuggets game.",
         "Team is on a three-game skid.",
-        "Deni Avdija named to NBA Cup All-Tournament Team.",
+        "Deni Avdija named NBA Cup All-Tournament Team.",
         "Negotiations continue over Moda Center renovation funding."
       ],
       "sources": [
@@ -39,12 +39,12 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic academy focus",
-      "pulse": "Fans are celebrating Timbers2's record-breaking campaign and academy successes. There is excitement regarding new homegrown player contracts.",
+      "mood": "Optimistic academy growth",
+      "pulse": "Fans are celebrating successful academy development and youth call-ups. There is excitement regarding new player contracts and preseason schedules.",
       "storylines": [
         "Timbers2 lost 1-0 to Ventura County in playoffs",
         "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to MLS NEXT All-Star Game"
+        "Preseason schedule set for February 2027"
       ],
       "sources": [
         {
@@ -70,12 +70,12 @@
       ]
     },
     "f1": {
-      "mood": "Mixed, reflective",
+      "mood": "Reflective and uncertain",
       "pulse": "Fans are celebrating Kimi Antonelli's historic championship win. Fred Vasseur's resignation from Ferrari has caused shock.",
       "storylines": [
-        "Kimi Antonelli and Mercedes won the 2026 World Championship.",
-        "Fred Vasseur resigned as Ferrari Team Principal.",
-        "Five teams identified as potential 2027 title winners."
+        "Kimi Antonelli is the 2026 World Champion",
+        "Fred Vasseur resigned as Ferrari Team Principal",
+        "Mercedes won the 2026 title"
       ],
       "sources": [
         {
@@ -105,12 +105,12 @@
       ]
     },
     "ducks": {
-      "mood": "Mixed and expectant",
-      "pulse": "Fans are reacting to recent losses in volleyball and basketball. Interest is high regarding football recruiting and NFL decisions.",
+      "mood": "Optimistic yet mixed",
+      "pulse": "Fans are focused on recruiting and NFL prospects. Recent losses in basketball and volleyball add tension.",
       "storylines": [
-        "Dante Moore considering NFL return",
-        "Top 5 defensive recruiting class preview",
-        "24 players named Academic All-Big Ten"
+        "Top 5 defensive recruiting class for 2027",
+        "Dante Moore considering return to college",
+        "Upcoming pivotal season game against Washington"
       ],
       "sources": [
         {
@@ -140,12 +140,13 @@
       ]
     },
     "niners": {
-      "mood": "unstoppable and confident",
-      "pulse": "Fans are celebrating clinching the NFC West after a dominant win over the Rams. There is excitement regarding offensive momentum despite injury concerns.",
+      "mood": "unstoppable winning machine",
+      "pulse": "Fans are celebrating after clinching the NFC West title with a dominant win over the Rams. High confidence exists in the offense's momentum and efficiency.",
       "storylines": [
-        "Clinched NFC West with 27-12 win over Rams",
-        "Next game against Chargers on Thursday night",
-        "Mike Evans (achilles) and Deommodore Lenoir listed on injury report"
+        "Clinched NFC West division title",
+        "Beat Rams 27-12 to secure division",
+        "Next game vs Chargers on Thursday night",
+        "Mike Evans and Deommodore Lenoir on injury report"
       ],
       "sources": [
         {

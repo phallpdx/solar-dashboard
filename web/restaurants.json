@@ -2,6 +2,23 @@
   "updated": "2026-12-15",
   "restaurants": [
     {
+      "name": "Fresh Love Salad, Pizza, Cobra Dogs, and More",
+      "neighborhood": "Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Small bites including salad, pizza, and cobra dogs.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSG5LczRhWGR6dTJaeDhPZ3hPemFIeUxvZWQzSU1yVUtLQTBCU290dmN4bUk2QlJ2VW52NlJUbEg1LVBHVHpEWHBDTnZCeXlKd080Rk96ZHJhMlQ0X0pyVktRdVVhODFQaU5xRzF0QTR6Z3RQQXJ3VERYZndWZXlKNEJYVk94LUdsdm9UQnRjNUkzZDhuakdPa1BoU3A0Wlplc1ZxSlNYWkg?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Sizzle & Shio at StormBreaker Brewing Mississippi",
       "neighborhood": "Mississippi",
       "cuisine": "",

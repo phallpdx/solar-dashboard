@@ -21,25 +21,6 @@
       ]
     },
     {
-      "name": "Sno'd In Winter IPA",
-      "maker": "Bend Brewing Company (Bend)",
-      "kind": "Seasonal",
-      "what": "Bend Brewing's winter IPA is back for the season in four-packs of 16-ounce cans, available from December 1 while supplies last.",
-      "where_to_buy": [
-        {
-          "store": "Newport Avenue Market (Bend)",
-          "url": "https://newportavemarket.com/bend-brewing-snod-in-winter-ipa"
-        }
-      ],
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "name": "Newport Avenue Market: Bend Brewing Sno'd In Winter IPA",
-          "url": "https://newportavemarket.com/bend-brewing-snod-in-winter-ipa"
-        }
-      ]
-    },
-    {
       "name": "Winter seasonals: Pecan Praline Stout, White Chocolate Vanilla Imperial Blonde Ale and zero-proof Butterscotch Soda",
       "maker": "Public Coast Brewing Co. (Cannon Beach)",
       "kind": "Seasonal",
@@ -59,6 +40,39 @@
         {
           "name": "Totally the Bomb: Public Coast winter drinks, explained",
           "url": "https://totallythebomb.com/public-coast-winter-drinks/"
+        }
+      ]
+    },
+    {
+      "name": "Wildwood",
+      "maker": "Laika",
+      "kind": "Award",
+      "what": "Golden Globe nominations for best animated picture and original song",
+      "where_to_buy": [],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "Portland's own 'Wildwood' has already scored 6 award nominations — and you can watch it at home now",
+          "url": "https://www.oregonlive.com/entertainment/2026/12/portlands-wildwood-film-now-streaming-as-award-nominations-roll-in.html"
+        }
+      ]
+    },
+    {
+      "name": "Sno'd In Winter IPA",
+      "maker": "Bend Brewing Company (Bend)",
+      "kind": "Seasonal",
+      "what": "Bend Brewing's winter IPA is back for the season in four-packs of 16-ounce cans, available from December 1 while supplies last.",
+      "where_to_buy": [
+        {
+          "store": "Newport Avenue Market (Bend)",
+          "url": "https://newportavemarket.com/bend-brewing-snod-in-winter-ipa"
+        }
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Newport Avenue Market: Bend Brewing Sno'd In Winter IPA",
+          "url": "https://newportavemarket.com/bend-brewing-snod-in-winter-ipa"
         }
       ]
     },

@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-15",
-  "updated_at": "2026-12-15T10:19:41Z",
+  "updated_at": "2026-12-15T12:17:53Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and uncertain",
-      "pulse": "Fans are frustrated by a three-game losing streak and poor offensive production. Uncertainty grows due to ownership disputes regarding Moda Center financing.",
+      "pulse": "Fans are frustrated by a three-game losing streak and poor offensive production. Uncertainty grows due to ownership disputes and arena financing negotiations.",
       "storylines": [
         "Damian Lillard is doubtful for the Nuggets game.",
         "Team is on a three-game skid.",
         "Deni Avdija named NBA Cup All-Tournament Team.",
-        "Negotiations continue over Moda Center renovation funding."
+        "Moda Center financing deadline extended."
       ],
       "sources": [
         {
@@ -44,7 +44,7 @@
       "storylines": [
         "Timbers2 lost 1-0 to Ventura County in playoffs",
         "Eric Izoita signed first-team contract",
-        "Preseason schedule set for February 2027"
+        "Kellen Tamblyn named to MLS NEXT All-Star Game"
       ],
       "sources": [
         {
@@ -70,12 +70,13 @@
       ]
     },
     "f1": {
-      "mood": "Reflective and uncertain",
+      "mood": "Mixed, reflective",
       "pulse": "Fans are celebrating Kimi Antonelli's historic championship win. Fred Vasseur's resignation from Ferrari has caused shock.",
       "storylines": [
-        "Kimi Antonelli is the 2026 World Champion",
-        "Fred Vasseur resigned as Ferrari Team Principal",
-        "Mercedes won the 2026 title"
+        "Kimi Antonelli and Mercedes won the 2026 World Championship.",
+        "Fred Vasseur resigned as Ferrari Team Principal.",
+        "Debate over Ferrari's next leadership steps.",
+        "Predictions for the 2027 constructors championship."
       ],
       "sources": [
         {
@@ -106,11 +107,11 @@
     },
     "ducks": {
       "mood": "Optimistic yet mixed",
-      "pulse": "Fans are focused on recruiting and NFL prospects. Recent losses in basketball and volleyball add tension.",
+      "pulse": "Fans focus on recruiting and NFL prospects. Recent losses in basketball and volleyball add tension.",
       "storylines": [
         "Top 5 defensive recruiting class for 2027",
         "Dante Moore considering return to college",
-        "Upcoming pivotal season game against Washington"
+        "Upcoming season kickoff against Washington"
       ],
       "sources": [
         {
@@ -140,8 +141,8 @@
       ]
     },
     "niners": {
-      "mood": "unstoppable winning machine",
-      "pulse": "Fans are celebrating after clinching the NFC West title with a dominant win over the Rams. High confidence exists in the offense's momentum and efficiency.",
+      "mood": "unstoppable vibe",
+      "pulse": "Fans are celebrating after clinching the NFC West title with a 27-12 win over the Rams. High confidence follows an impressive offensive performance.",
       "storylines": [
         "Clinched NFC West division title",
         "Beat Rams 27-12 to secure division",

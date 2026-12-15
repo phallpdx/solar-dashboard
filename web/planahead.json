@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -122,6 +122,28 @@
       ]
     },
     {
+      "title": "Foo Fighters with Viagra Boys and Sprints, Providence Park (Aug 27, 2027)",
+      "kind": "Tickets",
+      "action": "General sale opened Thu Dec 10 at 10 a.m.; buy face value through the official ticket link rather than resale.",
+      "starts": "2026-12-10",
+      "by": "2027-08-27",
+      "why": "The Portland stadium date closes the U.S. leg of the Take Cover tour; the general artist presale ran Dec 9 and prices hadn't been announced in the reports found.",
+      "sources": [
+        {
+          "name": "KVAL: Foo Fighters returning to Providence Park next summer",
+          "url": "https://kval.com/news/entertainment/foo-fighters-returning-to-portland-rose-city-next-summer-for-show-at-providence-parktake-cover-world-tour-dave-grohl-pat-smear-oregon-"
+        },
+        {
+          "name": "Ticket News: Foo Fighters 2027 North American tour",
+          "url": "https://www.ticketnews.com/2026/12/foo-fighters-2027-north-american-tour/"
+        },
+        {
+          "name": "That Oregon Life: Foo Fighters at Providence Park, Aug 27, 2027",
+          "url": "https://thatoregonlife.com/2026/12/foo-fighters-providence-park-portland-august-27-2027/"
+        }
+      ]
+    },
+    {
       "title": "Jack White (Apr 27-28) and The Shins (Apr 29), new Stumptown Music Hall",
       "kind": "Tickets",
       "action": "General sale opened Fri Dec 11 on AXS; buy face value there for the opening-week shows rather than resale.",
@@ -152,24 +174,16 @@
       ]
     },
     {
-      "title": "Foo Fighters with Viagra Boys and Sprints, Providence Park (Aug 27, 2027)",
+      "title": "Ella Langley 2027 Dandelion Tour",
       "kind": "Tickets",
-      "action": "General sale opened Thu Dec 10 at 10 a.m.; buy face value through the official ticket link rather than resale.",
-      "starts": "2026-12-10",
-      "by": "2027-08-27",
-      "why": "The Portland stadium date closes the U.S. leg of the Take Cover tour; the general artist presale ran Dec 9 and prices hadn't been announced in the reports found.",
+      "action": "buy tickets online",
+      "starts": "2026-12-15",
+      "by": null,
+      "why": "Sold out quickly",
       "sources": [
         {
-          "name": "KVAL: Foo Fighters returning to Providence Park next summer",
-          "url": "https://kval.com/news/entertainment/foo-fighters-returning-to-portland-rose-city-next-summer-for-show-at-providence-parktake-cover-world-tour-dave-grohl-pat-smear-oregon-"
-        },
-        {
-          "name": "Ticket News: Foo Fighters 2027 North American tour",
-          "url": "https://www.ticketnews.com/2026/12/foo-fighters-2027-north-american-tour/"
-        },
-        {
-          "name": "That Oregon Life: Foo Fighters at Providence Park, Aug 27, 2027",
-          "url": "https://thatoregonlife.com/2026/12/foo-fighters-providence-park-portland-august-27-2027/"
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS0JUa29OY2luMUh1blktWkJxU1lhUl9udmo0OG5vemxVWm4zVXJVNWdqUjFSVFVqVkxfY0VONWNnRzladWJqRlplN1N1QWhSdDhET0RPT0hDVkVQV3d1RTBDeTEyV29TekhfSV94ZXZfSklsTVlmUFpUVmlJYmpyM1c4VWlaVC1fNlZETl9zcW1GcHpJX2pTV0pERk1GbHppdE1LeFd1Y3EzLW4wU0E0MFA3MnlDRzJnQzNLZG9CTV8?oc=5"
         }
       ]
     },

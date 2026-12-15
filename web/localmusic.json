@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "releases": [
+    {
+      "artist": "Windhand",
+      "title": "First new album in nine years",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Preparing first new album in nine years.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU3dLRF9MV1hab0IxWGJOalFSMFhhNExRQlZydTU1c3dPaEdVQV9lRS1fYjA1ZDdRek8wSWFBbmJyeFlPelV5QVhDR2NmbEFFNktlei1LMTlHNXdETi1pQWtKX1RoUVZYcHMwd2hISU1BQ1lPV1FTZFhNVjVOMW1PaVJsRmozQzhBdmN1YWJEN08yRjloU0U4Q1VBdHVOUGt5aWFsQnJqUGxKanlyWVpld1A1UE5xYmRhYk1PWkVtRHlVdnpJa3J2NFJVX3l4dlVIZkxIV3pEQ1VReDQ?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Yoke Lore",
       "title": "HOT YOUNG DEATH",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbG1rNHByOWlaelJzMS0wZWNSVldKUDZRM1RvLTB1WksySEhuT1pYUnRnOU41YmItSm03eUpFdll2S1FNVFlzSjZKQVUzb01IODcxdHY1bmtqNGZIOU5VNWdPRWYtQUl4YjlNdWZyQzhOV3pnYlV6Y3RYTWVoVDdibVBQbms0RmRFRnU5TkdldGRVNUt2ek1kaUtYQUxUR2VtMU5IcjJHVEp1NzM3QWFTNkRXRjk5dU45NHhzQkFFSms0Zzk0clZtcGFTY0hWQ01nRFY0TGJDdDdPSWh2NXBNaTdVbnBMdHpHdGZLNEhhbGc?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Aan",
-      "title": "Over The Mountain",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "An album release show featuring Abronia and Old Unconscious.",
-      "links": [
-        {
-          "name": "Web search: Portland album releases",
-          "url": "https://www.showdownpdx.com/tm-event/over-the-mountain-aan-album-release-show-featuring-abronia"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "season": {
-    "summary": "A strong-to-very strong El Niño is likely through January-March 2027 with over an 81% chance. The next update is scheduled for 2027-01-14. Stronger El Niño events increase the chances of experiencing its associated impacts.",
+    "summary": "A strong-to-very strong El Niño is likely through January-March 2027. A very strong peak is expected in the next month or two. The next update is scheduled for 2027-01-14. Stronger El Niño increases chances of experiencing impacts consistent with El Niño.",
     "sources": [
       {
         "name": "NOAA CPC ENSO diagnostic discussion",
@@ -30,7 +30,7 @@
       "resort": "Mt. Hood Meadows",
       "date": "2026-12-12",
       "status": "Open",
-      "note": "Opened Sat Dec 12.",
+      "note": "Opening date is a projection.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",
@@ -54,8 +54,12 @@
       "resort": "Timberline",
       "date": "2026-12-12",
       "status": "Open",
-      "note": "Opened Sat Dec 12 on Pucci and Bruno's, 9 a.m. to 4 p.m., with limited terrain.",
+      "note": "Opening date is a projection.",
       "sources": [
+        {
+          "name": "OnTheSnow Oregon projected openings",
+          "url": "https://www.onthesnow.com/oregon/projected-openings"
+        },
         {
           "name": "KGW: Timberline and Meadows open this weekend",
           "url": "https://www.kgw.com/article/news/local/timberline-mt-hood-meadows-open-this-weekend-ski-season/283-d7c0086f-3405-4774-9af3-184707665f99"
@@ -72,10 +76,14 @@
     },
     {
       "resort": "Mt. Hood Skibowl",
-      "date": null,
-      "status": "Depends on snow",
-      "note": "Ski lifts still closed waiting for more snow as of Dec 13; snow tubing runs on weekend days and cosmic sessions.",
+      "date": "2026-12-18",
+      "status": "Open",
+      "note": "Opening date is a projection.",
       "sources": [
+        {
+          "name": "OnTheSnow Oregon projected openings",
+          "url": "https://www.onthesnow.com/oregon/projected-openings"
+        },
         {
           "name": "KATU: Mountain snow recap, what lifts are open",
           "url": "https://katu.com/news/local/mountain-snow-recap-what-lifts-are-open-how-much-snow-resorts-have-received"

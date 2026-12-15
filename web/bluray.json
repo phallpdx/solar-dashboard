@@ -1,54 +1,12 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "deals": [
-    {
-      "title": "Criterion Collection Holiday Sale: 30% off (4K UHD and Blu-ray)",
-      "store": "Criterion",
-      "detail": "Criterion's shop says 30% off through Dec. 25, preorders included. 4K examples at the sale price: Killers of the Flower Moon 4K+BD $34.96, Le samouraï 4K+BD $34.96, Hud 4K+BD $34.96, His Girl Friday 4K+BD $41.96, Nightmare Alley 4K+BD $41.96 (list $49.95 to $59.95).",
-      "ends": "2026-12-25",
-      "url": "https://www.criterion.com/shop/collection/498-4k-discs"
-    },
-    {
-      "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
-      "store": "Kino Lorber",
-      "detail": "About 700 titles on sale, with many 4K UHD discs around $17 to $19: Airport 4K $17.99, The Apartment 4K $17.99, Serpico 4K $17.99, Sea of Love 4K $17.99, and Airport: The Complete 4-Film Collection 4K $59.99. Free US shipping on $60+. The Dec. 22 end date comes from a Kino staff post on the Blu-ray.com forum.",
-      "ends": "2026-12-22",
-      "url": "https://kinolorber.com/collection/winter-wonderland-sale-2026"
-    },
-    {
-      "title": "Arrow Video Winter Sale 2026 (4K UHD and Blu-ray)",
-      "store": "Arrow Video US",
-      "detail": "Up to 50% off hundreds of 4K and Blu-ray titles, plus an extra 10% off the basket over $90. 4K examples: The Bird with the Crystal Plumage 4K $25 (RRP $49.95), Cruising 4K $25 (RRP $49.99), Jackie Chan's Breakout Hits 4K limited set $130 (RRP $219.99). A separate 2 for $60 4K UHD offer also runs. No end date shown.",
-      "ends": null,
-      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
-    },
     {
       "title": "Radiance Films Black Friday Sale, extended (4K UHD and Blu-ray)",
       "store": "Radiance Films US",
       "detail": "Radiance's sale runs to Dec. 15 on most titles (some ended Dec. 9), free US shipping on $75+. 4K examples: Miami Blues Limited Edition 4K+BD $24.98 (reg. $49.95); The Hot Spot Limited Edition 4K $24.98 is listed but out of stock.",
       "ends": "2026-12-15",
       "url": "https://www.radiancefilms.us/collections/black-friday-sale-2026"
-    },
-    {
-      "title": "Shout! 4K titles at Amazon (limited-time deal)",
-      "store": "Amazon",
-      "detail": "Moviesonsale lists a Shout! 4K deal at Amazon ending Dec. 17: They Live 4K SteelBook $18.75, Nightcrawler 4K SteelBook $22.99, Cloud Atlas 4K SteelBook $24.99, Black Christmas (1974) 4K SteelBook $25.49, Dark Angel 4K $15.99 and Freaky 4K $15.99.",
-      "ends": "2026-12-17",
-      "url": "https://moviesonsale.net/deals/4k-uhd/"
-    },
-    {
-      "title": "GRUV 4K multi-buy: any 3 for $33",
-      "store": "GRUV",
-      "detail": "GRUV's multi-buy page offers 3 eligible 4K UHD discs for $33 with free shipping; titles include Hitchcock's Frenzy, Rope, Topaz and Torn Curtain, plus Blue Beetle and Meg 2. A coupon listing says it expires Dec. 16, so check the page.",
-      "ends": "2026-12-16",
-      "url": "https://gruv.com/collections/multi-buy-offers-on-4k-uhd"
-    },
-    {
-      "title": "Glory (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$13.30 (4K Ultra HD + Blu-ray)",
-      "ends": "2026-12-14",
-      "url": "https://slickdeals.net/f/20524803-glory-4k-blu-ray-13-29-amazon-com"
     },
     {
       "title": "Passengers (4K UHD + Digital)",
@@ -65,6 +23,20 @@
       "url": "https://www.dealnews.com/s313/Amazon/22402239.html"
     },
     {
+      "title": "GRUV 4K multi-buy: any 3 for $33",
+      "store": "GRUV",
+      "detail": "GRUV's multi-buy page offers 3 eligible 4K UHD discs for $33 with free shipping; titles include Hitchcock's Frenzy, Rope, Topaz and Torn Curtain, plus Blue Beetle and Meg 2. A coupon listing says it expires Dec. 16, so check the page.",
+      "ends": "2026-12-16",
+      "url": "https://gruv.com/collections/multi-buy-offers-on-4k-uhd"
+    },
+    {
+      "title": "Shout! 4K titles at Amazon (limited-time deal)",
+      "store": "Amazon",
+      "detail": "Moviesonsale lists a Shout! 4K deal at Amazon ending Dec. 17: They Live 4K SteelBook $18.75, Nightcrawler 4K SteelBook $22.99, Cloud Atlas 4K SteelBook $24.99, Black Christmas (1974) 4K SteelBook $25.49, Dark Angel 4K $15.99 and Freaky 4K $15.99.",
+      "ends": "2026-12-17",
+      "url": "https://moviesonsale.net/deals/4k-uhd/"
+    },
+    {
       "title": "The Bride! (4K UHD)",
       "store": "Amazon",
       "detail": "$12.99 per Dealnews; expires Dec. 18.",
@@ -72,18 +44,11 @@
       "url": "https://www.dealnews.com/s313/Amazon/22409533.html"
     },
     {
-      "title": "The Conjuring: Last Rites (4K UHD)",
-      "store": "Amazon",
-      "detail": "$12.99, $8 under the $21 list price, per Dealnews; expires Dec. 18.",
-      "ends": "2026-12-18",
-      "url": "https://www.dealnews.com/s313/Amazon/22409232.html"
-    },
-    {
-      "title": "Predator: Badlands (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$18.35 at Amazon per Blu-ray.com's price listing (63% off), with Best Buy and Target reported at the same price. Short-lived price, so check before buying.",
-      "ends": null,
-      "url": "https://www.blu-ray.com/movies/Predator-Badlands-4K-Blu-ray/403763/"
+      "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
+      "store": "Kino Lorber",
+      "detail": "About 700 titles on sale, with many 4K UHD discs around $17 to $19: Airport 4K $17.99, The Apartment 4K $17.99, Serpico 4K $17.99, Sea of Love 4K $17.99, and Airport: The Complete 4-Film Collection 4K $59.99. Free US shipping on $60+. The Dec. 22 end date comes from a Kino staff post on the Blu-ray.com forum.",
+      "ends": "2026-12-22",
+      "url": "https://kinolorber.com/collection/winter-wonderland-sale-2026"
     },
     {
       "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
@@ -91,6 +56,13 @@
       "detail": "Listed at $26.36 for the Criterion 4K edition per Dealnews, which later noted the price rose to $29.50; expires Dec. 23.",
       "ends": "2026-12-23",
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
+    },
+    {
+      "title": "Criterion Collection Holiday Sale: 30% off (4K UHD and Blu-ray)",
+      "store": "Criterion",
+      "detail": "Criterion's shop says 30% off through Dec. 25, preorders included. 4K examples at the sale price: Killers of the Flower Moon 4K+BD $34.96, Le samouraï 4K+BD $34.96, Hud 4K+BD $34.96, His Girl Friday 4K+BD $41.96, Nightmare Alley 4K+BD $41.96 (list $49.95 to $59.95).",
+      "ends": "2026-12-25",
+      "url": "https://www.criterion.com/shop/collection/498-4k-discs"
     },
     {
       "title": "Imaginary (4K UHD)",
@@ -135,20 +107,6 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
     },
     {
-      "title": "ParaNorman (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$16.99 per Dealnews; expires Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477253.html"
-    },
-    {
-      "title": "Krampus: The Naughty Cut Collector's Edition (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$21.49, about $3 under list, per Dealnews; expires Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477756.html"
-    },
-    {
       "title": "The Da Vinci Code 20th Anniversary 4K UHD SteelBook",
       "store": "Amazon",
       "detail": "$29.59, about $8 under the $37.99 list, per Dealnews; expires Jan. 11.",
@@ -161,6 +119,20 @@
       "detail": "$20.60 vs. $34.99 list per Dealnews; expires Jan. 13.",
       "ends": "2027-01-13",
       "url": "https://www.dealnews.com/s313/Amazon/22500273.html"
+    },
+    {
+      "title": "Predator 4-Movie Collection",
+      "store": "Amazon",
+      "detail": "$28.48; includes 4K Ultra HD + Blu-ray + Digital",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20529228-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-28-48-free-shipping-w-prime-or-on-35"
+    },
+    {
+      "title": "Undefeatable 4K Ultra HD",
+      "store": "kleinanzeigen.de",
+      "detail": "27 €",
+      "ends": null,
+      "url": "https://www.kleinanzeigen.de/s-vinegar-syndrome/k0"
     }
   ],
   "upcoming": [

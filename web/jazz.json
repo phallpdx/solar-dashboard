@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "shows": [
-    {
-      "artist": "Sixth Annual Brown Branch Big Band Holiday Show",
-      "kind": "Big band",
-      "date": "2026-12-14",
-      "time": "7:30 pm",
-      "venue": "Portland Center Stage at The Armory",
-      "price": "$40",
-      "what": "A 15-piece big band directed by Domo Branch and Charlie Brown III, with Hailey Niswanger and Nicole McCabe on sax and vocalist LaRhonda Steele; also Tue Dec 15; doors 6:30 pm, show 7:30 pm.",
-      "tickets": "https://www.pcs.org/events/the-brown-branch-big-band",
-      "sources": [
-        {
-          "name": "Portland Center Stage",
-          "url": "https://www.pcs.org/events/the-brown-branch-big-band"
-        }
-      ]
-    },
     {
       "artist": "Farnell Newton's The Soul of Jazz",
       "kind": "Touring",
@@ -134,6 +118,22 @@
       ]
     },
     {
+      "artist": "Charlie Brown III Holiday Show",
+      "kind": "Local",
+      "date": "2026-12-19",
+      "time": null,
+      "venue": "The 1905",
+      "price": "$30",
+      "what": "Details to come!",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
+        }
+      ]
+    },
+    {
       "artist": "The Sam Harris Band Performing Charlie Brown Christmas, and more",
       "kind": "Local",
       "date": "2026-12-20",
@@ -198,6 +198,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/the-sean-holmes-band-jack-london-revue-tickets/14374424?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
+      "artist": "JERRY JOSEPH & THE JACKMORMONS",
+      "kind": "Local",
+      "date": "2026-12-30",
+      "time": "8:00 pm",
+      "venue": "Jack London Revue and Soul'd Out Present",
+      "price": null,
+      "what": "A performance by Jerry Joseph & The Jackmormons.",
+      "tickets": "https://www.jacklondonrevue.com/tm-event/jerry-joseph/",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.jacklondonrevue.com/tm-event/jerry-joseph/"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-15",
-  "updated_at": "2026-12-15T12:19:54Z",
+  "updated_at": "2026-12-15T13:14:42Z",
   "analysis": {
     "headline": "Major indices fell today as tech stocks sold off and markets reacted to economic data.",
     "summary": "Stocks declined with S&P 500 down 1.15% and Nasdaq falling 1.18%. Gold rose 1.07% while Bitcoin dropped 49.2% year-to-date. Oil prices fell 0.77% on the day. Treasury yields saw a slight decrease to 4.86%.",
@@ -12,6 +12,18 @@
       {
         "name": "CNBC Markets",
         "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+      },
+      {
+        "name": "Investing.com: U.S. economic data and Fed speakers to watch this week",
+        "url": "https://www.investing.com/news/stock-market-news/us-economic-data-and-fed-speakers-to-watch-this-week-93CH-5085815"
+      },
+      {
+        "name": "Investing.com: Five things to watch in markets in the week ahead",
+        "url": "https://www.investing.com/news/economy-news/five-things-to-watch-in-markets-in-the-week-ahead-5084738"
+      },
+      {
+        "name": "Charles Schwab: Weekly Trader's Stock Market Outlook",
+        "url": "https://www.schwab.com/learn/story/weekly-traders-outlook"
       }
     ],
     "by": "local model",
@@ -20,7 +32,12 @@
       "Tech sell-off impacting S&P 500 and Nasdaq",
       "China's economic weakness"
     ],
-    "watch": []
+    "watch": [
+      "Tue Dec 15: November producer prices (PPI) and the Empire State manufacturing index",
+      "Wed Dec 16: November retail sales and S&P Global's December flash PMIs",
+      "Thu Dec 17: Micron earnings, the Philly Fed index and weekly jobless claims",
+      "ECB, Bank of England and Bank of Japan rate decisions this week; Investing.com says all three are expected to raise rates"
+    ]
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
@@ -100,6 +117,18 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWEybWFqZjFTbWpUZWcwVkx0Y1paNWhOWWoxNkxJVjdGOVNRczktSl9zVmo0TElOVTNiV21QUmc2S0tkZ1hoUllSekZQMXVCX1RiTjIta0VrN29TVlVKckFiZUVYbnh4LVduMEVRMjBxUlJwUTFmakRVZk1kdnBrb2tkRXpuRkdPZlBDTF9PbDJBRFYyN0lCazBBeUJuTXI0enJ1SEhFNA?oc=5"
+      },
+      {
+        "name": "Redfin: Portland, OR housing market",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "name": "The McCreith Team: November 2026 Market Action Report",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "name": "Yahoo Finance: Mortgage rates (Freddie Mac weekly survey)",
+        "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-remain-narrow-range-170000718.html"
       }
     ],
     "by": "local model",
@@ -137,25 +166,38 @@
     ],
     "stats": [
       {
-        "label": "Closed sales (Portland area, November)",
-        "value": "Plunge 21.5%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+        "label": "Median sale price (Portland city, 3 months ending November)",
+        "value": "$510,000",
+        "change": "-1.0% vs a year ago",
+        "source": "Redfin",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
       },
       {
-        "label": "Mortgage rate (US, December)",
-        "value": "7.31%",
-        "change": "Climb to 7.31%",
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWEybWFqZjFTbWpUZWcwVkx0Y1paNWhOWWoxNkxJVjdGOVNRczktSl9zVmo0TElOVTNiV21QUmc2S0tkZ1hoUllSekZQMXVCX1RiTjIta0VrN29TVlVKckFiZUVYbnh4LVduMEVRMjBxUlJwUTFmakRVZk1kdnBrb2tkRXpuRkdPZlBDTF9PbDJBRFYyN0lCazBBeUJuTXI0enJ1SEhFNA?oc=5"
+        "label": "Homes sold (Portland city, November)",
+        "value": "1,578",
+        "change": "down from 1,894 a year ago",
+        "source": "Redfin",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
       },
       {
-        "label": "Mortgage rate (US, December)",
+        "label": "Typical days on market (Portland city, November)",
+        "value": "28 days",
+        "source": "Redfin",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "label": "Closed sales (Portland metro, November)",
+        "value": "1,228 homes",
+        "change": "-19.2% vs a year ago (1,520)",
+        "source": "The McCreith Team, from RMLS Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "30-year fixed mortgage rate (U.S., week of Dec. 10)",
         "value": "7.23%",
-        "change": "first increase in three weeks",
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWU9LVE9IbENwQ3E1b21vLTNXOHZTcDFBejN3LUVoenU2YkNFNmxTZmdTdkg4TUJETDRETUNyWU41OFpjdGI1UGxVQ01iVmdpRkxDN25hcGhYUGhPRWtBb0FnSXlpeldpTWU2ZGw1VnE2SWhOVjJrUXV0UDF0MXppRW5NMXlqQUFzejBDazNhZHZvbXhQaEtVSWhOQTJIQQ?oc=5"
+        "change": "up from 6.22% a year ago",
+        "source": "Freddie Mac PMMS via Yahoo Finance",
+        "url": "https://finance.yahoo.com/real-estate/articles/mortgage-rates-remain-narrow-range-170000718.html"
       }
     ]
   }

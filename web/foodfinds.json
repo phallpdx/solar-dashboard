@@ -1,17 +1,41 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
-      "name": "Rose Garden Stitch Co.",
-      "maker": "Rose Garden Stitch Co.",
-      "kind": "New brand",
-      "what": "Needlepoint supplies and canvases",
-      "where_to_buy": [],
-      "date": "2026-12-11",
+      "name": "2024 Pinot Noirs and holiday gift sets",
+      "maker": "Norris Wines (Ribbon Ridge, Willamette Valley)",
+      "kind": "New product",
+      "what": "The small Ribbon Ridge winery led by winemaker Robert McKinley released its 2024 Pinot Noirs along with holiday gift sets; the estate Pinot Noir is listed at $60.",
+      "where_to_buy": [
+        {
+          "store": "Norris Wines (direct from the winery)",
+          "url": null
+        }
+      ],
+      "date": "2026-12-10",
       "sources": [
         {
-          "name": "In search of a winter hobby? Rose Garden Stitch Co. offers a colorful crash course in needlepoint",
-          "url": "https://www.oregonlive.com/retail/2026/12/in-search-of-a-winter-hobby-rose-garden-stitch-co-offers-a-colorful-crash-course-in-needlepoint.html"
+          "name": "Wine Industry Advisor: Norris Wines announces new releases and holiday gift sets",
+          "url": "https://wineindustryadvisor.com/2026/12/10/norris-wines-announces-new-releases-and-holiday-gift-sets/"
+        }
+      ]
+    },
+    {
+      "name": "Sno'd In Winter IPA",
+      "maker": "Bend Brewing Company (Bend)",
+      "kind": "Seasonal",
+      "what": "Bend Brewing's winter IPA is back for the season in four-packs of 16-ounce cans, available from December 1 while supplies last.",
+      "where_to_buy": [
+        {
+          "store": "Newport Avenue Market (Bend)",
+          "url": "https://newportavemarket.com/bend-brewing-snod-in-winter-ipa"
+        }
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "Newport Avenue Market: Bend Brewing Sno'd In Winter IPA",
+          "url": "https://newportavemarket.com/bend-brewing-snod-in-winter-ipa"
         }
       ]
     },
@@ -35,20 +59,6 @@
         {
           "name": "Totally the Bomb: Public Coast winter drinks, explained",
           "url": "https://totallythebomb.com/public-coast-winter-drinks/"
-        }
-      ]
-    },
-    {
-      "name": "Wildwood",
-      "maker": "Laika",
-      "kind": "Award",
-      "what": "Stop-motion film nominated for Golden Globes",
-      "where_to_buy": [],
-      "date": "2026-12-08",
-      "sources": [
-        {
-          "name": "Portland's own 'Wildwood' has already scored 6 award nominations — and you can watch it at home now",
-          "url": "https://www.oregonlive.com/entertainment/2026/12/portlands-wildwood-film-now-streaming-as-award-nominations-roll-in.html"
         }
       ]
     },

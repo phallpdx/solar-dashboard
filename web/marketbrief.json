@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-16",
-  "updated_at": "2026-12-16T08:36:17Z",
+  "updated_at": "2026-12-16T10:23:07Z",
   "analysis": {
     "headline": "Major indices fell as Nvidia shares plunged and concerns over AI and US rates grew.",
     "summary": "Stocks declined with the Dow wiping out 2026 gains due to semiconductor sell-offs. Bonds saw yields fall while oil prices rose. Gold and Bitcoin both faced downward pressure. The broader trend shows market volatility driven by tech sector instability.",
@@ -29,7 +29,7 @@
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier is possible for Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow due to Qatar expansion delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -87,8 +87,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland-area home sales are expected to fall faster than almost anywhere in the US next year.",
-    "summary": "Home sales in Portland area are expected to slow in 2027 while prices rise. Builders are slashing prices to move inventory as new-home sales surge. Pending sales have dipped to a new low.",
+    "headline": "Portland home sales are expected to slow while prices rise.",
+    "summary": "Home sales in the Portland area are expected to fall faster than almost anywhere in the US next year. Prices are expected to rise despite builders slashing new-home prices to move inventory. Mortgage rates climbed to 7.31% on December 14, 2026.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -101,6 +101,10 @@
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1VDVU00OWlGVWRkNXdraXJGaV9oOGg4ZU1mWVZwVWoyOTRaWWY2a0VpUl9Qd1gtUXU4RUVFVnJqTGxyRE53T0U1dHFWbEJOVUhxWkdodk9Sb2pqMkhJZHQ3X3U3SEFqb1lwWUhCWm1CdGJndkNNbE1FSFZoa3lRLXRrNjByaUxNUVhfVTV5SQ?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWEybWFqZjFTbWpUZWcwVkx0Y1paNWhOWWoxNkxJVjdGOVNRczktSl9zVmo0TElOVTNiV21QUmc2S0tkZ1hoUllSekZQMXVCX1RiTjIta0VrN29TVlVKckFiZUVYbnh4LVduMEVRMjBxUlJwUTFmakRVZk1kdnBrb2tkRXpuRkdPZlBDTF9PbDJBRFYyN0lCazBBeUJuTXI0enJ1SEhFNA?oc=5"
       }
     ],
     "by": "local model",
@@ -112,9 +116,21 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Today’s home equity loan and HELOC rates, Dec. 16, 2026",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LajNiLXhvNC1wRkRpamNUMmh3enQ5Q1VIQjVqYUVfNmxKYnB6cDEwazZaTHFnYWUtSGhMUmZqVEtGNVFvVjB4WG45bVpUTE9kSkx1enF6UjYwMTRZQ190cl85cVRJeGNx?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-16",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Inflation Sticks At 3.6% To Give Bank Of England Food For Thought On Interest Rates",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUNDd3FCbTZLUWt6bFk4T2V0RXh4VDh2aDJZak9EMUZGMVRzckVHOEFmemJuLTdlSmpTS1g0akxBN0hmaWlldlVVTktVQ1N4dHkySjZfNVVqREhScWsxcGJ4VGV1WGg1Sk5uRVJGV0l6TUMwMGpGNWNkY203bnlQbjBHaElVZWRyc3pLVQ?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
@@ -122,27 +138,22 @@
         "date": "2026-12-15",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
         "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today's Mortgage Rates: December 15, 2026",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Rates Climb to 7.23% in Freddie Mac’s Weekly Survey | Today, December 14, 2026",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS085clZtQU1xdm8yWjA3cERsMFh5d2xWSThHNW9jZlRuajVZUGlVdUN6eVJfVTJVWC1sSjJuUkhKOEtCN3o0Tk9KQURpZW84ckxrVVNjTmdicnM4ck9fT0hRM0NmN3FpYVB1NkhDTmNMU0cwM2REV1hTY0hsVklEejZfWHh4eGtXdXl2NjNIbWY?oc=5",
-        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Mortgage rate (US, December 2026)",
+        "label": "Mortgage rate (US, December)",
         "value": "7.31%",
         "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWEybWFqZjFTbWpUZWcwVkx0Y1paNWhOWWoxNkxJVjdGOVNRczktSl9zVmo0TElOVTNiV21QUmc2S0tkZ1hoUllSekZQMXVCX1RiTjIta0VrN29TVlVKckFiZUVYbnh4LVduMEVRMjBxUlJwUTFmakRVZk1kdnBrb2tkRXpuRkdPZlBDTF9PbDJBRFYyN0lCazBBeUJuTXI0enJ1SEhFNA?oc=5"
+      },
+      {
+        "label": "Mortgage rate (US, December)",
+        "value": "above 7.2%",
+        "change": null,
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5"
       }
     ]
   }

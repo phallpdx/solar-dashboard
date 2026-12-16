@@ -1,12 +1,15 @@
 {
   "updated": "2026-12-16",
-  "updated_at": "2026-12-16T08:33:35Z",
+  "updated_at": "2026-12-16T10:19:53Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and anxious",
-      "pulse": "Fans are frustrated by a four-game losing streak. Uncertainty surrounds Damian Lillard's health due to potential blood clot concerns.",
+      "pulse": "Fans are discouraged by a four-game losing streak. Uncertainty surrounds Damian Lillard's health due to potential blood clot concerns.",
       "storylines": [
-        "Losing streak extended to 4 games after Nuggets loss"
+        "Lost fourth straight game to Nuggets 120-111",
+        "Damian Lillard under NBA evaluation for possible calf blood clot",
+        "Jrue Holiday remains out of the lineup",
+        "Donovan Clingan receiving high praise from national analysts"
       ],
       "sources": [
         {
@@ -67,13 +70,13 @@
       ]
     },
     "f1": {
-      "mood": "Reflective and uncertain",
-      "pulse": "Fans are processing Kimi Antonelli's championship win. There is shock regarding Fred Vasseur leaving Ferrari.",
+      "mood": "celebratory yet uncertain",
+      "pulse": "Fans are celebrating Kimi Antonelli's championship win. Leadership changes at Red Bull and Ferrari create uncertainty for 2027.",
       "storylines": [
-        "Kimi Antonelli won the 2026 Drivers’ Championship.",
+        "Kimi Antonelli became the youngest-ever World Champion in 2026.",
         "Fred Vasseur resigned as Ferrari Team Principal.",
-        "Red Bull announced a new structure for 2027.",
-        "Williams confirmed their 2027 livery reveal date."
+        "Red Bull announced a new racing structure following Lambiase's departure.",
+        "Williams confirmed their 2027 season launch and livery reveal date."
       ],
       "sources": [
         {
@@ -138,13 +141,13 @@
       ]
     },
     "niners": {
-      "mood": "optimistic and dominant",
-      "pulse": "Fans are celebrating clinching the NFC West after a strong win over the Rams. Purdy is leading the MVP race.",
+      "mood": "Optimistic and dominant",
+      "pulse": "Fans are celebrating clinching the NFC West after a win over the Rams. Confidence is high regarding Purdy's MVP candidacy.",
       "storylines": [
         "Clinched NFC West with 27-12 win over Rams",
-        "Brock Purdy in driver's seat for MVP",
-        "Mike Evans (Achilles) and Deommodore Lenoir (knee) on injury report",
-        "Next game against Chargers on Thursday night"
+        "Brock Purdy in MVP race",
+        "Next game against Chargers on Thursday night",
+        "Mike Evans and Deommodore Lenoir on injury report"
       ],
       "sources": [
         {

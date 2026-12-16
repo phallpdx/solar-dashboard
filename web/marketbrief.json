@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-16",
-  "updated_at": "2026-12-16T12:18:51Z",
+  "updated_at": "2026-12-16T13:14:52Z",
   "analysis": {
     "headline": "Major indices fell as the Dow and Nasdaq erased their 2026 gains.",
     "summary": "Stocks declined with the S&P 500, Dow, and Nasdaq all posting negative daily moves. Bonds saw yields rise to 4.84% while oil prices climbed 1.43%. Gold dropped 1.73% and Bitcoin fell 0.61% amid market turbulence.",
@@ -20,6 +20,18 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5"
+      },
+      {
+        "name": "InvestingLive: What's on tap next week? US retail sales and three big central bank decisions",
+        "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+      },
+      {
+        "name": "Newsquawk: Week in Focus, 14-18 Dec 2026",
+        "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+      },
+      {
+        "name": "BBH: Drivers for the Week of December 14, 2026",
+        "url": "https://www.bbh.com/us/en/insights/blog/mind-on-the-markets/Drivers-for-the-Week-of-December-14-2026.html"
       }
     ],
     "by": "local model",
@@ -29,7 +41,12 @@
       "Dow wiping out annual gains.",
       "China chip news and economic weakness."
     ],
-    "watch": []
+    "watch": [
+      "Today (Wed, Dec 16): US November retail sales, the week's main US data release, plus US industrial production (InvestingLive, Newsquawk previews).",
+      "Thu, Dec 17: rate decisions from the European Central Bank, Bank of England and Bank of Japan; several previews expect 25-basis-point hikes from each.",
+      "Thu, Dec 17: Freddie Mac's weekly mortgage rate survey (30-year averaged 7.23% on Dec 10).",
+      "Fri, Dec 18: Bank of Japan Governor Ueda's press conference and UK retail sales."
+    ]
   },
   "helium": {
     "headline": "North American Helium has brought Canada's largest helium field online.",
@@ -101,6 +118,18 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWEybWFqZjFTbWpUZWcwVkx0Y1paNWhOWWoxNkxJVjdGOVNRczktSl9zVmo0TElOVTNiV21QUmc2S0tkZ1hoUllSekZQMXVCX1RiTjIta0VrN29TVlVKckFiZUVYbnh4LVduMEVRMjBxUlJwUTFmakRVZk1kdnBrb2tkRXpuRkdPZlBDTF9PbDJBRFYyN0lCazBBeUJuTXI0enJ1SEhFNA?oc=5"
+      },
+      {
+        "name": "The McCreith Team: A Notable Shift, November 2026 Market Action Report",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "name": "Cano Real Estate: Portland Metro Real Estate Market Report November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "name": "The Mortgage Reports: Mortgage Rates Rise to 7.23% in Freddie Mac Survey",
+        "url": "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-15-2026"
       }
     ],
     "by": "local model",
@@ -138,11 +167,32 @@
     ],
     "stats": [
       {
-        "label": "Mortgage rate (US, December 2026)",
-        "value": "7.31%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWEybWFqZjFTbWpUZWcwVkx0Y1paNWhOWWoxNkxJVjdGOVNRczktSl9zVmo0TElOVTNiV21QUmc2S0tkZ1hoUllSekZQMXVCX1RiTjIta0VrN29TVlVKckFiZUVYbnh4LVduMEVRMjBxUlJwUTFmakRVZk1kdnBrb2tkRXpuRkdPZlBDTF9PbDJBRFYyN0lCazBBeUJuTXI0enJ1SEhFNA?oc=5"
+        "label": "Median sale price (Portland metro, November, RMLS)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago",
+        "source": "The McCreith Team summary of RMLS Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "Average sale price (Portland metro, November, RMLS)",
+        "value": "$590,800",
+        "change": "-1.5% vs a year ago",
+        "source": "The McCreith Team summary of RMLS Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "Closed sales (Portland metro, November, RMLS)",
+        "value": "1,228",
+        "change": "-19.3% vs November 2025 (1,520)",
+        "source": "The McCreith Team summary of RMLS Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "30-year fixed mortgage rate (US, Freddie Mac, week of Dec 10)",
+        "value": "7.23%",
+        "change": "+0.02 pt vs prior week",
+        "source": "The Mortgage Reports on Freddie Mac PMMS",
+        "url": "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-15-2026"
       }
     ]
   }

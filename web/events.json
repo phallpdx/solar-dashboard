@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -80,6 +80,24 @@
         {
           "name": "Travel Portland",
           "url": "https://www.travelportland.com/event/6914d58d72e9b80758eb9168/"
+        }
+      ]
+    },
+    {
+      "title": "New Year's Eve drone show downtown",
+      "date": "2026-12-31",
+      "ends": "2027-01-01",
+      "venue": "Pioneer Courthouse Square, downtown Portland",
+      "kind": "Festival",
+      "why": "Free city celebration, newly announced for its third year, with a dance party from 8 p.m., a drone show at 9 p.m. and a second at the midnight countdown (weather permitting), so expect big downtown crowds and busy MAX trains late into the night.",
+      "sources": [
+        {
+          "name": "KGW",
+          "url": "https://www.kgw.com/article/entertainment/events/portland-welcome-2027-drone-show-new-years-eve-event/283-2d97e43a-a8df-4d80-b683-e741e744e769"
+        },
+        {
+          "name": "Yahoo News (KGW)",
+          "url": "https://www.yahoo.com/news/articles/forget-ball-drop-portland-welcome-004324611.html"
         }
       ]
     },

@@ -1,50 +1,46 @@
 {
   "updated": "2026-12-16",
-  "updated_at": "2026-12-16T12:16:42Z",
+  "updated_at": "2026-12-16T13:10:41Z",
   "teams": {
     "blazers": {
-      "mood": "frustrated and anxious",
-      "pulse": "Fans are discouraged by a four-game losing streak. Uncertainty surrounds Damian Lillard's health due to potential blood clot concerns.",
+      "mood": "Frustrated",
+      "pulse": "Four straight losses now, capped by a chippy 120-111 home loss to Denver where Ja Morant and Nikola Jokic were both ejected late. Fans are also stuck in limbo on Damian Lillard, whose return is held up by an NBA medical review even though he says he's fine.",
       "storylines": [
-        "Lost fourth straight game to Nuggets 120-111",
-        "Damian Lillard under NBA evaluation for calf blood clot",
-        "Jrue Holiday remains out of the lineup",
-        "Donovan Clingan receiving high praise from analysts"
+        "Lost 120-111 to the Nuggets Tuesday; Avdija had 25, Morant 21 before his ejection",
+        "Losing streak hits four (started with a blown 16-point lead vs. Atlanta), and a six-game road trip is next",
+        "Lillard has missed seven games; ESPN's Shams Charania reports an NBA panel is reviewing a possible recurrent calf blood clot",
+        "Lillard says he doesn't have a clot and wants to be cleared; Jrue Holiday also still out"
       ],
       "sources": [
         {
-          "name": "OPB (AP recap)",
-          "url": "https://www.opb.org/article/2026/12/13/hawks-overcome-a-16-point-deficit-to-beat-the-trail-blazers-121-114/"
-        },
-        {
           "name": "Blazer's Edge",
-          "url": "https://www.blazersedge.com/gameday-coverage/119696/portland-trail-blazers-atlanta-hawks-final-score-boxscore-stats-scoot-henderson-alexander-walker"
-        },
-        {
-          "name": "Blazers On SI",
-          "url": "https://www.si.com/nba/trailblazers/onsi/3-winners-and-losers-from-blazers-defeat-vs-hawks"
-        },
-        {
-          "name": "NBA.com Blazers",
-          "url": "https://www.nba.com/blazers/news/deni-avdija-named-to-emirates-nba-cup-2026-all-tournament-team"
+          "url": "https://www.blazersedge.com/gameday-coverage/119833/portland-trail-blazers-denver-nuggets-score-recap-nba"
         },
         {
           "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/trail-blazers-star-ja-morant-025318657.html"
+          "url": "https://sports.yahoo.com/nba/articles/blazers-fall-nuggets-physical-high-071724655.html"
         },
         {
-          "name": "Blazer's Edge",
-          "url": "https://www.blazersedge.com/trail-blazers-injury-report/119533/portland-trail-blazers-nba-injury-report-dallas-mavericks-damian-lillard-jrue-holiday-out-yang-hansen"
+          "name": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot"
+        },
+        {
+          "name": "KPTV",
+          "url": "https://www.kptv.com/2026/12/16/damian-lillard-says-he-doesnt-have-blood-clot-blazers-await-clearance-his-return/"
+        },
+        {
+          "name": "OPB (AP recap)",
+          "url": "https://www.opb.org/article/2026/12/13/hawks-overcome-a-16-point-deficit-to-beat-the-trail-blazers-121-114/"
         }
       ]
     },
     "timbers": {
-      "mood": "Optimistic academy focus",
-      "pulse": "Fans are celebrating a record-breaking Timbers2 campaign. There is excitement regarding young talent moving to professional contracts.",
+      "mood": "Quiet offseason",
+      "pulse": "No games until next season, so it's all roster news. Fans are glad to hear the club is locking up goalkeeper James Pantemis, and sad to see longtime defender Zac McGraw retire.",
       "storylines": [
-        "Timbers2 lost 1-0 in MLS NEXT Pro Semifinals",
-        "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to 2026 MLS NEXT All-Star Game"
+        "Pantemis reportedly agreeing a multi-year extension (reported by Tom Bogert and Stumptown Footy; not yet official)",
+        "Pantemis played every minute of the 2026 MLS season on the last year of his deal",
+        "Zac McGraw retires at 29 after seven seasons, citing a back injury that cost him all of 2026"
       ],
       "sources": [
         {
@@ -57,47 +53,39 @@
         },
         {
           "name": "Waking The Red",
-          "url": "https://wakingthered.com/2026/12/13/27875/portland-timbers-canadian-defender-zac-mcgraw-retires"
+          "url": "https://wakingthered.com/2026/12/13/27875/portland-timbers-canadian-defender-zac-mcgraw-retires/"
         },
         {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/portland-timbers-roster-pantemis-talks-124000188.html"
-        },
-        {
-          "name": "Waking The Red",
-          "url": "https://wakingthered.com/2026/12/13/27863/new-england-revolution-dominate-charlotte-in-east-final-will-play-vancouver-whitecaps-in-mls-cup"
+          "name": "RotoWire",
+          "url": "https://www.rotowire.com/soccer/headlines/zac-mcgraw-news-announces-retirement-553113"
         }
       ]
     },
     "f1": {
-      "mood": "Reflective and transitional",
-      "pulse": "Fans are celebrating Kimi Antonelli's championship win. There is also emotion regarding Fred Vasseur leaving Ferrari.",
+      "mood": "Shaken up",
+      "pulse": "The season is over, but the drama isn't: Fred Vasseur quit as Ferrari boss with immediate effect. McLaren also lost its bid to overturn Lando Norris's Abu Dhabi penalty, and fans are arguing about stewarding consistency again.",
       "storylines": [
-        "Kimi Antonelli wins 2026 Drivers’ Championship",
-        "Fred Vasseur leaves Ferrari as Team Principal",
-        "Gianpiero Lambiase departs Red Bull",
-        "Williams announces 2027 livery reveal date"
+        "Fred Vasseur resigns as Ferrari team principal; Italian media link Massimo Rivola to the job (speculation)",
+        "McLaren's right of review on Norris's 5-second Abu Dhabi penalty was rejected Dec. 11",
+        "That keeps Red Bull third in the constructors' standings by one point; McLaren accepted it but questioned FIA consistency",
+        "Verstappen won the Abu Dhabi finale"
       ],
       "sources": [
+        {
+          "name": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal"
+        },
         {
           "name": "ESPN",
           "url": "https://www.espn.com/f1/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton"
         },
         {
-          "name": "The Race",
-          "url": "https://www.the-race.com/formula-1/vasseur-resigns-as-ferrari-team-principal/"
+          "name": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied"
         },
         {
-          "name": "The Race",
-          "url": "https://www.the-race.com/formula-1/mclarens-bid-to-overturn-norriss-penalty-fails/"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/f1/story/_/id/50759351/mclaren-lando-norris-red-bull"
-        },
-        {
-          "name": "RaceFans",
-          "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/"
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/f1/articles/mclaren-accepts-failed-abu-dhabi-093134842.html"
         },
         {
           "name": "Formula1.com",
@@ -106,12 +94,12 @@
       ]
     },
     "ducks": {
-      "mood": "Optimistic and expectant",
-      "pulse": "Fans are excited about recruiting and roster talent. Dante Moore's return adds significant buzz.",
+      "mood": "Hopeful",
+      "pulse": "Big week for Duck fans: QB Dante Moore is skipping the NFL draft to come back in 2027 and reunite with new offensive coordinator Chip Kelly. The 8-4 season ends in the Alamo Bowl, and most of the buzz is already about next year.",
       "storylines": [
-        "Dante Moore announces return to Oregon",
-        "Three Ducks named AP All-Americans",
-        "Five young players poised for 2027 breakout"
+        "Next game: Alamo Bowl vs. No. 18 Houston, Tuesday Dec. 29, 6:00 PM Pacific on ESPN",
+        "Dante Moore returns for 2027 after a concussion limited him to four games this year",
+        "Chip Kelly hired as offensive coordinator, but won't run the offense in the bowl game"
       ],
       "sources": [
         {
@@ -123,56 +111,48 @@
           "url": "https://www.alamobowl.com/18-houston-to-face-17-oregon-in-2026-valero-alamo-bowl/"
         },
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator"
+          "name": "KLCC",
+          "url": "https://www.klcc.org/news-briefs/2026-12-15/dante-moore-returns-oregon-ducks-2027-season-nfl-draft"
         },
         {
-          "name": "Covers",
-          "url": "https://www.covers.com/ncaaf/exclusive-interview-dante-moore-talks-nfl-decision-chip-kelly-121026"
+          "name": "247Sports",
+          "url": "https://247sports.com/college/oregon/article/dante-moore-return-oregon-2027-season-294399369/"
         },
         {
           "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/oregon-qb-dante-moore-speaks-135421123.html"
-        },
-        {
-          "name": "FishDuck",
-          "url": "https://fishduck.com/2026/12/oregon-draws-no-18-houston-in-alamo-bowl-its-first-non-playoff-bowl-since-2023/"
+          "url": "https://sports.yahoo.com/college-football/articles/bigger-story-behind-chip-kelly-152000263.html"
         }
       ]
     },
     "niners": {
-      "mood": "optimistic and dominant",
-      "pulse": "Fans are celebrating clinching the NFC West after a strong win against the Rams. There is high confidence in Purdy's MVP candidacy.",
+      "mood": "Fired up",
+      "pulse": "The 49ers crushed the Rams 27-12 to clinch the NFC West with four games to spare. Fans are thrilled at 12-1, while the team keeps saying it's 'far from finished' and is chasing the No. 1 seed.",
       "storylines": [
-        "Clinched NFC West with 27-12 win over Rams",
-        "Brock Purdy leading MVP race",
-        "Deommodore Lenoir avoided long-term knee injury",
-        "Next game against Los Angeles Chargers"
+        "Next game: at the Chargers, Thursday Dec. 17, 5:15 PM Pacific on Prime Video (free on local TV in the Bay Area)",
+        "Beat the Rams 27-12; Purdy went 20-of-28 for 217 yards, 2 TDs, no picks",
+        "At 12-1, they lead the NFC race for the top seed and a first-round bye",
+        "Shanahan voiced 'some concern' Deommodore Lenoir has an MCL sprain"
       ],
       "sources": [
         {
-          "name": "News4Jax (AP recap)",
-          "url": "https://www.news4jax.com/sports/2026/12/14/the-49ers-clinch-the-nfc-west-with-a-27-12-victory-over-the-rams/"
+          "name": "SF Chronicle",
+          "url": "https://www.sfchronicle.com/sports/49ers/article/49ers-crush-rams-27-12-clinch-nfc-west-title-4-22579150.php"
         },
         {
-          "name": "ABC7 San Francisco",
-          "url": "https://abc7news.com/post/san-francisco-49ers-play-los-angeles-rams-levis-stadium-santa-clara/20158391/"
+          "name": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50776812/49ers-beat-rams-clinch-nfc-west-4-games-left"
         },
         {
-          "name": "Niners Nation",
-          "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167205/there-is-concern-about-deommodore-lenoirs-potential-injury"
+          "name": "49ers Webzone",
+          "url": "https://www.49erswebzone.com/articles/206133-49ers-celebrate-insist-theyre-finished/"
+        },
+        {
+          "name": "Prime Video press release",
+          "url": "https://press.amazonmgmstudios.com/us/en/press-release/prime-video-announces-2026-ithursday-night-footbal"
         },
         {
           "name": "NBC Sports",
           "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/shanahan-some-concern-lenoir-has-mcl-sprain"
-        },
-        {
-          "name": "NFL Schedule",
-          "url": "https://www.nfl-schedule.com/games/san-francisco-49ers-at-los-angeles-chargers-2026-week-15"
-        },
-        {
-          "name": "49ers.com schedule",
-          "url": "https://www.49ers.com/schedule/"
         }
       ]
     }

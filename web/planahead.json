@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -170,6 +170,54 @@
         {
           "name": "Stumptown Music Hall calendar",
           "url": "https://stumptownmusichall.com/calendar/"
+        }
+      ]
+    },
+    {
+      "title": "The Decemberists, Stumptown Music Hall (May 1 and 2, 2027)",
+      "kind": "Tickets",
+      "action": "General sale opened Fri Dec 11; buy face value through the official links on Monqui's event pages for either night rather than resale.",
+      "starts": "2026-12-11",
+      "by": "2027-05-01",
+      "why": "The band announced two hometown nights at the new Lloyd District venue with a limited fan presale before Friday's general sale; listings show a 7 p.m. all-ages show.",
+      "sources": [
+        {
+          "name": "The Decemberists on X: Stumptown Music Hall May 1 and 2",
+          "url": "https://x.com/TheDecemberists/status/2129987852138422580/photo/1"
+        },
+        {
+          "name": "Monqui: The Decemberists, May 1, 2027",
+          "url": "https://monqui.com/event/the-decemberists-3/stumptown-music-hall/portland-oregon/"
+        },
+        {
+          "name": "Monqui: The Decemberists, May 2, 2027",
+          "url": "https://monqui.com/event/the-decemberists-4/stumptown-music-hall/portland-oregon/"
+        },
+        {
+          "name": "Seated: The Decemberists, May 1, 2027",
+          "url": "https://app.seated.com/tour-events/d5f61ef5-2ed6-4dd4-83db-88947934c6d3"
+        }
+      ]
+    },
+    {
+      "title": "King Gizzard & the Lizard Wizard, Stumptown Music Hall (Aug 19, 2027)",
+      "kind": "Tickets",
+      "action": "General sale opened Fri Dec 11 on AXS; buy face value there rather than resale.",
+      "starts": "2026-12-11",
+      "by": "2027-08-19",
+      "why": "AXS ran an artist presale Dec 8 to 10 before the Dec 11 public on-sale; start times differ between listings (7 or 8 p.m.), so check your ticket.",
+      "sources": [
+        {
+          "name": "Monqui: King Gizzard and the Lizard Wizard",
+          "url": "https://monqui.com/event/king-gizzard-and-the-lizard-wizard/stumptown-music-hall/portland-oregon/"
+        },
+        {
+          "name": "AXS: Artist presale, Aug 19, 2027",
+          "url": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets/promos/1256610"
+        },
+        {
+          "name": "Songkick: King Gizzard at Stumptown Music Hall",
+          "url": "https://www.songkick.com/concerts/43561828-king-gizzard-and-the-lizard-wizard-at-stumptown-music-hall"
         }
       ]
     },

@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "name": "Rose Garden Stitch Co.",
+      "maker": "Rose Garden Stitch Co.",
+      "kind": "New brand",
+      "what": "Needlepoint supplies, canvases, and classes",
+      "where_to_buy": [],
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "In search of a winter hobby? Rose Garden Stitch Co. offers a colorful crash course in needlepoint",
+          "url": "https://www.oregonlive.com/retail/2026/12/in-search-of-a-winter-hobby-rose-garden-stitch-co-offers-a-colorful-crash-course-in-needlepoint.html"
+        }
+      ]
+    },
     {
       "name": "2024 Pinot Noirs and holiday gift sets",
       "maker": "Norris Wines (Ribbon Ridge, Willamette Valley)",

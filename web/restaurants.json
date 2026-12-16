@@ -1,6 +1,91 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "restaurants": [
+    {
+      "name": "Kizza Me",
+      "neighborhood": "Southeast Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Plans a listening room in Southeast Portland.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSU5DcTlRbXVocWpxLUlBV3h3VnhiTUhTbkxQOE05UWxQRzZyaTl2M0lyd3pEYzFlR0hRaUpDcXE1eExNa3MzVU1MZjdMYjhpdnhrbl9nVHFCY1d0TFFfN2V2U1dwX0tSazFNeTA1ZXRXYjgzRXhUd3U1Zm5wZXpFOHBUX0N0aWlsYk5YelFOdWV3SEg2ZXdNTlZ6aw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "A Comer",
+      "neighborhood": "Northwest Portland",
+      "cuisine": "Mexico City eats",
+      "price": "",
+      "opened": "",
+      "summary": "Food truck bringing Mexico City eats to Northwest Portland.",
+      "reviews": [
+        {
+          "outlet": "Portland Mercury",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYzUyVDVMWklOS0V3d2Z6Mk9LOEFjOGlpT1F2ek1EcWl1N0VVRTNxalNjdjZ2amtLMDN6WGhRSnJlSDA0bWc5eHZ1VWJ6Rm5GVWlPSkxZUG9nSzF5Sk9tYXRpTUZvRW96NnFmNmxVZ2hBcUZleG1jSVMtV21HYXNWZEhsSWQtM0FpMnZCUXJYcUdXeHVUTFlldXdMSTRYSVBrcTFOSC1famxLbUl4bnhWbkNMcG4xbWhucXRWTmJOdjBhUU9LbmpTR1cxaUlDc1R2d1NPN3ZKVHhoRGJWcjB2SHBIOFI?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Lucky Duck",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Come for the croissants or stay for the weekend.",
+      "reviews": [
+        {
+          "outlet": "Portland Mercury",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkJ2TVRBcHo4LUhBbEUtNjVVZDJZNkdlUExpWmdZQlRiRWJnQlZ1LXZxbWgxMXo3SFN1cDR2VVBwNEQzU0hUVHo5bXowT3JWQmpmblBMQ3VSX2tDaHhTT1Y4RnprU0o1RU5IRm1qYlFONlFhWGxlNGxwQUh6YUZzQ3V3Nm5wUFljWnE1cHR4aHBTdzFSVWZFTUVielBoT2xOWnE5UGMwbkhGeUYwYVE?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Xiao Ye",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Found its footing in 2026.",
+      "reviews": [
+        {
+          "outlet": "The Business Journals",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTjN2YXhVOFNUY2lPSkt0cEhKVGFpNmFMdXNoY0tNOENxWTZnSE5HWEVDTlJPanRqWElvR2lPZ1Y3ejN6aFhaNVVjelhfb0wtOFd6U3pOSU83NlhBZkl0MXVFcXdHNG5YYjRZellQb2VpTlRyeDBENzJ2TVlEbnFvcVo5NFIyX05VcnpTa1RxNDc?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "A2Z Investment Group",
+      "neighborhood": "Portland",
+      "cuisine": "Steaks, seafood towers and chicken nuggets with caviar and g",
+      "price": "",
+      "opened": "empty",
+      "summary": "Global cuisine in the former Doug Fir Lounge.",
+      "reviews": [
+        {
+          "outlet": "empty",
+          "critic": "empty",
+          "verdict": "empty",
+          "date": "2026-12-15",
+          "url": "https://www.oregonlive.com/dining/2026/12/galleria-grotto-brings-contemporary-global-cuisine-to-former-doug-fir-lounge-see-inside.html"
+        }
+      ]
+    },
     {
       "name": "Fresh Love Salad, Pizza, Cobra Dogs, and More",
       "neighborhood": "Portland",
@@ -341,6 +426,13 @@
       "summary": "Small bites including Vincenzo's.",
       "reviews": [
         {
+          "outlet": "KGW",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTliVmJpbnRhMW40TWZQUkpIY3plb21ZV21aWGV6SVg2MDBtZnY5cFFCb0ZGVjE3TUpCdE9XN0xGcHVqaHppTkNaSG9RTWM0NUw5bkRvbllhZGdaZTNCWFRrai1kSWFtVHQtbDZKZHdOQkw1SjFGLWRZVlZHc0hCZDY1YzV4bXRrVnpUZ2dhVmx1Wnd2QmpBWGI3eGhNN0VKLU16cjFJcEFoLWUwb2FncnVGbkRtbE5EX1oySmFB?oc=5"
+        },
+        {
           "outlet": "Bridgetown Bites",
           "critic": "",
           "verdict": "",
@@ -363,74 +455,6 @@
           "verdict": "",
           "date": "2026-11-30",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRXRaYzlBc3h5UThVenV0bVBXWVBBSVR4SUhaZWE4SXhHb21mUGdIdUtTR3NPdW5rY1d2YzhlSnJzNHJRQ0pjQ18xSlhpZ0RQOEQxWEZ4dG53MVNaUEs1ZmxWLXo5dUVyM1Q5S2gzR0J3RTZfaC1KLThxbnJzTG5lbTlod3gyd081dzE2WjE5WDdRdGc0MVhQampLN2FmeDVPeWZCSVE2bXhyNDloajY1Q2c2VWh1UlJjMjF2dGdKUzBpN21jTGJLSTRxOENKSUtxUUYwbUZ3MnEySUE?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "French-inspired Portland spot",
-      "neighborhood": "",
-      "cuisine": "French",
-      "price": "",
-      "opened": "",
-      "summary": "Grandma-chic cooking featured among best new restaurants.",
-      "reviews": [
-        {
-          "outlet": "KOIN.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVhTZTFCWW1zN2w0ZW9JVWc5bVJWZkg3WGtYQjdnMllacEZpbXRvdjJ3XzFSdFowdWt5cjI1Tlhoam9sSi14aWZVNjM2YzFHS09mVW9QS250dExLMFpJbk4xRGZRMi1RekFEQ3RJWktxOEdEcnNPV3Q0MG1LTDFMYS1iWUItQlhCbVA1TTFlb2ZqODlzWi1aY05ISVJUMk1pSlpKT2pTc0lyNHUxOVVXamRLMkRHNFY5LUV4aUNPRdIBxAFBVV95cUxNODl4YjVqWlJJZUVzUi1Wa0pOWUNKUlpENFJNenVmVFdyRXdER005TlhUOUVNTmpNVDBKRExIV0dFYlRrdVFKVTNvZWo2SnhubENpQk9HcE51ejdBRV9sM2cxQ1AtWFZ2ZndfbW5MOHJjQ2cwa3JLcEtnaGpjOGRhaTVnQ0JjSGlOVG40TGxEaXdoZWNjcWdmYi1oRURGejNOZWE2WUp0T0I0cC1TZGlBbG9WdVA0RXl0cWtRYjNIMlFESjZP?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Cafe Chamoe",
-      "neighborhood": "Alberta Arts District",
-      "cuisine": "Korean brunch",
-      "price": "",
-      "opened": "2026-11-30",
-      "summary": "Swapping bubble tea for Korean brunch.",
-      "reviews": [
-        {
-          "outlet": "Hoodline",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXhHMG9DNk1ZdmVra3BTMHFSa2FxLS1IaUVaTEVYOXl4ckZsVDQ2M2tQdW5JWWozWmI0X3RLYmNSeEUweUI1WE5sSVlySEJZVGFNdkQzUnFaYmVwcjhrY3hTSVBENWhzZFhVQk1Eb3Y4SExxSDBtSy11aFRtSzcwd2ZVQ001ZHpBUTEydWUyVVM0cWZjTkx6VHVTYVBRT19ROFpCd2pkU1Rwb0RVWHQ0YkpiYWlINWs?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Heart of Kabul",
-      "neighborhood": "",
-      "cuisine": "Afghan",
-      "price": "",
-      "opened": "",
-      "summary": "An Afghan refugee shares his cuisine.",
-      "reviews": [
-        {
-          "outlet": "Portland Mercury",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-01",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQek1QOHlfM0ZmR0lwXzlwRklsNDRhQ0JiYTFPWjFfMklLMEt4aFRHdlFUaGppbXJhcjhaeDBkTi0wN1dIZmd1R2tKSzlVSlJqZlFqUVJQZVZ6NW95X2Vaeng3ZFd6VVl6bWNyWGRNQXdkZGM0X3FKeG13d1VzcDFxdGNPeXlKN3lxTlA1WWhSMC0zeW80MExRTTlXUWlkbkpKWnVSdHZYa3ZTWUlBTEpzOXhEeHJKVVJXS243RzdPb3pjSkRQV0pyenZzZEwxX1B5aFBkcEVjdw?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Malpractice, YUI, and More",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Small bites featuring various local spots.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcjQxN3dSNXBsMi1Ndy10NWJSWW9KZGVTbzJudWo2ZERqZ0x3NHM5RTZ1d0lZMmdaQ0hEYU95c0h4WkJwYlYwOGZVY2JEcFFpMURQUGNPR3A3S1VIOUFaY1VWbjlNX0J6cXlRR3Zhd1JYNkpqWkJJM3loM0dYczh3cDNCUGczVmFvZG1mNHowNjg0SlhZVW5qai1LeENfUW5ybzhJdThn?oc=5"
         }
       ]
     }

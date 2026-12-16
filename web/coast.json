@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -26,14 +26,6 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcjBCZldRVEZPMV9LUXR3azE5cW9mNk5NaFZWXy1MZl9wT2tTREdyZDVxa3UyQVJEWUN4OUlIMTJrcTRTRWgycWVtQ0VrWWljSDBsRFZPSmNpamFiVmxobTR6VFlYRnBUaW1ldzg4YTFGV3ZQQTVxeEVwUXQtUXR1M0sxMmdDbFhVRGZFM0RfdUF3WU9UQzlmOHI5X2F0MlItNEJFZlBYRW5CWnVheHBkY213S1FqRkVNMkNpeEM2dWlESllnNDRz?oc=5"
     },
     {
-      "name": "Jingle Jangle Bingo, Seaside Middle School Fundraiser",
-      "date": "2026-12-15",
-      "end": null,
-      "town": "Seaside",
-      "summary": "Fundraiser with games and prizes from 5:30 pm to 7:30 pm.",
-      "url": "https://www.seasideor.com/event/jingle-jangle-bingo-seaside-middle-school-fundraiser/"
-    },
-    {
       "name": "Seaside vs Baker Boys Varsity Basketball",
       "date": "2026-12-17",
       "end": null,
@@ -56,6 +48,30 @@
       "town": "Seaside",
       "summary": "Local history discussions from 6:00 pm to 7:00 pm; free.",
       "url": "https://www.seasideor.com/event/history-hops-7/"
+    },
+    {
+      "name": "Yojo Soul live at The Lyons Den",
+      "date": "2026-12-17",
+      "end": "2026-12-17",
+      "town": "Seaside",
+      "summary": "Live roots/rock music performance. $5 cover.",
+      "url": "https://www.seasideor.com/event/yojo-soul-live-at-the-lyons-den-2/"
+    },
+    {
+      "name": "Yuletide Blues w/Lauren Sheehan & Guests live at The Lyons Den",
+      "date": "2026-12-18",
+      "end": "2026-12-18",
+      "town": "Seaside",
+      "summary": "Authentic Christmas blues music performance. $5 cover.",
+      "url": "https://www.seasideor.com/event/yuletide-blues-w-lauren-sheehan-guests-live-at-the-lyons-den/"
+    },
+    {
+      "name": "Holiday Jazz Concert feat. RJ Marx Quartet live at The Lyons Den",
+      "date": "2026-12-19",
+      "end": "2026-12-19",
+      "town": "Seaside",
+      "summary": "Live holiday jazz music performance. $10 cover.",
+      "url": "https://www.seasideor.com/event/holiday-jazz-concert-feat-rj-marx-quartet-live-at-the-lyons-den/"
     },
     {
       "name": "Holiday Dining",

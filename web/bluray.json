@@ -1,54 +1,12 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "deals": [
-    {
-      "title": "Radiance Films Black Friday Sale, extended (4K UHD and Blu-ray)",
-      "store": "Radiance Films US",
-      "detail": "Radiance's sale runs to Dec. 15 on most titles (some ended Dec. 9), free US shipping on $75+. 4K examples: Miami Blues Limited Edition 4K+BD $24.98 (reg. $49.95); The Hot Spot Limited Edition 4K $24.98 is listed but out of stock.",
-      "ends": "2026-12-15",
-      "url": "https://www.radiancefilms.us/collections/black-friday-sale-2026"
-    },
     {
       "title": "GRUV 4K multi-buy: any 3 for $33",
       "store": "GRUV",
       "detail": "GRUV's multi-buy page offers 3 eligible 4K UHD discs for $33 with free shipping; titles include Hitchcock's Frenzy, Rope, Topaz and Torn Curtain, plus Blue Beetle and Meg 2. A coupon listing says it expires Dec. 16, so check the page.",
       "ends": "2026-12-16",
       "url": "https://gruv.com/collections/multi-buy-offers-on-4k-uhd"
-    },
-    {
-      "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
-      "store": "Kino Lorber",
-      "detail": "About 700 titles on sale, with many 4K UHD discs around $17 to $19: Airport 4K $17.99, The Apartment 4K $17.99, Serpico 4K $17.99, Sea of Love 4K $17.99, and Airport: The Complete 4-Film Collection 4K $59.99. Free US shipping on $60+. The Dec. 22 end date comes from a Kino staff post on the Blu-ray.com forum.",
-      "ends": "2026-12-22",
-      "url": "https://kinolorber.com/collection/winter-wonderland-sale-2026"
-    },
-    {
-      "title": "Criterion Collection Holiday Sale: 30% off (4K UHD and Blu-ray)",
-      "store": "Criterion",
-      "detail": "Criterion's shop says 30% off through Dec. 25, preorders included. 4K examples at the sale price: Killers of the Flower Moon 4K+BD $34.96, Le samouraï 4K+BD $34.96, Hud 4K+BD $34.96, His Girl Friday 4K+BD $41.96, Nightmare Alley 4K+BD $41.96 (list $49.95 to $59.95).",
-      "ends": "2026-12-25",
-      "url": "https://www.criterion.com/shop/collection/498-4k-discs"
-    },
-    {
-      "title": "Arrow Video Winter Sale 2026 (4K UHD and Blu-ray)",
-      "store": "Arrow Video US",
-      "detail": "Arrow's sale page advertises up to 50% off hundreds of 4K and Blu-ray titles, plus an extra 10% off when you spend $90 or more. 4K titles listed include Robin Hood: Prince of Thieves, Trick 'r Treat, Falling Down and Stranger Things: The Complete Series. No end date is posted.",
-      "ends": null,
-      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
-    },
-    {
-      "title": "Passengers (4K UHD + Digital)",
-      "store": "Amazon",
-      "detail": "$13.29 per Dealnews; expires Dec. 15.",
-      "ends": "2026-12-15",
-      "url": "https://www.dealnews.com/s313/Amazon/22398824.html"
-    },
-    {
-      "title": "A Knight of the Seven Kingdoms (4K UHD SteelBook)",
-      "store": "Amazon",
-      "detail": "$59.57, about $9 under the $68.32 list, per Dealnews, which notes the price has changed since posting; check before buying. Valid through Dec. 15.",
-      "ends": "2026-12-15",
-      "url": "https://www.dealnews.com/s313/Amazon/22402239.html"
     },
     {
       "title": "Shout! 4K titles at Amazon (limited-time deal)",
@@ -65,11 +23,25 @@
       "url": "https://www.dealnews.com/s313/Amazon/22409533.html"
     },
     {
+      "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
+      "store": "Kino Lorber",
+      "detail": "About 700 titles on sale, with many 4K UHD discs around $17 to $19: Airport 4K $17.99, The Apartment 4K $17.99, Serpico 4K $17.99, Sea of Love 4K $17.99, and Airport: The Complete 4-Film Collection 4K $59.99. Free US shipping on $60+. The Dec. 22 end date comes from a Kino staff post on the Blu-ray.com forum.",
+      "ends": "2026-12-22",
+      "url": "https://kinolorber.com/collection/winter-wonderland-sale-2026"
+    },
+    {
       "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
       "store": "Amazon",
       "detail": "Listed at $26.36 for the Criterion 4K edition per Dealnews, which later noted the price rose to $29.50; expires Dec. 23.",
       "ends": "2026-12-23",
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
+    },
+    {
+      "title": "Criterion Collection Holiday Sale: 30% off (4K UHD and Blu-ray)",
+      "store": "Criterion",
+      "detail": "Criterion's shop says 30% off through Dec. 25, preorders included. 4K examples at the sale price: Killers of the Flower Moon 4K+BD $34.96, Le samouraï 4K+BD $34.96, Hud 4K+BD $34.96, His Girl Friday 4K+BD $41.96, Nightmare Alley 4K+BD $41.96 (list $49.95 to $59.95).",
+      "ends": "2026-12-25",
+      "url": "https://www.criterion.com/shop/collection/498-4k-discs"
     },
     {
       "title": "Imaginary (4K UHD)",
@@ -128,25 +100,11 @@
       "url": "https://www.dealnews.com/s313/Amazon/22500273.html"
     },
     {
-      "title": "Predator 4-Movie Collection (4K UHD + Blu-ray + Digital)",
+      "title": "Chernobyl",
       "store": "Amazon",
-      "detail": "$28.48 at Amazon per a Slickdeals post; free shipping with Prime or on $35+. Check the price before buying.",
+      "detail": "$15.99, 4K UHD + Blu-ray",
       "ends": null,
-      "url": "https://slickdeals.net/f/20529228-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-28-48-free-shipping-w-prime-or-on-35"
-    },
-    {
-      "title": "Predator: Badlands (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$29.96, 40% under the $49.99 list, per Blu-ray.com's price listing; Walmart and Target show the same $29.96.",
-      "ends": null,
-      "url": "https://m.blu-ray.com/movies/Predator-Badlands-4K-Blu-ray/387005/"
-    },
-    {
-      "title": "Breakdown (4K UHD)",
-      "store": "Amazon",
-      "detail": "$25.43 vs. the $27.45 list per Dealnews (posted Dec. 13).",
-      "ends": null,
-      "url": "https://www.dealnews.com/s313/Amazon/22498048.html"
+      "url": "https://slickdeals.net/f/20535222-chernobyl-4k-uhd-blu-ray-15-99-free-shipping-w-prime-or-on-35"
     }
   ],
   "upcoming": [

@@ -1,15 +1,12 @@
 {
-  "updated": "2026-12-15",
-  "updated_at": "2026-12-15T13:09:25Z",
+  "updated": "2026-12-16",
+  "updated_at": "2026-12-16T08:33:35Z",
   "teams": {
     "blazers": {
-      "mood": "frustrated and uncertain",
-      "pulse": "Fans are frustrated by a three-game losing streak and poor offensive production. Uncertainty grows due to ownership disputes and arena financing negotiations.",
+      "mood": "frustrated and anxious",
+      "pulse": "Fans are frustrated by a four-game losing streak. Uncertainty surrounds Damian Lillard's health due to potential blood clot concerns.",
       "storylines": [
-        "Damian Lillard is doubtful for the Nuggets game.",
-        "Team is on a three-game skid.",
-        "Deni Avdija named NBA Cup All-Tournament Team.",
-        "Moda Center financing deadline extended."
+        "Losing streak extended to 4 games after Nuggets loss"
       ],
       "sources": [
         {
@@ -39,12 +36,12 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic academy growth",
-      "pulse": "Fans are celebrating successful academy development and youth call-ups. There is excitement regarding new player contracts and preseason schedules.",
+      "mood": "Optimistic academy focus",
+      "pulse": "Fans are celebrating a record-breaking Timbers2 campaign. There is excitement regarding young talent moving to professional contracts.",
       "storylines": [
-        "Timbers2 lost 1-0 to Ventura County in playoffs",
+        "Timbers2 lost 1-0 in MLS NEXT Pro Semifinals",
         "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to MLS NEXT All-Star Game"
+        "Kellen Tamblyn named to 2026 MLS NEXT All-Star Game"
       ],
       "sources": [
         {
@@ -70,13 +67,13 @@
       ]
     },
     "f1": {
-      "mood": "Mixed, reflective",
-      "pulse": "Fans are celebrating Kimi Antonelli's historic championship win. Fred Vasseur's resignation from Ferrari has caused shock.",
+      "mood": "Reflective and uncertain",
+      "pulse": "Fans are processing Kimi Antonelli's championship win. There is shock regarding Fred Vasseur leaving Ferrari.",
       "storylines": [
-        "Kimi Antonelli and Mercedes won the 2026 World Championship.",
+        "Kimi Antonelli won the 2026 Drivers’ Championship.",
         "Fred Vasseur resigned as Ferrari Team Principal.",
-        "Debate over Ferrari's next leadership steps.",
-        "Predictions for the 2027 constructors championship."
+        "Red Bull announced a new structure for 2027.",
+        "Williams confirmed their 2027 livery reveal date."
       ],
       "sources": [
         {
@@ -106,13 +103,12 @@
       ]
     },
     "ducks": {
-      "mood": "Optimistic yet mixed",
-      "pulse": "Fans are mostly talking recruiting and NFL futures while the No. 17 Ducks (8-4) get ready for No. 18 Houston (9-3) in the Alamo Bowl. Dante Moore's NFL-or-return decision and Chip Kelly's return as offensive coordinator are the big talking points.",
+      "mood": "optimistic and expectant",
+      "pulse": "Fans are excited about recruiting and roster talent. There is anticipation regarding Dante Moore's potential return.",
       "storylines": [
-        "Next game: Alamo Bowl vs Houston, Tue Dec 29, 6:00 PM PT, ESPN (Alamodome, San Antonio)",
-        "Oregon's first non-playoff bowl since 2023",
-        "Chip Kelly returning as offensive coordinator",
-        "Dante Moore weighing the NFL draft vs another year"
+        "Dante Moore announces return to Oregon",
+        "Three Ducks named AP All-Americans",
+        "Five young players poised for 2027 breakout"
       ],
       "sources": [
         {
@@ -142,13 +138,13 @@
       ]
     },
     "niners": {
-      "mood": "unstoppable vibe",
-      "pulse": "Fans are celebrating after clinching the NFC West title with a 27-12 win over the Rams. High confidence follows an impressive offensive performance.",
+      "mood": "optimistic and dominant",
+      "pulse": "Fans are celebrating clinching the NFC West after a strong win over the Rams. Purdy is leading the MVP race.",
       "storylines": [
-        "Clinched NFC West division title",
-        "Beat Rams 27-12 to secure division",
-        "Next game: at Chargers, Thu Dec 17, 5:15 PM PT, Prime Video only (SoFi Stadium)",
-        "Mike Evans and Deommodore Lenoir on injury report"
+        "Clinched NFC West with 27-12 win over Rams",
+        "Brock Purdy in driver's seat for MVP",
+        "Mike Evans (Achilles) and Deommodore Lenoir (knee) on injury report",
+        "Next game against Chargers on Thursday night"
       ],
       "sources": [
         {

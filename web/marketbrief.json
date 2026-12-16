@@ -1,13 +1,17 @@
 {
   "updated": "2026-12-16",
-  "updated_at": "2026-12-16T10:23:07Z",
+  "updated_at": "2026-12-16T12:18:51Z",
   "analysis": {
-    "headline": "Major indices fell as Nvidia shares plunged and concerns over AI and US rates grew.",
-    "summary": "Stocks declined with the Dow wiping out 2026 gains due to semiconductor sell-offs. Bonds saw yields fall while oil prices rose. Gold and Bitcoin both faced downward pressure. The broader trend shows market volatility driven by tech sector instability.",
+    "headline": "Major indices fell as the Dow and Nasdaq erased their 2026 gains.",
+    "summary": "Stocks declined with the S&P 500, Dow, and Nasdaq all posting negative daily moves. Bonds saw yields rise to 4.84% while oil prices climbed 1.43%. Gold dropped 1.73% and Bitcoin fell 0.61% amid market turbulence.",
     "sources": [
       {
         "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBrV3hUcjdYMENxS1JYWUFmTUVtZ3VXVjhSOVJpbFU4X3BGd0FfM1JUajlocFBhTXo4XzBrMTlFTEtuZHJWd0ViVnFRcUFnbEFMM09LRW5tTXJWa0VTeXJlb1hjMzd4OVFTNHFmMkxJdEoxTlFqbHloaVRyVVFQUjUzS3Y5YzdvbUlJYg?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5"
       },
       {
         "name": "Google News: stock market",
@@ -21,15 +25,15 @@
     "by": "local model",
     "session": "2026-12-15",
     "drivers": [
-      "Nvidia shares dropped over 50%",
-      "Concerns over AI and US interest rates",
-      "China chip news"
+      "Nvidia shares down 50% from peak due to CEO scandals.",
+      "Dow wiping out annual gains.",
+      "China chip news and economic weakness."
     ],
     "watch": []
   },
   "helium": {
-    "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "headline": "North American Helium has brought Canada's largest helium field online.",
+    "summary": "The company opened Canada's largest helium purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. The market faces tightening supply and increased exploration activity in Saskatchewan.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -46,10 +50,6 @@
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZWdDdrVHktZnZEcENsbElIR0FJMWtaZTFXclg2eWM3M0xRMWRaVUx6cnJsLWwzdXNNR3dSR0JqZTlfakpEZ2VuZjdoTkNmQlBxaS1Sd3Z0N3JnbzFxTDg0MzVEWE5hdnhCZEJIenU5Y3BNNm5idXZLZzZPdEc5MFdMZWV0THdQdzFOMHdtMElHaUhocnZN?oc=5"
-      },
-      {
-        "name": "Google News: helium market",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5"
       }
     ],
     "by": "local model",
@@ -79,16 +79,16 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Global Helium Supply Concerns Grow as Qatar Expansion Faces Delays",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5",
+        "title": "Helium Evolution Provides Corporate Update",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFliWndjc1pQOEIyQkl2cmlBYzNEODdYRDl4Z1oyRUM0TFh1aF8yNzdUdTh6UURwb0ExV2ZoN2I1X1U1eU15Qzd0N3ozTGVfV1l5TDBCTjMwQUQwT044TXVsdl9ON2xaZUNZY3Q4RmxPNlhzVjZiNW84dF9UbWNRaGljaGVIU01DQW9CLUctaFRXSmtxNW44?oc=5",
         "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "Portland home sales are expected to slow while prices rise.",
-    "summary": "Home sales in the Portland area are expected to fall faster than almost anywhere in the US next year. Prices are expected to rise despite builders slashing new-home prices to move inventory. Mortgage rates climbed to 7.31% on December 14, 2026.",
+    "headline": "Portland area home sales are expected to slow in 2027 while prices rise.",
+    "summary": "Home sales in the Portland area are expected to slow in 2027, though prices are projected to rise. Builders are slashing prices to move inventory. Mortgage rates climbed to 7.31%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -97,10 +97,6 @@
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU1wWVZYZTlzRHV4MDVOUmk0ZEJ3bmZpajJnOFQwcmZNMEFuSXVSTXk4UlJ3UUNaOWlxTDkwcGYxd3B5aXJaYjh5TWp5UVB5Q2g2SXNGaEdNN1B2dnJ3aWdCcXV1Z2QwQkZkNUVUMVhTUVl6NEF1U2p4Zy0wRWt2aVQ3ckxrcS05QUw5VjVxcU50aWc1ZTZCXzJHSzhaUUhIUzdTYVlzTVhaRVIzenY5Y1JpZV9YX0JHbTJfaVJOQlJxVFNCRUlNR05B?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1VDVU00OWlGVWRkNXdraXJGaV9oOGg4ZU1mWVZwVWoyOTRaWWY2a0VpUl9Qd1gtUXU4RUVFVnJqTGxyRE53T0U1dHFWbEJOVUhxWkdodk9Sb2pqMkhJZHQ3X3U3SEFqb1lwWUhCWm1CdGJndkNNbE1FSFZoa3lRLXRrNjByaUxNUVhfVTV5SQ?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
@@ -116,44 +112,37 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s home equity loan and HELOC rates, Dec. 16, 2026",
+        "title": "Mortgage and refinance interest rates today, Wednesday, December 16, 2026: Purchase mortgage rates moving higher",
         "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LajNiLXhvNC1wRkRpamNUMmh3enQ5Q1VIQjVqYUVfNmxKYnB6cDEwazZaTHFnYWUtSGhMUmZqVEtGNVFvVjB4WG45bVpUTE9kSkx1enF6UjYwMTRZQ190cl85cVRJeGNx?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPTlVJdzlxdkt5cDM2c3VqaGpOWkhoanZ3Yy0yQkJmRVdELU9JYktnbUdEWTliaXVfRkg1SGpMRFdwbW83bnJsNWhWbVRHb2I5Y0l3SHZzNzJWVEFrRW55RVlHS01FWHVFVGd0OFRRLVFIVFZfSW5RQ0NPdjZpRFBoMUNkMldXRjBuV0c2YkEwWXZSdzNTT05ncDg3QmQ5aEM0U0ptZTBXMU95NkNiNC1VQm55SmZDUGpwNmtzTkktSE9XU3kxWkcyS0hKVDdRVE1UcEN6V0lhdmlSRjNMTVRBRVRRUGZRQ0hpd01veGpJSzl1VHVpLVItdlJuaWZxSWhMWWhPNEcxdWctRHNuYkY5Y2hn?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "The mortgage market is 'frozen,' says MBA economist",
         "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTJselhZWjRBLTA4LUJTcVZPdkI3YW9aNEFrRHlUWXhUTXFxQzY4bks4Uko1QXdOWHpqdmtLOERSb3lCbnhJNHR0dmpmRmR0RkFUeFFIU3paUGQyRXhPS2ZwMmNuSlhDYjYwRGktWnBoLVZYNnJISXhnaFhDMHpjRHR5VTZTT0REZ3AwTzB30gGTAUFVX3lxTE5Ha2NTMnZMYnpTVG5CSHRmQ2M5YU1TX3g1QzgwN0ZqUGtMRUxRZHZGUDVxTnlfZzNLZHZSdlEyUWMxU2JDVUJzTVBUdnhIbDRuQXFVVUx3c0lyWUpaMXBrQUpGUUpXNlhMSHNoazRULV95eDhuOWJNRk5hRWx5ZmxHSEtHeWRfMDZnU1JqZUg1akc4OA?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Inflation Sticks At 3.6% To Give Bank Of England Food For Thought On Interest Rates",
+        "title": "Today’s Mortgage Refinance Rates: December 16, 2026 – Rates Show Mixed Movement",
         "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUNDd3FCbTZLUWt6bFk4T2V0RXh4VDh2aDJZak9EMUZGMVRzckVHOEFmemJuLTdlSmpTS1g0akxBN0hmaWlldlVVTktVQ1N4dHkySjZfNVVqREhScWsxcGJ4VGV1WGg1Sk5uRVJGV0l6TUMwMGpGNWNkY203bnlQbjBHaElVZWRyc3pLVQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlVkeFhqOTF0WURzZElZZDZMY3NwTFh1RkZHczdScFN5NlBNUmJXcVdwOGlMUmxJM0pBcmNNV3Y3SlNrTmd5OHFKQ1hQc2pYM3FPTmxYMW1za2txQTFJT2RFRzJQLWl5V01MRU5heTMxUklfaFphaWQ5Q21VelJ0dlNxbURvLVFKeDhsWmJn?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+        "title": "Current refi mortgage rates report for Dec. 16, 2026",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02R3BjN0FLejJGMFY4amphanlNMG5UajBYUzlGaC1yam16eVMwQ2JWN2wwZE1NQXc1YVlQUW80cGFJRWM1Tkg4dXJyQS1RX251T1R5LTc2alp4a2lvLXpMZ05aUExtUXBNS0RFY2wzemhKVHMy?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Mortgage rate (US, December)",
+        "label": "Mortgage rate (US, December 2026)",
         "value": "7.31%",
         "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWEybWFqZjFTbWpUZWcwVkx0Y1paNWhOWWoxNkxJVjdGOVNRczktSl9zVmo0TElOVTNiV21QUmc2S0tkZ1hoUllSekZQMXVCX1RiTjIta0VrN29TVlVKckFiZUVYbnh4LVduMEVRMjBxUlJwUTFmakRVZk1kdnBrb2tkRXpuRkdPZlBDTF9PbDJBRFYyN0lCazBBeUJuTXI0enJ1SEhFNA?oc=5"
-      },
-      {
-        "label": "Mortgage rate (US, December)",
-        "value": "above 7.2%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5"
       }
     ]
   }

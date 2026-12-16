@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-16",
-  "updated_at": "2026-12-16T10:19:53Z",
+  "updated_at": "2026-12-16T12:16:42Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and anxious",
       "pulse": "Fans are discouraged by a four-game losing streak. Uncertainty surrounds Damian Lillard's health due to potential blood clot concerns.",
       "storylines": [
         "Lost fourth straight game to Nuggets 120-111",
-        "Damian Lillard under NBA evaluation for possible calf blood clot",
+        "Damian Lillard under NBA evaluation for calf blood clot",
         "Jrue Holiday remains out of the lineup",
-        "Donovan Clingan receiving high praise from national analysts"
+        "Donovan Clingan receiving high praise from analysts"
       ],
       "sources": [
         {
@@ -70,13 +70,13 @@
       ]
     },
     "f1": {
-      "mood": "celebratory yet uncertain",
-      "pulse": "Fans are celebrating Kimi Antonelli's championship win. Leadership changes at Red Bull and Ferrari create uncertainty for 2027.",
+      "mood": "Reflective and transitional",
+      "pulse": "Fans are celebrating Kimi Antonelli's championship win. There is also emotion regarding Fred Vasseur leaving Ferrari.",
       "storylines": [
-        "Kimi Antonelli became the youngest-ever World Champion in 2026.",
-        "Fred Vasseur resigned as Ferrari Team Principal.",
-        "Red Bull announced a new racing structure following Lambiase's departure.",
-        "Williams confirmed their 2027 season launch and livery reveal date."
+        "Kimi Antonelli wins 2026 Drivers’ Championship",
+        "Fred Vasseur leaves Ferrari as Team Principal",
+        "Gianpiero Lambiase departs Red Bull",
+        "Williams announces 2027 livery reveal date"
       ],
       "sources": [
         {
@@ -106,8 +106,8 @@
       ]
     },
     "ducks": {
-      "mood": "optimistic and expectant",
-      "pulse": "Fans are excited about recruiting and roster talent. There is anticipation regarding Dante Moore's potential return.",
+      "mood": "Optimistic and expectant",
+      "pulse": "Fans are excited about recruiting and roster talent. Dante Moore's return adds significant buzz.",
       "storylines": [
         "Dante Moore announces return to Oregon",
         "Three Ducks named AP All-Americans",
@@ -141,13 +141,13 @@
       ]
     },
     "niners": {
-      "mood": "Optimistic and dominant",
-      "pulse": "Fans are celebrating clinching the NFC West after a win over the Rams. Confidence is high regarding Purdy's MVP candidacy.",
+      "mood": "optimistic and dominant",
+      "pulse": "Fans are celebrating clinching the NFC West after a strong win against the Rams. There is high confidence in Purdy's MVP candidacy.",
       "storylines": [
         "Clinched NFC West with 27-12 win over Rams",
-        "Brock Purdy in MVP race",
-        "Next game against Chargers on Thursday night",
-        "Mike Evans and Deommodore Lenoir on injury report"
+        "Brock Purdy leading MVP race",
+        "Deommodore Lenoir avoided long-term knee injury",
+        "Next game against Los Angeles Chargers"
       ],
       "sources": [
         {

@@ -1,6 +1,74 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "restaurants": [
+    {
+      "name": "pFriem Taproom",
+      "neighborhood": "Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "First Portland taproom with five food carts.",
+      "reviews": [
+        {
+          "outlet": "OregonLive.com",
+          "critic": "",
+          "verdict": "opening its first Portland taproom",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVV90N3BuU0lTYlB2MTBDTjNETWN6TjFFTmNoYk9McmxmTEVWeE5UWXdVUXMzSDlOZUZoZzYzazBjQUdrMDZONmN0eWkyd1NVdnpZbGtoV0N0X2dzcmtjM0NwSG84TVdpWDZLNmVjc1phS1huWlNsemVpbVdGeXFQTlM0ZzlFb1ZmVkZERVZTTENmUVEtQWl2Z1pySU10aXByUHM0OUNFdDFGQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Case Study Coffee",
+      "neighborhood": "Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Planning a new drive-thru cafe.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "Planning a Drive-Thru Cafe",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUlLUi0zNHMzR1V6MXhuMFJycXR5bjc1TG4wRnZXMkNxMlB3eDBkMjhVNHgzYi10bmZVYjgyQ2hObk5lb0dIV3pBNnp4d0E3TGNzZ1QyUl83ZUI5bjlwNGs5NmU2dGhQQVVSeUJwQnUwNlo3MGNrVWpVYjM4dkVBd0k0VTdwQi1KNC01andIRVpwQ05lanpJdHZ5N1lWV1BEZjdZ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Hinterland Food Cart",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "2027-01-01",
+      "summary": "pFriem will take over this food cart location.",
+      "reviews": [
+        {
+          "outlet": "beervanablog.com",
+          "critic": "",
+          "verdict": "Will Take Over January 1st",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPenZ4QW0zd0doeXNod2VnNU1JQUIwYVVzZXpmWi14Q2M1OC1RbmlRT1VwY0l5TTNrYkxYTzNwcEVNdS14SzVMTkZUUzJyUDJVMV9IdFotUGduTndLellLQ3hJVjJMcVoxVk5HUDZTZmppaXhxMWhZTnBGdXowQXh0OUpra01PTW9ucGJrVExtUEswYzZTajd1djRaeDFFTUxYa211TnhR?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "pFriem Family Brewers",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "New Portland bar and carts.",
+      "reviews": [
+        {
+          "outlet": "newschoolbeer.com",
+          "critic": "",
+          "verdict": "officially announces new bar and carts",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1FFbEx1UjNoMUE1OGJRSk5SbFo5NEJNZEFQOXJsN0JJTE5ESFNmeFBxUms2QUdSd3N0OXpadDlFYTl1UlA3YWp4V3JvbzJ6YkJjNC1BVnI3bURsOGw4QVQ3bzcwc0VpUWtFV0lVcS05MnhxeDM5YzRmNE1WR1NkMjJNX0lxanBRMG5QUHJyWHNwWmRHYnkyRThnanc4U2g3d25XVVprcw?oc=5"
+        }
+      ]
+    },
     {
       "name": "Kizza Me",
       "neighborhood": "Southeast Portland",
@@ -359,102 +427,6 @@
           "verdict": "",
           "date": "2026-12-08",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWXoySlhkWTBsY19GdkowT0VmcTFQZEo4NFcySFhFQUl4dWJIalNoRU5nUXVqSWlOZXc4VnFKRDBWQzR0a2ZDWTFmd0g1TTc5cmU3VS1IRC1WZDFTdFl0a3BtcF8tVjhOTHJleWQ1NGlaOUVRdGNvNG83NG1PUkdpV0gzOU8tMWtlbVVlbFh0bnVodnNDRTVRb2J6LU56QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Von Ebert Brewing",
-      "neighborhood": "Northeast Portland",
-      "cuisine": "beer hall",
-      "price": "",
-      "opened": "",
-      "summary": "Taking over a newly vacant NE Portland beer hall.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdFNteVZEN2Jpbm0xT3A4WkJnV3B3OHIxcFFwMXBZeTIwdEk0Rjk1cUktU0gyUUNqN1hxdndHazhPUWJtOXFVb3NJSmUzUVhGdXZyRDB6c2dJd1pUeWtqbXdhWmluaGVCNHlUa0dmZmMyaVdDS29GRHd1ODdBVmVmR2NRWlVveXNkX1hNcTZHS2IzWGhodUJCMFNvRl90NHhJNEV0Vjc4VURQdmJEYTZLRUdZbG5oR2JzMkdSWk9BMS1Jckp0?oc=5"
-        },
-        {
-          "outlet": "Brewpublic",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS05EWEV6Y05xSDNrRGxuNTg1enhEUlA0VmwyMXV1Z0syaHYtZWh1OVlfa1lFcW9HQVZQUnZnbEhCTjUzdFZBZHZaMS1xOXJOeVk5S0VRZUFTdnk1N1FxZ2RwQkpzcDNodFoyZzBQT0ltOVRLd2JSQkpHWGhRYWNOaGJ6RlpIMkQweWF3bVo3ZGx3ZEFjNlZsd01CVE5LUQ?oc=5"
-        },
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS193c1BLR21rd2oyQUhKVVRFUG9JWkZVNG1VeFdKbF81bkJSUllKNkFiRHllNUZzbzBmZ1F3LWlITjBTY3hmUTgwQzFIWkZDamlacEpscEJUYmJKVUJ2WmcyNURzYndTbFRrZjkzdHRYQzV6YldfOEhja0FoU01xSjF0UU50eGR5ZzBpc09yUE5JaFUtajE3NA?oc=5"
-        },
-        {
-          "outlet": "OregonLive.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-07",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDV2S0kzWHJDSWk3VWtrVTZEZWU4SUt6M1hjNWhLRmxnXzlLU05YY3EzNmJzTXlmU1VNZ0dqVXBzYml3emQzUkJ4bXh5bEdZRVFwOGlsdXpmem5Yd1BPVVV2dG5PcHZkcXBsbFRHVlZreXNKSzdTclZIeWZpQXl1MlRZbXhRV3ZCSDNtSmVRVTZhcGV5Zm9vRlBhc0locmMxWlNwTUpYRWRfczVONDRVVkNmY2ViS19SXzFTYV9IMkw3d3ZN?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Ha VL",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Small bites featuring Ha VL.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFhrTnZxVXlZa252NlFCSWlrUjQ5RS1FVUhUY0dNT0Q4Qjc2VGg5cUw2UE15b2hYY2dKSjV0RlpLVV9yNGVpRHI3eFZnVU9ORVE1RHBaeGpEZW4zREVndENoR1N4YUtiUHZ4THR0UlNiYlpwcXBNQ196NXN6S1JkLUQ4R1VMV08ySEhObkU1RFBmRUROWU9PUTFfRW1CQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Vincenzo’s",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Small bites including Vincenzo's.",
-      "reviews": [
-        {
-          "outlet": "KGW",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTliVmJpbnRhMW40TWZQUkpIY3plb21ZV21aWGV6SVg2MDBtZnY5cFFCb0ZGVjE3TUpCdE9XN0xGcHVqaHppTkNaSG9RTWM0NUw5bkRvbllhZGdaZTNCWFRrai1kSWFtVHQtbDZKZHdOQkw1SjFGLWRZVlZHc0hCZDY1YzV4bXRrVnpUZ2dhVmx1Wnd2QmpBWGI3eGhNN0VKLU16cjFJcEFoLWUwb2FncnVGbkRtbE5EX1oySmFB?oc=5"
-        },
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFhrTnZxVXlZa252NlFCSWlrUjQ5RS1FVUhUY0dNT0Q4Qjc2VGg5cUw2UE15b2hYY2dKSjV0RlpLVV9yNGVpRHI3eFZnVU9ORVE1RHBaeGpEZW4zREVndENoR1N4YUtiUHZ4THR0UlNiYlpwcXBNQ196NXN6S1JkLUQ4R1VMV08ySEhObkU1RFBmRUROWU9PUTFfRW1CQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Secret Coffee Lounge",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "A wardrobe opens to a secret coffee lounge.",
-      "reviews": [
-        {
-          "outlet": "That Oregon Life",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRXRaYzlBc3h5UThVenV0bVBXWVBBSVR4SUhaZWE4SXhHb21mUGdIdUtTR3NPdW5rY1d2YzhlSnJzNHJRQ0pjQ18xSlhpZ0RQOEQxWEZ4dG53MVNaUEs1ZmxWLXo5dUVyM1Q5S2gzR0J3RTZfaC1KLThxbnJzTG5lbTlod3gyd081dzE2WjE5WDdRdGc0MVhQampLN2FmeDVPeWZCSVE2bXhyNDloajY1Q2c2VWh1UlJjMjF2dGdKUzBpN21jTGJLSTRxOENKSUtxUUYwbUZ3MnEySUE?oc=5"
         }
       ]
     }

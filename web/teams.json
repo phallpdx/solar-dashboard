@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16",
-  "updated_at": "2026-12-16T13:10:41Z",
+  "updated": "2026-12-17",
+  "updated_at": "2026-12-17T08:29:40Z",
   "teams": {
     "blazers": {
-      "mood": "Frustrated",
-      "pulse": "Four straight losses now, capped by a chippy 120-111 home loss to Denver where Ja Morant and Nikola Jokic were both ejected late. Fans are also stuck in limbo on Damian Lillard, whose return is held up by an NBA medical review even though he says he's fine.",
+      "mood": "frustrated and uncertain",
+      "pulse": "Fans are discouraged by a four-game losing streak and recent loss to Denver. Uncertainty grows regarding Damian Lillard's health following blood clot concerns.",
       "storylines": [
-        "Lost 120-111 to the Nuggets Tuesday; Avdija had 25, Morant 21 before his ejection",
-        "Losing streak hits four (started with a blown 16-point lead vs. Atlanta), and a six-game road trip is next",
-        "Lillard has missed seven games; ESPN's Shams Charania reports an NBA panel is reviewing a possible recurrent calf blood clot",
-        "Lillard says he doesn't have a clot and wants to be cleared; Jrue Holiday also still out"
+        "Losing streak extended to four games after 120-111 loss to Nuggets",
+        "Damian Lillard is out for the Pacers game",
+        "Sidy Cissoko has been a bright spot in the 2026-27 season",
+        "ESPN proposes three potential trades for the Blazers"
       ],
       "sources": [
         {
@@ -35,12 +35,14 @@
       ]
     },
     "timbers": {
-      "mood": "Quiet offseason",
-      "pulse": "No games until next season, so it's all roster news. Fans are glad to hear the club is locking up goalkeeper James Pantemis, and sad to see longtime defender Zac McGraw retire.",
+      "mood": "Reflective and hopeful",
+      "pulse": "Fans are mourning club legend Jimmy Kelly. There is excitement regarding academy talent development.",
       "storylines": [
-        "Pantemis reportedly agreeing a multi-year extension (reported by Tom Bogert and Stumptown Footy; not yet official)",
-        "Pantemis played every minute of the 2026 MLS season on the last year of his deal",
-        "Zac McGraw retires at 29 after seven seasons, citing a back injury that cost him all of 2026"
+        "Jimmy Kelly, 1975 squad member, has passed away.",
+        "Timbers2 lost 1-0 to Ventura County FC in playoffs.",
+        "Eric Izoita signed a hybrid contract.",
+        "Preseason schedule set for February 2027.",
+        "Leagues Cup 2027 Phase One schedule announced."
       ],
       "sources": [
         {
@@ -62,13 +64,13 @@
       ]
     },
     "f1": {
-      "mood": "Shaken up",
-      "pulse": "The season is over, but the drama isn't: Fred Vasseur quit as Ferrari boss with immediate effect. McLaren also lost its bid to overturn Lando Norris's Abu Dhabi penalty, and fans are arguing about stewarding consistency again.",
+      "mood": "Mixed and celebratory",
+      "pulse": "Fans celebrate Kimi Antonelli's title win while processing Fred Vasseur's departure from Ferrari. The season concludes with gift guides and community award celebrations.",
       "storylines": [
-        "Fred Vasseur resigns as Ferrari team principal; Italian media link Massimo Rivola to the job (speculation)",
-        "McLaren's right of review on Norris's 5-second Abu Dhabi penalty was rejected Dec. 11",
-        "That keeps Red Bull third in the constructors' standings by one point; McLaren accepted it but questioned FIA consistency",
-        "Verstappen won the Abu Dhabi finale"
+        "Kimi Antonelli became the youngest F1 World Champion in 2026.",
+        "Fred Vasseur resigned as Ferrari Team Principal on Monday.",
+        "Ferrari is seeking qualities for a new Team Principal.",
+        "Esmee Kosterman returns to F1 ACADEMY for 2027."
       ],
       "sources": [
         {
@@ -94,12 +96,12 @@
       ]
     },
     "ducks": {
-      "mood": "Hopeful",
-      "pulse": "Big week for Duck fans: QB Dante Moore is skipping the NFL draft to come back in 2027 and reunite with new offensive coordinator Chip Kelly. The 8-4 season ends in the Alamo Bowl, and most of the buzz is already about next year.",
+      "mood": "Optimistic and expectant",
+      "pulse": "Fans are focused on recruiting talent ratings and roster development. Dante Moore's return is a key topic.",
       "storylines": [
-        "Next game: Alamo Bowl vs. No. 18 Houston, Tuesday Dec. 29, 6:00 PM Pacific on ESPN",
-        "Dante Moore returns for 2027 after a concussion limited him to four games this year",
-        "Chip Kelly hired as offensive coordinator, but won't run the offense in the bowl game"
+        "Dante Moore announces return to Oregon",
+        "Three Ducks named AP All-Americans",
+        "Recruiting class talent rating analysis"
       ],
       "sources": [
         {
@@ -125,13 +127,13 @@
       ]
     },
     "niners": {
-      "mood": "Fired up",
-      "pulse": "The 49ers crushed the Rams 27-12 to clinch the NFC West with four games to spare. Fans are thrilled at 12-1, while the team keeps saying it's 'far from finished' and is chasing the No. 1 seed.",
+      "mood": "Optimistic and dominant",
+      "pulse": "Fans are ecstatic after a 12-1 start and clinching the NFC West. The team is considered Super Bowl favorites with high seeding probability.",
       "storylines": [
-        "Next game: at the Chargers, Thursday Dec. 17, 5:15 PM Pacific on Prime Video (free on local TV in the Bay Area)",
-        "Beat the Rams 27-12; Purdy went 20-of-28 for 217 yards, 2 TDs, no picks",
-        "At 12-1, they lead the NFC race for the top seed and a first-round bye",
-        "Shanahan voiced 'some concern' Deommodore Lenoir has an MCL sprain"
+        "Clinched NFC West title over Rams",
+        "Brock Purdy in MVP hunt",
+        "Deommodore Lenoir ruled out for Thursday's game",
+        "Next matchup against Los Angeles Chargers"
       ],
       "sources": [
         {

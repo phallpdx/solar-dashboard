@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "shows": [
-    {
-      "artist": "Farnell Newton's The Soul of Jazz",
-      "kind": "Touring",
-      "date": "2026-12-16",
-      "time": "06:30 pm",
-      "venue": "The 1905",
-      "price": "$25",
-      "what": "Trumpeter Farnell Newton brings a blend of jazz, soul, and R&B.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "Mel Brown B3 Organ Group",
       "kind": "Local",
@@ -326,6 +310,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/kimaya-diggs-jack-london-revue-tickets/14366664?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
+      "artist": "Olli Soikkeli – Django Trio",
+      "kind": "Local",
+      "date": "2027-01-27",
+      "time": "8:00 pm",
+      "venue": "Soul'd Out Presents",
+      "price": null,
+      "what": "Django trio musical performance.",
+      "tickets": "https://www.jacklondonrevue.com/tm-event/olli-soikkeli-django-trio/",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.jacklondonrevue.com/tm-event/olli-soikkeli-django-trio/"
         }
       ]
     },

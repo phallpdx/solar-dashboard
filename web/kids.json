@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and the north coast, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -99,68 +99,44 @@
       "url": "https://www.christmasships.org/parade-schedule"
     },
     {
-      "title": "The Polar Express",
-      "date": "2026-12-11",
-      "ends": "2026-12-16",
-      "where": "OMSI, Portland",
-      "detail": "Screenings of the holiday film at OMSI, Dec. 11 to 16; check OMSI's page for showtimes.",
-      "url": "https://omsi.edu/events/the-polar-express/"
-    },
-    {
       "title": "Storytime at Washington County Libraries",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ends": null,
       "where": "Washington County",
-      "detail": "Free storytime sessions including Toddler Times are available.",
+      "detail": "Free storytimes including Toddler Times are available.",
       "url": "https://pdxparent.com/series/storytime-at-washington-county-libraries/"
     },
     {
       "title": "Winter Village at Orenco Station",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ends": null,
       "where": "Hillsboro",
-      "detail": "Enjoy seasonal cheer and ice skating sessions.",
+      "detail": "Enjoy seasonal cheer at an outdoor ice-skating rink with 60-minute sessions.",
       "url": "https://pdxparent.com/series/winter-village-orenco-station/"
     },
     {
-      "title": "Mike Bennett’s Holiday Pop Up",
-      "date": "2026-12-16",
+      "title": "Mike Bennett’s Dead Media Holiday Special",
+      "date": "2026-12-17",
       "ends": null,
       "where": "Portland",
-      "detail": "A VHS-themed holiday pop up with lights and characters.",
+      "detail": "A VHS-themed holiday pop up featuring lights and cartoon characters for free.",
       "url": "https://pdxparent.com/series/mike-bennetts-holiday-pop-up/"
     },
     {
       "title": "Elephants Delicatessen Holiday Pop-Up Market",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ends": null,
-      "where": "Portland",
-      "detail": "Shop for ornaments, gifts, and seasonal foods at a pop up market.",
+      "where": "Portland, OR",
+      "detail": "Shop for ornaments and seasonal foods at a free pop-up market.",
       "url": "https://pdxparent.com/series/elephants-delicatessen-holiday-pop-up-market/"
     },
     {
-      "title": "Blue Block Play @ SWPMA PLAY!",
-      "date": "2026-12-16",
-      "ends": null,
+      "title": "Free Toddler Ballet Class",
+      "date": "2026-12-28",
+      "ends": "2027-01-07",
       "where": "Portland",
-      "detail": "Active indoor playtime with large blocks for ages 0-5. Price $1-$10.",
-      "url": "https://pdxparent.com/series/blue-block-play-swpma-play-inside-the-multnomah-arts-ctr/"
-    },
-    {
-      "title": "Cocoa & Crafts at Laurelhurst Studio",
-      "date": "2026-12-16",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Festive open studio play with holiday crafts and cocoa for $12.",
-      "url": "https://pdxparent.com/series/cocoa-crafts-at-laurelhurst-studio/"
-    },
-    {
-      "title": "Bonjour Bebes",
-      "date": "2026-12-16",
-      "ends": null,
-      "where": "Portland",
-      "detail": "French language activities for children ages 0-36 months. Price $10-$20.",
-      "url": "https://pdxparent.com/series/bonjour-bebes/"
+      "detail": "A joyful trial class for toddlers ages 2-4 involving games and play.",
+      "url": "https://pdxparent.com/series/free-toddler-ballet-class/"
     }
   ]
 }

@@ -2,6 +2,23 @@
   "updated": "2026-12-17",
   "restaurants": [
     {
+      "name": "Robo Taco",
+      "neighborhood": "SE Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Returning to SE Portland four months after closing.",
+      "reviews": [
+        {
+          "outlet": "OregonLive.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWdaV0NyNWZpUDNyTUhmenNCVEtmZmRCNFNxSjlJdWk1NEEwa1dUQWs1YVNNeGYwbVgtcWp0YlFESXlKTFg2UV9idE05RGFhNGVzOVRDUThYaGdWZmZQdFdsTEtwa1RUSUd5WEFlemplRGdJYlVXZzd5TWVqdkFkN3dlQkQ5eUJjMWtBOW1PQ2hZeVhNR2ZsQXFZTnhKbXNuYlZsa3JMb1o4Zw?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Von Ebert Brewing",
       "neighborhood": "Concordia",
       "cuisine": "",
@@ -396,30 +413,6 @@
           "verdict": "Portland's best sushi restaurant",
           "date": "2026-12-10",
           "url": "https://www.oregonlive.com/dining/2026/12/sushi-fukami-brings-edomae-tradition-dry-aged-tuna-to-downtown-portland.html"
-        }
-      ]
-    },
-    {
-      "name": "Galleria & Grotto",
-      "neighborhood": "Jupiter Hotel",
-      "cuisine": "",
-      "price": "",
-      "opened": "2026-12-03",
-      "summary": "A two-story destination for dining, drinks and nightlife.",
-      "reviews": [
-        {
-          "outlet": "Your Oregon News",
-          "critic": "",
-          "verdict": "two-story destination",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaTNMR1BzTnlpTGJNNnNfZ3EtRHlZZEU4c290OHNCVzFNcUhseTdHWFpOLTRjS1hLWEhmR0RpRGhkMWNVVjN2WTVWOFRvdmFMRk1zdWZ1dVVFLTJjV25BZ0Y3UmFFOF9LSlViUnlfR1dGd0ZKSVgyNEtwbndudGx3TllBZ2lYbTVOcFVwSDdmdGlHTnR0bkhxcW1iNk54R3c2aW85N1hGbktGM0pCNmlQNUJRYVBEVnlCakkxdUM2VVc2SmI5N3Ew?oc=5"
-        },
-        {
-          "outlet": "newschoolbeer.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3pIb25uVEthYWFWUzk3b0d6aXdQU1FYaFc0ZkR4emI0UEt3bUZJbUlmQ3ZKdjYzNXpqcko0MGlTMVlhTmpDUEowT0lzNGdsY05ncTJ2Z1hTUUFOTGwzZ2w5YWFaRURFYXZZcXhPc0M2Ykg2RGR4TUlCZVBrSVVPUmxGSlkzc2JGdWpqeWRNRmp2MGc3UjRvLQ?oc=5"
         }
       ]
     }

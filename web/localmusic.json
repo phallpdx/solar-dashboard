@@ -2,6 +2,22 @@
   "updated": "2026-12-17",
   "releases": [
     {
+      "artist": "Easy Honey",
+      "title": "ADIEU",
+      "type": "Single",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "The band is releasing the single 'ADIEU' and touring in Portland.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbG1rNHByOWlaelJzMS0wZWNSVldKUDZRM1RvLTB1WksySEhuT1pYUnRnOU41YmItSm03eUpFdll2S1FNVFlzSjZKQVUzb01IODcxdHY1bmtqNGZIOU5VNWdPRWYtQUl4YjlNdWZyQzhOV3pnYlV6Y3RYTWVoVDdibVBQbms0RmRFRnU5TkdldGRVNUt2ek1kaUtYQUxUR2VtMU5IcjJHVEp1NzM3QWFTNkRXRjk5dU45NHhzQkFFSms0Zzk0clZtcGFTY0hWQ01nRFY0TGJDdDdPSWh2NXBNaTdVbnBMdHpHdGZLNEhhbGc?oc=5"
+        }
+      ]
+    },
+    {
       "artist": "CHVRCHES",
       "title": "New Album",
       "type": "Album",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83TTY1SV92MHJDeHd0SmZrWEdIQmp6Z1hFck91VkdzbmMxNFRGbE9BSEJWUFBIaEUtRFJPT2JFczFvZ1d0THhFR3p3dWZ5R0VETFpKNzF3Yy1xbXVtZ1R6bVNkQW1QOGY1UzlMZnk3MVdKM1RMa3BDUjJ3?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Chris Margolin & The Contraband",
-      "title": "Taste",
-      "type": "Single",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "New single release.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZTJock9PcUJib0tLeF9COGNaUDBXcW9DUW9kWGNScnVSb2FPS1ZpYUVta2JKbTVHaS1PejhiU25GWmJGalcxV3NiSWFQOTl5MklmSFQ1VGNxTlFlRmprRDlmSEhKNGhNSjVla04xdjhsYS1NdkNkQ2daUERvOGxtMDNRcGZSckNtVnVReDJRd0hnWDZaU2o3Z0ZXRW5fUGJSTEFmb2tXMlBjRUZfZkM4UzJ6QTBEYlgyTjlRcDln?oc=5"
         }
       ]
     }

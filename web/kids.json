@@ -99,6 +99,14 @@
       "url": "https://www.christmasships.org/parade-schedule"
     },
     {
+      "title": "Free Toddler Ballet Class",
+      "date": "2026-12-16",
+      "ends": "2026-12-28",
+      "where": "The Portland Dance Studio",
+      "detail": "A creative ballet class for toddlers ages 2-4. Free.",
+      "url": "https://pdxparent.com/series/free-toddler-ballet-class/"
+    },
+    {
       "title": "Storytime at Washington County Libraries",
       "date": "2026-12-17",
       "ends": null,
@@ -163,12 +171,28 @@
       "url": "https://pdxparent.com/series/morning-music-with-mr-ben-at-modhaus/"
     },
     {
-      "title": "Free Toddler Ballet Class",
-      "date": "2026-12-28",
-      "ends": "2027-01-07",
+      "title": "CHAP Art Club",
+      "date": "2026-12-17",
+      "ends": null,
+      "where": "Hillsboro",
+      "detail": "Art workshops for children with medical challenges. 12pm-2pm.",
+      "url": "https://pdxparent.com/series/chap-art-club/"
+    },
+    {
+      "title": "Spanish Story & Play Time",
+      "date": "2026-12-17",
+      "ends": null,
+      "where": "",
+      "detail": "A joyful hour of stories, songs, and play in Spanish.",
+      "url": "https://pdxparent.com/series/spanish-story-play-time/"
+    },
+    {
+      "title": "Finding Zen Scavenger Hunt",
+      "date": "2026-12-17",
+      "ends": null,
       "where": "Portland",
-      "detail": "A joyful trial class for toddlers ages 2-4 involving games and play.",
-      "url": "https://pdxparent.com/series/free-toddler-ballet-class/"
+      "detail": "A fun, screen-free family scavenger hunt to find a mascot. Free.",
+      "url": "https://pdxparent.com/series/finding-zen-a-free-portland-family-scavenger-hunt/"
     }
   ]
 }

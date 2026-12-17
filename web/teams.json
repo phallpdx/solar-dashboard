@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-17",
-  "updated_at": "2026-12-17T10:19:48Z",
+  "updated_at": "2026-12-17T12:19:30Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and uncertain",
@@ -33,11 +33,11 @@
     },
     "timbers": {
       "mood": "Reflective and hopeful",
-      "pulse": "Fans are mourning club legend Jimmy Kelly. There is excitement regarding academy talent development.",
+      "pulse": "Fans are mourning club legend Jimmy Kelly. There is excitement regarding academy talent and preseason schedules.",
       "storylines": [
         "Jimmy Kelly, 1975 squad member, has passed away.",
         "Timbers2 lost 1-0 to Ventura County FC in playoffs.",
-        "Eric Izoita signed a hybrid contract.",
+        "Eric Izoita signed a first-team hybrid contract.",
         "Preseason schedule set for February 2027.",
         "Leagues Cup 2027 Phase One schedule announced."
       ],
@@ -62,12 +62,12 @@
     },
     "f1": {
       "mood": "Anticipatory and reflective",
-      "pulse": "Fans are celebrating Kimi Antonelli's title win while looking toward 2027. Focus remains on Ferrari leadership changes and car reveals.",
+      "pulse": "Fans are celebrating Kimi Antonelli's title-winning season. Interest is shifting toward Ferrari's leadership and 2027 preparations.",
       "storylines": [
-        "Kimi Antonelli became the youngest F1 World Champion in 2026.",
-        "Fred Vasseur departed Ferrari on Monday.",
-        "Ferrari revealed details for their 2027 challenger.",
-        "Haas signed Kokoro Sato for 2027 F1 Academy."
+        "Kimi Antonelli won the 2026 World Championship",
+        "Fred Vasseur departed Ferrari on Monday",
+        "Ferrari seeking new Team Principal qualities",
+        "Haas signed Kokoro Sato for 2027 F1 Academy"
       ],
       "sources": [
         {
@@ -94,9 +94,11 @@
     },
     "ducks": {
       "mood": "Optimistic and expectant",
-      "pulse": "Fans are focused on recruiting talent ratings and roster development. There is excitement regarding Dante Moore's potential return.",
+      "pulse": "Fans are focused on recruiting talent ratings and roster development. Dante Moore's return is a key topic.",
       "storylines": [
-        "Dante Moore announces return to Oregon"
+        "Dante Moore announces return to Oregon",
+        "Three Ducks named AP All-Americans",
+        "Recruiting class talent rating analysis"
       ],
       "sources": [
         {
@@ -125,10 +127,10 @@
       "mood": "Optimistic and dominant",
       "pulse": "Fans are ecstatic after clinching the NFC West title. The team is 12-1 and Super Bowl favorites.",
       "storylines": [
-        "Clinched NFC West with win over Rams",
+        "Clinched NFC West against Rams",
         "Brock Purdy in MVP race",
         "Deommodore Lenoir ruled out for Thursday",
-        "Next game against Los Angeles Chargers"
+        "Next game: vs Los Angeles Chargers"
       ],
       "sources": [
         {

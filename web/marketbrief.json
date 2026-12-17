@@ -1,17 +1,17 @@
 {
   "updated": "2026-12-17",
-  "updated_at": "2026-12-17T10:23:51Z",
+  "updated_at": "2026-12-17T12:23:20Z",
   "analysis": {
-    "headline": "US stocks rallied as tech shares drove gains across major indexes.",
-    "summary": "Stocks rose with the S&P 500, Dow, and Nasdaq led by tech. Treasury yields increased to 4.89%. Oil prices climbed while gold fell significantly. Bitcoin saw a daily increase despite yearly losses.",
+    "headline": "US stocks rose for a second day as tech shares and AI chip stocks led the rally.",
+    "summary": "Tech shares powered gains in the S&P 500, Dow, and Nasdaq. Oil prices rallied while gold and Bitcoin fell. The 10-year Treasury yield rose to 4.89%. Tech optimism drove market movement.",
     "sources": [
       {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5"
       },
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnppUERCWnR4ZTBXemFFVjdnM29yUTFqZGNjRXRrUW5PckZTRDRncHlJSVhCdFFQMjlLU1dsdXVaMl9NV1VwamVINjRJUjR3TDdCWTQ1RlFxUWF3eGk5RTIxRUo3WEp3eTE5VEh3bFZIRFdXZDJhTlZsVjJhdTVkOE1wRWdKdnRKaGJ6SHhSVHhIUmN1YVlXTjZzUDRtTFoycGk2SA?oc=5"
       },
       {
         "name": "Google News: stock market",
@@ -25,10 +25,12 @@
     "by": "local model",
     "session": "2026-12-16",
     "drivers": [
-      "Tech share rally"
+      "Tech share rally",
+      "AI chip stocks leading way"
     ],
     "watch": [
-      "Lutnick hearing"
+      "Lutnick hearing",
+      "Micron earnings"
     ]
   },
   "helium": {
@@ -75,15 +77,15 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "REV Exploration Corp. Advances Multiple Wells to Licensing Across Aden Dome, Forty Mile, and West Butte Helium Projects",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObWhnUWZvUDBVa1UyMmQ3OUNZQzZ5VFVpOTI1c3pScEFHT245VmRhVFM3MllkZHpJbXFELVJOTHJUazJaaHptVmkzSWdDc2Voa2t6dXJGVldXcDRISDVyWkZJZTUtQUpBNXZtYUxFbnFuOV8zQnZNOTd2VGdNWjBsZEc3WmxPOTVFd1NyY0xnbm1XaWNYU2l0VW9KcWlWd1dTOVE5NTZobUNNbmFxbjc2LVlvOHU1NXNoa0F4eEY2Sk5DcHZoRm1NU3FaQTZsVWZINUNDNWg1ZzNKN0lUMnlhYWNBZlRVclJ3ekE?oc=5",
+        "title": "Helium Evolution closes $25 million private placement with insider safeguards",
+        "date": "2026-12-16",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9RRy1qSzhxSEp2Zjk2VWtWcDVPTTU3bWthZ3Z4VHhyZEF0WjF3azlPajREMHNFekllSVlIWDN3eFJKR3BYNEJ0R25hLU1Za3FmejVOaHM4WHF1aGZRU3pjWjltcnY3X2FVX2hxNUphQnVBbW81ZVNKQjhhSnJidEh6Y3hkaXNSS1FzZklRV3hLRGZfVkJxaERNNzZJemk0SzhzMEhRMGp1SW1hajJPZHNrT3RvNnhnUHc?oc=5",
         "source": "Google News: helium market"
       },
       {
-        "title": "Helium Evolution closes $25 million private placement with insider safeguards",
-        "date": "2026-12-14",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9RRy1qSzhxSEp2Zjk2VWtWcDVPTTU3bWthZ3Z4VHhyZEF0WjF3azlPajREMHNFekllSVlIWDN3eFJKR3BYNEJ0R25hLU1Za3FmejVOaHM4WHF1aGZRU3pjWjltcnY3X2FVX2hxNUphQnVBbW81ZVNKQjhhSnJidEh6Y3hkaXNSS1FzZklRV3hLRGZfVkJxaERNNzZJemk0SzhzMEhRMGp1SW1hajJPZHNrT3RvNnhnUHc?oc=5",
+        "title": "REV Exploration Corp. Advances Multiple Wells to Licensing Across Aden Dome, Forty Mile, and West Butte Helium Projects",
+        "date": "2026-12-15",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObWhnUWZvUDBVa1UyMmQ3OUNZQzZ5VFVpOTI1c3pScEFHT245VmRhVFM3MllkZHpJbXFELVJOTHJUazJaaHptVmkzSWdDc2Voa2t6dXJGVldXcDRISDVyWkZJZTUtQUpBNXZtYUxFbnFuOV8zQnZNOTd2VGdNWjBsZEc3WmxPOTVFd1NyY0xnbm1XaWNYU2l0VW9KcWlWd1dTOVE5NTZobUNNbmFxbjc2LVlvOHU1NXNoa0F4eEY2Sk5DcHZoRm1NU3FaQTZsVWZINUNDNWg1ZzNKN0lUMnlhYWNBZlRVclJ3ekE?oc=5",
         "source": "Google News: helium market"
       },
       {
@@ -96,7 +98,7 @@
   },
   "realestate": {
     "headline": "Portland's housing market is in transition with fluctuating sales and prices.",
-    "summary": "Median sale price was $535,000 with inventory at 2.9 months. November saw median prices of $525,000 and inventory at 5.3 months. Sales were down 25.7% in November compared to last year.",
+    "summary": "Median sale price was $535,000 in December, flat from last month but up nearly 2% year-over-year. November median prices were $525,000, down 1.9%. Inventory reached 2.9 months in December and rose to 5.3 months in November. Sales were down 25.7% in November.",
     "sources": [
       {
         "name": "Web search: Portland housing data",
@@ -110,33 +112,33 @@
     "by": "local model",
     "items": [
       {
+        "title": "Mortgage Rates Today: December 17, 2026 – 30-Year Rate Hits One-Month Low",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YY1luOVpUWFp4SWJhQi1Eekp6cHhnX3FnWmYzXy0tY0lfR3VfSmtqWldhSTBkWHljOWpoM3lRVFJuSEd5UzJvM2MyQmVZSWVEeWEzYTI0QjhfUmt1MmdFdk1GZ2JCWXRJYWdXRFNOZDNCUlk?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Mortgage rates today, Dec. 17, 2026: Slight decreases",
         "date": "2026-12-17",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSU3F6YTZVSE1IVXZGUDZvTGo3MzIzVFVBeEFsZWl3TUduMEtteWdWSTk5Rm5MbE5teTRQSTdxRTJyd1JuRVFDY3ZiZG5vSGNZTTlFYWpyQV9OdlcxNEFGeDMwMG85UkllOUlKcUpqQQ?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current ARM mortgage rates report for Dec. 17, 2026",
+        "title": "Mortgage and refinance interest rates today, Thursday, December 17, 2026: Purchase rates down double digits from last week",
         "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qYThnZzI4MjQ2Yk8ySmJpWjV6T2gyR2dHeUN3bEo1X3R0c0pQeDUtU01ZOEJ3RmpmQTk5dG5tOEZRU3VJOG5paUpoVFVhTEZZZVppZzc3U3NrSkw0WHNfS0pQZi1yRldvaUFjMUQ2SXVDYnFR?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxON3VieVFCMTBwQ0FrZHZJc29NMTVXMl9NV2RkclBoaWljQWVERmdEc0JfbDZFWFdES1ZabWowNW42Q3pYVnVweGdhbUJSazd3X0dTcVpQMF9YOGRwWDVwNTVmUXM3UmY3eEtaandnYjZ6WGo3MjNiYm0tUGk3SWZ1VVNJdW5VRkhNZzA3UUtJRmdKSGctVkRzWFFUVlZwaEpsZHVsbl9qZVczQzFvaHZHa2U1UTZWc1RmVHNHcEQxbGo4d1ROM3ZVU1dYMFdSRjI5dDNKbk9RZU02QlcwblpabEdEWXcyOUdCUVZWX3ptYmN2dXhCbHcyWENFU0I4cTlxdUZZZzlQLUhwdEhrTTIycVk3N0tLMmdpN05QT1V1MA?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current refi mortgage rates report for Dec. 17, 2026",
+        "title": "Mortgage Refinance Rates Today: December 17, 2026 – Rates Decrease",
         "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZU9PYjN6Q0U2TXpwTHF3SmM1OG4wWHpjQURGVDdpM3VXbHB5S0lRdlZCcC1FWjlYN21EV2w5Sm1FQjJsZF9RZDk0Ri03VzRHSWJyTGo5aWVMR3JfenJSS0RCOUJtcjg3bThqd3QxeVZoSklBakE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa0JZQUlVNC05QlpNbXpRcm9VNXFNYURkMzBhREhkZUp5eFNoRW5UcXkzVE9FYTJZczdhWWI3ekQ0dHNGSGp3M3JVbWdVMzBwNEEtdmtKQXdmVWp1WFFoR1hCVlpWU0J5WWF6NWNrT0FYQzZDckJjeXM4elZQWno1VHlEZnZHZk5JSHVxdG1n?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "Current Washington Mortgage And Refinance Rates",
         "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s home equity loan and HELOC rates, Dec. 17, 2026",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLVlNsU2pfUjFoMVROdThQNWZ2a1k0bTd4czJ5UEM2RTEtcGRST3hEOFFOWldjYzRFSHA5Z3Y2WExUZlZDYmVfNXpuUm04dE5wVGcwX2hjSTM1RHk1Z3ZxdXB1dEtxRkdD?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQZFhxUlprV3MyUldlWkR3WXVKRE95d1daYWhQVGNlSldfYkNWU1UxY2pXUnFDMXhDa3JrZnNwa0ZGeU5GTHlyZklRWG05enJXMDJ3dlBHR2RxZXlVWGN0ZVRvVWVkSVdTcnZ1NjFrRVVidUNq?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
@@ -149,11 +151,18 @@
         "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
       },
       {
-        "label": "Inventory (Portland metro, December)",
-        "value": "2.9 months",
-        "change": "lowest we’ve seen all year",
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
+        "label": "Median sale price (Portland metro, November)",
+        "value": "$525,000",
+        "change": "down 1.9%",
+        "source": "lovejoyrealestate.com",
+        "url": "https://lovejoyrealestate.com/portland-metro-market-update-november-2026"
+      },
+      {
+        "label": "Median sale price (Portland metro, October)",
+        "value": "$545,000",
+        "change": "unchanged",
+        "source": "greenbuckrealestate.com",
+        "url": "https://greenbuckrealestate.com/blog/portland-metro-real-estate-october-2026-market-action-report"
       },
       {
         "label": "Days on market (Portland metro, December)",
@@ -163,18 +172,11 @@
         "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
       },
       {
-        "label": "Median sale price (Portland metro, November)",
-        "value": "$525,000",
-        "change": "down 1.9%",
-        "source": "lovejoyrealestate.com",
-        "url": "https://lovejoyrealestate.com/portland-metro-market-update-november-2026"
-      },
-      {
-        "label": "Inventory (Portland metro, November)",
-        "value": "5.3 months",
-        "change": "highest since early 2012",
-        "source": "lovejoyrealestate.com",
-        "url": "https://lovejoyrealestate.com/portland-metro-market-update-november-2026"
+        "label": "Days on market (Portland metro, October)",
+        "value": "67 days",
+        "change": "decreased 1.5%",
+        "source": "greenbuckrealestate.com",
+        "url": "https://greenbuckrealestate.com/blog/portland-metro-real-estate-october-2026-market-action-report"
       }
     ]
   }

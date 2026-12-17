@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-17",
-  "updated_at": "2026-12-17T12:23:20Z",
+  "updated_at": "2026-12-17T13:14:53Z",
   "analysis": {
     "headline": "US stocks rose for a second day as tech shares and AI chip stocks led the rally.",
     "summary": "Tech shares powered gains in the S&P 500, Dow, and Nasdaq. Oil prices rallied while gold and Bitcoin fell. The 10-year Treasury yield rose to 4.89%. Tech optimism drove market movement.",
@@ -97,12 +97,16 @@
     ]
   },
   "realestate": {
-    "headline": "Portland's housing market is in transition with fluctuating sales and prices.",
-    "summary": "Median sale price was $535,000 in December, flat from last month but up nearly 2% year-over-year. November median prices were $525,000, down 1.9%. Inventory reached 2.9 months in December and rose to 5.3 months in November. Sales were down 25.7% in November.",
+    "headline": "Portland-area home sales fell sharply in November while prices eased only slightly, per the latest RMLS report.",
+    "summary": "RMLS data for November shows the Portland metro median sale price at $525,000, down 1.9% from a year earlier, and the average sale price at $590,800, down 1.5%. Closed sales dropped to 1,228, about 19% below November 2025 and roughly 24% below October, and pending sales fell 25.7% year over year. Mortgage-rate trackers reported on December 17 that the 30-year rate hit a one-month low.",
     "sources": [
       {
-        "name": "Web search: Portland housing data",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
+        "name": "The McCreith Team: November 2026 Market Action Report (RMLS)",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "name": "Canor Real Estate: Portland Metro Market Report, November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
         "name": "Web search: Portland housing data",
@@ -144,39 +148,32 @@
     ],
     "stats": [
       {
-        "label": "Median sale price (Portland metro, December)",
-        "value": "$535,000",
-        "change": "up nearly 2% year-over-year",
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
-      },
-      {
         "label": "Median sale price (Portland metro, November)",
         "value": "$525,000",
-        "change": "down 1.9%",
-        "source": "lovejoyrealestate.com",
-        "url": "https://lovejoyrealestate.com/portland-metro-market-update-november-2026"
+        "change": "-1.9% vs a year ago",
+        "source": "RMLS Market Action via The McCreith Team",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
       },
       {
-        "label": "Median sale price (Portland metro, October)",
-        "value": "$545,000",
-        "change": "unchanged",
-        "source": "greenbuckrealestate.com",
-        "url": "https://greenbuckrealestate.com/blog/portland-metro-real-estate-october-2026-market-action-report"
+        "label": "Average sale price (Portland metro, November)",
+        "value": "$590,800",
+        "change": "-1.5% vs November 2025 ($599,700)",
+        "source": "RMLS Market Action via The McCreith Team",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
       },
       {
-        "label": "Days on market (Portland metro, December)",
-        "value": "81 days",
-        "change": null,
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
+        "label": "Closed sales (Portland metro, November)",
+        "value": "1,228",
+        "change": "-19.2% vs November 2025 (1,520); -24.3% vs October",
+        "source": "RMLS data via Canor Real Estate",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "Days on market (Portland metro, October)",
-        "value": "67 days",
-        "change": "decreased 1.5%",
-        "source": "greenbuckrealestate.com",
-        "url": "https://greenbuckrealestate.com/blog/portland-metro-real-estate-october-2026-market-action-report"
+        "label": "Pending sales (Portland metro, November)",
+        "value": "1,210",
+        "change": "-25.7% vs a year ago",
+        "source": "RMLS Market Action via The McCreith Team",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
       }
     ]
   }

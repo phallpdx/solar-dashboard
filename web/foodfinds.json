@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "name": "pFriem Family Brewers Portland taproom",
+      "maker": "pFriem",
+      "kind": "New product",
+      "what": "first Portland location with 5 food carts",
+      "where_to_buy": [],
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "pFriem is opening its first Portland taproom",
+          "url": "https://www.oregonlive.com/retail/2026/12/se-portland-food-cart-pod-finds-new-owner-in-oregon-brewery.html"
+        }
+      ]
+    },
     {
       "name": "Rose Garden Stitch Co.",
       "maker": "Rose Garden Stitch Co.",
@@ -312,25 +326,6 @@
         {
           "name": "ProBrewer: Pelican Brewing releases Lite IPA",
           "url": "https://probrewer.com/beverage-industry-news/commentary/the-return-on-lite-beer-pelican-brewing-release-lite-ipa/"
-        }
-      ]
-    },
-    {
-      "name": "00 Wines, VinePair Winery of the Year",
-      "maker": "00 Wines (Willamette Valley)",
-      "kind": "Award",
-      "what": "The small family-owned Oregon Chardonnay house, founded in 2015 by Chris and Kathryn Hermann, was named Winery of the Year at VinePair's 2026 Next Wave Awards in New York.",
-      "where_to_buy": [
-        {
-          "store": "00 Wines",
-          "url": null
-        }
-      ],
-      "date": "2026-10-15",
-      "sources": [
-        {
-          "name": "Wine Industry Advisor: 00 Wines receives VinePair's 2026 Winery of the Year award",
-          "url": "https://wineindustryadvisor.com/2026/10/23/00-wines-receives-vinepairs-2026-winery-of-the-year-award/"
         }
       ]
     }

@@ -1,15 +1,12 @@
 {
   "updated": "2026-12-17",
-  "updated_at": "2026-12-17T08:29:40Z",
+  "updated_at": "2026-12-17T10:19:48Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and uncertain",
       "pulse": "Fans are discouraged by a four-game losing streak and recent loss to Denver. Uncertainty grows regarding Damian Lillard's health following blood clot concerns.",
       "storylines": [
-        "Losing streak extended to four games after 120-111 loss to Nuggets",
-        "Damian Lillard is out for the Pacers game",
-        "Sidy Cissoko has been a bright spot in the 2026-27 season",
-        "ESPN proposes three potential trades for the Blazers"
+        "Losing streak extended to four games after 120-111 loss to Nuggets"
       ],
       "sources": [
         {
@@ -64,13 +61,13 @@
       ]
     },
     "f1": {
-      "mood": "Mixed and celebratory",
-      "pulse": "Fans celebrate Kimi Antonelli's title win while processing Fred Vasseur's departure from Ferrari. The season concludes with gift guides and community award celebrations.",
+      "mood": "Anticipatory and reflective",
+      "pulse": "Fans are celebrating Kimi Antonelli's title win while looking toward 2027. Focus remains on Ferrari leadership changes and car reveals.",
       "storylines": [
         "Kimi Antonelli became the youngest F1 World Champion in 2026.",
-        "Fred Vasseur resigned as Ferrari Team Principal on Monday.",
-        "Ferrari is seeking qualities for a new Team Principal.",
-        "Esmee Kosterman returns to F1 ACADEMY for 2027."
+        "Fred Vasseur departed Ferrari on Monday.",
+        "Ferrari revealed details for their 2027 challenger.",
+        "Haas signed Kokoro Sato for 2027 F1 Academy."
       ],
       "sources": [
         {
@@ -97,11 +94,9 @@
     },
     "ducks": {
       "mood": "Optimistic and expectant",
-      "pulse": "Fans are focused on recruiting talent ratings and roster development. Dante Moore's return is a key topic.",
+      "pulse": "Fans are focused on recruiting talent ratings and roster development. There is excitement regarding Dante Moore's potential return.",
       "storylines": [
-        "Dante Moore announces return to Oregon",
-        "Three Ducks named AP All-Americans",
-        "Recruiting class talent rating analysis"
+        "Dante Moore announces return to Oregon"
       ],
       "sources": [
         {
@@ -128,12 +123,12 @@
     },
     "niners": {
       "mood": "Optimistic and dominant",
-      "pulse": "Fans are ecstatic after a 12-1 start and clinching the NFC West. The team is considered Super Bowl favorites with high seeding probability.",
+      "pulse": "Fans are ecstatic after clinching the NFC West title. The team is 12-1 and Super Bowl favorites.",
       "storylines": [
-        "Clinched NFC West title over Rams",
-        "Brock Purdy in MVP hunt",
-        "Deommodore Lenoir ruled out for Thursday's game",
-        "Next matchup against Los Angeles Chargers"
+        "Clinched NFC West with win over Rams",
+        "Brock Purdy in MVP race",
+        "Deommodore Lenoir ruled out for Thursday",
+        "Next game against Los Angeles Chargers"
       ],
       "sources": [
         {

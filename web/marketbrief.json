@@ -1,51 +1,34 @@
 {
   "updated": "2026-12-17",
-  "updated_at": "2026-12-17T08:32:22Z",
+  "updated_at": "2026-12-17T10:23:51Z",
   "analysis": {
-    "headline": "Major indices fell as the Dow and Nasdaq erased their 2026 gains.",
-    "summary": "Stocks declined with the S&P 500, Dow, and Nasdaq all posting negative daily moves. Bonds saw yields rise to 4.84% while oil prices climbed 1.43%. Gold dropped 1.73% and Bitcoin fell 0.61% amid market turbulence.",
+    "headline": "US stocks rallied as tech shares drove gains across major indexes.",
+    "summary": "Stocks rose with the S&P 500, Dow, and Nasdaq led by tech. Treasury yields increased to 4.89%. Oil prices climbed while gold fell significantly. Bitcoin saw a daily increase despite yearly losses.",
     "sources": [
       {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
+      },
+      {
         "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBrV3hUcjdYMENxS1JYWUFmTUVtZ3VXVjhSOVJpbFU4X3BGd0FfM1JUajlocFBhTXo4XzBrMTlFTEtuZHJWd0ViVnFRcUFnbEFMM09LRW5tTXJWa0VTeXJlb1hjMzd4OVFTNHFmMkxJdEoxTlFqbHloaVRyVVFQUjUzS3Y5YzdvbUlJYg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnNRWUg2aEx6OU5RRFdCR0RISDl1bU5RS3hETzRWUkYxUmlXdjczWVVPWU5CX1UwdFpiYzRJZWdrQm1CY1gtZUxOclh0cVVIbnpGNFZEV0NWdHd4UWVHZ3dRcmZ3LWVScDJRSjE3TXVoQzFwdmEtdVY5ZEg3RjRneHZ5NC1EaGhuYW1CTzB2RFRvalJU?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5"
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1lYVEQ0S2k5anVQTXpvMG54RGpRNmVQOW9WOVI0b3pBZ1ZjZjI2X0NIUm9XeDFhTnUwRWdRWWFMTkhnTW0zOEtHWFBkQzY3QjZYeEVDSDloZHZaQ2R0a21PQXFHLXVyYlV5VWsxb0J3XzF3U1Y3dERXdUVXakNHZUtjenctTmkwcFlyc0lZTDhZWXJ0dzMyTlFuMHd0cnpZZnFUMFliU0tsN3d5YS1Tc2QtbngySnlYV3YyN0xFcU1VTzV2Y1BCLQ?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5"
-      },
-      {
-        "name": "InvestingLive: What's on tap next week? US retail sales and three big central bank decisions",
-        "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
-      },
-      {
-        "name": "Newsquawk: Week in Focus, 14-18 Dec 2026",
-        "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
-      },
-      {
-        "name": "BBH: Drivers for the Week of December 14, 2026",
-        "url": "https://www.bbh.com/us/en/insights/blog/mind-on-the-markets/Drivers-for-the-Week-of-December-14-2026.html"
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTE1HRnV6QTN4WTNRYjhHNmVZZU9nN0E1TUdYWGVScEgtcjJyT0xHYkNNVWpCLU5UVHpORE1FN1czNE9DdzdJZVFLalV2VXRwV0hjbTJQNFI1RHdjcHV0MThHMU5PRTF3clZDLWhnOEtnNTNRQWNYU3daQkViSVZ5aVRpZ0hRZGFFNl8yTldGWXFqN3J2clpFZ2ZUZjRkNVJuLTgtd0JEMG0yS1lnZG5GWTJncG8yZWU5VWtMWnVRMHRnd2plVWtpaXhYZUotRXBOa3hN?oc=5"
       }
     ],
     "by": "local model",
-    "session": "2026-12-15",
+    "session": "2026-12-16",
     "drivers": [
-      "Nvidia shares down 50% from peak due to CEO scandals.",
-      "Dow wiping out annual gains.",
-      "China chip news and economic weakness."
+      "Tech share rally"
     ],
     "watch": [
-      "Today (Wed, Dec 16): US November retail sales, the week's main US data release, plus US industrial production (InvestingLive, Newsquawk previews).",
-      "Thu, Dec 17: rate decisions from the European Central Bank, Bank of England and Bank of Japan; several previews expect 25-basis-point hikes from each.",
-      "Thu, Dec 17: Freddie Mac's weekly mortgage rate survey (30-year averaged 7.23% on Dec 10).",
-      "Fri, Dec 18: Bank of Japan Governor Ueda's press conference and UK retail sales."
+      "Lutnick hearing"
     ]
   },
   "helium": {
@@ -80,21 +63,15 @@
     "by": "local model",
     "items": [
       {
+        "title": "How Far Has the Topaz Project of Pulsar Helium (TSXV:PLSR) Moved Toward First Production in 2026?",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2VPb2tyQW05OGd3SldQcTlGbmhBVFJDWmFHWHdzeU8zMXkxUWZTblg0XzlsOGNwcVZsT3lOZFVISVJjaGdCdEZXLU1RanhNejZtNDRrdktWS1J5T011dUQxbl9sV0RmbTdmcTJnRGNqc0ppOVR1M0VkUmIzZlRlVUh4UElTR0R5cmZCX0laU3JaZUoyZl9XLXhmb0ozdmFGSEZyREZEdXZRTl91WHBUZU9mRmRiZzZ5R25rN01DdXZlUQ?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
         "title": "U.K. company gets licence to explore for natural hydrogen, helium in Manitoba",
         "date": "2026-12-16",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN1FpVkJyZHRlbEQ4T2swNjdDUU81ZW4xb0pEcnVsaU1KSjRKbVQzNTdnOElyMGF0WXNXS2ZVV3UyZVVaRTVRVVpsTlEtbDhoeWVSN2FBNzhla28zRExVVHl5eWg0akl2Z09pMkdMN3pweFVaVTczbUN4dTR1cVZVYWh2aXNRbjFfRWpyaXJ1dDJNTzktSnhIdnBoMjE?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
-        "title": "Helium Evolution closes $25 million private placement with insider safeguards",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9RRy1qSzhxSEp2Zjk2VWtWcDVPTTU3bWthZ3Z4VHhyZEF0WjF3azlPajREMHNFekllSVlIWDN3eFJKR3BYNEJ0R25hLU1Za3FmejVOaHM4WHF1aGZRU3pjWjltcnY3X2FVX2hxNUphQnVBbW81ZVNKQjhhSnJidEh6Y3hkaXNSS1FzZklRV3hLRGZfVkJxaERNNzZJemk0SzhzMEhRMGp1SW1hajJPZHNrT3RvNnhnUHc?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
-        "title": "REV Accelerates American-Focused Helium Growth Strategy with Multiple Wells Advancing to Licensing Across Three High-Impact Projects",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPY0tRSWFQTzFfX241R09wYTlacF9TOWhFWExiTmdhYldUUXFjdVFxdDNycWpyY25zMGVGSHZNaS14NlRtTURRcjZfYUNkcVBBNXdiNlNEajJ6R2NyWkhHNHF6Nk1HODBWR1BnZHJKN0QyXzBCU3JUVnMtVUJsMHRBSDdMUXV4WVJ4YUxjajYxekhmT2Q3dENLTW1Hb21fU2VHNVVoNjVMV1F2a0MtX1lRZDZ2eUNBaWJXeUpobWdGMUhKY2RSbnhCdFh6RC1DajBwQjljM2czRERxZnRUZUpkTGJldEk5SHJKdnM0RzhDejFhUzBLY0l6Q3J0SmZVcU1pZkdlYnlZRG1ZRi1vdXVtdnI1eUZuZjBSM2xDa0dFM0M1UlYyeGxzLXk5Q0lGNV8wZUQyVTQzeHhPV09mLXBZX3kxTFRLVjJiOFE?oc=5",
         "source": "Google News: helium market"
       },
       {
@@ -104,16 +81,22 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "REV Announces Special Dividend of MAX Power Shares to Rev Shareholders",
-        "date": "2026-12-15",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSU9lTUNNZE1pU24tbDVra1k0TWxIbDhDenlPSVl3NWw3NGhSUy1JRWpQWjk3YkdOUnhWZk01a3ctWHJwWWRxNnVoYkFLWEEwMl9vR2tpNkVXNkRmblpIRjBoX0t2MUtLQzVfZ0ZfTDRBX2R6WWN5ZWxsaDhfMWFaZF8yTzNsaDczTExlTFhWSy1qZlFiQVRLMXNxZnRmT1FydTJuWUlmZ1EyZFlSSUVTUw?oc=5",
+        "title": "Helium Evolution closes $25 million private placement with insider safeguards",
+        "date": "2026-12-14",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9RRy1qSzhxSEp2Zjk2VWtWcDVPTTU3bWthZ3Z4VHhyZEF0WjF3azlPajREMHNFekllSVlIWDN3eFJKR3BYNEJ0R25hLU1Za3FmejVOaHM4WHF1aGZRU3pjWjltcnY3X2FVX2hxNUphQnVBbW81ZVNKQjhhSnJidEh6Y3hkaXNSS1FzZklRV3hLRGZfVkJxaERNNzZJemk0SzhzMEhRMGp1SW1hajJPZHNrT3RvNnhnUHc?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Helium Evolution (HEEVF) Stock Price, News & Analysis",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjUWZMdGFzTmcxcVBaUlZGMWZYblVraWtOWVlvU1U3TmNlVWpQVzgzd0Z5UUk1NmlfN0JYVDJkZ0VPVnJZa0R6X05Od2pGNk1LcG5FXw?oc=5",
         "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
     "headline": "Portland's housing market is in transition with fluctuating sales and prices.",
-    "summary": "Median sale price was $535,000 in December, while November saw a median of $525,000. Sales were down 25.7% in November. Inventory reached 2.9 months in December but rose to 5.3 months in November.",
+    "summary": "Median sale price was $535,000 with inventory at 2.9 months. November saw median prices of $525,000 and inventory at 5.3 months. Sales were down 25.7% in November compared to last year.",
     "sources": [
       {
         "name": "Web search: Portland housing data",
@@ -133,6 +116,18 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Current ARM mortgage rates report for Dec. 17, 2026",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qYThnZzI4MjQ2Yk8ySmJpWjV6T2gyR2dHeUN3bEo1X3R0c0pQeDUtU01ZOEJ3RmpmQTk5dG5tOEZRU3VJOG5paUpoVFVhTEZZZVppZzc3U3NrSkw0WHNfS0pQZi1yRldvaUFjMUQ2SXVDYnFR?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current refi mortgage rates report for Dec. 17, 2026",
+        "date": "2026-12-17",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EZU9PYjN6Q0U2TXpwTHF3SmM1OG4wWHpjQURGVDdpM3VXbHB5S0lRdlZCcC1FWjlYN21EV2w5Sm1FQjJsZF9RZDk0Ri03VzRHSWJyTGo5aWVMR3JfenJSS0RCOUJtcjg3bThqd3QxeVZoSklBakE?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-17",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
@@ -143,41 +138,43 @@
         "date": "2026-12-17",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLVlNsU2pfUjFoMVROdThQNWZ2a1k0bTd4czJ5UEM2RTEtcGRST3hEOFFOWldjYzRFSHA5Z3Y2WExUZlZDYmVfNXpuUm04dE5wVGcwX2hjSTM1RHk1Z3ZxdXB1dEtxRkdD?oc=5",
         "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Columbus discovers air rights in Ohio market zoning overhaul",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMUE83dmlxR045bVZwQzhhVTFWN2pKS3JJYVpGYWZyTVFaVFR0ckp5ZzVUM19FaGIxTmY5T2poTEY4WTRuc2h2RjhzdXp5OC1KQ2JrNmNCQ3JIXzJYWWNxUGlWWFRaV3NyR1daejc1eE9mTVpUQlE?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
+        "label": "Median sale price (Portland metro, December)",
+        "value": "$535,000",
+        "change": "up nearly 2% year-over-year",
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
+      },
+      {
+        "label": "Inventory (Portland metro, December)",
+        "value": "2.9 months",
+        "change": "lowest we’ve seen all year",
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
+      },
+      {
+        "label": "Days on market (Portland metro, December)",
+        "value": "81 days",
+        "change": null,
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
+      },
+      {
         "label": "Median sale price (Portland metro, November)",
         "value": "$525,000",
-        "change": "-1.9% vs last November",
+        "change": "down 1.9%",
         "source": "lovejoyrealestate.com",
         "url": "https://lovejoyrealestate.com/portland-metro-market-update-november-2026"
       },
       {
-        "label": "Median sale price (Portland metro, October)",
-        "value": "$545,000",
-        "change": "unchanged",
-        "source": "greenbuckrealestate.com",
-        "url": "https://greenbuckrealestate.com/blog/portland-metro-real-estate-october-2026-market-action-report"
-      },
-      {
-        "label": "Days on market (Portland metro, October)",
-        "value": "67 days",
-        "change": "-1.5%",
-        "source": "greenbuckrealestate.com",
-        "url": "https://greenbuckrealestate.com/blog/portland-metro-real-estate-october-2026-market-action-report"
+        "label": "Inventory (Portland metro, November)",
+        "value": "5.3 months",
+        "change": "highest since early 2012",
+        "source": "lovejoyrealestate.com",
+        "url": "https://lovejoyrealestate.com/portland-metro-market-update-november-2026"
       }
     ]
   }

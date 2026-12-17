@@ -2,6 +2,40 @@
   "updated": "2026-12-17",
   "restaurants": [
     {
+      "name": "Von Ebert Brewing",
+      "neighborhood": "Concordia",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Planning a fourth taproom in Concordia.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS193c1BLR21rd2oyQUhKVVRFUG9JWkZVNG1VeFdKbF81bkJSUllKNkFiRHllNUZzbzBmZ1F3LWlITjBTY3hmUTgwQzFIWkZDamlacEpscEJUYmJKVUJ2WmcyNURzYndTbFRrZjkzdHRYQzV6YldfOEhja0FoU01xSjF0UU50eGR5ZzBpc09yUE5JaFUtajE3NA?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Alberta Donut Cafe, Pamana and More",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1Y5X1gzV2tXZXJ6M0Y1ZzVISE5obEtobWhEZ2lhWERBSHpSWTV3NUFud1o1WGJ4QXBuSFg3cjFkOFBNMWt6aktlaHZaZkJTRlpkNG5UcW9RN1NINzBJMDhlZ0VDUVowYU9ibjB5aVljSjVjbHhuYkVNVDVObkR1ZkVkMkRua2VDNXdvYkUwQWNISzlrb2hVOHVObjRuUnEwQi05M1hvdks2NG1pUXc?oc=5"
+        }
+      ]
+    },
+    {
       "name": "pFriem Taproom",
       "neighborhood": "Portland",
       "cuisine": "",
@@ -60,6 +94,13 @@
       "opened": "",
       "summary": "New Portland bar and carts.",
       "reviews": [
+        {
+          "outlet": "beervanablog.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPenZ4QW0zd0doeXNod2VnNU1JQUIwYVVzZXpmWi14Q2M1OC1RbmlRT1VwY0l5TTNrYkxYTzNwcEVNdS14SzVMTkZUUzJyUDJVMV9IdFotUGduTndLellLQ3hJVjJMcVoxVk5HUDZTZmppaXhxMWhZTnBGdXowQXh0OUpra01PTW9ucGJrVExtUEswYzZTajd1djRaeDFFTUxYa211TnhR?oc=5"
+        },
         {
           "outlet": "newschoolbeer.com",
           "critic": "",
@@ -379,54 +420,6 @@
           "verdict": "",
           "date": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3pIb25uVEthYWFWUzk3b0d6aXdQU1FYaFc0ZkR4emI0UEt3bUZJbUlmQ3ZKdjYzNXpqcko0MGlTMVlhTmpDUEowT0lzNGdsY05ncTJ2Z1hTUUFOTGwzZ2w5YWFaRURFYXZZcXhPc0M2Ykg2RGR4TUlCZVBrSVVPUmxGSlkzc2JGdWpqeWRNRmp2MGc3UjRvLQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Teardrop Lounge",
-      "neighborhood": "Pearl District",
-      "cuisine": "boozy eggnog",
-      "price": "",
-      "opened": "",
-      "summary": "A Pearl District bar serving hot boozy eggnog.",
-      "reviews": [
-        {
-          "outlet": "Portland Monthly",
-          "critic": "",
-          "verdict": "annual favorite",
-          "date": "2026-12-03",
-          "url": "https://www.pdxmonthly.com/eat-and-drink/wine-beer-cocktails-bars/tom-and-jerry-teardrop-lounge/"
-        }
-      ]
-    },
-    {
-      "name": "Robo Taco",
-      "neighborhood": "SE Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "2026-12-09",
-      "summary": "Returning to original Southeast Morrison Street location.",
-      "reviews": [
-        {
-          "outlet": "Your Oregon News",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXRRTzJqRkszM3Z2eWZDNDktbTJNLW5iRTctMWxKY0NJNDljREVvbWlqVW5aNXlNMjVRbXMtMTE4aEIyRUd3TEExNmRvQXVJUUxMTURDTzQtNm9Rd1dxN3piOTJ4Z2N5aFV4TmFvLXRFcm1mZ2RJakdGZ3RHWC1UZFY2aGFPVkIxWlZaY05NRUxFYkpXbE9YeWNKbDJGWXJocFN0WHhhNnRoeHQ0d3R6anlTQUk0TV9yQkJlajBERVpCZ3lvY05SZzBGaw?oc=5"
-        },
-        {
-          "outlet": "OregonLive.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWdaV0NyNWZpUDNyTUhmenNCVEtmZmRCNFNxSjlJdWk1NEEwa1dUQWs1YVNNeGYwbVgtcWp0YlFESXlKTFg2UV9idE05RGFhNGVzOVRDUThYaGdWZmZQdFdsTEtwa1RUSUd5WEFlemplRGdJYlVXZzd5TWVqdkFkN3dlQkQ5eUJjMWtBOW1PQ2hZeVhNR2ZsQXFZTnhKbXNuYlZsa3JMb1o4Zw?oc=5"
-        },
-        {
-          "outlet": "Wisevoter",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWXoySlhkWTBsY19GdkowT0VmcTFQZEo4NFcySFhFQUl4dWJIalNoRU5nUXVqSWlOZXc4VnFKRDBWQzR0a2ZDWTFmd0g1TTc5cmU3VS1IRC1WZDFTdFl0a3BtcF8tVjhOTHJleWQ1NGlaOUVRdGNvNG83NG1PUkdpV0gzOU8tMWtlbVVlbFh0bnVodnNDRTVRb2J6LU56QQ?oc=5"
         }
       ]
     }

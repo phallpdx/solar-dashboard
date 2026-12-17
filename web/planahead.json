@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -196,6 +196,46 @@
         {
           "name": "Seated: The Decemberists, May 1, 2027",
           "url": "https://app.seated.com/tour-events/d5f61ef5-2ed6-4dd4-83db-88947934c6d3"
+        }
+      ]
+    },
+    {
+      "title": "Fontaines D.C. (May 9), Sam Fender (May 5) and Death Cab for Cutie (Aug 15), Stumptown Music Hall",
+      "kind": "Tickets",
+      "action": "Check AXS and the Stumptown Music Hall calendar for these first-season shows and buy face value early; sign up for the venue's emails for presale notices.",
+      "starts": null,
+      "by": "2027-05-05",
+      "why": "KOIN reports these dates in the new 4,250-capacity venue's first season, with general sales through AXS starting Dec 11; the band and venue pages weren't found, and sources differ on which shows are on sale yet, so confirm before buying.",
+      "sources": [
+        {
+          "name": "KOIN: Stumptown Music Hall announces debut in April 2027",
+          "url": "https://www.koin.com/news/portland/stumptown-music-hall-open-april-2027-inaugural-lineup/"
+        },
+        {
+          "name": "Portland Tribune: Jack White, Sienna Spiro, Leon Bridges and more set for Stumptown Music Hall",
+          "url": "https://portlandtribune.com/2026/12/07/jack-white-sienna-spiro-leon-bridges-and-more-set-for-portlands-new-stumptown-music-hall/"
+        },
+        {
+          "name": "Stumptown Music Hall calendar",
+          "url": "https://stumptownmusichall.com/calendar/"
+        }
+      ]
+    },
+    {
+      "title": "Portland Dining Month (watch for March 2027)",
+      "kind": "Book",
+      "action": "Watch pdxdiningmonth.com and Travel Portland for 2027 dates, then book prix fixe tables at the restaurants you want as soon as the list posts.",
+      "starts": null,
+      "by": null,
+      "why": "Travel Portland revived Dining Month in March 2026 with over 100 restaurants offering $35 and $55 prix fixe menus; 2027 dates haven't been announced.",
+      "sources": [
+        {
+          "name": "Willamette Week: Portland Dining Month returns for first time since 2020",
+          "url": "https://www.wweek.com/food/2026/02/18/portland-dining-month-returns-for-first-time-since-2020/"
+        },
+        {
+          "name": "Travel Portland: Portland Dining Month",
+          "url": "https://www.travelportland.com/dining-month"
         }
       ]
     },

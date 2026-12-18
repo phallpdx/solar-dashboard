@@ -1,6 +1,91 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "restaurants": [
+    {
+      "name": "Acropolis Steakhouse",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Gets new owners after 50 years.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzNVNzNJdUdIWnZiVEdnODI1cXJ3RWRxUjBFUm05MnFzVTVkYk1ycmM4cmQ0emtCcjRhdUJmTVZiVHB3OEJ4c2tQNlJWZ3JFZ0VRcHJ4TkRkWnI1NlFsdDZkbGQ2VDFQTUZRWHpwR0N6a1VRX3RKamF3ZGwycGNtTWV3VkVQUW80YW8yWEhiX3NydVg1aDBmVTFuc2c1NlNybm1fLWE3THAzb0E?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Pamana East",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "New opening in Portland.",
+      "reviews": [
+        {
+          "outlet": "Portland Mercury",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM3RlZTdQRjJnTHZSZmduVWZxSjJHR21ibzdIbDhaLVNWNlVBbDRjWHluQnlNaWI4M2NfcnY2R3BTZVJaUmpkWVNWdjRuYWRDUnNjT0xGQTFHdVBZYlB2NWFGcnQtSVJETWtfRGtPMUVpZWtuLWNfbmFOUVowRkJOdXlFeXlaMkhvZjRvLTZubkxrNVlnWWduNHY2R2VDQ3NjdDJIZUlGbHlJanJvT01MWkRWVkUwQXhHc0tTVkxNUy1KT2tCcndPbGVfSklWRzZ5VUFkYlJ0QVJ4WXhyME83V1hIUVV2bFVKN1VFbg?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Sichuan City Dumpling",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "New opening in Portland.",
+      "reviews": [
+        {
+          "outlet": "Portland Mercury",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM3RlZTdQRjJnTHZSZmduVWZxSjJHR21ibzdIbDhaLVNWNlVBbDRjWHluQnlNaWI4M2NfcnY2R3BTZVJaUmpkWVNWdjRuYWRDUnNjT0xGQTFHdVBZYlB2NWFGcnQtSVJETWtfRGtPMUVpZWtuLWNfbmFOUVowRkJOdXlFeXlaMkhvZjRvLTZubkxrNVlnWWduNHY2R2VDQ3NjdDJIZUlGbHlJanJvT01MWkRWVkUwQXhHc0tTVkxNUy1KT2tCcndPbGVfSklWRzZ5VUFkYlJ0QVJ4WXhyME83V1hIUVV2bFVKN1VFbg?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Unnamed restaurant at former Doug Fir Lounge",
+      "neighborhood": "Portland",
+      "cuisine": "Steaks, seafood towers, and caviar chicken nuggets",
+      "price": "",
+      "opened": "",
+      "summary": "Global cuisine arriving in a former lounge space.",
+      "reviews": [
+        {
+          "outlet": "The Oregonian food",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-15",
+          "url": "https://www.oregonlive.com/dining/2026/12/galleria-grotto-brings-contemporary-global-cuisine-to-former-doug-fir-lounge-see-inside.html"
+        }
+      ]
+    },
+    {
+      "name": "Judah's",
+      "neighborhood": "Portland",
+      "cuisine": "Corned beef and pastrami sandwiches",
+      "price": "",
+      "opened": "",
+      "summary": "A deli cart moving to a brick and mortar location.",
+      "reviews": [
+        {
+          "outlet": "The Oregonian food",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-17",
+          "url": "https://www.oregonlive.com/food/2026/12/portlands-best-reuben-sandwich-is-getting-a-brick-and-mortar-home.html"
+        }
+      ]
+    },
     {
       "name": "Robo Taco",
       "neighborhood": "SE Portland",
@@ -328,91 +413,6 @@
           "verdict": "",
           "date": "2026-12-11",
           "url": "https://www.wweek.com/food/2026/12/11/no-sabos-chicano-comfort-food-is-nothing-but-socal-mexican-american-hits/"
-        }
-      ]
-    },
-    {
-      "name": "Pip Mediterranean Bar + Kitchen",
-      "neighborhood": "",
-      "cuisine": "Mediterranean",
-      "price": "",
-      "opened": "2026-12-10",
-      "summary": "A new Mediterranean bar and kitchen opening.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMl9RWVdqanRUN0JWZ0pydm9ublV4dzVNSnFRVGtnd2hQMUZBcWt0ZTBnbnFyWjRRTThrY2l5TnJwYVZUT2hhS3hfd3hwMlVWWWhvY2tzeUV2RHVKMldxOElRc2ZYVVE2UnZhVGp1a0ZXeDlRdmM4RF81MXR0OElzVGxmZWJISGpxY3c?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Workout Cafe",
-      "neighborhood": "South Beach",
-      "cuisine": "",
-      "price": "",
-      "opened": "2026-12-10",
-      "summary": "Moving toward a new location on Washington Avenue.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOelBnZDl5Zzhqbnd0a1cyT04yQlJDRzZIbFpxLVN2SFBXaVRvM0dwbUt5R2xVSVAwbjI2MzBGcjlDeGFmWHpmVWstSEhTNTNZWlJ0ZzV6cVhwT1R1ekJtR01zUlM2MVNmQXR4U0dCc3IxVzdSOGVaRmFtaDlmQms1a1ZFVVVoY0ZtVEZGR1ZQcGNtTHBPLTc5T1Q5NWhNNnh5a05tZkhqWG1GT3F2UG9v?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Basement Pub",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "2026-12-10",
-      "summary": "A pub planning to reopen after being closed.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOEVXU1laVXNIdm1Vb0dES1Z0LVFFNUp4YUhSeUY5U2Rod2V3d2tYMkNaZVkxT0FUV2NkMmdZTGhkOERFWHg2b09CSjNZMWp2bmtmQmhSUzJabWNjRzh2ZXY2OHFFYkgxMHhKaWZ3UjZZZWVwZVpJd3lHWmVuRzVXT0twNDk0eGVhY2lDYXItVk9qTTZGZHpSanRmamlEZw?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Lulu",
-      "neighborhood": "",
-      "cuisine": "Hawaiian-inspired street food",
-      "price": "",
-      "opened": "",
-      "summary": "Brings Hawaiian-inspired street food to Portland.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS2V0TnRZQUg1RThSR2NXZzFpWmhLSVYzYzh3dEl6NFhLMnAyNjhzTncxdmM1clpqREE0bDNCWUh2eWRuRnJKSmhiR3RzTy04bUdhNlBmYUZsRnBtX2dJYjFSVzR5TTRvRFRDaERYY3dzc1liN0c4VEYwdGNCWW5nTF9fNHVYZ2VFQkk5elNPX05fN1dHaHFLaDZZNA?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Edomae counter",
-      "neighborhood": "",
-      "cuisine": "Sushi",
-      "price": "",
-      "opened": "",
-      "summary": "Eight-seat counter focusing on seasonal, aged fish.",
-      "reviews": [
-        {
-          "outlet": "The Oregonian food",
-          "critic": "",
-          "verdict": "Portland's best sushi restaurant",
-          "date": "2026-12-10",
-          "url": "https://www.oregonlive.com/dining/2026/12/sushi-fukami-brings-edomae-tradition-dry-aged-tuna-to-downtown-portland.html"
         }
       ]
     }

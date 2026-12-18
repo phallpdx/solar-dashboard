@@ -1,12 +1,14 @@
 {
-  "updated": "2026-12-17",
-  "updated_at": "2026-12-17T12:19:30Z",
+  "updated": "2026-12-18",
+  "updated_at": "2026-12-18T08:32:41Z",
   "teams": {
     "blazers": {
-      "mood": "frustrated and uncertain",
-      "pulse": "Fans are discouraged by a four-game losing streak and recent loss to Denver. Uncertainty grows regarding Damian Lillard's health following blood clot concerns.",
+      "mood": "Relieved but cautious",
+      "pulse": "Fans snapped a four-game losing streak with a win over the Pacers. On-court altercations and stadium issues remain concerns.",
       "storylines": [
-        "Losing streak extended to four games after 120-111 loss to Nuggets"
+        "Won 108-100 against Indiana Pacers",
+        "Ja Morant fined $25,000 for altercation",
+        "Preseason games in China scheduled for 2027"
       ],
       "sources": [
         {
@@ -33,13 +35,13 @@
     },
     "timbers": {
       "mood": "Reflective and hopeful",
-      "pulse": "Fans are mourning club legend Jimmy Kelly. There is excitement regarding academy talent and preseason schedules.",
+      "pulse": "Fans are mourning club legend Jimmy Kelly. There is excitement regarding academy talent and upcoming preseason schedules.",
       "storylines": [
-        "Jimmy Kelly, 1975 squad member, has passed away.",
-        "Timbers2 lost 1-0 to Ventura County FC in playoffs.",
+        "Jimmy Kelly, 1975 NASL player, has passed away.",
+        "Timbers2 lost 1-0 to Ventura County in playoffs.",
         "Eric Izoita signed a first-team hybrid contract.",
         "Preseason schedule set for February 2027.",
-        "Leagues Cup 2027 Phase One schedule announced."
+        "Kellen Tamblyn named to MLS NEXT All-Star Game."
       ],
       "sources": [
         {
@@ -61,13 +63,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and reflective",
-      "pulse": "Fans are celebrating Kimi Antonelli's title-winning season. Interest is shifting toward Ferrari's leadership and 2027 preparations.",
+      "mood": "Uncertain but expectant",
+      "pulse": "Fans are processing Fred Vasseur's resignation from Ferrari. Interest is shifting toward 2027 team structures and driver dynamics.",
       "storylines": [
-        "Kimi Antonelli won the 2026 World Championship",
-        "Fred Vasseur departed Ferrari on Monday",
-        "Ferrari seeking new Team Principal qualities",
-        "Haas signed Kokoro Sato for 2027 F1 Academy"
+        "Fred Vasseur resigned as Ferrari Team Principal.",
+        "Benedetto Vigna seeks harmony between Hamilton and Leclerc.",
+        "Kimi Antonelli won the 2026 title campaign.",
+        "Haas signed Kokoro Sato for 2027 F1 Academy."
       ],
       "sources": [
         {
@@ -93,12 +95,12 @@
       ]
     },
     "ducks": {
-      "mood": "Optimistic and expectant",
-      "pulse": "Fans are focused on recruiting talent ratings and roster development. Dante Moore's return is a key topic.",
+      "mood": "Analytical and anticipatory",
+      "pulse": "Fans are analyzing recruiting classes and roster talent ratings. There is buzz regarding Dante Moore's potential return.",
       "storylines": [
+        "2027 high school recruiting class analysis",
         "Dante Moore announces return to Oregon",
-        "Three Ducks named AP All-Americans",
-        "Recruiting class talent rating analysis"
+        "Three Ducks named AP All-Americans"
       ],
       "sources": [
         {
@@ -124,13 +126,12 @@
       ]
     },
     "niners": {
-      "mood": "Optimistic and dominant",
-      "pulse": "Fans are ecstatic after clinching the NFC West title. The team is 12-1 and Super Bowl favorites.",
+      "mood": "Optimistic but cautious",
+      "pulse": "Fans are excited after a 31-21 win over the Chargers. However, Mike Evans faces a potential Achilles injury.",
       "storylines": [
-        "Clinched NFC West against Rams",
-        "Brock Purdy in MVP race",
-        "Deommodore Lenoir ruled out for Thursday",
-        "Next game: vs Los Angeles Chargers"
+        "Niners inch closer to No. 1 seed",
+        "Mike Evans facing potential multi-week injury",
+        "Defense performing well against winning teams"
       ],
       "sources": [
         {

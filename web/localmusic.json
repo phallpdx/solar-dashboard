@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "releases": [
+    {
+      "artist": "Chris Margolin & The Contraband",
+      "title": "Taste",
+      "type": "Single",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "The single haunts listeners with incendiary bitterness.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZTJock9PcUJib0tLeF9COGNaUDBXcW9DUW9kWGNScnVSb2FPS1ZpYUVta2JKbTVHaS1PejhiU25GWmJGalcxV3NiSWFQOTl5MklmSFQ1VGNxTlFlRmprRDlmSEhKNGhNSjVla04xdjhsYS1NdkNkQ2daUERvOGxtMDNRcGZSckNtVnVReDJRd0hnWDZaU2o3Z0ZXRW5fUGJSTEFmb2tXMlBjRUZfZkM4UzJ6QTBEYlgyTjlRcDln?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Easy Honey",
       "title": "ADIEU",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sSkVjdzJUb0x1WkVzWnZMZ0ViRmVWU1QxWkRsTTJBM2J0dW1MWU1WUjhTMTBkRE9lSW41X2FSZDdmYndwSjg2cTB2bU9ob1VlSnZFRnBYZjdxSW90czM0TnY1TTlMQ2FVLUNPei1nekhVSi1kSUFneU9zcGVQZw?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Lexie San Miguel",
-      "title": "The Sound of the Lexie San Miguel EP",
-      "type": "EP",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Discusses her new EP.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83TTY1SV92MHJDeHd0SmZrWEdIQmp6Z1hFck91VkdzbmMxNFRGbE9BSEJWUFBIaEUtRFJPT2JFczFvZ1d0THhFR3p3dWZ5R0VETFpKNzF3Yy1xbXVtZ1R6bVNkQW1QOGY1UzlMZnk3MVdKM1RMa3BDUjJ3?oc=5"
         }
       ]
     }

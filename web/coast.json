@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -24,38 +24,6 @@
       "town": "Astoria",
       "summary": "Holiday tradition continues through Dec 30.",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcjBCZldRVEZPMV9LUXR3azE5cW9mNk5NaFZWXy1MZl9wT2tTREdyZDVxa3UyQVJEWUN4OUlIMTJrcTRTRWgycWVtQ0VrWWljSDBsRFZPSmNpamFiVmxobTR6VFlYRnBUaW1ldzg4YTFGV3ZQQTVxeEVwUXQtUXR1M0sxMmdDbFhVRGZFM0RfdUF3WU9UQzlmOHI5X2F0MlItNEJFZlBYRW5CWnVheHBkY213S1FqRkVNMkNpeEM2dWlESllnNDRz?oc=5"
-    },
-    {
-      "name": "Seaside vs Baker Boys Varsity Basketball",
-      "date": "2026-12-17",
-      "end": null,
-      "town": "Seaside",
-      "summary": "Boys varsity basketball game.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPampUdVpOeExaOWM2WkJwMVk0WVRSOU9YTVdkNGxTbWFQWm9QcS12a2J0eUNpZ1BydGJsUTk4VkdpN1N2dGZZajdVTENNb3B2N21SZjU1bDlzcnRaaUJYOFVrQVdNMXV0aVhQSXZWSUV1SWIxLVBXcUF5VURRbnpueGJWRVpfZw?oc=5"
-    },
-    {
-      "name": "Let’s Go Birding! Winter Solstice Bird Walk",
-      "date": "2026-12-17",
-      "end": "2026-12-17",
-      "town": "Seaside",
-      "summary": "Guided birdwatching walk at the Fort Stevens Historic Site. Free.",
-      "url": "https://www.seasideor.com/event/lets-go-birding-winter-solstice-bird-walk/"
-    },
-    {
-      "name": "History & Hops",
-      "date": "2026-12-17",
-      "end": "2026-12-17",
-      "town": "Seaside",
-      "summary": "Local history discussions from 6:00 pm to 7:00 pm; free.",
-      "url": "https://www.seasideor.com/event/history-hops-7/"
-    },
-    {
-      "name": "Yojo Soul live at The Lyons Den",
-      "date": "2026-12-17",
-      "end": "2026-12-17",
-      "town": "Seaside",
-      "summary": "Live roots/rock music performance. $5 cover.",
-      "url": "https://www.seasideor.com/event/yojo-soul-live-at-the-lyons-den-2/"
     },
     {
       "name": "Yuletide Blues w/Lauren Sheehan & Guests live at The Lyons Den",
@@ -144,6 +112,14 @@
       "town": "Seaside",
       "summary": "Film screening with a film historian from 2:00 pm to 4:00 pm. Free.",
       "url": "https://www.seasideor.com/event/film-screening-the-night-of-the-hunter-1955/"
+    },
+    {
+      "name": "Treasure the Beach: Community Beach Cleanup",
+      "date": "2027-02-06",
+      "end": "2027-02-06",
+      "town": "Seaside",
+      "summary": "Monthly volunteer beach cleanup from 9:00 am to 11:00 am.",
+      "url": "https://www.seasideor.com/event/treasure-the-beach-community-beach-cleanup/2027-02-06/"
     }
   ]
 }

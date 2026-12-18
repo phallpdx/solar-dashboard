@@ -1,58 +1,6 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "shows": [
-    {
-      "artist": "Mel Brown B3 Organ Group",
-      "kind": "Local",
-      "date": "2026-12-17",
-      "time": "7:00 pm",
-      "venue": "Jack London Revue",
-      "price": null,
-      "what": "Mel Brown's organ group in Jack London Revue's Jazz Titan Thursdays series.",
-      "tickets": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/14862233?pl=jacklondon&REFID=clientsitewp",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.ticketweb.com/event/mel-brown-b3-organ-group-jack-london-revue-tickets/14862233?pl=jacklondon&REFID=clientsitewp"
-        }
-      ]
-    },
-    {
-      "artist": "45th Parallel Universe: The Duke of Cello",
-      "kind": "Local",
-      "date": "2026-12-17",
-      "time": "7:00 pm",
-      "venue": "Polaris Hall",
-      "price": null,
-      "what": "Trevor Fitzpatrick leads six cellos and drums through Duke Ellington's jazz reimagining of The Nutcracker, a swinging holiday program.",
-      "tickets": "https://45thparallelpdx.org/concerts/duke-of-cello",
-      "sources": [
-        {
-          "name": "45th Parallel: The Duke of Cello",
-          "url": "https://45thparallelpdx.org/concerts/duke-of-cello"
-        },
-        {
-          "name": "All Classical Portland listing",
-          "url": "https://www.allclassical.org/?p=113319"
-        }
-      ]
-    },
-    {
-      "artist": "Kerry Politzer and Bossa PDX",
-      "kind": "Local",
-      "date": "2026-12-17",
-      "time": "06:30 PM",
-      "venue": "The 1905",
-      "price": "$25",
-      "what": "Brazilian jazz and bossa nova ensemble led by pianist Kerry Politzer.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "Cyrus Nabipoor's Crescent City Christmas Card",
       "kind": "Local",
@@ -130,6 +78,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.ticketweb.com/event/the-sam-harris-band-performing-jack-london-revue-tickets/15058813?pl=jacklondon&REFID=clientsitewp"
+        }
+      ]
+    },
+    {
+      "artist": "Mel Brown B3 Organ Group",
+      "kind": "Local",
+      "date": "2026-12-20",
+      "time": "05:30 PM",
+      "venue": "The 1905's",
+      "price": "$30",
+      "what": "An all-star band of Oregon Music Hall of Fame inductees.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "deals": [
     {
       "title": "Kino Lorber Winter Wonderland Sale (4K UHD)",
@@ -79,60 +79,74 @@
       "url": "https://www.dealnews.com/Barnes-Noble-OCN-Distribution-Blu-ray-4-K-Ultra-HD-Deals-50-off-free-shipping-w-60/22458465.html"
     },
     {
-      "title": "Chernobyl (4K UHD + Blu-ray)",
+      "title": "Paramount Build Your Own Bundle Mix/Match",
+      "store": "Fanflix",
+      "detail": "50 for $50 or Less & Many More (4K/HD Digital Films)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20541240-fanflix-50-paramount-digital-movies-45"
+    },
+    {
+      "title": "Chernobyl",
       "store": "Amazon",
-      "detail": "$15.99 for the 4K Ultra HD + Blu-ray set, per Slickdeals.",
+      "detail": "$15.99 for 4K UHD + Blu-ray",
       "ends": null,
       "url": "https://slickdeals.net/f/20535222-chernobyl-4k-uhd-blu-ray-15-99-free-shipping-w-prime-or-on-35"
     },
     {
-      "title": "Predator 4-Movie Collection (4K UHD)",
+      "title": "Predator 4-Movie Collection",
       "store": "Amazon",
-      "detail": "$28.48 for the 4K Ultra HD + Blu-ray + Digital set, per Slickdeals (the same price was also posted Nov. 30).",
+      "detail": "$28.48 for 4K Ultra HD + Blu-ray + Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20529228-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-28-48-free-shipping-w-prime-or-on-35"
     },
     {
-      "title": "Glory (4K UHD)",
+      "title": "Glory",
       "store": "Amazon",
-      "detail": "$13.29 for the 4K Ultra HD + Blu-ray + Digital set, per Slickdeals.",
+      "detail": "$13.30 for 4K Ultra HD + Blu-ray",
       "ends": null,
       "url": "https://slickdeals.net/f/20524803-glory-4k-blu-ray-13-29-amazon-com"
     },
     {
-      "title": "Predator: Badlands (4K UHD)",
-      "store": "Amazon",
-      "detail": "$18.35 for the 4K UHD + Blu-ray + Digital set, per Slickdeals; Walmart and Blu-ray.com listings have shown $29.96.",
+      "title": "Sleepless 4K",
+      "store": "FINN-torget",
+      "detail": "400kr",
       "ends": null,
-      "url": "https://slickdeals.net/f/20520363-predator-badlands-4k-blu-ray-digital-18-35-amazon-com"
+      "url": "https://www.finn.no/435410340"
     },
     {
-      "title": "Interstellar (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$14.20, per a Slickdeals post from Nov. 28; free shipping with Prime or on $35+. Price may have moved since.",
+      "title": "The Stendhal Syndrome 4K",
+      "store": "FINN-torget",
+      "detail": "450kr",
       "ends": null,
-      "url": "https://slickdeals.net/f/20432202-interstellar-4k-uhd-blu-ray-digital-14-20-amazon-com"
+      "url": "https://www.finn.no/435410340"
     },
     {
-      "title": "Amazon 4K UHD 3 for $33",
-      "store": "Amazon",
-      "detail": "Three eligible 4K discs for $33, per a Slickdeals post from Nov. 29; titles listed include E.T., The Thing (4K + Blu-ray, $14.99 alone) and The Shining (4K + Blu-ray, $15.37 alone). Check that the promotion is still on.",
+      "title": "Troll 2 4K",
+      "store": "FINN-torget",
+      "detail": "420kr",
       "ends": null,
-      "url": "https://slickdeals.net/f/20440119-33-for-3-items-4k-blu-rays-at-amazon"
+      "url": "https://www.finn.no/435410340"
     },
     {
-      "title": "Dune (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$11.49, per a Slickdeals post from Nov. 19; free shipping with Prime or on $35+. Price may have moved since.",
+      "title": "Virtuosity 4K (VSU boks)",
+      "store": "FINN-torget",
+      "detail": "380kr",
       "ends": null,
-      "url": "https://slickdeals.net/f/20347836-dune-4k-uhd-blu-ray-11-49-free-shipping-w-prime-or-on-35"
+      "url": "https://www.finn.no/435410340"
     },
     {
-      "title": "Gruv December 4K Deals: 3 for $39.99",
-      "store": "Gruv",
-      "detail": "Gruv's multi-buy page was titled 'December 4K Deals - 3 for $39.99' when indexed, covering many new 4K UHD releases. The title list and end date weren't visible, so check the page.",
+      "title": "Ark of the sun god 4K (med slipcover)",
+      "store": "FINN-torget",
+      "detail": "220kr",
       "ends": null,
-      "url": "https://gruv.com/collections/4k-uhd-multi-buy-offers"
+      "url": "https://www.finn.no/435410340"
+    },
+    {
+      "title": "Hell of the living dead 4K (med slipcover)",
+      "store": "FINN-torget",
+      "detail": "300kr",
+      "ends": null,
+      "url": "https://www.finn.no/435410340"
     }
   ],
   "upcoming": [

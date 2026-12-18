@@ -2,6 +2,40 @@
   "updated": "2026-12-18",
   "restaurants": [
     {
+      "name": "Deli cart brick and mortar",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Popular deli cart moving to a physical location.",
+      "reviews": [
+        {
+          "outlet": "OregonLive.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1lUSlhwNkpKWlREWmRSbFVibUxyUkJiOXNZckhLT1dqM3VjblE4U3dVb20xSWNzV0ZiOGtJcF96WkhhdEtyVHNLMC13cEQ3UUEzdGVPYm1heHUtN0FYb0NqN0h1UktaX1R3WkQtMFlVT3llSC0taUNYYmdHSHp5Y2JqWGVleV9seDJ5SjAtTDVDYTY5RWNDZUdNeG1TT1pBQnJNMWVXMU9Hc0U1aVVR?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Lulu",
+      "neighborhood": "",
+      "cuisine": "Hawaiian-inspired street food",
+      "price": "",
+      "opened": "",
+      "summary": "Hawaiian-inspired street food in Portland.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS2V0TnRZQUg1RThSR2NXZzFpWmhLSVYzYzh3dEl6NFhLMnAyNjhzTncxdmM1clpqREE0bDNCWUh2eWRuRnJKSmhiR3RzTy04bUdhNlBmYUZsRnBtX2dJYjFSVzR5TTRvRFRDaERYY3dzc1liN0c4VEYwdGNCWW5nTF9fNHVYZ2VFQkk5elNPX05fN1dHaHFLaDZZNA?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Acropolis Steakhouse",
       "neighborhood": "",
       "cuisine": "",
@@ -379,40 +413,6 @@
           "verdict": "",
           "date": "2026-12-12",
           "url": "https://portland.citycast.fm/food-drink/portland-oregon-new-restaurants-bars-openings"
-        }
-      ]
-    },
-    {
-      "name": "Mesob Ethiopian Restaurant and Bar",
-      "neighborhood": "",
-      "cuisine": "Ethiopian",
-      "price": "",
-      "opened": "2027-01-01",
-      "summary": "An Ethiopian restaurant and bar planning a January opening.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-11",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3NuT0d3RkV3amcwaE1Ea2hUTjlYWU5QN2UtUnhkV3BYX0ppSjNvR1JMa0FhTWktZFhNeU4xbnV6Z1ltaHlXZ0FKR1EyejZ0alltMWNGS1BYbzNtWEsxSWNNcDlpLUhmSTl5MkhaZlhPQlNaMDBLWTF0NmJhdXR3RjB0STQ3UF9XNjR4OTdsZnJqd1VSN0xjdWFVWHJsQlE?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "No Sabo",
-      "neighborhood": "",
-      "cuisine": "Chicano Comfort Food",
-      "price": "",
-      "opened": "",
-      "summary": "The pop-up found a permanent home at Living Haus Beer Company.",
-      "reviews": [
-        {
-          "outlet": "Willamette Week",
-          "critic": "Matthew Korfhage",
-          "verdict": "",
-          "date": "2026-12-11",
-          "url": "https://www.wweek.com/food/2026/12/11/no-sabos-chicano-comfort-food-is-nothing-but-socal-mexican-american-hits/"
         }
       ]
     }

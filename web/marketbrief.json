@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-18",
-  "updated_at": "2026-12-18T08:34:47Z",
+  "updated_at": "2026-12-18T10:24:22Z",
   "analysis": {
     "headline": "US stocks rose for a second day as tech shares and AI chip stocks led the rally.",
     "summary": "Tech shares powered gains in the S&P 500, Dow, and Nasdaq. Oil prices rallied while gold and Bitcoin fell. The 10-year Treasury yield rose to 4.89%. Tech optimism drove market movement.",
@@ -35,7 +35,7 @@
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company opened Canada's largest helium purification facility in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "summary": "The company brought Canada's largest helium field online and opened a purification facility in southwest Saskatchewan. Market conditions show tightening supply and potential for a $100 million liquefier in Swift Current. Canadian firms eye a 2027 restart of a Saskatchewan processing plant.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -55,7 +55,7 @@
       },
       {
         "name": "Google News: helium market",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3IzRHJUbElUYnk0OFRmQ19TeHlaZzd1Sm5WSC1yTDEtR2JTdjRVcFN6eVFoWlZwNzNnRE42ZmUydkRhRVRFTHRCUXR0WDRpZE5PY194NDZkQ1JaZnFsUkVnWk9tNmJVeXZYMWpaWHgyM2Y5Tkd4NmVJWmFob1paX0N3VGM2QTk2U2hBRW1xaTl2dEZHU3Q5MnBIWkFxOThMbG1vRmJNUFhheW5OclpVek1lSG5ULTlNc2hr?oc=5"
       }
     ],
     "by": "local model",
@@ -85,24 +85,28 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Global Helium Supply Concerns Grow as Qatar Expansion Faces Delays",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5",
+        "title": "Helium Evolution Provides Corporate Update",
+        "date": "2026-12-09",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFliWndjc1pQOEIyQkl2cmlBYzNEODdYRDl4Z1oyRUM0TFh1aF8yNzdUdTh6UURwb0ExV2ZoN2I1X1U1eU15Qzd0N3ozTGVfV1l5TDBCTjMwQUQwT044TXVsdl9ON2xaZUNZY3Q4RmxPNlhzVjZiNW84dF9UbWNRaGljaGVIU01DQW9CLUctaFRXSmtxNW44?oc=5",
         "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
     "headline": "Portland-area home sales are expected to fall faster than almost anywhere in the US next year.",
-    "summary": "Home sales in Portland are projected to decline rapidly next year. Builders are slashing prices to move inventory. Mortgage rates dropped to 7.22% on 2026-12-16.",
+    "summary": "Builders are slashing prices to move inventory. The average U.S. 30-year mortgage rate eased to 7.15%.",
     "sources": [
+      {
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX3JzSi1GM3hVdVN6UjhnWURrMlZpWWR5TENZVnI2SVZrcU5OUFNONTEtbnF3WmJsQ19aZjFVZWZsQXJMdHlGaW5jQURrSGpUckhPQ0ZVQmRRYVNhWE5BSzY4ZmZsRjJBb0tOYjlOVHNJODVHMlBpT1R4NmZGN0VBZWxhNi1JaDVMcWc?oc=5"
+      },
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1VDVU00OWlGVWRkNXdraXJGaV9oOGg4ZU1mWVZwVWoyOTRaWWY2a0VpUl9Qd1gtUXU4RUVFVnJqTGxyRE53T0U1dHFWbEJOVUhxWkdodk9Sb2pqMkhJZHQ3X3U3SEFqb1lwWUhCWm1CdGJndkNNbE1FSFZoa3lRLXRrNjByaUxNUVhfVTV5SQ?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWnQxTVRFXzVzWW5SX3A0aW9FejlwcEg1S3FOWlNjY0l3dW9PMk5nMEI1UDQxWXRObHBOeW5HN2VOcURKanlNdm9qREtuT0pBekJZNDVnbkEwdldCTFBEV3c5R2ctVWprT2hUMHpUbTg1UUZLRnhRTmgwemZkY0RCaDZrZmlBYmJFTEZxbFBnZXo0OTc1U0tVOVVuQ2E1SFBNRTFsU3hhcw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
       }
     ],
     "by": "local model",
@@ -132,10 +136,10 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Why this outsider is pouring hundreds of millions into Portland as others walk away",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYlNyVnQ3ZGsxT1dsZXpVaEl3cmpJNzl6bkZMU2hJeVI3RjEwNTZJR0pGWk5WWTBlS3U2QlhKbU1jQi1UMzUxUGlTM2VwLU9lVTlHU1ZLQTNyVHVfWnhraEI2RXdzYkVnMGUyU0EwT0x4SHRJYUI0d2ZLVndZdGpKTVVPMHRjNUdIcmkzTDlYRTlVYXp3Yi1rVHUtQUMzRktnVmVGZVljTVFXZ3ZHVHZhRHNCS0x2ZjlWS2dxMHR3S20yMFY5Ny1xSWRsUXPSAeABQVVfeXFMTURXdE80VjNvWTN4Sl8tRU1KbmQyOTFVRlZFZDMyUDFvMDFvQk1KY2thQ2Fvb2dZUFY4OEpwaE94Z3dYLWJjcG9PRHFkZUJlYW1RRVYtbGl5TlpYN0lxY2Fhd2c4aGdYcGFqbDVWLUhXaVdFdC1NTEFvVjRmbk1vM2lWcExGSEpIM2VxajdLX1FoRHduRHd4R3FLdm85OVRqdmRla3F3RHd5OHVUTnp6SXFaWWxMb3VRTzRsNFlycEt6bzlxZERXZU1mczlMSk9xSzV3UVJMbzJaWkJScmNlRXU?oc=5",
-        "source": "Google News: Portland housing"
+        "title": "Today’s home equity loan and HELOC rates, Dec. 18, 2026",
+        "date": "2026-12-18",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iYmlzUU1kbnhEaE14NFBIN1hBaE1jRXgxU2J3QkVtYUg5WTFZZ2FaQUdRWUlVUHA2emRrRjBNM0RoME1mMjhIT3U1U0UwSS00S0UyTGt1Skc5MGxWUEVtUnF5US10WjN5?oc=5",
+        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [

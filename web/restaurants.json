@@ -2,6 +2,23 @@
   "updated": "2026-12-18",
   "restaurants": [
     {
+      "name": "Mesob Ethiopian Restaurant and Bar",
+      "neighborhood": "",
+      "cuisine": "Ethiopian",
+      "price": "",
+      "opened": "2027-01-01",
+      "summary": "Plans January opening.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3NuT0d3RkV3amcwaE1Ea2hUTjlYWU5QN2UtUnhkV3BYX0ppSjNvR1JMa0FhTWktZFhNeU4xbnV6Z1ltaHlXZ0FKR1EyejZ0alltMWNGS1BYbzNtWEsxSWNNcDlpLUhmSTl5MkhaZlhPQlNaMDBLWTF0NmJhdXR3RjB0STQ3UF9XNjR4OTdsZnJqd1VSN0xjdWFVWHJsQlE?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Deli cart brick and mortar",
       "neighborhood": "",
       "cuisine": "",
@@ -396,23 +413,6 @@
           "verdict": "",
           "date": "2026-12-12",
           "url": "https://www.yahoo.com/news/articles/restaurant-openings-know-portland-215926699.html"
-        }
-      ]
-    },
-    {
-      "name": "Coquelico",
-      "neighborhood": "Downtown",
-      "cuisine": "French-inspired bistro",
-      "price": "",
-      "opened": "2025-10",
-      "summary": "A bright museum cafe serving crepes, sandwiches, and cake.",
-      "reviews": [
-        {
-          "outlet": "City Cast Portland",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-12",
-          "url": "https://portland.citycast.fm/food-drink/portland-oregon-new-restaurants-bars-openings"
         }
       ]
     }

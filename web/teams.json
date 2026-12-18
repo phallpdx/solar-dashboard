@@ -1,14 +1,13 @@
 {
   "updated": "2026-12-18",
-  "updated_at": "2026-12-18T10:19:45Z",
+  "updated_at": "2026-12-18T12:15:34Z",
   "teams": {
     "blazers": {
       "mood": "Relieved but cautious",
-      "pulse": "Fans snapped a four-game losing streak with a win over the Pacers. Concerns remain regarding on-court altercations and stadium issues.",
+      "pulse": "Fans snapped a four-game losing streak with a win over the Pacers. Stadium renovation issues and recent altercations remain concerns.",
       "storylines": [
-        "Won 108-100 against Indiana",
-        "Ja Morant fined $25,000 for altercation",
-        "Preseason games in China scheduled for 2027"
+        "Won 108-100 against Indiana Pacers",
+        "Ja Morant and Nikola Jokic fined $25,000 for altercation"
       ],
       "sources": [
         {
@@ -35,7 +34,7 @@
     },
     "timbers": {
       "mood": "Reflective and hopeful",
-      "pulse": "Fans are mourning club legend Jimmy Kelly. There is excitement regarding academy talent and preseason schedules.",
+      "pulse": "Fans are mourning club legend Jimmy Kelly. There is excitement regarding academy talent development.",
       "storylines": [
         "Jimmy Kelly, 1975 squad player, passed away.",
         "Timbers2 lost 1-0 to Ventura County in playoffs.",
@@ -63,13 +62,13 @@
       ]
     },
     "f1": {
-      "mood": "Uncertain and shifting",
-      "pulse": "Fans are reacting to leadership changes at Ferrari following Vasseur's resignation. Kimi Antonelli is celebrating his title-winning 2026 campaign.",
+      "mood": "Uncertain and turbulent",
+      "pulse": "Fans are reacting to significant instability within Ferrari following leadership changes. The team is navigating a major transition period after recent resignations.",
       "storylines": [
-        "Fred Vasseur and Matteo Togninalli depart Ferrari",
-        "Kimi Antonelli won the 2026 title",
-        "Ferrari seeks new Team Principal qualities",
-        "Haas signs Kokoro Sato for 2027 F1 Academy"
+        "Fred Vasseur resigned as Ferrari Team Principal.",
+        "Matteo Togninalli left Ferrari as Head of Track Engineering.",
+        "Benedetto Vigna is managing intra-team harmony between Hamilton and Leclerc.",
+        "Kimi Antonelli won the 2026 World Championship."
       ],
       "sources": [
         {
@@ -126,12 +125,13 @@
       ]
     },
     "niners": {
-      "mood": "optimistic but cautious",
+      "mood": "Cautiously optimistic",
       "pulse": "Fans are celebrating a 31-21 win over the Chargers and clinching the NFC West. Concerns exist regarding Mike Evans' Achilles injury.",
       "storylines": [
-        "Won 31-21 against the Chargers",
-        "NFC No. 1 seed within reach",
-        "Mike Evans facing potential multi-week injury"
+        "Won 31-21 against Chargers",
+        "Clinching NFC West championship",
+        "Mike Evans may miss weeks due to Achilles injury",
+        "Niners inch closer to No. 1 seed"
       ],
       "sources": [
         {

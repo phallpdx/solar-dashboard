@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18",
-  "updated_at": "2026-12-18T13:10:34Z",
+  "updated": "2026-12-19",
+  "updated_at": "2026-12-19T08:29:54Z",
   "teams": {
     "blazers": {
-      "mood": "Relieved",
-      "pulse": "Portland finally snapped a four-game skid Thursday, beating the Pacers 108-100 in Indiana and leading wire to wire. The week before that was messy: a loss to Denver that ended with Ja Morant and Nikola Jokic both ejected, and Damian Lillard still stuck waiting on medical clearance.",
+      "mood": "Cautiously optimistic",
+      "pulse": "Fans are relieved after snapping a four-game losing streak against Indiana. However, injury concerns for Holiday and Hansen persist.",
       "storylines": [
-        "Beat Indiana 108-100 Thursday: Avdija 22 pts and 10 boards, Morant 21 pts and a season-high 13 assists, Camara 6-of-10 from three",
-        "Lost 120-111 to Denver Tuesday; Morant and Jokic were ejected after a late scuffle and each fined $25,000",
-        "Lillard says he does not have a blood clot in his calf, but is waiting on the NBA's fitness-to-play panel; he hasn't played since Nov. 25",
-        "Jrue Holiday sat out the Pacers win injured"
+        "Won 108-100 against Pacers on 2026-12-17",
+        "Ja Morant fined $25,000 for altercation with Jokic",
+        "Jrue Holiday questionable for Saturday game",
+        "Yang Hansen also listed as questionable"
       ],
       "sources": [
         {
@@ -39,12 +39,12 @@
       ]
     },
     "timbers": {
-      "mood": "Offseason mode",
-      "pulse": "Quiet offseason news week for Portland, mostly roster housekeeping. Keeping keeper James Pantemis long-term is the good-news item, while Zac McGraw's retirement at 29 is a bittersweet one for a longtime squad player.",
+      "mood": "mixed",
+      "pulse": "Fans celebrate academy growth and goalkeeper stability. Timbers2's playoff loss brings disappointment.",
       "storylines": [
-        "Rumor: James Pantemis is finalizing a long-term extension worth around $800K a year, per Tom Bogert; no official club announcement yet",
-        "Center back Zac McGraw retired at 29 after seven seasons, citing persistent back problems",
-        "McGraw made 88 Timbers appearances and earned four Canada caps; Portland had declined his option two weeks earlier"
+        "James Pantemis signed through 2029-30",
+        "Timbers2 lost in MLS NEXT Pro playoffs",
+        "Eric Izoita signed first-team contract"
       ],
       "sources": [
         {
@@ -66,13 +66,13 @@
       ]
     },
     "f1": {
-      "mood": "Stunned",
-      "pulse": "The season's over, but the offseason got loud fast: Fred Vasseur quit Ferrari with immediate effect on Dec. 14, citing personal reasons. McLaren is still sore after losing its Abu Dhabi penalty appeal, and Kimi Antonelli finally got his real trophy.",
+      "mood": "Uncertainty at Ferrari",
+      "pulse": "Fans are reacting to leadership changes following Fred Vasseur's resignation. Matteo Togninalli also left the team.",
       "storylines": [
-        "Vasseur resigned as Ferrari team principal; CEO Benedetto Vigna takes over in the interim while Ferrari looks at internal and external candidates",
-        "Reports tie the exit partly to tension between Hamilton and Leclerc that Vasseur had to manage",
-        "Stewards rejected McLaren's review of Norris's Abu Dhabi 5-second penalty, so Red Bull keeps P3 in the constructors'",
-        "Antonelli, champion since Mexico City, lifted the official trophy at the FIA gala in Shanghai on Dec. 12"
+        "Fred Vasseur and Matteo Togninalli have left Ferrari.",
+        "Kimi Antonelli won the 2026 title with engineer Pete Bonnington.",
+        "CEO Benedetto Vigna aims for harmony between Hamilton and Leclerc.",
+        "Haas signed Kokoro Sato for the 2027 F1 Academy season."
       ],
       "sources": [
         {
@@ -98,13 +98,12 @@
       ]
     },
     "ducks": {
-      "mood": "Fired up",
-      "pulse": "Dante Moore announced he's coming back for a final 2027 season, which most Ducks fans loved, though some critics online called it a mistake to skip the draft. Add Chip Kelly back as offensive coordinator and the vibe is very forward-looking heading into the Alamo Bowl.",
+      "mood": "Optimistic and expectant",
+      "pulse": "Fans are excited about NFL prospects and recruiting. There is buzz around Dante Moore's return.",
       "storylines": [
-        "Next game: Alamo Bowl vs. No. 18 Houston, Tuesday Dec. 29, 6:00 p.m. PT on ESPN (San Antonio)",
-        "Dante Moore returning for 2027, calling it his \"last ride\"; Lanning says he learned when everyone else did",
-        "Chip Kelly is back as offensive coordinator, replacing Drew Mehringer",
-        "Jamari Johnson, Matayo Uiagalelei and Bear Alexander say they'll play in the bowl"
+        "Zero Ducks projected as 1st-rounders in ESPN mock draft",
+        "Dante Moore announces return to Oregon",
+        "Oregon scheduled to play TCU in 2027"
       ],
       "sources": [
         {
@@ -134,14 +133,13 @@
       ]
     },
     "niners": {
-      "mood": "Happy but worried",
-      "pulse": "The Niners beat the Chargers 31-21 on Thursday night to go 13-1 and stretch the win streak to seven, with Purdy throwing three TDs. The worry is the receiver room: Mike Evans hurt his left Achilles and Deebo Samuel left with a shoulder injury.",
+      "mood": "cautiously optimistic",
+      "pulse": "Fans are celebrating their 13th victory but worry about injuries. Concerns exist regarding special teams and player health.",
       "storylines": [
-        "Next game: Sunday Dec. 27 at Kansas City, 1:25 p.m. PT on CBS (Paramount+)",
-        "Beat the Chargers 31-21; Christian McCaffrey had 113 receiving yards and a TD",
-        "Evans (5 catches, 106 yds) left with a left Achilles injury; Shanahan says wait and see on severity",
-        "Deebo Samuel exited with a shoulder injury and didn't return",
-        "Already clinched the NFC West with a 27-12 win over the Rams on Dec. 13"
+        "Won 31-21 against Chargers",
+        "Nearing number one seed",
+        "Mike Evans Achilles injury concern",
+        "Deebo Samuel shoulder aggravation"
       ],
       "sources": [
         {

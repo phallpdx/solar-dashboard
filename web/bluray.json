@@ -1,96 +1,12 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "deals": [
-    {
-      "title": "Criterion Holiday Sale: 30% off everything, 4K UHD included",
-      "store": "Criterion",
-      "detail": "Criterion says everything at criterion.com is 30% off through Dec. 25, preorders included, so a $49.95 4K UHD + Blu-ray edition comes to about $35. The new 4K of The Shining (spine 1350) is among the preorders the sale covers.",
-      "ends": "2026-12-25",
-      "url": "https://x.com/Criterion/status/2131912301947084838"
-    },
     {
       "title": "Kino Lorber Winter Wonderland Sale (4K UHD), final days",
       "store": "Kino Lorber",
       "detail": "700+ titles on 4K UHD, Blu-ray and DVD from $4.99; 4K examples: The Apartment 4K $17.99 and The Antichrist 4K $16.99, with Rollercoaster, Mimic, Stone Cold, A Bridge Too Far and The Bone Collector 4K also featured. Free US shipping on $60+. Ends at noon Dec. 22, per Media Play News.",
       "ends": "2026-12-22",
       "url": "https://www.mediaplaynews.com/kino-lorbers-winter-wonderland-disc-sale-enters-final-week/"
-    },
-    {
-      "title": "Vinegar Syndrome Partners Only Month (4K UHD and Blu-ray)",
-      "store": "Vinegar Syndrome",
-      "detail": "Live now: only partner-label releases are on the site, with 37 new disc releases plus catalog discounts. Runs Dec. 3 to Dec. 29 at 10 AM ET per Vinegar Syndrome's FAQ. Per-title 4K prices weren't listed in what I could read.",
-      "ends": "2026-12-29",
-      "url": "https://support.vinegarsyndrome.com/en-US/partners-only-month---december-2026---faq-9460824"
-    },
-    {
-      "title": "GRUV December 4K Deals: 3 for $39.99",
-      "store": "GRUV",
-      "detail": "GRUV's December multi-buy: any 3 eligible 4K UHD discs for $39.99 (about $13.33 each). No end date stated; check which titles qualify on the page.",
-      "ends": null,
-      "url": "https://gruv.com/collections/4k-uhd-multi-buy-offers"
-    },
-    {
-      "title": "Imaginary (4K UHD)",
-      "store": "Amazon",
-      "detail": "$9.61, $3 under list, per Dealnews; expires Dec. 28.",
-      "ends": "2026-12-28",
-      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
-    },
-    {
-      "title": "Chernobyl (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$15.99 per Slickdeals; free shipping with Prime or on $35+.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20535222-chernobyl-4k-uhd-blu-ray-15-99-free-shipping-w-prime-or-on-35"
-    },
-    {
-      "title": "ParaNorman (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$16.99 for the Shout! Factory 4K edition, per Dealnews.",
-      "ends": null,
-      "url": "https://www.dealnews.com/s313/Amazon/22477253.html"
-    },
-    {
-      "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
-      "store": "Amazon",
-      "detail": "$18.49 per Dealnews; expires Dec. 30.",
-      "ends": "2026-12-30",
-      "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
-    },
-    {
-      "title": "Anyone But You (4K UHD)",
-      "store": "Amazon",
-      "detail": "$20.60 vs. $34.99 list per Dealnews; expires Jan. 13.",
-      "ends": "2027-01-13",
-      "url": "https://www.dealnews.com/s313/Amazon/22500273.html"
-    },
-    {
-      "title": "The Haunting Collector's Edition (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$23.49, $16 under the $40 list, per Dealnews; expires Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477119.html"
-    },
-    {
-      "title": "Breakdown (4K UHD)",
-      "store": "Amazon",
-      "detail": "$25.43 per Dealnews (a modest cut from the $27.45 list); expires Jan. 12.",
-      "ends": "2027-01-12",
-      "url": "https://www.dealnews.com/s313/Amazon/22498048.html"
-    },
-    {
-      "title": "Motel Hell Limited Edition 4K UHD SteelBook",
-      "store": "Amazon",
-      "detail": "$27.99, $17 under the $45 list, per Dealnews; expires Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477113.html"
-    },
-    {
-      "title": "Predator 4-Movie Collection (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$28.48 per Slickdeals; a commenter there puts the usual price around $32.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20529228-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-28-48-free-shipping-w-prime-or-on-35"
     },
     {
       "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
@@ -100,11 +16,46 @@
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
     },
     {
-      "title": "The Da Vinci Code 20th Anniversary 4K UHD SteelBook",
+      "title": "Criterion Holiday Sale: 30% off everything, 4K UHD included",
+      "store": "Criterion",
+      "detail": "Criterion says everything at criterion.com is 30% off through Dec. 25, preorders included, so a $49.95 4K UHD + Blu-ray edition comes to about $35. The new 4K of The Shining (spine 1350) is among the preorders the sale covers.",
+      "ends": "2026-12-25",
+      "url": "https://x.com/Criterion/status/2131912301947084838"
+    },
+    {
+      "title": "Imaginary (4K UHD)",
       "store": "Amazon",
-      "detail": "$29.59, about $8 under the $37.99 list, per Dealnews; expires Jan. 11.",
-      "ends": "2027-01-11",
-      "url": "https://www.dealnews.com/s313/Amazon/22493812.html"
+      "detail": "$9.61, $3 under list, per Dealnews; expires Dec. 28.",
+      "ends": "2026-12-28",
+      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
+    },
+    {
+      "title": "Vinegar Syndrome Partners Only Month (4K UHD and Blu-ray)",
+      "store": "Vinegar Syndrome",
+      "detail": "Live now: only partner-label releases are on the site, with 37 new disc releases plus catalog discounts. Runs Dec. 3 to Dec. 29 at 10 AM ET per Vinegar Syndrome's FAQ. Per-title 4K prices weren't listed in what I could read.",
+      "ends": "2026-12-29",
+      "url": "https://support.vinegarsyndrome.com/en-US/partners-only-month---december-2026---faq-9460824"
+    },
+    {
+      "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$18.49 per Dealnews; expires Dec. 30.",
+      "ends": "2026-12-30",
+      "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
+    },
+    {
+      "title": "The Haunting Collector's Edition (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$23.49, $16 under the $40 list, per Dealnews; expires Jan. 7.",
+      "ends": "2027-01-07",
+      "url": "https://www.dealnews.com/s313/Amazon/22477119.html"
+    },
+    {
+      "title": "Motel Hell Limited Edition 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$27.99, $17 under the $45 list, per Dealnews; expires Jan. 7.",
+      "ends": "2027-01-07",
+      "url": "https://www.dealnews.com/s313/Amazon/22477113.html"
     },
     {
       "title": "Arcane: League of Legends Season Two (4K UHD)",
@@ -112,6 +63,41 @@
       "detail": "$30.49, about $4 under the $34.27 list, per Dealnews; listing runs to Jan. 7.",
       "ends": "2027-01-07",
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
+    },
+    {
+      "title": "The Da Vinci Code 20th Anniversary 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$29.59, about $8 under the $37.99 list, per Dealnews; expires Jan. 11.",
+      "ends": "2027-01-11",
+      "url": "https://www.dealnews.com/s313/Amazon/22493812.html"
+    },
+    {
+      "title": "Breakdown (4K UHD)",
+      "store": "Amazon",
+      "detail": "$25.43 per Dealnews (a modest cut from the $27.45 list); expires Jan. 12.",
+      "ends": "2027-01-12",
+      "url": "https://www.dealnews.com/s313/Amazon/22498048.html"
+    },
+    {
+      "title": "Anyone But You (4K UHD)",
+      "store": "Amazon",
+      "detail": "$20.60 vs. $34.99 list per Dealnews; expires Jan. 13.",
+      "ends": "2027-01-13",
+      "url": "https://www.dealnews.com/s313/Amazon/22500273.html"
+    },
+    {
+      "title": "Trading Places: 40th Anniversary",
+      "store": "Amazon",
+      "detail": "$12.20 (4K UHD + Blu-ray + Digital)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553318-trading-places-4k-blu-ray-digital-12-19-amazon-com"
+    },
+    {
+      "title": "Chernobyl",
+      "store": "Gruv",
+      "detail": "$15.99 (4K Ultra HD + Blu-ray)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20535222-chernobyl-4k-uhd-blu-ray-15-99-free-shipping-w-prime-or-on-35"
     }
   ],
   "upcoming": [

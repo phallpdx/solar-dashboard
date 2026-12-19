@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -52,6 +52,20 @@
         {
           "name": "SeatGeek: Phoebe Bridgers with Grouper, Feb 17, 2027",
           "url": "https://seatgeek.com/phoebe-bridgers-tickets/portland-oregon-moda-center-2027-02-17-7-30-pm/concert/18760617"
+        }
+      ]
+    },
+    {
+      "title": "Gang of Youths, Wonder Ballroom (Apr 3, 2027)",
+      "kind": "Tickets",
+      "action": "Tickets have been on sale since Nov 20; buy face value through the venue's official ticketing before this mid-size room sells through.",
+      "starts": "2026-11-20",
+      "by": "2027-04-03",
+      "why": "Pollstar lists the Portland stop on the band's spring 2027 tour for the album Compañero, with an artist presale from Nov 18 and general sale Nov 20 at 10 a.m. local time.",
+      "sources": [
+        {
+          "name": "Pollstar: Gang of Youths set spring 2027 North American tour",
+          "url": "https://news.pollstar.com/2026/11/11/gang-of-youths-set-spring-2027-north-american-tour/"
         }
       ]
     },
@@ -410,20 +424,6 @@
         {
           "name": "BrooklynVegan tour announcement",
           "url": "https://www.brooklynvegan.com/sylvan-esso-share-hot-slob-announce-2026-2027-tour/"
-        }
-      ]
-    },
-    {
-      "title": "Gang of Youths, Wonder Ballroom (Apr 3, 2027)",
-      "kind": "Tickets",
-      "action": "Tickets have been on sale since Nov 20; buy face value through the venue's official ticketing before this mid-size room sells through.",
-      "starts": "2026-11-20",
-      "by": "2027-04-03",
-      "why": "Pollstar lists the Portland stop on the band's spring 2027 tour for the album Compañero, with an artist presale from Nov 18 and general sale Nov 20 at 10 a.m. local time.",
-      "sources": [
-        {
-          "name": "Pollstar: Gang of Youths set spring 2027 North American tour",
-          "url": "https://news.pollstar.com/2026/11/11/gang-of-youths-set-spring-2027-north-american-tour/"
         }
       ]
     },

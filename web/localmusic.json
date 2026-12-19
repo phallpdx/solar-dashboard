@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "releases": [
+    {
+      "artist": "Trio Subtonic",
+      "title": "Trio Subtonic Album Release Show",
+      "type": "Album",
+      "local": true,
+      "genre": "Funk, soul jazz",
+      "label": "",
+      "date": "2026-12-12",
+      "why": "A power trio from Portland is hosting an album release show.",
+      "links": [
+        {
+          "name": "Web search: Portland album releases",
+          "url": "https://the1905.turntabletickets.com/shows/13297/2026-12-12"
+        }
+      ]
+    },
     {
       "artist": "Chris Margolin & The Contraband",
       "title": "Taste",
@@ -366,22 +382,6 @@
         {
           "name": "Willamette Week music",
           "url": "https://www.wweek.com/music/2026/11/10/jeffrey-silversteins-country-pacific-northwestern/"
-        }
-      ]
-    },
-    {
-      "artist": "The Long December",
-      "title": "A Long December…",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Album review.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sSkVjdzJUb0x1WkVzWnZMZ0ViRmVWU1QxWkRsTTJBM2J0dW1MWU1WUjhTMTBkRE9lSW41X2FSZDdmYndwSjg2cTB2bU9ob1VlSnZFRnBYZjdxSW90czM0TnY1TTlMQ2FVLUNPei1nekhVSi1kSUFneU9zcGVQZw?oc=5"
         }
       ]
     }

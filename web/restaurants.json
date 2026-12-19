@@ -1,6 +1,74 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "restaurants": [
+    {
+      "name": "Madrina Cocina Mexicana",
+      "neighborhood": "Downtown",
+      "cuisine": "Mexican",
+      "price": "",
+      "opened": "2025-08",
+      "summary": "A tribute to Latina women serving tacos and elote.",
+      "reviews": [
+        {
+          "outlet": "Web search: new Portland restaurants",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-19",
+          "url": "https://pdxtoday.6amcity.com/culture/new-coming-soon-restaurants-portland-or"
+        }
+      ]
+    },
+    {
+      "name": "Lil’ Barbecue",
+      "neighborhood": "Woodlawn",
+      "cuisine": "Texan Barbecue",
+      "price": "",
+      "opened": "2025-10",
+      "summary": "Michelin-starred smoked meats served in a bar setting.",
+      "reviews": [
+        {
+          "outlet": "Web search: new Portland restaurants",
+          "critic": "Alex Frane",
+          "verdict": "",
+          "date": "2026-12-19",
+          "url": "https://www.pdxmonthly.com/eat-and-drink/food-news/portland-restaurant-openings-october-2025"
+        }
+      ]
+    },
+    {
+      "name": "Coquelico",
+      "neighborhood": "Downtown",
+      "cuisine": "French-inspired bistro",
+      "price": "",
+      "opened": "2025-10",
+      "summary": "A bright museum cafe serving crepes, sandwiches, and cake.",
+      "reviews": [
+        {
+          "outlet": "Web search: new Portland restaurants",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-19",
+          "url": "https://portland.citycast.fm/food-drink/portland-oregon-new-restaurants-bars-openings"
+        }
+      ]
+    },
+    {
+      "name": "Pip Mediterranean Bar + Kitchen",
+      "neighborhood": "Portland",
+      "cuisine": "Mediterranean",
+      "price": "",
+      "opened": "2026-12-10",
+      "summary": "New Mediterranean bar and kitchen.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMl9RWVdqanRUN0JWZ0pydm9ublV4dzVNSnFRVGtnd2hQMUZBcWt0ZTBnbnFyWjRRTThrY2l5TnJwYVZUT2hhS3hfd3hwMlVWWWhvY2tzeUV2RHVKMldxOElRc2ZYVVE2UnZhVGp1a0ZXeDlRdmM4RF81MXR0OElzVGxmZWJISGpxY3c?oc=5"
+        }
+      ]
+    },
     {
       "name": "Mesob Ethiopian Restaurant and Bar",
       "neighborhood": "",
@@ -77,6 +145,13 @@
       "opened": "",
       "summary": "New opening in Portland.",
       "reviews": [
+        {
+          "outlet": "Web search: new Portland restaurants",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-19",
+          "url": "https://pdxtoday.6amcity.com/culture/new-coming-soon-restaurants-portland-or"
+        },
         {
           "outlet": "Portland Mercury",
           "critic": "",
@@ -345,74 +420,6 @@
           "verdict": "empty",
           "date": "2026-12-15",
           "url": "https://www.oregonlive.com/dining/2026/12/galleria-grotto-brings-contemporary-global-cuisine-to-former-doug-fir-lounge-see-inside.html"
-        }
-      ]
-    },
-    {
-      "name": "Fresh Love Salad, Pizza, Cobra Dogs, and More",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Small bites including salad, pizza, and cobra dogs.",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-11",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSG5LczRhWGR6dTJaeDhPZ3hPemFIeUxvZWQzSU1yVUtLQTBCU290dmN4bUk2QlJ2VW52NlJUbEg1LVBHVHpEWHBDTnZCeXlKd080Rk96ZHJhMlQ0X0pyVktRdVVhODFQaU5xRzF0QTR6Z3RQQXJ3VERYZndWZXlKNEJYVk94LUdsdm9UQnRjNUkzZDhuakdPa1BoU3A0Wlplc1ZxSlNYWkg?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Sizzle & Shio at StormBreaker Brewing Mississippi",
-      "neighborhood": "Mississippi",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Takes over the kitchen at StormBreaker Brewing.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1A5NFk5dlBUZExKTkt5dUJoaER2eEhIT21GQ01mMFRKMi1GMnhBMldVaUVuU3c4VlNzWXh2VkhqdFJ4RHZzODcwY0lET0R6ZzF0bnFWV1d3WXpYb2o3UTl0NzhiZkFhczRqQXBNTDVzNHpaWlBWQml0SjhBWGpBWkRVdF9xME45czdXaUw3Sk9hQ3otcGtLVGtnT2tVWG1DcktMaEZSVmFlUS1JWWd1LTVR?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Stumptown Music Hall",
-      "neighborhood": "Lloyd District",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "A new venue opening in the Lloyd District.",
-      "reviews": [
-        {
-          "outlet": "Portland Mercury",
-          "critic": "",
-          "verdict": "New Venue Alert",
-          "date": "2026-12-07",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUWdfQjNrWGZsSF92TnY4bGJCTExGYUwwZFRMQlRXdjVkb1JDLWduYTFWTHdUdHJKNFR3MVR6VnlnVFdSUzdYemZpX1FRRTU5R2duZS04cFZjZW5KM3pQV1JmbDRhb0E0SDNtNmJlTWNpbEhCV2kxTzZkTVB4UktzQnpveW05bVYxVUdUYmVkMnF0S1cxZ2loUkcxbWR2UEJfUEJIandrQVhJWHZwUkY0?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Overflow Coffee",
-      "neighborhood": "Multnomah Village",
-      "cuisine": "Coffee and baked goods",
-      "price": "",
-      "opened": "2025-10-27",
-      "summary": "A neighborhood coffee shop offering signature lattes and Jen's Pastries.",
-      "reviews": [
-        {
-          "outlet": "Web search: new Portland restaurants",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-12",
-          "url": "https://www.yahoo.com/news/articles/restaurant-openings-know-portland-215926699.html"
         }
       ]
     }

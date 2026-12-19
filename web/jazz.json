@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "shows": [
-    {
-      "artist": "Cyrus Nabipoor's Crescent City Christmas Card",
-      "kind": "Local",
-      "date": "2026-12-18",
-      "time": "8:00 pm",
-      "venue": "Jack London Revue",
-      "price": null,
-      "what": "A holiday jazz performance.",
-      "tickets": "https://www.ticketweb.com/event/cyrus-nabipoors-crescent-city-christmas-jack-london-revue-tickets/14397894?pl=jacklondon&REFID=clientsitewp",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.ticketweb.com/event/cyrus-nabipoors-crescent-city-christmas-jack-london-revue-tickets/14397894?pl=jacklondon&REFID=clientsitewp"
-        }
-      ]
-    },
-    {
-      "artist": "Austin Ford Quintet Featuring Noah Myers",
-      "kind": "Local",
-      "date": "2026-12-18",
-      "time": "06:30 PM",
-      "venue": "The 1905",
-      "price": "$35",
-      "what": "Jazz trumpet player Austin Ford joined by guitarist Noah Myers.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "LILLA'S SOULFUL CHRISTMAS",
       "kind": "Local",
@@ -89,6 +57,22 @@
       "venue": "The 1905's",
       "price": "$30",
       "what": "An all-star band of Oregon Music Hall of Fame inductees.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
+        }
+      ]
+    },
+    {
+      "artist": "Tony Glausi Quartet",
+      "kind": "Local",
+      "date": "2026-12-21",
+      "time": null,
+      "venue": "The 1905",
+      "price": "$40",
+      "what": "Trumpeter Tony Glausi returns to Portland with former bandmates.",
       "tickets": "https://the1905.turntabletickets.com/",
       "sources": [
         {

@@ -2,6 +2,23 @@
   "updated": "2026-12-19",
   "restaurants": [
     {
+      "name": "Sizzle & Shio",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Takes over the kitchen at StormBreaker Brewing.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "Takes over kitchen",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1A5NFk5dlBUZExKTkt5dUJoaER2eEhIT21GQ01mMFRKMi1GMnhBMldVaUVuU3c4VlNzWXh2VkhqdFJ4RHZzODcwY0lET0R6ZzF0bnFWV1d3WXpYb2o3UTl0NzhiZkFhczRqQXBNTDVzNHpaWlBWQml0SjhBWGpBWkRVdF9xME45czdXaUw3Sk9hQ3otcGtLVGtnT2tVWG1DcktMaEZSVmFlUS1JWWd1LTVR?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Madrina Cocina Mexicana",
       "neighborhood": "Downtown",
       "cuisine": "Mexican",
@@ -403,23 +420,6 @@
           "verdict": "",
           "date": "2026-12-15",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTjN2YXhVOFNUY2lPSkt0cEhKVGFpNmFMdXNoY0tNOENxWTZnSE5HWEVDTlJPanRqWElvR2lPZ1Y3ejN6aFhaNVVjelhfb0wtOFd6U3pOSU83NlhBZkl0MXVFcXdHNG5YYjRZellQb2VpTlRyeDBENzJ2TVlEbnFvcVo5NFIyX05VcnpTa1RxNDc?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "A2Z Investment Group",
-      "neighborhood": "Portland",
-      "cuisine": "Steaks, seafood towers and chicken nuggets with caviar and g",
-      "price": "",
-      "opened": "empty",
-      "summary": "Global cuisine in the former Doug Fir Lounge.",
-      "reviews": [
-        {
-          "outlet": "empty",
-          "critic": "empty",
-          "verdict": "empty",
-          "date": "2026-12-15",
-          "url": "https://www.oregonlive.com/dining/2026/12/galleria-grotto-brings-contemporary-global-cuisine-to-former-doug-fir-lounge-see-inside.html"
         }
       ]
     }

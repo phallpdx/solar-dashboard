@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-19",
-  "updated_at": "2026-12-19T10:19:32Z",
+  "updated_at": "2026-12-19T12:16:29Z",
   "teams": {
     "blazers": {
       "mood": "Cautiously optimistic",
       "pulse": "Fans are relieved after snapping a four-game losing streak against Indiana. However, injury concerns for Holiday and Hansen persist.",
       "storylines": [
-        "Won 108-100 against Pacers on Dec 17",
+        "Won 108-100 against Pacers on 2026-12-17",
         "Ja Morant fined $25,000 for altercation with Jokic",
-        "Jrue Holiday is questionable for Saturday's game",
-        "Next game: vs Charlotte Hornets"
+        "Jrue Holiday listed as questionable for Saturday",
+        "Next game is versus Charlotte Hornets"
       ],
       "sources": [
         {
@@ -39,13 +39,13 @@
       ]
     },
     "timbers": {
-      "mood": "Academy focus",
-      "pulse": "Fans are celebrating youth development and contract extensions. There is also reflection on club legends.",
+      "mood": "mixed",
+      "pulse": "Fans celebrate academy growth and goalkeeper stability. Timbers2's playoff loss brings disappointment.",
       "storylines": [
-        "James Pantemis signed through 2029-13-01",
+        "James Pantemis signed through 2029-30 season",
         "Timbers2 lost in MLS NEXT Pro playoffs",
         "Eric Izoita signed first-team contract",
-        "Preseason set for February 2027"
+        "Kellen Tamblyn named to All-Star Game"
       ],
       "sources": [
         {
@@ -67,13 +67,13 @@
       ]
     },
     "f1": {
-      "mood": "Uncertainty at Ferrari",
-      "pulse": "Fans are reacting to Fred Vasseur's unexpected resignation from Ferrari. The team is navigating senior departures and driver dynamics.",
+      "mood": "Uncertain and turbulent",
+      "pulse": "Fans are reacting to instability following leadership departures at Ferrari. The team is navigating internal driver tensions.",
       "storylines": [
         "Fred Vasseur resigned as Ferrari Team Principal.",
-        "Matteo Togninalli left Ferrari following Vasseur's exit.",
+        "Matteo Togninalli left Ferrari after Vasseur's exit.",
         "Kimi Antonelli won the 2026 title with engineer Pete Bonnington.",
-        "Ferrari revealed their 2027 challenger launch details."
+        "Vigna aims for harmony between Hamilton and Leclerc."
       ],
       "sources": [
         {
@@ -99,10 +99,10 @@
       ]
     },
     "ducks": {
-      "mood": "Optimistic and expectant",
-      "pulse": "Fans are excited about NFL prospects and recruiting. Interest is high regarding upcoming non-conference matchups.",
+      "mood": "Anticipatory and excited",
+      "pulse": "Fans are focused on future talent and upcoming non-conference matchups. Interest is high regarding NFL draft projections and roster developments.",
       "storylines": [
-        "Zero Ducks projected as 1st-rounders in ESPN mock draft",
+        "Zero Ducks projected as 1st-rounders in ESPN's 2027 mock draft",
         "Dante Moore announces return to Oregon",
         "Oregon scheduled to play TCU in 2027",
         "Three Ducks named AP All-Americans"
@@ -136,12 +136,12 @@
     },
     "niners": {
       "mood": "cautiously optimistic",
-      "pulse": "Fans celebrate their 13th victory and nearing the number one seed. Concerns exist regarding Mike Evans' Achilles and Deebo Samuel's shoulder.",
+      "pulse": "Fans celebrate their 13th victory and proximity to the top seed. However, injuries to Mike Evans cause concern.",
       "storylines": [
-        "Won 31-21 against Chargers on short rest",
-        "Nearing NFC number one seed",
-        "Mike Evans Achilles injury concern",
-        "Deebo Samuel shoulder aggravation"
+        "Won 31-21 against Chargers",
+        "Nearing number one seed",
+        "Mike Evans Achilles injury concerns",
+        "Deebo Samuel aggravated shoulder"
       ],
       "sources": [
         {

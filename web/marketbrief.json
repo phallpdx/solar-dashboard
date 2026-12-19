@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-19",
-  "updated_at": "2026-12-19T12:18:38Z",
+  "updated_at": "2026-12-19T13:15:41Z",
   "analysis": {
     "headline": "Major indices surged as S&P 500 reclaimed 7,300 level.",
     "summary": "Stocks climbed across the board with Nasdaq leading gains. Treasury yields rose to 4.98%. Oil prices fell despite a yearly gain. Gold and Bitcoin both saw declines.",
@@ -8,6 +8,18 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdjc3ZqOTVwSDBIR3JadHRjdVR5RXBUcWFhNHFPT2VHb3dObWprT2ZnM2t4bm14dGU3Z244LTRXMzc0ZVJzR1BxS3k0azU0X3M1b2dkaE5Cajkyb2xkTTlVRlNtWXV1Tmh6dW1zT1FDajVFTjRiaVJZcVlvdFpyajNpMTNESVA3OS1fWVd1cndVd0ZX?oc=5"
+      },
+      {
+        "name": "Reuters via MarketScreener: Inflation data headlines holiday-shortened week as investors hope for Santa rally (Dec 18, 2026)",
+        "url": "https://www.marketscreener.com/news/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally-ce7850ddd08bff24"
+      },
+      {
+        "name": "FXStreet: Forecasting the upcoming week: US PCE inflation before the Christmas break",
+        "url": "https://fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729"
+      },
+      {
+        "name": "Admiral Markets: Stock market holiday hours, Christmas and New Year 2026/27",
+        "url": "https://admiralmarkets.com/analytics/traders-blog/stock-market-holiday-hours-christmas-new-year-2026"
       }
     ],
     "by": "local model",
@@ -15,7 +27,11 @@
     "drivers": [
       "S&P 500 reclaiming 7,300 level"
     ],
-    "watch": []
+    "watch": [
+      "Wed Dec 23: November PCE inflation report, the Fed's preferred gauge; Reuters says forecasts put core PCE at 3.3% year over year, released alongside third-quarter GDP and weekly jobless claims.",
+      "Thu Dec 24: U.S. stock markets close early at 1:00 PM ET for Christmas Eve.",
+      "Fri Dec 25: NYSE and Nasdaq closed for Christmas; holiday volume is usually light, which Reuters notes can amplify swings."
+    ]
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
@@ -103,6 +119,18 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
+      },
+      {
+        "name": "Cano Real Estate: Portland Metro Real Estate Market Report November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "name": "The McCreith Team: A Notable Shift, November 2026 Market Action Report",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "name": "Lovejoy Real Estate blog: November 2026 market report",
+        "url": "https://lovejoyrealestate.com/blog/"
       }
     ],
     "by": "local model",
@@ -140,18 +168,32 @@
     ],
     "stats": [
       {
-        "label": "Average U.S. 30-year mortgage rate (US, November)",
-        "value": "7.15%",
-        "change": "lowest level since mid-November",
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
+        "label": "Median sale price (Portland metro, November)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago, -3.7% vs October",
+        "source": "RMLS data via Cano Real Estate",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "Mortgage rate (US, December)",
-        "value": "7.24%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2xXQU5BV043OGJhbHJaQ1pBSjl4TzFLWkJucnRJejJtb21uYVpscXFNbGNEbWk5N2dHNkMzV0lLOE96YkJBSmZadld0YjZZR0FTclctZmZPMHdpVno2V1ZUMl9sNEFiVmQ2bk5FV3M4X2dhc1lMOGhnMFNLdDVPeUQtbGdpUkt4V3Z3d25B?oc=5"
+        "label": "Closed sales (Portland metro, November)",
+        "value": "1,228",
+        "change": "-19.3% vs November 2025 (1,520)",
+        "source": "RMLS data via The McCreith Team",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "Months of inventory (Portland metro, November)",
+        "value": "5.3 months",
+        "change": "up from 3.8 a year ago; highest in the series",
+        "source": "RMLS data via The McCreith Team",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "Average total market time (Portland metro, November)",
+        "value": "76 days",
+        "change": "up from 67 days in October",
+        "source": "RMLS data via Lovejoy Real Estate",
+        "url": "https://lovejoyrealestate.com/blog/"
       }
     ]
   }

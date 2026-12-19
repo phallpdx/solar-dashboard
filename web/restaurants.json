@@ -2,6 +2,23 @@
   "updated": "2026-12-19",
   "restaurants": [
     {
+      "name": "Basement Pub",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Pub planning to reopen after being closed.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOEVXU1laVXNIdm1Vb0dES1Z0LVFFNUp4YUhSeUY5U2Rod2V3d2tYMkNaZVkxT0FUV2NkMmdZTGhkOERFWHg2b09CSjNZMWp2bmtmQmhSUzJabWNjRzh2ZXY2OHFFYkgxMHhKaWZ3UjZZZWVwZVpJd3lHWmVuRzVXT0twNDk0eGVhY2lDYXItVk9qTTZGZHpSanRmamlEZw?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Sizzle & Shio",
       "neighborhood": "",
       "cuisine": "",
@@ -403,23 +420,6 @@
           "verdict": "",
           "date": "2026-12-15",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkJ2TVRBcHo4LUhBbEUtNjVVZDJZNkdlUExpWmdZQlRiRWJnQlZ1LXZxbWgxMXo3SFN1cDR2VVBwNEQzU0hUVHo5bXowT3JWQmpmblBMQ3VSX2tDaHhTT1Y4RnprU0o1RU5IRm1qYlFONlFhWGxlNGxwQUh6YUZzQ3V3Nm5wUFljWnE1cHR4aHBTdzFSVWZFTUVielBoT2xOWnE5UGMwbkhGeUYwYVE?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Xiao Ye",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Found its footing in 2026.",
-      "reviews": [
-        {
-          "outlet": "The Business Journals",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTjN2YXhVOFNUY2lPSkt0cEhKVGFpNmFMdXNoY0tNOENxWTZnSE5HWEVDTlJPanRqWElvR2lPZ1Y3ejN6aFhaNVVjelhfb0wtOFd6U3pOSU83NlhBZkl0MXVFcXdHNG5YYjRZellQb2VpTlRyeDBENzJ2TVlEbnFvcVo5NFIyX05VcnpTa1RxNDc?oc=5"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-19",
-  "updated_at": "2026-12-19T10:23:34Z",
+  "updated_at": "2026-12-19T12:18:38Z",
   "analysis": {
     "headline": "Major indices surged as S&P 500 reclaimed 7,300 level.",
     "summary": "Stocks climbed across the board with Nasdaq leading gains. Treasury yields rose to 4.98%. Oil prices fell despite a yearly gain. Gold and Bitcoin both saw declines.",
@@ -81,8 +81,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland home prices could stall in 2027.",
-    "summary": "New-home sales surge as builders slash prices to move inventory. Pending sales have dipped to new lows and prices are slipping. Mortgage rates rose to 7.24% on December 17, 2026.",
+    "headline": "New home sales surge as builders slash prices while mortgage rates reach two-week highs.",
+    "summary": "Builders are slashing prices to move inventory amid surging new home sales. Home prices may stall in 2027 or fall in major markets. Mortgage rates recently reached a two-week high after easing to 7.15%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -94,11 +94,15 @@
       },
       {
         "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMXhjSGpJRVdwcnJjQWpkdExxNEJiRE5OdTZBcWdVWjZqeWNjWUFIakF2OE51ZDRfZTc1QUJyTl9CVGgzdndiRFE5ZGFTcE1xak1NMTBheEdndnB6QXNweGVSOEVrMzJHdUZZemlGS0Z4WmVFZi1NQ1VQLUgzdGZ1RFR0UUptLUFVNVRKX1EtTXQxYkZ3UExQbjVIRGsyS1M1aDIyQVFINnpaNk56V1lyWmJ0SUZIZ0I5UWJHaERPNkZYNkhZVGlNZVBZekM0ZHI4ckJuRkQ1V2pHcUJHUnlXdF9zc0pHYUZSR1E?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU3I1dzdyU25FTHJYWEVJSnRWTm1mZWtYVUlPVmJxTjBab0loUUFXdEZUWlVEWDlLQWFMR2RDeGlIRFl1T1BFWmJ5SlY0dUVkbkNUbTlwbW5ZZDVmLTNVQjNfRFNheGpnaU14R3BOOFI1eldoel9sLTFxN0UtZnVjcWIxRGV0RVc1N1lIYmFJbTgxQdIBlwFBVV95cUxQSjZ6cmsyVGlFSl9RRnEtejRWT1Y1UnF4bXZ2aGlpbjRXNVVBbEd6enBzSnB3Qm9rYTJidVlyRG9TWmhmemJQTWtLNXUxUGREc0JEcGhnbkRwLUJhMy1fTlpXQW9qR1Vha2FScXo3dmM5b3duSnRIM0lYOUtOQ3ZIdWdjU3ZydkRwcEc3by1kODAyYTlLY3B3?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2xXQU5BV043OGJhbHJaQ1pBSjl4TzFLWkJucnRJejJtb21uYVpscXFNbGNEbWk5N2dHNkMzV0lLOE96YkJBSmZadld0YjZZR0FTclctZmZPMHdpVno2V1ZUMl9sNEFiVmQ2bk5FV3M4X2dhc1lMOGhnMFNLdDVPeUQtbGdpUkt4V3Z3d25B?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdDQ0SVl2VWhGYjVhRjZCeXdHN3AtY1ZMLWZGNHV0ZXhHeDB5Zk1OWU9tLTR3UHMxS1lvbXFwMUw0RWRyc1NOOXo5QTVlWEdHYXZQMG1keXdaSXNuUE5weTNWNEJxaVRvNmRnVF9TT3BWRE3SAXRBVV95cUxOMHRRUUFINjk0NkVUWTRuVzlFMWdFenIxUll1M3M5LUoxbUpsZDEwc1VBb1FVWFIxNHhXRGlsc2ljMjdqcU5rakJoZXlIU2lGOHJNenQ2aUc3WklnR3BlSnVtQ19LX2RiUFJLSnVRdGdSU1JuRQ?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
       }
     ],
     "by": "local model",
@@ -116,9 +120,9 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "Mortgage and refinance interest rates today, Saturday, December 19, 2026: Purchase rates continue to rise",
         "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQalh4VFQyTWVDUTJoLVRtSTU3c1VDVVFCbTA3MmdSalEyS1RtalMwbGtEZ0dvNlM1dUdVQzhuU0d3QTljeklqa3Y1TzRZZkIzWFFVQWFuT1djU3BjSEo5UzlYT0Jta0thV0tJWnMyLVJ3ODYzU0Y0YTZ0SWFPZ0ljcDJfSkd1cUpWX25UdUNVdTRGaGFZa0FXdXNQWElSXzhiSmJ1bkZuX19oS0lXRUJUdVBlTEtJWjRWXy1sRnVmQjFmbXFhcUpObWV3dU1HZEVsRElPQ01TWm9lR01nWjJ6T2dOYklmOERFVFdEc05DcEpjVkk2c1Q5dTNpN0F1REJzWEh0UWZHRks?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
@@ -128,9 +132,9 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "The average US 30-year mortgage rate eased to 7.15%, the lowest level since mid-November",
+        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQXk2ckNjV2NBakRvMmtWQTBzb3E2Z05GNVN1NTVuYTFJamY5ZHlmbVFpY3FzeGQ0QVphOWZrTXBqbmlpOWF6ZXBwdjEwZTl2WVA4ZWEzdzVCYmMtMEhYMC1XVFpuZGxOS1VfSWhxdldnOGVRbXZhSEhjOGRyM1pVc0ZFeWVLSFVtcUtPR3U0Zl9zOE42dDVuR2F6clhvTXVYOEJUanVKSWNjU2hDTjNicjVfVDE2X2tHVDREQlhodlJ4RjJPUkZVcWd0c1pVWElOMkNOUUF5aEZjeG9HNnNYWUNkaGJ1aDdWeGdwSFRaVllORXY2S1RyclNB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],

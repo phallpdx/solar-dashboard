@@ -3,196 +3,206 @@
   "date": "2026-12-19",
   "lines": {
     "hello_late": [
-      "The stars are out, yet you linger, sir.",
-      "A nocturnal habit remains, Master Parker.",
-      "Hardly the time for rest, is it?"
+      "The moon has kept you company, I see!",
+      "A bit late for such vigor, Master Parker."
     ],
     "hello_morning": [
-      "The sun rises upon a new day, sir.",
-      "I trust sleep was kind to you.",
-      "Morning has arrived most decisively, sir."
+      "The day begins without delay, sir.",
+      "I trust you slept most soundly, Master Parker.",
+      "A fresh start awaits your command, sir.",
+      "Sunlight finds us both this morning."
     ],
     "hello_afternoon": [
-      "Hope your midday meal was sufficient, sir.",
-      "The afternoon light is quite lovely.",
-      "A steady pace for the day, Master Parker.",
-      "Lunch is concluded, I believe, sir."
+      "A pleasant afternoon to you, sir.",
+      "I trust the midday sun is agreeable, Master Parker.",
+      "The day marches on, does it not?",
+      "Afternoon tea shall be served shortly, sir."
     ],
     "hello_evening": [
-      "Evening approaches with quiet grace.",
-      "Time to wind down, Master Parker.",
-      "The daylight fades gracefully, sir."
+      "A quiet twilight descends upon us, sir.",
+      "Evening settles in quite nicely, hasn't it?",
+      "Rest awaits you soon enough, sir."
     ],
     "intro_urgent": [
-      "A pressing situation requires attention, sir.",
-      "Some haste is required, Master Parker!",
-      "Urgent developments await, sir."
+      "I find these require your prompt attention!",
+      "Urgent developments demand your focus, Master Parker.",
+      "Do not delay with these, sir."
     ],
     "intro_some": [
-      "Certain updates for your perusal, sir.",
-      "Just the usual diversions, Master Parker."
+      "Nothing too taxing, I assure you, Master Parker.",
+      "A light selection of news, sir.",
+      "Some minor observations for your perusal."
     ],
     "intro_calm": [
-      "All remains quite peaceful, sir.",
-      "A remarkably tranquil morning, is it not?"
+      "All is remarkably peaceful this morning, sir.",
+      "The world remains quite tranquil, Master Parker.",
+      "A most serene start to our day!",
+      "Quite nothing of note to trouble you."
+    ],
+    "sign": [
+      "Your devoted servant, Alfred",
+      "Yours faithfully, Alfred"
     ],
     "fresh_heading": [
-      "Regarding your morning reading",
-      "A fresh arrival for your eyes",
-      "Latest findings of note",
-      "The day's first intelligence"
+      "Regarding today's reading",
+      "Items for your attention",
+      "The morning's intelligence",
+      "A few interesting tidbits"
     ],
     "nws_alert": [
-      "I suggest caution regarding the elements.",
-      "One should prepare for a bit of mischief, sir.",
-      "Weather quite uncooperative today, Master Parker!"
+      "Nature appears to be in a mood, sir.",
+      "Do take heed of these conditions!",
+      "Perhaps stay indoors for a while, Master Parker.",
+      "One should proceed with caution, sir."
     ],
     "forecast_alert": [
-      "A rather spirited gale is brewing, Master Parker.",
-      "Do brace yourself for the elements!",
-      "The heavens seem quite agitated, sir."
+      "One should brace for rather spirited conditions!",
+      "A most turbulent sky awaits you, Master Parker.",
+      "Do take care with the elements today, sir."
     ],
     "rain": [
-      "Waterfalls from the sky today, sir.",
-      "The clouds appear somewhat leaky, Master Parker.",
-      "Do mind the puddles this afternoon!"
+      "The heavens intend to weep upon us, sir.",
+      "An excellent day for staying quite dry indoors!",
+      "I suggest preparing for some dampness, Master Parker.",
+      "The clouds appear rather heavy-hearted today, sir."
     ],
     "air_bad": [
-      "The atmosphere is rather thick, sir.",
-      "Best to remain within our walls, Master Parker.",
-      "A bit of a murky haze today!"
+      "The atmosphere is not behaving itself, sir.",
+      "A bit too much grit in the breeze, Master Parker.",
+      "One might prefer to stay well sheltered, sir.",
+      "Avoid breathing too deeply of this air, Alfred."
     ],
     "air_ok": [
-      "The atmosphere is perfectly agreeable, sir.",
-      "A most refreshing breath of air!"
+      "The breeze is quite palatable today, sir.",
+      "Nothing untoward regarding the local atmosphere!",
+      "A perfectly tolerable breath of fresh air, Master Parker.",
+      "Nature's vapors are entirely agreeable this morning, sir."
     ],
     "commute": [
-      "Traffic appears rather sluggish today, Master Parker.",
-      "One might find themselves delayed, sir.",
-      "The journey may take some time!"
+      "Progress shall be rather leisurely on the roads, sir.",
+      "One may find the journey quite tedious!",
+      "Do allow for a slower pace today, Master Parker.",
+      "The thoroughfares are behaving most stubbornly, Alfred."
     ],
     "pdx": [
-      "Travelers may face some hiccups, sir.",
-      "A bit of chaos at the terminal, Master Parker.",
-      "Check your flight status, sir.",
-      "Arrivals might be somewhat tardy today!"
+      "Arrival times may prove somewhat elusive, sir.",
+      "A slight delay in our travelers' arrival, Master Parker.",
+      "Time is slipping away at the terminal, sir.",
+      "Checking schedules might be prudent this morning, sir."
     ],
     "sick": [
-      "Germs are quite active currently, sir.",
-      "Do take care to stay well!"
+      "A certain contagion is making the rounds, sir.",
+      "One should avoid unseemly sneezing, Master Parker.",
+      "Health is a most precious commodity, Alfred.",
+      "Do mind your wellness in these times, sir."
     ],
     "kids_last_day": [
-      "The festivities conclude this afternoon, sir.",
-      "One final hurrah for the little ones!",
-      "The end of their current term, Master Parker.",
-      "A significant milestone reached today, sir."
+      "The final curtain for the youngsters today!",
+      "A momentous conclusion to their current chapter, sir.",
+      "They have finished their lessons at last, Master Parker.",
+      "The little ones are finally free, sir!"
     ],
     "jazz_lead": [
-      "For a soulful evening",
-      "To soothe your spirit",
-      "A most melodic suggestion",
-      "Should you crave rhythm"
+      "For a touch of melodic sophistication",
+      "A most rhythmic accompaniment for your afternoon",
+      "For some soulful evening entertainment"
     ],
     "iss": [
-      "A celestial visitor passes overhead, sir.",
-      "Look up for a man-made marvel!",
-      "An orbital guest approaches, Master Parker.",
-      "A glimmering sight in the night sky!"
+      "A celestial guest shall pass overhead, sir.",
+      "Look up for a luminous visitor tonight!",
+      "A fleeting star in the midnight sky, Master Parker.",
+      "An out-of-this-world spectacle awaits us, sir."
     ],
     "full_moon": [
-      "The celestial orb is quite luminous tonight, sir.",
-      "Such brightness for our nocturnal activities!",
-      "A most radiant sphere in the sky, Master Parker.",
-      "It is a remarkably clear night for viewing, sir."
+      "The heavens are quite luminous, sir.",
+      "A most brilliant orb awaits you, Master Parker.",
+      "It is rather bright for stealthy pursuits!",
+      "The night sky is exceptionally radiant, sir."
     ],
     "rare_bird": [
-      "An exotic visitor has graced us with its presence!",
-      "Do keep your eyes peeled for winged wonders, sir.",
-      "A most unusual feathered friend nearby, Master Parker.",
-      "Nature's tiny marvels are quite active today!"
+      "A most unusual visitor has landed nearby, sir.",
+      "Keep a keen eye on the canopy, Master Parker.",
+      "An avian rarity graces us this morning!",
+      "Do prepare your binoculars, sir."
     ],
     "ski": [
-      "The slopes appear rather pristine this morning, sir.",
-      "White velvet coats the peaks, Master Parker.",
-      "One might find excellent conditions on the mountain!",
-      "Fresh frost has arrived for your enjoyment, sir."
+      "The peaks are draped in white silk, Master Parker.",
+      "The slopes look quite divine today!",
+      "Fresh powder awaits your arrival, sir."
     ],
     "coast_wild": [
-      "The ocean is behaving most spiritedly today!",
-      "A powerful display from the salt spray, sir.",
-      "The waves are quite unruly this morning, Master Parker.",
-      "Nature's fury is on full display at sea!"
+      "The tide is showing some remarkable spirit!",
+      "A tempestuous display by the shore, sir.",
+      "Nature is being rather boisterous at sea, Master Parker.",
+      "The surf is quite unruly this morning, sir."
     ],
     "bluray": [
-      "A brief window to bolster the library, sir.",
-      "Final calls for those cinematic treasures, Master Parker.",
-      "The collection requires urgent reinforcement, sir!",
-      "Do not let these treasures slip away, sir."
+      "Time to expand the cinematic treasury, sir.",
+      "Our media archives require urgent replenishment!",
+      "An opportunity for your collection, Master Parker.",
+      "A final chance for those discs, sir."
     ],
     "mushrooms": [
-      "Delightful morsels await in the damp earth, sir.",
-      "The forest offers a savory bounty today!",
-      "A most delicious harvest is within reach, Master Parker.",
-      "I believe your basket may require filling, sir."
+      "Delightful morsels hide beneath the canopy, sir.",
+      "The forest floor is quite bountiful today!",
+      "I believe a basket is required, Master Parker.",
+      "Nature offers savory treasures this morning, sir."
     ],
     "sunset": [
-      "A breathtaking display as day retreats, Master Parker.",
-      "Heavenly hues are appearing on the horizon!",
-      "Nature's evening masterpiece awaits your eyes, sir."
+      "Colors are dancing across the horizon, sir.",
+      "A visual masterpiece awaits your viewing, Master Parker.",
+      "Do step outside to witness it, sir."
     ],
     "solar_best": [
-      "Our energy reserves shall be quite satisfied!",
-      "A most productive day for our collectors, sir.",
-      "The sun is being exceptionally cooperative, Master Parker.",
-      "An ideal day for harnessing the light!"
+      "The sun is being exceptionally cooperative today, sir.",
+      "A most productive day for the panels, Master Parker!",
+      "The light is working wonders this morning, sir."
     ],
     "apod": [
-      "A visual feast from the cosmos, sir.",
-      "A stellar curiosity for your perusal, Master Parker.",
-      "NASA has provided a marvelous sight today!",
-      "Something quite cosmic to occupy your mind, sir."
-    ],
-    "science_lead": [
-      "A discovery of some merit",
-      "Some curious findings for your morning coffee",
-      "An intriguing revelation regarding the natural world",
-      "Scientific curiosities requiring your keen intellect"
+      "A celestial curiosity for your perusal, Master Parker.",
+      "NASA has provided a marvelous sight, sir.",
+      "Something cosmic to occupy your mind!",
+      "A stellar marvel awaits your inspection, sir."
     ],
     "news_lead": [
-      "The morning's serious developments, Master Parker",
-      "Events of a grave nature, sir",
-      "Regarding the state of affairs, Alfred"
+      "A certain gravity to the morning's affairs, sir",
+      "The world remains quite unsettled this morning, sir",
+      "Serious developments for your consideration, Alfred"
     ],
     "read_lead": [
-      "An extensive narrative for your tea, sir",
-      "A lengthy discourse to occupy you, Master Parker",
-      "For a slow morning with your cup, Alfred"
+      "A lengthy diversion for your quiet moments, sir",
+      "An extensive narrative for your afternoon tea, Master Parker",
+      "Something substantial to occupy your intellect, sir",
+      "A deep dive for a slow morning, Alfred"
     ],
     "larder_lead": [
-      "Local flavors to grace the table, sir",
-      "A most delicious discovery, sir",
-      "Regarding today's culinary delights, Alfred"
+      "A novel local delicacy awaits, sir",
+      "Fresh treasures from the nearby soil, Master Parker",
+      "New flavors to grace your palate, sir",
+      "Delightful provisions for your pantry, Alfred"
     ],
     "markets_lead": [
-      "Financial shifts to observe, Master Parker",
-      "On the ebb and flow of trade, sir",
-      "A summary of fiscal movements, Alfred"
+      "The shifting tides of commerce, sir",
+      "Current fluctuations in our fiscal affairs, Master Parker",
+      "A summary of today's economic movements, sir",
+      "Regarding the ebb and flow of trade, Alfred"
     ],
     "property_lead": [
-      "Developments in our local dwellings, sir",
-      "Regarding regional real estate, Master Parker",
-      "Notes on the housing market, sir",
-      "Observations on neighborhood structures, Alfred"
+      "Developments regarding the local dwellings, sir",
+      "Observations on the regional housing landscape, Master Parker",
+      "Notes upon the state of our structures, sir",
+      "Current trends in neighborhood real estate, Alfred"
     ],
     "win_lead": [
-      "Victory is indeed ours today, Master Parker",
-      "A splendid performance, sir",
-      "Our sporting endeavors prospered, Alfred"
+      "A most triumphant outcome, Master Parker",
+      "Our sporting endeavors have prospered, Alfred",
+      "A splendid performance on the field, sir"
     ],
     "loss_lead": [
-      "I fear the score was against us, Master Parker",
-      "Regrettably, a setback in play, sir",
-      "The match did not favor us, Alfred"
+      "Regrettably, the score was against us, sir",
+      "A most disappointing result for our team, Master Parker",
+      "I fear the match did not favor us, Alfred",
+      "The latest sporting news is quite grim, sir"
     ]
   },
   "recent": {
@@ -7232,7 +7242,137 @@
     "Our sporting endeavors prospered, Alfred": "2026-12-19",
     "I fear the score was against us, Master Parker": "2026-12-19",
     "Regrettably, a setback in play, sir": "2026-12-19",
-    "The match did not favor us, Alfred": "2026-12-19"
+    "The match did not favor us, Alfred": "2026-12-19",
+    "The moon has kept you company, I see!": "2026-12-19",
+    "A bit late for such vigor, Master Parker.": "2026-12-19",
+    "The day begins without delay, sir.": "2026-12-19",
+    "I trust you slept most soundly, Master Parker.": "2026-12-19",
+    "A fresh start awaits your command, sir.": "2026-12-19",
+    "Sunlight finds us both this morning.": "2026-12-19",
+    "A pleasant afternoon to you, sir.": "2026-12-19",
+    "I trust the midday sun is agreeable, Master Parker.": "2026-12-19",
+    "The day marches on, does it not?": "2026-12-19",
+    "Afternoon tea shall be served shortly, sir.": "2026-12-19",
+    "A quiet twilight descends upon us, sir.": "2026-12-19",
+    "Evening settles in quite nicely, hasn't it?": "2026-12-19",
+    "Rest awaits you soon enough, sir.": "2026-12-19",
+    "I find these require your prompt attention!": "2026-12-19",
+    "Urgent developments demand your focus, Master Parker.": "2026-12-19",
+    "Do not delay with these, sir.": "2026-12-19",
+    "Nothing too taxing, I assure you, Master Parker.": "2026-12-19",
+    "A light selection of news, sir.": "2026-12-19",
+    "Some minor observations for your perusal.": "2026-12-19",
+    "All is remarkably peaceful this morning, sir.": "2026-12-19",
+    "The world remains quite tranquil, Master Parker.": "2026-12-19",
+    "A most serene start to our day!": "2026-12-19",
+    "Quite nothing of note to trouble you.": "2026-12-19",
+    "Your devoted servant, Alfred": "2026-12-19",
+    "Yours faithfully, Alfred": "2026-12-19",
+    "Regarding today's reading": "2026-12-19",
+    "Items for your attention": "2026-12-19",
+    "The morning's intelligence": "2026-12-19",
+    "A few interesting tidbits": "2026-12-19",
+    "Nature appears to be in a mood, sir.": "2026-12-19",
+    "Do take heed of these conditions!": "2026-12-19",
+    "Perhaps stay indoors for a while, Master Parker.": "2026-12-19",
+    "One should proceed with caution, sir.": "2026-12-19",
+    "One should brace for rather spirited conditions!": "2026-12-19",
+    "A most turbulent sky awaits you, Master Parker.": "2026-12-19",
+    "Do take care with the elements today, sir.": "2026-12-19",
+    "The heavens intend to weep upon us, sir.": "2026-12-19",
+    "An excellent day for staying quite dry indoors!": "2026-12-19",
+    "I suggest preparing for some dampness, Master Parker.": "2026-12-19",
+    "The clouds appear rather heavy-hearted today, sir.": "2026-12-19",
+    "The atmosphere is not behaving itself, sir.": "2026-12-19",
+    "A bit too much grit in the breeze, Master Parker.": "2026-12-19",
+    "One might prefer to stay well sheltered, sir.": "2026-12-19",
+    "Avoid breathing too deeply of this air, Alfred.": "2026-12-19",
+    "The breeze is quite palatable today, sir.": "2026-12-19",
+    "Nothing untoward regarding the local atmosphere!": "2026-12-19",
+    "A perfectly tolerable breath of fresh air, Master Parker.": "2026-12-19",
+    "Nature's vapors are entirely agreeable this morning, sir.": "2026-12-19",
+    "Progress shall be rather leisurely on the roads, sir.": "2026-12-19",
+    "One may find the journey quite tedious!": "2026-12-19",
+    "Do allow for a slower pace today, Master Parker.": "2026-12-19",
+    "The thoroughfares are behaving most stubbornly, Alfred.": "2026-12-19",
+    "Arrival times may prove somewhat elusive, sir.": "2026-12-19",
+    "A slight delay in our travelers' arrival, Master Parker.": "2026-12-19",
+    "Time is slipping away at the terminal, sir.": "2026-12-19",
+    "Checking schedules might be prudent this morning, sir.": "2026-12-19",
+    "A certain contagion is making the rounds, sir.": "2026-12-19",
+    "One should avoid unseemly sneezing, Master Parker.": "2026-12-19",
+    "Health is a most precious commodity, Alfred.": "2026-12-19",
+    "Do mind your wellness in these times, sir.": "2026-12-19",
+    "The final curtain for the youngsters today!": "2026-12-19",
+    "A momentous conclusion to their current chapter, sir.": "2026-12-19",
+    "They have finished their lessons at last, Master Parker.": "2026-12-19",
+    "The little ones are finally free, sir!": "2026-12-19",
+    "For a touch of melodic sophistication": "2026-12-19",
+    "A most rhythmic accompaniment for your afternoon": "2026-12-19",
+    "For some soulful evening entertainment": "2026-12-19",
+    "A celestial guest shall pass overhead, sir.": "2026-12-19",
+    "Look up for a luminous visitor tonight!": "2026-12-19",
+    "A fleeting star in the midnight sky, Master Parker.": "2026-12-19",
+    "An out-of-this-world spectacle awaits us, sir.": "2026-12-19",
+    "The heavens are quite luminous, sir.": "2026-12-19",
+    "A most brilliant orb awaits you, Master Parker.": "2026-12-19",
+    "It is rather bright for stealthy pursuits!": "2026-12-19",
+    "The night sky is exceptionally radiant, sir.": "2026-12-19",
+    "A most unusual visitor has landed nearby, sir.": "2026-12-19",
+    "Keep a keen eye on the canopy, Master Parker.": "2026-12-19",
+    "An avian rarity graces us this morning!": "2026-12-19",
+    "Do prepare your binoculars, sir.": "2026-12-19",
+    "The peaks are draped in white silk, Master Parker.": "2026-12-19",
+    "The slopes look quite divine today!": "2026-12-19",
+    "Fresh powder awaits your arrival, sir.": "2026-12-19",
+    "The tide is showing some remarkable spirit!": "2026-12-19",
+    "A tempestuous display by the shore, sir.": "2026-12-19",
+    "Nature is being rather boisterous at sea, Master Parker.": "2026-12-19",
+    "The surf is quite unruly this morning, sir.": "2026-12-19",
+    "Time to expand the cinematic treasury, sir.": "2026-12-19",
+    "Our media archives require urgent replenishment!": "2026-12-19",
+    "An opportunity for your collection, Master Parker.": "2026-12-19",
+    "A final chance for those discs, sir.": "2026-12-19",
+    "Delightful morsels hide beneath the canopy, sir.": "2026-12-19",
+    "The forest floor is quite bountiful today!": "2026-12-19",
+    "I believe a basket is required, Master Parker.": "2026-12-19",
+    "Nature offers savory treasures this morning, sir.": "2026-12-19",
+    "Colors are dancing across the horizon, sir.": "2026-12-19",
+    "A visual masterpiece awaits your viewing, Master Parker.": "2026-12-19",
+    "Do step outside to witness it, sir.": "2026-12-19",
+    "The sun is being exceptionally cooperative today, sir.": "2026-12-19",
+    "A most productive day for the panels, Master Parker!": "2026-12-19",
+    "The light is working wonders this morning, sir.": "2026-12-19",
+    "A celestial curiosity for your perusal, Master Parker.": "2026-12-19",
+    "NASA has provided a marvelous sight, sir.": "2026-12-19",
+    "Something cosmic to occupy your mind!": "2026-12-19",
+    "A stellar marvel awaits your inspection, sir.": "2026-12-19",
+    "A certain gravity to the morning's affairs, sir": "2026-12-19",
+    "The world remains quite unsettled this morning, sir": "2026-12-19",
+    "Serious developments for your consideration, Alfred": "2026-12-19",
+    "A lengthy diversion for your quiet moments, sir": "2026-12-19",
+    "An extensive narrative for your afternoon tea, Master Parker": "2026-12-19",
+    "Something substantial to occupy your intellect, sir": "2026-12-19",
+    "A deep dive for a slow morning, Alfred": "2026-12-19",
+    "A novel local delicacy awaits, sir": "2026-12-19",
+    "Fresh treasures from the nearby soil, Master Parker": "2026-12-19",
+    "New flavors to grace your palate, sir": "2026-12-19",
+    "Delightful provisions for your pantry, Alfred": "2026-12-19",
+    "The shifting tides of commerce, sir": "2026-12-19",
+    "Current fluctuations in our fiscal affairs, Master Parker": "2026-12-19",
+    "A summary of today's economic movements, sir": "2026-12-19",
+    "Regarding the ebb and flow of trade, Alfred": "2026-12-19",
+    "Developments regarding the local dwellings, sir": "2026-12-19",
+    "Observations on the regional housing landscape, Master Parker": "2026-12-19",
+    "Notes upon the state of our structures, sir": "2026-12-19",
+    "Current trends in neighborhood real estate, Alfred": "2026-12-19",
+    "A most triumphant outcome, Master Parker": "2026-12-19",
+    "Our sporting endeavors have prospered, Alfred": "2026-12-19",
+    "A splendid performance on the field, sir": "2026-12-19",
+    "Regrettably, the score was against us, sir": "2026-12-19",
+    "A most disappointing result for our team, Master Parker": "2026-12-19",
+    "I fear the match did not favor us, Alfred": "2026-12-19",
+    "The latest sporting news is quite grim, sir": "2026-12-19"
   },
   "updated": "2026-12-19"
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "releases": [
+    {
+      "artist": "Fernando Viciconte",
+      "title": "The Lucky House",
+      "type": "Album",
+      "local": true,
+      "genre": "Barroom guitar poetry",
+      "label": "Oregon Music Hall of Famer",
+      "date": "",
+      "why": "His latest album is named after a Northeast Portland restaurant.",
+      "links": [
+        {
+          "name": "Willamette Week music",
+          "url": "https://www.wweek.com/music/2026/12/19/fernando-viciconte-is-still-one-of-portlands-great-barroom-guitar-poets/"
+        }
+      ]
+    },
     {
       "artist": "Trio Subtonic",
       "title": "Trio Subtonic Album Release Show",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEs0NU9qdmpqV1JzUkRGbV8zWmhIOVY2NVJFZFRUSTJjUGxvWHlxWFJfQ3NCLWduUmNUZDRvM2FULXhvRGRlS0VWbG9IcHlHSnhPcGVGLVRZTDE2NDlNbVFWTmRTb0dZNUhHcDV2MjFCdlR5cDFjUW1FLW8zM0VYbDM1OXZEQzAtV2NULXplNXVncEw3X3dpandnRWFmYTBsUW04?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Jeffrey Silverstein",
-      "title": "Doggone",
-      "type": "Album",
-      "local": true,
-      "genre": "Country Pacific Northwestern",
-      "label": "",
-      "date": "",
-      "why": "The Portland songwriter collects oddities, textures and stories of the Pacific Northwest on his third album.",
-      "links": [
-        {
-          "name": "Willamette Week music",
-          "url": "https://www.wweek.com/music/2026/11/10/jeffrey-silversteins-country-pacific-northwestern/"
         }
       ]
     }

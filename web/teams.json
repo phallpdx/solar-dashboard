@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-19",
-  "updated_at": "2026-12-19T12:16:29Z",
+  "updated": "2026-12-20",
+  "updated_at": "2026-12-20T08:30:53Z",
   "teams": {
     "blazers": {
       "mood": "Cautiously optimistic",
-      "pulse": "Fans are relieved after snapping a four-game losing streak against Indiana. However, injury concerns for Holiday and Hansen persist.",
+      "pulse": "Fans are relieved by an overtime win despite low energy levels. Returning players provide much-needed stability.",
       "storylines": [
-        "Won 108-100 against Pacers on 2026-12-17",
-        "Ja Morant fined $25,000 for altercation with Jokic",
-        "Jrue Holiday listed as questionable for Saturday",
-        "Next game is versus Charlotte Hornets"
+        "Overtime victory against Charlotte Hornets",
+        "Jrue Holiday and Yang Hansen available to play",
+        "Rumors regarding interest in Anthony Davis"
       ],
       "sources": [
         {
@@ -40,12 +39,11 @@
     },
     "timbers": {
       "mood": "mixed",
-      "pulse": "Fans celebrate academy growth and goalkeeper stability. Timbers2's playoff loss brings disappointment.",
+      "pulse": "Fans celebrate academy growth and goalkeeper stability. However, Timbers2's playoff loss brings disappointment.",
       "storylines": [
         "James Pantemis signed through 2029-30 season",
         "Timbers2 lost in MLS NEXT Pro playoffs",
-        "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to All-Star Game"
+        "Eric Izoita signed first-team contract"
       ],
       "sources": [
         {
@@ -67,13 +65,13 @@
       ]
     },
     "f1": {
-      "mood": "Uncertain and turbulent",
-      "pulse": "Fans are reacting to instability following leadership departures at Ferrari. The team is navigating internal driver tensions.",
+      "mood": "Celebratory yet uncertain",
+      "pulse": "Fans are celebrating Kimi Antonelli's championship win. Ferrari faces instability following Fred Vasseur's resignation.",
       "storylines": [
-        "Fred Vasseur resigned as Ferrari Team Principal.",
+        "Kimi Antonelli is the 2026 F1 World Champion.",
+        "Fred Vasseur has resigned as Ferrari Team Principal.",
         "Matteo Togninalli left Ferrari after Vasseur's exit.",
-        "Kimi Antonelli won the 2026 title with engineer Pete Bonnington.",
-        "Vigna aims for harmony between Hamilton and Leclerc."
+        "Benedetto Vigna aims for harmony between Hamilton and Leclerc."
       ],
       "sources": [
         {
@@ -99,13 +97,12 @@
       ]
     },
     "ducks": {
-      "mood": "Anticipatory and excited",
-      "pulse": "Fans are focused on future talent and upcoming non-conference matchups. Interest is high regarding NFL draft projections and roster developments.",
+      "mood": "anticipatory and analytical",
+      "pulse": "Fans are analyzing defensive metrics following the regular season. They are looking forward to the matchup against Houston.",
       "storylines": [
-        "Zero Ducks projected as 1st-rounders in ESPN's 2027 mock draft",
-        "Dante Moore announces return to Oregon",
-        "Oregon scheduled to play TCU in 2027",
-        "Three Ducks named AP All-Americans"
+        "Regular season has concluded",
+        "Upcoming matchup against Houston in San Antonio",
+        "Zero Ducks projected as 1st-rounders in ESPN's 2027 mock draft"
       ],
       "sources": [
         {
@@ -135,13 +132,13 @@
       ]
     },
     "niners": {
-      "mood": "cautiously optimistic",
-      "pulse": "Fans celebrate their 13th victory and proximity to the top seed. However, injuries to Mike Evans cause concern.",
+      "mood": "optimistic but cautious",
+      "pulse": "Fans are celebrating an early playoff gift following the Bears loss. Concerns persist regarding kicking issues and injuries.",
       "storylines": [
-        "Won 31-21 against Chargers",
-        "Nearing number one seed",
-        "Mike Evans Achilles injury concerns",
-        "Deebo Samuel aggravated shoulder"
+        "31-21 victory over Los Angeles Chargers",
+        "Mike Evans dealing with Achilles tendinitis",
+        "On the brink of number one seed status",
+        "Ongoing kicker instability"
       ],
       "sources": [
         {

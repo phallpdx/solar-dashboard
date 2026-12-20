@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -236,24 +236,6 @@
       ]
     },
     {
-      "title": "Oregon Ballet Theatre: Balanchine's The Nutcracker (Dec 5 to 24)",
-      "kind": "Tickets",
-      "action": "Running now through Dec 24; buy single tickets direct from OBT for face value rather than resale.",
-      "starts": null,
-      "by": "2026-12-24",
-      "why": "Runs at Keller Auditorium Dec 5 to 24, with a noon show on Christmas Eve.",
-      "sources": [
-        {
-          "name": "Oregon Ballet Theatre season",
-          "url": "https://www.obt.org/ballet-performances-in-portland/2026-27-season/"
-        },
-        {
-          "name": "OBT tickets",
-          "url": "https://my.obt.org/817/866"
-        }
-      ]
-    },
-    {
       "title": "Yo La Tengo, Revolution Hall (Jun 12 and 13, 2027)",
       "kind": "Tickets",
       "action": "On sale now; buy face value through the official Monqui/Revolution Hall links for either night rather than resale.",
@@ -276,42 +258,20 @@
       ]
     },
     {
-      "title": "Biamp Portland Jazz Festival (Mar 4 to 13, 2027)",
+      "title": "Oregon Ballet Theatre: Balanchine's The Nutcracker (Dec 5 to 24)",
       "kind": "Tickets",
-      "action": "Tickets for all shows are on sale now at pdxjazz.org; grab the headliners early, as two shows already carry low-ticket alerts.",
+      "action": "Running now through Dec 24; buy single tickets direct from OBT for face value rather than resale.",
       "starts": null,
-      "by": "2027-03-04",
-      "why": "PDX Jazz says Emmylou Harris (Mar 5, Arlene Schnitzer) and Lila Downs (Mar 6, Roseland) headline, and its events page flags low tickets for Brian Blade (Mar 10) and Stanley Clarke & Hiromi (Mar 12); members get presales and discounts.",
+      "by": "2026-12-24",
+      "why": "Runs at Keller Auditorium Dec 5 to 24, with a noon show on Christmas Eve.",
       "sources": [
         {
-          "name": "PDX Jazz: 2027 festival announcement",
-          "url": "https://www.pdxjazz.org/pressroom/pdx-jazz-portland-jazz-festival-announcement-2027"
+          "name": "Oregon Ballet Theatre season",
+          "url": "https://www.obt.org/ballet-performances-in-portland/2026-27-season/"
         },
         {
-          "name": "PDX Jazz events",
-          "url": "https://www.pdxjazz.org/events"
-        },
-        {
-          "name": "PDX Jazz festival lineup",
-          "url": "https://www.pdxjazz.org/lineup"
-        }
-      ]
-    },
-    {
-      "title": "Pickathon 2027 presale (Aug 4 to 8, Pendarvis Farm)",
-      "kind": "Buy",
-      "action": "Check pickathon.com for the presale tier, which the festival calls its lowest prices of the year, before general sale opens in early 2027.",
-      "starts": null,
-      "by": null,
-      "why": "Pickathon says prices go up for the general public on-sale in early 2027 once the presale tier sells out; this check couldn't confirm whether presale tickets are still left.",
-      "sources": [
-        {
-          "name": "Pickathon: 2027 Presale, lowest priced tickets all year",
-          "url": "https://pickathon.com/2026/09/2027-presale-lowest-priced-tickets-all-year/"
-        },
-        {
-          "name": "Pickathon: Early Bird tickets live (Jan 2026, last year's pattern)",
-          "url": "https://pickathon.com/2026/01/wednesday-is-the-new-thursday-early-bird-jan-7-10-am/"
+          "name": "OBT tickets",
+          "url": "https://my.obt.org/817/866"
         }
       ]
     },
@@ -352,6 +312,122 @@
         {
           "name": "Timbers tickets",
           "url": "https://www.timbers.com/tickets?lsource=body"
+        }
+      ]
+    },
+    {
+      "title": "Sylvan Esso, Crystal Ballroom (Feb 22 and 23, 2027)",
+      "kind": "Tickets",
+      "action": "Tickets are on sale now; buy face value through the venue's ticketing for either night before the ballroom shows sell through.",
+      "starts": null,
+      "by": "2027-02-23",
+      "why": "Two Portland nights on the band's 2026-27 tour; the Portland on-sale date wasn't confirmed in the sources found.",
+      "sources": [
+        {
+          "name": "Stereoboard (Feb 22)",
+          "url": "https://www.stereoboard.com/sylvan-esso-tickets/portland/2027-02-22"
+        },
+        {
+          "name": "Stereoboard (Feb 23)",
+          "url": "https://www.stereoboard.com/sylvan-esso-tickets/portland/2027-02-23"
+        },
+        {
+          "name": "BrooklynVegan tour announcement",
+          "url": "https://www.brooklynvegan.com/sylvan-esso-share-hot-slob-announce-2026-2027-tour/"
+        }
+      ]
+    },
+    {
+      "title": "Biamp Portland Jazz Festival (Mar 4 to 13, 2027)",
+      "kind": "Tickets",
+      "action": "Tickets for all shows are on sale now at pdxjazz.org; grab the headliners early, as two shows already carry low-ticket alerts.",
+      "starts": null,
+      "by": "2027-03-04",
+      "why": "PDX Jazz says Emmylou Harris (Mar 5, Arlene Schnitzer) and Lila Downs (Mar 6, Roseland) headline, and its events page flags low tickets for Brian Blade (Mar 10) and Stanley Clarke & Hiromi (Mar 12); members get presales and discounts.",
+      "sources": [
+        {
+          "name": "PDX Jazz: 2027 festival announcement",
+          "url": "https://www.pdxjazz.org/pressroom/pdx-jazz-portland-jazz-festival-announcement-2027"
+        },
+        {
+          "name": "PDX Jazz events",
+          "url": "https://www.pdxjazz.org/events"
+        },
+        {
+          "name": "PDX Jazz festival lineup",
+          "url": "https://www.pdxjazz.org/lineup"
+        }
+      ]
+    },
+    {
+      "title": "Sting Concert Portland",
+      "kind": "Tickets",
+      "action": "On sale",
+      "starts": "2027-03-05",
+      "by": null,
+      "why": "Arlene Schnitzer Concert Hall",
+      "sources": [
+        {
+          "name": "Web search: Portland presales",
+          "url": "https://sting.com/blogs/news/new-sting-concert-dates-announced-on-the-eve-of-initial-presales"
+        }
+      ]
+    },
+    {
+      "title": "CHVRCHES, Revolution Hall (Mar 8, 2027)",
+      "kind": "Tickets",
+      "action": "Artist presale began Oct 27; check Revolution Hall for remaining tickets before the small room sells through.",
+      "starts": null,
+      "by": "2027-03-08",
+      "why": "New album All the King's Men and a 2027 North American tour; the North American general on-sale date wasn't confirmed in the sources found.",
+      "sources": [
+        {
+          "name": "Ticket News",
+          "url": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/"
+        },
+        {
+          "name": "JamBase listing",
+          "url": "https://www.jambase.com/show/chvrches-revolution-hall-20270308"
+        }
+      ]
+    },
+    {
+      "title": "Queens of the Stone Age with Pixies, Moda Center (May 9, 2027)",
+      "kind": "Tickets",
+      "action": "General sale opened Thu Oct 29 at 10 a.m.; buy face value through Live Nation rather than resale.",
+      "starts": null,
+      "by": "2027-05-09",
+      "why": "Perfecth World Tour with Pixies and Portland's Wheelchair Sports Camp opening; artist presales ran Oct 27 and 28.",
+      "sources": [
+        {
+          "name": "Ticket News",
+          "url": "https://www.ticketnews.com/2026/10/queens-of-the-stone-age-2027-tour-pixies/"
+        },
+        {
+          "name": "Live Nation",
+          "url": "https://www.livenation.com/event/vvG1HZ_42ZzIK2/queens-of-the-stone-age-perfecth-world-tour"
+        },
+        {
+          "name": "SeatGeek presale guide",
+          "url": "https://seatgeek.com/blog/queens-of-the-stone-age-announce-2027-perfecth-world-tour-dates-presales-tickets-openers-and-more"
+        }
+      ]
+    },
+    {
+      "title": "Pickathon 2027 presale (Aug 4 to 8, Pendarvis Farm)",
+      "kind": "Buy",
+      "action": "Check pickathon.com for the presale tier, which the festival calls its lowest prices of the year, before general sale opens in early 2027.",
+      "starts": null,
+      "by": null,
+      "why": "Pickathon says prices go up for the general public on-sale in early 2027 once the presale tier sells out; this check couldn't confirm whether presale tickets are still left.",
+      "sources": [
+        {
+          "name": "Pickathon: 2027 Presale, lowest priced tickets all year",
+          "url": "https://pickathon.com/2026/09/2027-presale-lowest-priced-tickets-all-year/"
+        },
+        {
+          "name": "Pickathon: Early Bird tickets live (Jan 2026, last year's pattern)",
+          "url": "https://pickathon.com/2026/01/wednesday-is-the-new-thursday-early-bird-jan-7-10-am/"
         }
       ]
     },
@@ -428,90 +504,6 @@
         {
           "name": "Axios Portland: summer permits book fast",
           "url": "https://www.axios.com/local/portland/2026/02/11/plan-oregon-summer-camping-hiking-permits"
-        }
-      ]
-    },
-    {
-      "title": "Sylvan Esso, Crystal Ballroom (Feb 22 and 23, 2027)",
-      "kind": "Tickets",
-      "action": "Tickets are on sale now; buy face value through the venue's ticketing for either night before the ballroom shows sell through.",
-      "starts": null,
-      "by": "2027-02-23",
-      "why": "Two Portland nights on the band's 2026-27 tour; the Portland on-sale date wasn't confirmed in the sources found.",
-      "sources": [
-        {
-          "name": "Stereoboard (Feb 22)",
-          "url": "https://www.stereoboard.com/sylvan-esso-tickets/portland/2027-02-22"
-        },
-        {
-          "name": "Stereoboard (Feb 23)",
-          "url": "https://www.stereoboard.com/sylvan-esso-tickets/portland/2027-02-23"
-        },
-        {
-          "name": "BrooklynVegan tour announcement",
-          "url": "https://www.brooklynvegan.com/sylvan-esso-share-hot-slob-announce-2026-2027-tour/"
-        }
-      ]
-    },
-    {
-      "title": "CHVRCHES, Revolution Hall (Mar 8, 2027)",
-      "kind": "Tickets",
-      "action": "Artist presale began Oct 27; check Revolution Hall for remaining tickets before the small room sells through.",
-      "starts": null,
-      "by": "2027-03-08",
-      "why": "New album All the King's Men and a 2027 North American tour; the North American general on-sale date wasn't confirmed in the sources found.",
-      "sources": [
-        {
-          "name": "Ticket News",
-          "url": "https://www.ticketnews.com/2026/10/chvrches-announce-2027-north-american-tour-and-new-album/"
-        },
-        {
-          "name": "JamBase listing",
-          "url": "https://www.jambase.com/show/chvrches-revolution-hall-20270308"
-        }
-      ]
-    },
-    {
-      "title": "Queens of the Stone Age with Pixies, Moda Center (May 9, 2027)",
-      "kind": "Tickets",
-      "action": "General sale opened Thu Oct 29 at 10 a.m.; buy face value through Live Nation rather than resale.",
-      "starts": null,
-      "by": "2027-05-09",
-      "why": "Perfecth World Tour with Pixies and Portland's Wheelchair Sports Camp opening; artist presales ran Oct 27 and 28.",
-      "sources": [
-        {
-          "name": "Ticket News",
-          "url": "https://www.ticketnews.com/2026/10/queens-of-the-stone-age-2027-tour-pixies/"
-        },
-        {
-          "name": "Live Nation",
-          "url": "https://www.livenation.com/event/vvG1HZ_42ZzIK2/queens-of-the-stone-age-perfecth-world-tour"
-        },
-        {
-          "name": "SeatGeek presale guide",
-          "url": "https://seatgeek.com/blog/queens-of-the-stone-age-announce-2027-perfecth-world-tour-dates-presales-tickets-openers-and-more"
-        }
-      ]
-    },
-    {
-      "title": "Oregon Sno-Park permit (required Nov 1 to Apr 30)",
-      "kind": "Permit",
-      "action": "Buy an annual permit online from Oregon DMV or a local vendor before your first Mt. Hood snow trip; they aren't sold at the Sno-Parks.",
-      "starts": null,
-      "by": null,
-      "why": "The Forest Service says permits are required at designated Sno-Parks Nov 1 through Apr 30, and Oregon DMV sells annual permits online Oct 1 through Apr 15 with a printable two-week interim permit. ODOT lists the annual permit at $25, a 3-day at $9 and a daily at $4; permits aren't refundable.",
-      "sources": [
-        {
-          "name": "Mt. Hood NF Sno-Park alert",
-          "url": "https://www.fs.usda.gov/r06/mthood/alerts/sno-park-permits-required-nov-1-thru-apr-30"
-        },
-        {
-          "name": "Oregon DMV rule DMV 17-2026",
-          "url": "https://www.oregon.gov/odot/Get-Involved/OAR%20folders/2025-AONs/DMV_17-2026.pdf"
-        },
-        {
-          "name": "Oregon DMV: Sno-Park permits",
-          "url": "https://www.oregon.gov/odot/DMV/pages/vehicle/sno_park_permits.aspx"
         }
       ]
     }

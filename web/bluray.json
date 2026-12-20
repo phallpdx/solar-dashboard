@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "deals": [
-    {
-      "title": "Trading Places: 40th Anniversary",
-      "store": "Amazon",
-      "detail": "$12.20 (4K UHD + Blu-ray + Digital)",
-      "ends": "2026-12-19",
-      "url": "https://slickdeals.net/f/20553318-trading-places-4k-blu-ray-digital-12-19-amazon-com"
-    },
     {
       "title": "Kino Lorber Winter Wonderland Sale (4K UHD), final days",
       "store": "Kino Lorber",
@@ -93,137 +86,11 @@
       "url": "https://www.dealnews.com/s313/Amazon/22500273.html"
     },
     {
-      "title": "Barnes & Noble OCN Distribution sale: 50% off (4K UHD included)",
-      "store": "Barnes & Noble",
-      "detail": "Dealnews (verified about four days ago) says 600+ OCN Distribution films on Blu-ray and 4K UHD are half off; most Blu-rays $18.49, with 4K discs like Showgirls and From Beyond at $22 and Blood Feast at $25. Free shipping on $60+. No end date was given.",
-      "ends": null,
-      "url": "https://www.dealnews.com/Barnes-Noble-OCN-Distribution-Blu-ray-4-K-Ultra-HD-Deals-50-off-free-shipping-w-60/22458465.html"
-    },
-    {
-      "title": "Arrow Video Winter Sale 2026 (4K UHD and Blu-ray)",
-      "store": "Arrow Video",
-      "detail": "Arrow's US store lists up to 50% off hundreds of 4K and Blu-ray titles, plus an extra 10% off sale items on orders over $90. Featured 4K sets include Robin Hood: Prince of Thieves, the Teenage Mutant Ninja Turtles Trilogy, the Mortal Kombat Kollection and Falling Down. Per-title prices and an end date weren't visible in what I could read, so check the page.",
-      "ends": null,
-      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
-    },
-    {
-      "title": "GRUV December 4K Deals: 3 for $39.99",
-      "store": "GRUV",
-      "detail": "GRUV's collection page advertises a limited-time December multi-buy: any three eligible 4K UHD discs for $39.99 (about $13.33 each). Which titles are included wasn't visible in what I could read.",
-      "ends": null,
-      "url": "https://gruv.com/collections/4k-uhd-multi-buy-offers"
-    },
-    {
-      "title": "Airplane!",
+      "title": "4K UHD Blu-ray Movies",
       "store": "Amazon",
-      "detail": "$17.13 (4K + Blu Ray + Digital)",
+      "detail": "3+ movies for $33 total",
       "ends": null,
-      "url": "https://slickdeals.net/f/20553696-airplane-4k-blu-ray-digital-17-13-amazon-com"
-    },
-    {
-      "title": "Chernobyl",
-      "store": "Amazon",
-      "detail": "$15.99 (4K UHD + Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20535222-chernobyl-4k-uhd-blu-ray-15-99-free-shipping-w-prime-or-on-35"
-    },
-    {
-      "title": "Predator 4-Movie Collection",
-      "store": "Amazon",
-      "detail": "$28.48 (4K Ultra HD + Blu-ray + Digital)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20529228-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-28-48-free-shipping-w-prime-or-on-35"
-    },
-    {
-      "title": "Beyond the Darkness (Severin 4K UHD, slipcover edition)",
-      "store": "Severin Films",
-      "detail": "Rue Morgue reported the new 4K was $36, down from $49.95, on Severin's own store at press time (Dec. 15).",
-      "ends": null,
-      "url": "https://rue-morgue.com/severins-gruesome-beyond-the-darkness-4k-hits-retail/"
-    },
-    {
-      "title": "Predator: Badlands (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$29.96, 40% off the $49.99 list, per Blu-ray.com's price listing; Walmart and Target were also listed at $29.96.",
-      "ends": null,
-      "url": "https://m.blu-ray.com/movies/Predator-Badlands-4K-Blu-ray/387005/"
-    },
-    {
-      "title": "Spider-Man: Brand New Day (4K + Digital)",
-      "store": "Amazon",
-      "detail": "New release at $28.99 per Dealcatcher (4K disc plus digital, no Blu-ray).",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/brand-new-day-digital-509373"
-    },
-    {
-      "title": "Looper (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$16.49, 47% off $30.99, per Dealcatcher.",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/looper-uhd-blu-ray-digital-509390"
-    },
-    {
-      "title": "Cloverfield (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$9.96, 37% off $15.75, per Dealcatcher.",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/cloverfield-uhd-blu-ray-digital-512419"
-    },
-    {
-      "title": "Teenage Mutant Ninja Turtles (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$7.19 per Dealcatcher.",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/teenage-mutant-ninja-turtles-uhd-blu-ray-digital-code-512472"
-    },
-    {
-      "title": "Ferris Bueller's Day Off (4K UHD + Digital)",
-      "store": "Amazon",
-      "detail": "$10.56 per Dealcatcher.",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/ferris-day-off-digital-512414"
-    },
-    {
-      "title": "Top Secret! (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$13.99, 30% off, per Dealcatcher.",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/top-uhd-blu-ray-512312"
-    },
-    {
-      "title": "Roman Holiday (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$14.24, 45% off, per Dealcatcher.",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/roman-holiday-uhd-blu-ray-digital-512306"
-    },
-    {
-      "title": "White Christmas (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$14.99, 42% off, per Dealcatcher. Walmart's rollback page showed it at $15.08.",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/white-christmas-uhd-blu-ray-digital-copy-503564"
-    },
-    {
-      "title": "It's a Wonderful Life (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$16.99, 35% off $25.99, per Dealcatcher.",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/a-wonderful-life-uhd-blu-ray-512461"
-    },
-    {
-      "title": "Event Horizon (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$16.99, 35% off $25.99, per Dealcatcher.",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/event-horizon-uhd-blu-ray-digital-bundle-512467"
-    },
-    {
-      "title": "Rudolph the Red-Nosed Reindeer (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$9.99, 33% off $14.99, per Dealcatcher.",
-      "ends": null,
-      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/rudolph-the-red-nosed-reindeer-ultra-hd-blu-ray-digital-477742"
+      "url": "https://slickdeals.net/f/20556504-amazon-4k-uhd-blu-ray-movies-limited-selection-3-movies-for-33-total-up-to-100-in-discounts"
     }
   ],
   "upcoming": [

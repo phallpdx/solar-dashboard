@@ -44,6 +44,13 @@
       "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
     },
     {
+      "title": "Severin Films sale: 50% off, 4K UHD included",
+      "store": "Barnes & Noble",
+      "detail": "Barnes & Noble's sale page has Severin titles at half price, with 4K UHD discs such as Threads, Opera and The Ugly Stepsister. B&N says the sale ends 1/3/27 and doesn't combine with the Premium Member discount. Per-disc sale prices weren't shown in what I could read.",
+      "ends": "2027-01-03",
+      "url": "https://www.barnesandnoble.com/shop/50-off-severin-films-10920"
+    },
+    {
       "title": "The Haunting Collector's Edition (4K UHD + Blu-ray)",
       "store": "Amazon",
       "detail": "$23.49, $16 under the $40 list, per Dealnews; expires Jan. 7.",
@@ -86,18 +93,74 @@
       "url": "https://www.dealnews.com/s313/Amazon/22500273.html"
     },
     {
-      "title": "4K UHD Blu-ray Movies",
+      "title": "Amazon 4K UHD multi-buy: 3 for $33",
       "store": "Amazon",
-      "detail": "3+ movies for $33 total",
+      "detail": "Select 4K UHD Blu-rays at 3 for $33 total, per a recent Slickdeals post; selection is limited.",
       "ends": null,
       "url": "https://slickdeals.net/f/20556504-amazon-4k-uhd-blu-ray-movies-limited-selection-3-movies-for-33-total-up-to-100-in-discounts"
     },
     {
-      "title": "20-Film The Chow Yun-Fat Collection (Digital 4K UHD/HD)",
-      "store": "Apple",
-      "detail": "$20",
+      "title": "Arrow Video Winter Sale 2026 (4K UHD and Blu-ray)",
+      "store": "Arrow Video",
+      "detail": "Up to 50% off hundreds of 4K and Blu-ray titles, plus an extra 10% off sale items when you spend over $90. 4K discs featured include Robin Hood: Prince of Thieves, the TMNT Trilogy, Falling Down, Mortal Kombat Kollection and Trick 'r Treat. Arrow's page doesn't state an end date or per-disc prices in what I could read.",
       "ends": null,
-      "url": "https://slickdeals.net/f/20554587-appletv-the-chow-yun-fat-20-film-collection-4k-19-99"
+      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
+    },
+    {
+      "title": "30% off 4K UHD movies and TV",
+      "store": "Barnes & Noble",
+      "detail": "B&N's 30%-off 4K category includes Evil Dead, Oppenheimer, Dune, Planet Earth III and Joker; Rockers 4K is listed at $34.99, down from $49.99. No end date is shown.",
+      "ends": null,
+      "url": "https://www.barnesandnoble.com/b/30-off-4k-video/movies-tv/_/N-2x0lZ8qh?page=2"
+    },
+    {
+      "title": "Up to 30% off Arrow Video titles (some 4K)",
+      "store": "Barnes & Noble",
+      "detail": "B&N's own Arrow Video markdown, up to 30% off select titles including some 4K UHD releases. Compare with Arrow's own Winter Sale, which goes up to 50%. No end date shown.",
+      "ends": null,
+      "url": "https://www.barnesandnoble.com/b/up-to-30-off-arrow-video-titles/_/N-2wa4"
+    },
+    {
+      "title": "A.I. Artificial Intelligence 25th Anniversary 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$34.96, down from $39.99, per HD Report (Dec. 18); it's the film's first release on 4K disc.",
+      "ends": null,
+      "url": "https://hd-report.com/2026/12/18/a-i-artificial-intelligence-is-now-available-on-4k-blu-ray-in-steelbook-edition/"
+    },
+    {
+      "title": "The Wes Anderson Archive, Criterion Collection 4K UHD box set",
+      "store": "Amazon",
+      "detail": "$250 per Dealnews' price tracker, which says that matches Amazon's all-time low and is below its 90-day average of $328.",
+      "ends": null,
+      "url": "https://www.dealnews.com/products/Criterion-Collection/The-Wes-Anderson-Archive-The-Criterion-Collection-4-K-UHD-Blu-ray-Box-Set/566650.html"
+    },
+    {
+      "title": "The Cat and the Canary (4K UHD)",
+      "store": "Amazon",
+      "detail": "$17.76, about $2 under the $20 list, per Dealnews.",
+      "ends": null,
+      "url": "https://www.dealnews.com/s313/Amazon/22389333.html"
+    },
+    {
+      "title": "Top Gun (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$8.49 on Dealnews' Amazon Blu-ray deals page, posted a day earlier.",
+      "ends": null,
+      "url": "https://www.dealnews.com/c502/Movies-Music-Books/Movies-TV-Shows-Videos/Blu-Ray-Disc-Movies/s313/Amazon/"
+    },
+    {
+      "title": "The Odyssey (4K UHD)",
+      "store": "Amazon",
+      "detail": "$29.94, which 4K FIND says is at or near the lowest price it has tracked.",
+      "ends": null,
+      "url": "https://www.4kfind.com/movies/the-odyssey-4k/"
+    },
+    {
+      "title": "Masters of the Universe (2026) (4K UHD)",
+      "store": "Amazon",
+      "detail": "$24.99, down from $37.99, flagged by 4K FIND as its lowest tracked Amazon price.",
+      "ends": null,
+      "url": "https://4kfind.com/movies/masters-of-the-universe-2026-4k/15214"
     }
   ],
   "upcoming": [

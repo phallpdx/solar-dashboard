@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-20",
-  "updated_at": "2026-12-20T08:33:11Z",
+  "updated_at": "2026-12-20T10:23:58Z",
   "analysis": {
     "headline": "Major indices surged as S&P 500 reclaimed 7,300 level.",
     "summary": "Stocks climbed across the board with Nasdaq leading gains. Treasury yields rose to 4.98%. Oil prices fell despite a yearly gain. Gold and Bitcoin both saw declines.",
@@ -34,8 +34,8 @@
     ]
   },
   "helium": {
-    "headline": "North American Helium has brought Canada's largest helium field and purification facility online.",
-    "summary": "The company brought Canada's largest helium field online in September 2026. A large purification hub opened in southwest Saskatchewan in October 2026. Swift Current could be home to a $100 million liquefier. Global supply concerns grow due to delays in Qatar expansion.",
+    "headline": "North American Helium brings Canada's largest helium field online.",
+    "summary": "The company opened Canada's largest helium purification facility in southwest Saskatchewan. A $100 million helium liquefier is planned for Swift Current. Global supply concerns grow due to delays in Qatar expansion.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -44,6 +44,10 @@
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWFNN09zMzdJSWZ3aFpGSkdyeEktb1VLLTZwY0FBMVAtaE45dHR4M0I3Y0dzVWptV2FoMHZqNWoxTzBIREkzemtBS1EwRV9kOTdPZTJEUVIzdEF1dzU0UldMOE54bnhWeEs4bHZIN0kyUmlPQkRQR2hNcG15ZVYyRTFrOF9VTUhjSVRWcHV4UlFDZ1lYamYwNHhzZWVsYjdLRVE2ZFBub0dWTmdMUjJlRGdEdWhDY0M1bzVieS0xTk8?oc=5"
+      },
+      {
+        "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ6X1FtMk5hQUhKRi1BLXdvWHNJNHJzMnVITEZSa0M2bG1ocktLRnBCVW90a0V1aUpiRGdUU2NNZ2RYdGNYZFdVaHY3QWxfRzMzY1lJQTdYU18wVlMwTllXcldQUHhNZEpfTmc5OEJZcXhnSVhRXzYzUHNVMXc1SWQ3ek9ub2Z2bG51cHdWNFJSRjNsaEZ6bVVUakR6OHdPd1Jfb0dvR2JidWMtbzFXZmZQVUg5YWhMNTBieUJNdlBLR01EWTc5cVpCRGM2cF90R1E?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -93,9 +97,13 @@
     ]
   },
   "realestate": {
-    "headline": "Portland home sales are expected to slow significantly next year.",
-    "summary": "Home sales in the Portland area may fall faster than almost anywhere else in the US. Prices could stall or rise depending on market forecasts. The average U.S. 30-year mortgage rate recently eased to 7.15%.",
+    "headline": "Portland home sales are expected to fall significantly next year.",
+    "summary": "Home sales in the Portland area are expected to slow and fall faster than most US markets in 2027. Prices may stall or rise depending on market forecasts. Builders are slashing prices to move inventory. Average U.S. 30-year mortgage rates eased to 7.15%.",
     "sources": [
+      {
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX3JzSi1GM3hVdVN6UjhnWURrMlZpWWR5TENZVnI2SVZrcU5OUFNONTEtbnF3WmJsQ19aZjFVZWZsQXJMdHlGaW5jQURrSGpUckhPQ0ZVQmRRYVNhWE5BSzY4ZmZsRjJBb0tOYjlOVHNJODVHMlBpT1R4NmZGN0VBZWxhNi1JaDVMcWc?oc=5"
+      },
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzhXV1JYdkdDZk9zblphSWF2cnhPckhfME11VmhhVk1mLTkwRWZCSzNfUmZleDFXQWRXOHNld3d6SWI2Q2lBRXFpTkdMcDV2VWk2VEptR2JKaU9qNF9IMXlIcG1WVFpfRkRYMmhzazA4S3JlcEJSQThQZTdTVVJTa256VHBHVmJpLWhGYm81ZDRsUQ?oc=5"
@@ -106,7 +114,7 @@
       },
       {
         "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1VDVU00OWlGVWRkNXdraXJGaV9oOGg4ZU1mWVZwVWoyOTRaWWY2a0VpUl9Qd1gtUXU4RUVFVnJqTGxyRE53T0U1dHFWbEJOVUhxWkdodk9Sb2pqMkhJZHQ3X3U3SEFqb1lwWUhCWm1CdGJndkNNbE1FSFZoa3lRLXRrNjByaUxNUVhfVTV5SQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU3I1dzdyU25FTHJYWEVJSnRWTm1mZWtYVUlPVmJxTjBab0loUUFXdEZUWlVEWDlLQWFMR2RDeGlIRFl1T1BFWmJ5SlY0dUVkbkNUbTlwbW5ZZDVmLTNVQjNfRFNheGpnaU14R3BOOFI1eldoel9sLTFxN0UtZnVjcWIxRGV0RVc1N1lIYmFJbTgxQdIBlwFBVV95cUxQSjZ6cmsyVGlFSl9RRnEtejRWT1Y1UnF4bXZ2aGlpbjRXNVVBbEd6enBzSnB3Qm9rYTJidVlyRG9TWmhmemJQTWtLNXUxUGREc0JEcGhnbkRwLUJhMy1fTlpXQW9qR1Vha2FScXo3dmM5b3duSnRIM0lYOUtOQ3ZIdWdjU3ZydkRwcEc3by1kODAyYTlLY3B3?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
@@ -115,12 +123,6 @@
     ],
     "by": "local model",
     "items": [
-      {
-        "title": "Compare Today's Mortgage Interest Rates",
-        "date": "2026-12-20",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYUhVU09pZkpOYUR0TEl5M0xtRHZMS082M0Z3LVZrWWJ1NWdTZUlYc25kY1l6N3JtSmliYm52OEdDSy1yUWh0MUtIcWo4Vk1aZWphWmZyTHNMc2pKTnN3TA?oc=5",
-        "source": "Google News: mortgage rates"
-      },
       {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-20",
@@ -144,6 +146,12 @@
         "date": "2026-12-19",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTm5aMkt3aS0yS1VkWVZjOU95WWg0REtHdktMMFhOYS1rdGFzZnM1QU54bHV1ZUJYUmcyTTNkaXpKWDMtRFNqOWRrQi1TOXV6WlhDd05ZSnhrMVVSQTZfX3diSFE0c29BZ3UyczBBemh5YnlsbVIyc2YxUTJNdkxYRVY2aVlpbjF4NFZLQmpqeVVCZ2EtUno1aXlGYkNMSVRVYUJtQWx3THhOWWNmbjd5XzMzeVZkcWJPVmREaE5ieDlqWHdUbmVDQWQwcWpzSnlNRnNzcFdFX3ZDbTVxblhJ?oc=5",
         "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Mortgage Rates Ease To A Five Week Low As United States Housing Market Stays Quiet",
+        "date": "2026-12-19",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjB6RzdZVlhSeGl3V0hERnRBYmJXTnN3dF91ay1NVmdUamIzS1ZxeFVLOF9YYloxUFcxS0I5M2hVQUVISlh0U0JPZHFOajBMVW1tZGMxel9HYlpmX2dzRlIta2RrNldZcmtCbWlYanUtcDE3Zl9OelBEUDdPX0Z2WGd0N20yVHNnX0ZOZFd3YWJhUExob1RKZ1hraEZlTl9kSTJDcEplSDE4WXM1X1MxN3U5ZTh4V3lo?oc=5",
+        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
@@ -155,7 +163,7 @@
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
       },
       {
-        "label": "Mortgage Rates (Freddie Mac Weekly Survey, December)",
+        "label": "Mortgage Rate (US, December)",
         "value": "7.23%",
         "change": null,
         "source": "news.google.com",

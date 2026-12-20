@@ -24,6 +24,28 @@
       ]
     },
     {
+      "title": "Oregon Sno-Park permit (Nov 1 to Apr 30)",
+      "kind": "Permit",
+      "action": "Buy a permit before parking at Mt. Hood Sno-Parks for sledding or snowshoeing: $25 for the season, $9 for 3 days or $4 for a day; vendors may add a fee.",
+      "starts": null,
+      "by": "2027-04-30",
+      "why": "ODOT says the annual permit covers Nov 1 to Apr 30 and permits aren't refundable; no 2026-27 price change was found, so check the DMV page before buying.",
+      "sources": [
+        {
+          "name": "ODOT DMV: Sno-Park permits",
+          "url": "https://www.oregon.gov/ODOT/DMV/Pages/vehicle/sno_park_permits.aspx"
+        },
+        {
+          "name": "Or. Admin. Code 734-020-0070: Sno-Park permit fees",
+          "url": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-734-020-0070"
+        },
+        {
+          "name": "Portland Monthly: Oregon Sno-Parks for sledding and snowshoeing",
+          "url": "https://www.pdxmonthly.com/articles/oregon-sno-park-sledding-snowshoe-where-to-go"
+        }
+      ]
+    },
+    {
       "title": "ZooLights at the Oregon Zoo (Nov 20 to Jan 3)",
       "kind": "Tickets",
       "action": "Open now; buy dated tickets ahead. Prices range $13 to $35 by night, and Any Night tickets work Nov 20 to Dec 31.",
@@ -356,20 +378,6 @@
         {
           "name": "PDX Jazz festival lineup",
           "url": "https://www.pdxjazz.org/lineup"
-        }
-      ]
-    },
-    {
-      "title": "Sting Concert Portland",
-      "kind": "Tickets",
-      "action": "On sale",
-      "starts": "2027-03-05",
-      "by": null,
-      "why": "Arlene Schnitzer Concert Hall",
-      "sources": [
-        {
-          "name": "Web search: Portland presales",
-          "url": "https://sting.com/blogs/news/new-sting-concert-dates-announced-on-the-eve-of-initial-presales"
         }
       ]
     },

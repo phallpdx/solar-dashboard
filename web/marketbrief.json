@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-20",
-  "updated_at": "2026-12-20T10:23:58Z",
+  "updated_at": "2026-12-20T12:19:58Z",
   "analysis": {
     "headline": "Major indices surged as S&P 500 reclaimed 7,300 level.",
     "summary": "Stocks climbed across the board with Nasdaq leading gains. Treasury yields rose to 4.98%. Oil prices fell despite a yearly gain. Gold and Bitcoin both saw declines.",
@@ -35,7 +35,7 @@
   },
   "helium": {
     "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company opened Canada's largest helium purification facility in southwest Saskatchewan. A $100 million helium liquefier is planned for Swift Current. Global supply concerns grow due to delays in Qatar expansion.",
+    "summary": "The company opened Canada's largest helium purification facility in southwest Saskatchewan. A $100 million helium liquefier is planned for Swift Current. Global supply concerns grow due to Qatar expansion delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -98,12 +98,8 @@
   },
   "realestate": {
     "headline": "Portland home sales are expected to fall significantly next year.",
-    "summary": "Home sales in the Portland area are expected to slow and fall faster than most US markets in 2027. Prices may stall or rise depending on market forecasts. Builders are slashing prices to move inventory. Average U.S. 30-year mortgage rates eased to 7.15%.",
+    "summary": "Home sales in the Portland area are expected to slow and fall faster than most US markets. Prices may stall or rise depending on market forecasts. Mortgage rates have recently seen fluctuations, with some reports showing 7.23% and others at 7.15%.",
     "sources": [
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX3JzSi1GM3hVdVN6UjhnWURrMlZpWWR5TENZVnI2SVZrcU5OUFNONTEtbnF3WmJsQ19aZjFVZWZsQXJMdHlGaW5jQURrSGpUckhPQ0ZVQmRRYVNhWE5BSzY4ZmZsRjJBb0tOYjlOVHNJODVHMlBpT1R4NmZGN0VBZWxhNi1JaDVMcWc?oc=5"
-      },
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzhXV1JYdkdDZk9zblphSWF2cnhPckhfME11VmhhVk1mLTkwRWZCSzNfUmZleDFXQWRXOHNld3d6SWI2Q2lBRXFpTkdMcDV2VWk2VEptR2JKaU9qNF9IMXlIcG1WVFpfRkRYMmhzazA4S3JlcEJSQThQZTdTVVJTa256VHBHVmJpLWhGYm81ZDRsUQ?oc=5"
@@ -114,19 +110,39 @@
       },
       {
         "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU3I1dzdyU25FTHJYWEVJSnRWTm1mZWtYVUlPVmJxTjBab0loUUFXdEZUWlVEWDlLQWFMR2RDeGlIRFl1T1BFWmJ5SlY0dUVkbkNUbTlwbW5ZZDVmLTNVQjNfRFNheGpnaU14R3BOOFI1eldoel9sLTFxN0UtZnVjcWIxRGV0RVc1N1lIYmFJbTgxQdIBlwFBVV95cUxQSjZ6cmsyVGlFSl9RRnEtejRWT1Y1UnF4bXZ2aGlpbjRXNVVBbEd6enBzSnB3Qm9rYTJidVlyRG9TWmhmemJQTWtLNXUxUGREc0JEcGhnbkRwLUJhMy1fTlpXQW9qR1Vha2FScXo3dmM5b3duSnRIM0lYOUtOQ3ZIdWdjU3ZydkRwcEc3by1kODAyYTlLY3B3?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3NPYjBMYW83dUFLX1ZDbGE5Q1dST0pITVJmY0VKaVdfeXQ3MFA4bTB6UmdsRWZhYlZ3TlJWaWtHd3d1MVZjc3pCOGs0VTFsR2tJa2dvU0ZSU05PV05KOTVEUFkwemVTd1F6dEZING1zbFJLWnNkeEdfQ2lKZWJzaExlaGRwZFpaQVpDU3hwUjM5ZDdCUF9Bc2hhblltNTJ3b0FIUzdJUncyTVFEcEc5ZVZqUTB5Zw?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdDQ0SVl2VWhGYjVhRjZCeXdHN3AtY1ZMLWZGNHV0ZXhHeDB5Zk1OWU9tLTR3UHMxS1lvbXFwMUw0RWRyc1NOOXo5QTVlWEdHYXZQMG1keXdaSXNuUE5weTNWNEJxaVRvNmRnVF9TT3BWRE3SAXRBVV95cUxOMHRRUUFINjk0NkVUWTRuVzlFMWdFenIxUll1M3M5LUoxbUpsZDEwc1VBb1FVWFIxNHhXRGlsc2ljMjdqcU5rakJoZXlIU2lGOHJNenQ2aUc3WklnR3BlSnVtQ19LX2RiUFJLSnVRdGdSU1JuRQ?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaVJjalg0cm91SmJka3NiSktvRXkwbTlUY2ZVbzdlMWRlWk9Va2R1VmxzekszLU95OEFUSXZNXzZ4Q2FHLUMyOXRvajQ4RmllTC1mWVpJQlMzUlA2N08tTkRIcm5IMGJjLUR3S3lpRWVFblVUYTRlMDA0R0JabVo5Z0dtR3dyVk1tY3ZuMTNIYVY?oc=5"
       }
     ],
     "by": "local model",
     "items": [
       {
+        "title": "Mortgage and refinance interest rates today, Sunday, December 20, 2026: Purchase and refinance rates mixed compared to last week",
+        "date": "2026-12-20",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQem53RDdMN1BhcGRid28xYlo4ZkY1WlBDZ0dpc29WeDJjQ0ZRTUVjVE80S3JrMkNzVzFReTZQdVk2anNlbWhNYjB3YWVqUHRYdmVEbGdiX2FtMm5Ga1dnTk9TTzYzSzBoUGZGb2dRVVBIZEt0TFJZUXgtUzNrTHVaZWMtci10M1pqZmRmVGRGMVJEQVY4WTJZSFlQYlFxVE8tRDAtUElzWkVNYWF2RE5OdjlHZzZVSHZEaEFrYk9RdDh0MVdvQnZFaW4tWEE0LVNiQjQ0a1F4djg5aFhNMTkzQVo4ZFBEMFc2X0xtb3g5MmNvaUFqX2toZjhWb2ZIbXNteHh5UDJENGx2anozSjZWb2ZQY1hvZ1E1X2JmSkkwN2F3UExmdWIw?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-20",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "30-Year Fixed Mortgage Rates Fall to 7.15% Despite Fed Rate Hike",
+        "date": "2026-12-20",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwdzdvdlZ4cmJKU0JvQlZZXzVGXzgwbHAwSmtqZFhPRXA2MXdPODdkQ3dfTUpLV21RUzNCeEpNVTBOZHJFNmNWMmFiSHlTUXA5RHFFRkpvRGNaMmNyX0JiWTVEQXdyanpEallvVTVJV3lHa1BIREIzdTZfaw?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
@@ -140,18 +156,6 @@
         "date": "2026-12-19",
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQXk2ckNjV2NBakRvMmtWQTBzb3E2Z05GNVN1NTVuYTFJamY5ZHlmbVFpY3FzeGQ0QVphOWZrTXBqbmlpOWF6ZXBwdjEwZTl2WVA4ZWEzdzVCYmMtMEhYMC1XVFpuZGxOS1VfSWhxdldnOGVRbXZhSEhjOGRyM1pVc0ZFeWVLSFVtcUtPR3U0Zl9zOE42dDVuR2F6clhvTXVYOEJUanVKSWNjU2hDTjNicjVfVDE2X2tHVDREQlhodlJ4RjJPUkZVcWd0c1pVWElOMkNOUUF5aEZjeG9HNnNYWUNkaGJ1aDdWeGdwSFRaVllORXY2S1RyclNB?oc=5",
         "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Homebuyers Paid About 6.2% on a 30-Year Mortgage a Year Ago. In Mid-December, the Average Was 7.15%",
-        "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTm5aMkt3aS0yS1VkWVZjOU95WWg0REtHdktMMFhOYS1rdGFzZnM1QU54bHV1ZUJYUmcyTTNkaXpKWDMtRFNqOWRrQi1TOXV6WlhDd05ZSnhrMVVSQTZfX3diSFE0c29BZ3UyczBBemh5YnlsbVIyc2YxUTJNdkxYRVY2aVlpbjF4NFZLQmpqeVVCZ2EtUno1aXlGYkNMSVRVYUJtQWx3THhOWWNmbjd5XzMzeVZkcWJPVmREaE5ieDlqWHdUbmVDQWQwcWpzSnlNRnNzcFdFX3ZDbTVxblhJ?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Rates Ease To A Five Week Low As United States Housing Market Stays Quiet",
-        "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjB6RzdZVlhSeGl3V0hERnRBYmJXTnN3dF91ay1NVmdUamIzS1ZxeFVLOF9YYloxUFcxS0I5M2hVQUVISlh0U0JPZHFOajBMVW1tZGMxel9HYlpmX2dzRlIta2RrNldZcmtCbWlYanUtcDE3Zl9OelBEUDdPX0Z2WGd0N20yVHNnX0ZOZFd3YWJhUExob1RKZ1hraEZlTl9kSTJDcEplSDE4WXM1X1MxN3U5ZTh4V3lo?oc=5",
-        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
@@ -163,7 +167,7 @@
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
       },
       {
-        "label": "Mortgage Rate (US, December)",
+        "label": "Mortgage Rates (Freddie Mac Weekly Survey, December)",
         "value": "7.23%",
         "change": null,
         "source": "news.google.com",

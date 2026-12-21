@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-21",
-  "updated_at": "2026-12-21T12:24:11Z",
+  "updated_at": "2026-12-21T13:15:03Z",
   "analysis": {
     "headline": "Stocks rose as investors weighed AI and inflation risks.",
     "summary": "Stocks gained amid improved AI sentiment. Bonds saw yields rise on a hawkish Fed outlook. Gold slipped ahead of US inflation data. Bitcoin and gold both declined.",
@@ -104,6 +104,10 @@
     "summary": "In October 2026, the median sale price was $545,000. Closed sales fell 21.5% while inventory rose to 4.3 months. Mortgage rates were approximately 7.3%.",
     "sources": [
       {
+        "name": "Cano Real Estate: Portland Metro Market Report, November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
         "name": "Web search: Portland housing data",
         "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
       },
@@ -147,32 +151,32 @@
     ],
     "stats": [
       {
-        "label": "Median sale price (Portland metro, October)",
-        "value": "$545,000",
-        "change": "+0.9% vs a year earlier",
-        "source": "momentouspnw.com",
-        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+        "label": "Median sale price (Portland metro, November)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago (-3.7% vs October)",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "Closed sales (Portland metro, October)",
-        "value": "1,622",
-        "change": "Down 21.5%",
-        "source": "hillshirerealtygroup.com",
-        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
+        "label": "Closed sales (Portland metro, November)",
+        "value": "1,228",
+        "change": "-19.2% vs a year ago (October: 1,622)",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "Total market time (Portland metro, October)",
-        "value": "67 days",
-        "change": "Down from 69 days",
-        "source": "hillshirerealtygroup.com",
-        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
+        "label": "Inventory (Portland metro, November)",
+        "value": "5.3 months",
+        "change": "+1.0 month vs October",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "30-year mortgage rates (Portland metro, October)",
-        "value": "about 7.3%",
+        "label": "Average total market time (Portland metro, November)",
+        "value": "76 days",
         "change": null,
-        "source": "momentouspnw.com",
-        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       }
     ]
   }

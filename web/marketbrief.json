@@ -1,45 +1,33 @@
 {
   "updated": "2026-12-21",
-  "updated_at": "2026-12-21T08:33:05Z",
+  "updated_at": "2026-12-21T10:24:22Z",
   "analysis": {
-    "headline": "Major indices surged as S&P 500 reclaimed 7,300 level.",
-    "summary": "Stocks climbed across the board with Nasdaq leading gains. Treasury yields rose to 4.98%. Oil prices fell despite a yearly gain. Gold and Bitcoin both saw declines.",
+    "headline": "Major indices rose to kick off a shortened Christmas trading week.",
+    "summary": "Stocks climbed across the S&P 500, Dow, and Nasdaq. Treasury yields rose to 4.98%. Oil fell despite yearly gains. Gold and Bitcoin both declined.",
     "sources": [
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdjc3ZqOTVwSDBIR3JadHRjdVR5RXBUcWFhNHFPT2VHb3dObWprT2ZnM2t4bm14dGU3Z244LTRXMzc0ZVJzR1BxS3k0azU0X3M1b2dkaE5Cajkyb2xkTTlVRlNtWXV1Tmh6dW1zT1FDajVFTjRiaVJZcVlvdFpyajNpMTNESVA3OS1fWVd1cndVd0ZX?oc=5"
-      },
-      {
-        "name": "Reuters via MarketScreener: Inflation data headlines holiday-shortened week as investors hope for Santa rally (Dec 18, 2026)",
-        "url": "https://www.marketscreener.com/news/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally-ce7850ddd08bff24"
-      },
-      {
-        "name": "FXStreet: Forecasting the upcoming week: US PCE inflation before the Christmas break",
-        "url": "https://fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729"
-      },
-      {
-        "name": "Admiral Markets: Stock market holiday hours, Christmas and New Year 2026/27",
-        "url": "https://admiralmarkets.com/analytics/traders-blog/stock-market-holiday-hours-christmas-new-year-2026"
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNnlGWGt4RlFXellfZkNFcDJsTTRaMXFwaEJDaHhzU01vb29laWRGZDBicHprMnBVb2RGS1FZVWZxajZsbXpmMXByTllteXY3VmxhN1M1RXVpVHMyeUVseG5qM0RveDVqUS1PVFpGRHdTU1lOamYyaTRxbklmSnlTajBKQkpVRkEzYUpjbWlfUEl0OUVVaHd5Vy1fT0pMcmJVMVVCbXp4a1hBYjNUTTk4T210VURWNVRpNUQ4WEYzb2FnRV9JYVZRTmtleEh0U0JKRjNKek5wcTQwUHJZYThGalBNWVI?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-18",
     "drivers": [
-      "S&P 500 reclaiming 7,300 level"
+      "Shortened Christmas trading week"
     ],
-    "watch": [
-      "Wed Dec 23: November PCE inflation report, the Fed's preferred gauge; Reuters says forecasts put core PCE at 3.3% year over year, released alongside third-quarter GDP and weekly jobless claims.",
-      "Thu Dec 24: U.S. stock markets close early at 1:00 PM ET for Christmas Eve.",
-      "Fri Dec 25: NYSE and Nasdaq closed for Christmas; holiday volume is usually light, which Reuters notes can amplify swings."
-    ]
+    "watch": []
   },
   "helium": {
     "headline": "North American Helium opened Canada's largest purification facility and started production.",
-    "summary": "The Stewart Valley plant began producing 73 million cubic feet annually on 2026-09-20. The company raised over $5.5 million through SWFF. A $100 million liquefaction facility is planned for Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "summary": "The Stewart Valley plant began producing 73 million cubic feet annually on 2026-09-20. The company raised over $5.5 million through its SWFF. A planned $100 million liquefaction facility is expected in Swift Current. Global supply concerns grow due to delays in Qatar expansions.",
     "sources": [
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWFNN09zMzdJSWZ3aFpGSkdyeEktb1VLLTZwY0FBMVAtaE45dHR4M0I3Y0dzVWptV2FoMHZqNWoxTzBIREkzemtBS1EwRV9kOTdPZTJEUVIzdEF1dzU0UldMOE54bnhWeEs4bHZIN0kyUmlPQkRQR2hNcG15ZVYyRTFrOF9VTUhjSVRWcHV4UlFDZ1lYamYwNHhzZWVsYjdLRVE2ZFBub0dWTmdMUjJlRGdEdWhDY0M1bzVieS0xTk8?oc=5"
+      },
+      {
+        "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ6X1FtMk5hQUhKRi1BLXdvWHNJNHJzMnVITEZSa0M2bG1ocktLRnBCVW90a0V1aUpiRGdUU2NNZ2RYdGNYZFdVaHY3QWxfRzMzY1lJQTdYU18wVlMwTllXcldQUHhNZEpfTmc5OEJZcXhnSVhRXzYzUHNVMXc1SWQ3ek9ub2Z2bG51cHdWNFJSRjNsaEZ6bVVUakR6OHdPd1Jfb0dvR2JidWMtbzFXZmZQVUg5YWhMNTBieUJNdlBLR01EWTc5cVpCRGM2cF90R1E?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -48,10 +36,6 @@
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXIzSDl3clVoQldJOElfREVSQXpqMEZsZDVaREVzd3dOVE5hVFhUTzhFb3hKdnhxd0E3c1k0WjV2blhEbjc0djNQS2xaMmxoUW5ON1E1ZVJRSzhIaHE5TUZOaDAyQnVuTWthaG5mcFY2eFBhLUxXZFd0VmJtX1I4VlByMGlLTFY4cFpCWUg5VzhGdEh5LW5NUlctcW1mcEtl?oc=5"
-      },
-      {
-        "name": "Google News: helium market",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5"
       },
       {
         "name": "Web search: North American Helium",
@@ -98,7 +82,7 @@
   },
   "realestate": {
     "headline": "Portland's housing market is transitioning with slowing sales and steady prices.",
-    "summary": "In October 2026, the median sale price was $545,000. Closed sales fell 21.5% while inventory rose to 4.3 months. Mortgage rates reached approximately 7.3%.",
+    "summary": "In October 2026, the median sale price was $545,000. Closed sales fell 21.5% while inventory rose to 4.3 months. Mortgage rates were approximately 7.3%.",
     "sources": [
       {
         "name": "Web search: Portland housing data",
@@ -118,27 +102,27 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Housing Week Ahead: Spotlight on Steamboat Springs, New-Home Sales, and Mortgage Rates",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2V0MXRpRFBMZUE1TlEtT1FGV2E0bXBMbjlvVVEyMFNDbWdkUHhnV2NRRnZwem9YN3VyYkVyV2VhODFyWGdZNmxUZFRYdXF2Yi1qdnR2cEFMSlBhWFpxOEVDSnllMmdDZFFMNllkdTZhQm5MNUZ3SWlMTk8za1piUnRXZVI?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current refi mortgage rates report for Dec. 21, 2026",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TeDBpTmtzZ3hWQkJKVTNVNW1hcXN5cE5VMDU0YlBsQkgyem5VN09zckpTTlJleHhWRUktYXNPTnVBS2JzMkZRQ283MkpNRUM4ZVlzZ0E4cE1aTkxGM3FQMC1GSHhIbGh0WlBQSm54NHpNR2Zj?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current ARM mortgage rates report for Dec. 21, 2026",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqUVNVQ1NxYUZHS09XTXkyMXFkMHdjS1owYThEcWxxV2laSkc0VDhYaG0xOGdzelgyRFQ2VExqLVY4SXUtX0NpWjhtbTREOWpqMTNUMDh2ZUdBalZjcDhIaXJNTk5XaFdLbUhLS25JNW1zdUk?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s home equity loan and HELOC rates, Dec. 21, 2026",
         "date": "2026-12-21",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSdl8tTHF3c0E2TmxfcE1QVVFEV253UHdEdjBMdWMxajZleC13ZHJJWmdpdVdkNXhxSmt1aXVMVFg1bV9pb2FkcEdEZnpLT1Y4NWNxc0puWmpOTTN6dW9ESmtMUHJobjdE?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Digest: Home sales stumble, fixed rates edge higher",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjdfYzBJb2xHWUZVT3Z3bzBBVmx6cm5nblU0ajVhWlJYTzgzWldLNmcydnB3MGJ6b1c0SGZPRDdTeHBZSnFTZnNVQm1BWXhxZEJuWUd6bHM4cEhJS2U1Zzg5SDJMTm1Vem9ydHNVYi1jOVRNSmxDaDNDSFpNTjA0YUJlRVRkZXJtQnpYMTFWUWNlRkw5Y0hkTGJscDhYT3ladWZZejhXSHJXZw?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage and refinance interest rates today, Sunday, December 20, 2026: Purchase and refinance rates mixed compared to last week",
-        "date": "2026-12-20",
-        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQem53RDdMN1BhcGRid28xYlo4ZkY1WlBDZ0dpc29WeDJjQ0ZRTUVjVE80S3JrMkNzVzFReTZQdVk2anNlbWhNYjB3YWVqUHRYdmVEbGdiX2FtMm5Ga1dnTk9TTzYzSzBoUGZGb2dRVVBIZEt0TFJZUXgtUzNrTHVaZWMtci10M1pqZmRmVGRGMVJEQVY4WTJZSFlQYlFxVE8tRDAtUElzWkVNYWF2RE5OdjlHZzZVSHZEaEFrYk9RdDh0MVdvQnZFaW4tWEE0LVNiQjQ0a1F4djg5aFhNMTkzQVo4ZFBEMFc2X0xtb3g5MmNvaUFqX2toZjhWb2ZIbXNteHh5UDJENGx2anozSjZWb2ZQY1hvZ1E1X2JmSkkwN2F3UExmdWIw?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
-        "date": "2026-12-20",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],

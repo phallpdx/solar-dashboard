@@ -93,18 +93,32 @@
       "url": "https://www.dealnews.com/s313/Amazon/22500273.html"
     },
     {
-      "title": "Amazon: 4K UHD Blu-ray Movies",
+      "title": "4K UHD Blu-ray Movies",
       "store": "Amazon",
       "detail": "3+ movies for $33 total",
       "ends": null,
       "url": "https://slickdeals.net/f/20556504-amazon-4k-uhd-blu-ray-movies-limited-selection-3-movies-for-33-total-up-to-100-in-discounts"
     },
     {
+      "title": "20-Film The Chow Yun-Fat Collection (Digital 4K UHD/HD)",
+      "store": "Apple",
+      "detail": "$20",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20554587-appletv-the-chow-yun-fat-20-film-collection-4k-19-99"
+    },
+    {
       "title": "Airplane! (4K + Blu Ray + Digital)",
       "store": "Amazon",
-      "detail": "$17.13",
+      "detail": "$17.15",
       "ends": null,
       "url": "https://slickdeals.net/f/20553696-airplane-4k-blu-ray-digital-17-15"
+    },
+    {
+      "title": "Paramount Pictures 50-Movie Collection: Volume 1 or 2 (Digital 4K/HD)",
+      "store": "Apple",
+      "detail": "$24.99",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553504-paramount-pictures-50-movie-collection-volume-1-or-2-digital-ma-24-99"
     },
     {
       "title": "Trading Places: 40th Anniversary (4K UHD + Blu-ray + Digital)",
@@ -112,6 +126,20 @@
       "detail": "$12.20",
       "ends": null,
       "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
+    },
+    {
+      "title": "Paramount Build Your Own Bundle Mix/Match (4K/HD Digital Films)",
+      "store": "Fanflix",
+      "detail": "50 for $50 or less",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20541240-fanflix-50-paramount-digital-movies-45"
+    },
+    {
+      "title": "HBO's The White Lotus: Seasons 1-3 (4K UHD Digital TV Show)",
+      "store": "VUDU/Fandango at Home",
+      "detail": "$13",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20535231-hbo-s-the-white-lotus-seasons-1-3-4k-uhd-digital-tv-show-12-99-via-vudu-fandango-at-home"
     },
     {
       "title": "Gretel & Hansel - 4K Ultra HD + Blu-ray",

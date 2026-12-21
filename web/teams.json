@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-21",
-  "updated_at": "2026-12-21T08:29:59Z",
+  "updated_at": "2026-12-21T10:19:50Z",
   "teams": {
     "blazers": {
       "mood": "Cautiously optimistic",
-      "pulse": "Fans are energized by recent clutch wins and national TV exposure. However, injury concerns for Jrue Holiday remain a focus.",
+      "pulse": "Fans are energized by recent clutch wins and national TV exposure. However, Jrue Holiday's shoulder injury remains a concern.",
       "storylines": [
         "Won 119-108 against Hornets in overtime",
-        "#2 Jrue Holiday is questionable with left shoulder inflammation",
-        "#3 Potential buyers at the trade deadline",
-        "#1 Jan 12 game vs Magic on NBC"
+        "#2Jrue Holiday is questionable with left shoulder inflammation",
+        "#3Potential buyers at the trade deadline",
+        "#4Matchup vs Magic on Jan 12 on NBC"
       ],
       "sources": [
         {
@@ -68,7 +68,7 @@
     },
     "f1": {
       "mood": "celebratory and turbulent",
-      "pulse": "Fans celebrate Kimi Antonelli's historic title win. Ferrari instability causes concern following leadership departures.",
+      "pulse": "Fans celebrate Kimi Antonelli's historic title win as youngest champion. Ferrari instability causes concern following leadership departures.",
       "storylines": [
         "Kimi Antonelli became the youngest F1 World Champion in 2026.",
         "Fred Vasseur resigned as Ferrari Team Principal.",
@@ -98,13 +98,12 @@
       ]
     },
     "ducks": {
-      "mood": "Mixed and expectant",
-      "pulse": "Fans are analyzing defensive metrics ahead of their Houston matchup. Women's basketball fans feel disappointed after a loss to Montana State.",
+      "mood": "mixed and expectant",
+      "pulse": "Fans are analyzing defensive metrics before the Houston matchup. Women's basketball fans feel disappointed after a loss to Montana State.",
       "storylines": [
-        "Football faces Houston in San Antonio",
-        "Zero Ducks projected as 1st-rounders by ESPN",
-        "Women's basketball lost to Montana State 54-49",
-        "Men's basketball plays Portland State next"
+        "Defensive review ahead of San Antonio matchup against Houston",
+        "Zero Ducks projected as 1st-rounders in ESPN mock draft",
+        "Women's basketball lost to Montana State 54-49"
       ],
       "sources": [
         {
@@ -134,12 +133,13 @@
       ]
     },
     "niners": {
-      "mood": "Optimistic but cautious",
-      "pulse": "Fans are celebrating an increased lead for the No. 1 seed after a Chargers win. However, concerns persist regarding kicking issues.",
+      "mood": "Optimistic and dominant",
+      "pulse": "Fans are celebrating an increased lead for the No. 1 seed. The team continues winning despite kicking issues.",
       "storylines": [
         "Increased lead for NFC No. 1 seed",
         "Beat Los Angeles Chargers 31-21",
-        "Ongoing kicker instability"
+        "Ongoing kicker instability with Eddy Piñeiro",
+        "Mike Evans dealing with Achilles tendinitis"
       ],
       "sources": [
         {

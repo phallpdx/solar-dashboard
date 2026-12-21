@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -20,28 +20,6 @@
         {
           "name": "Mt. Hood NF Christmas trees",
           "url": "https://www.fs.usda.gov/r06/mthood/permits/christmas-trees"
-        }
-      ]
-    },
-    {
-      "title": "Oregon Sno-Park permit (Nov 1 to Apr 30)",
-      "kind": "Permit",
-      "action": "Buy a permit before parking at Mt. Hood Sno-Parks for sledding or snowshoeing: $25 for the season, $9 for 3 days or $4 for a day; vendors may add a fee.",
-      "starts": null,
-      "by": "2027-04-30",
-      "why": "ODOT says the annual permit covers Nov 1 to Apr 30 and permits aren't refundable; no 2026-27 price change was found, so check the DMV page before buying.",
-      "sources": [
-        {
-          "name": "ODOT DMV: Sno-Park permits",
-          "url": "https://www.oregon.gov/ODOT/DMV/Pages/vehicle/sno_park_permits.aspx"
-        },
-        {
-          "name": "Or. Admin. Code 734-020-0070: Sno-Park permit fees",
-          "url": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-734-020-0070"
-        },
-        {
-          "name": "Portland Monthly: Oregon Sno-Parks for sledding and snowshoeing",
-          "url": "https://www.pdxmonthly.com/articles/oregon-sno-park-sledding-snowshoe-where-to-go"
         }
       ]
     },
@@ -124,36 +102,6 @@
         {
           "name": "The Grotto Christmas Festival of Lights",
           "url": "https://thegrotto.org/christmas-festival-of-lights/"
-        }
-      ]
-    },
-    {
-      "title": "Christmas Ships Parade on the Columbia and Willamette (through Dec 20)",
-      "kind": "Book",
-      "action": "Pick a night from the official 2026 schedule and, if you want a waterfront table, book a riverside restaurant ahead; viewing from docks and riverbanks is free.",
-      "starts": "2026-12-03",
-      "by": "2026-12-20",
-      "why": "The volunteer-run parade sails nightly through mid-December with a combined-fleet run from RiverPlace Marina to Lake Oswego listed for Dec 19; weather can cancel runs, so check the schedule before heading out.",
-      "sources": [
-        {
-          "name": "Christmas Ships Parade schedule",
-          "url": "https://www.christmasships.org/parade-schedule"
-        },
-        {
-          "name": "Christmas Ships: Columbia fleet run to Vancouver and Hayden Bay",
-          "url": "https://www.christmasships.org/parade-schedule/thursday-124-mjamesgleason-haydenbay-mekt3-thb8g"
-        },
-        {
-          "name": "Carnifest: Portland Christmas Ships Parade 2026",
-          "url": "https://www.carnifest.com/portland-christmas-ships-parade-2026/"
-        },
-        {
-          "name": "Yopki: RiverPlace Marina meet and greet (Dec 19, 2026)",
-          "url": "https://yopki.com/explore/us/or/portland/events/meet-greet-at-riverplace-marina-christmas-ships-parade-12-19-26"
-        },
-        {
-          "name": "KATU: Annual Christmas Ships parade sets sail",
-          "url": "https://katu.com/news/local/annual-christmas-ships-parade-sets-sail"
         }
       ]
     },
@@ -396,6 +344,28 @@
         {
           "name": "JamBase listing",
           "url": "https://www.jambase.com/show/chvrches-revolution-hall-20270308"
+        }
+      ]
+    },
+    {
+      "title": "Oregon Sno-Park permit (Nov 1 to Apr 30)",
+      "kind": "Permit",
+      "action": "Buy a permit before parking at Mt. Hood Sno-Parks for sledding or snowshoeing: $25 for the season, $9 for 3 days or $4 for a day; vendors may add a fee.",
+      "starts": null,
+      "by": "2027-04-30",
+      "why": "ODOT says the annual permit covers Nov 1 to Apr 30 and permits aren't refundable; no 2026-27 price change was found, so check the DMV page before buying.",
+      "sources": [
+        {
+          "name": "ODOT DMV: Sno-Park permits",
+          "url": "https://www.oregon.gov/ODOT/DMV/Pages/vehicle/sno_park_permits.aspx"
+        },
+        {
+          "name": "Or. Admin. Code 734-020-0070: Sno-Park permit fees",
+          "url": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-734-020-0070"
+        },
+        {
+          "name": "Portland Monthly: Oregon Sno-Parks for sledding and snowshoeing",
+          "url": "https://www.pdxmonthly.com/articles/oregon-sno-park-sledding-snowshoe-where-to-go"
         }
       ]
     },

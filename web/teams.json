@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-20",
-  "updated_at": "2026-12-20T12:17:49Z",
+  "updated": "2026-12-21",
+  "updated_at": "2026-12-21T08:29:59Z",
   "teams": {
     "blazers": {
       "mood": "Cautiously optimistic",
-      "pulse": "Fans are relieved by an overtime win despite low energy levels. Returning players provide much-needed hope for the roster.",
+      "pulse": "Fans are energized by recent clutch wins and national TV exposure. However, injury concerns for Jrue Holiday remain a focus.",
       "storylines": [
-        "Overtime victory against Charlotte Hornets",
-        "Jrue Holiday and Yang Hansen available to play",
-        "Rumors regarding interest in Anthony Davis",
-        "Next game: Eastern road swing continues"
+        "Won 119-108 against Hornets in overtime",
+        "#2 Jrue Holiday is questionable with left shoulder inflammation",
+        "#3 Potential buyers at the trade deadline",
+        "#1 Jan 12 game vs Magic on NBC"
       ],
       "sources": [
         {
@@ -39,13 +39,13 @@
       ]
     },
     "timbers": {
-      "mood": "mixed",
-      "pulse": "Fans celebrate academy success and goalkeeper extensions. However, Timbers2's playoff loss brings disappointment.",
+      "mood": "optimistic academy focus",
+      "pulse": "Fans are celebrating youth development and contract extensions. There is also reflection on club legends.",
       "storylines": [
-        "James Pantemis signed through 2029-30 season",
-        "Timbers2 lost in MLS NEXT Pro playoffs",
+        "James Pantemis signed through 2029-12-31",
+        "Timbers2 lost in playoffs to Ventura County FC",
         "Eric Izoita signed first-team contract",
-        "Kellen Tamblyn named to All-Star Game"
+        "Preseason starts February 2027"
       ],
       "sources": [
         {
@@ -67,13 +67,12 @@
       ]
     },
     "f1": {
-      "mood": "celebratory yet turbulent",
-      "pulse": "Fans celebrate Kimi Antonelli's historic title win and homecoming. Ferrari instability causes concern following leadership departures.",
+      "mood": "celebratory and turbulent",
+      "pulse": "Fans celebrate Kimi Antonelli's historic title win. Ferrari instability causes concern following leadership departures.",
       "storylines": [
         "Kimi Antonelli became the youngest F1 World Champion in 2026.",
         "Fred Vasseur resigned as Ferrari Team Principal.",
-        "Matteo Togninalli left Ferrari after Vasseur's exit.",
-        "Pete Bonnington added another title to his record."
+        "Matteo Togninalli left Ferrari after Vasseur's exit."
       ],
       "sources": [
         {
@@ -99,12 +98,13 @@
       ]
     },
     "ducks": {
-      "mood": "analytical and anticipatory",
-      "pulse": "Fans are reviewing defensive performance metrics after the regular season. They are looking forward to playing Houston in San Antonio.",
+      "mood": "Mixed and expectant",
+      "pulse": "Fans are analyzing defensive metrics ahead of their Houston matchup. Women's basketball fans feel disappointed after a loss to Montana State.",
       "storylines": [
-        "Regular season has concluded",
-        "Upcoming matchup against Houston in San Antonio",
-        "Zero Ducks projected as 1st-rounders in ESPN's 2027 mock draft"
+        "Football faces Houston in San Antonio",
+        "Zero Ducks projected as 1st-rounders by ESPN",
+        "Women's basketball lost to Montana State 54-49",
+        "Men's basketball plays Portland State next"
       ],
       "sources": [
         {
@@ -134,12 +134,12 @@
       ]
     },
     "niners": {
-      "mood": "Cautiously optimistic",
-      "pulse": "Fans are celebrating an early playoff gift following a Bears loss. Concerns persist regarding kicking issues and player injuries.",
+      "mood": "Optimistic but cautious",
+      "pulse": "Fans are celebrating an increased lead for the No. 1 seed after a Chargers win. However, concerns persist regarding kicking issues.",
       "storylines": [
-        "Niners on brink of number one seed",
-        "Mike Evans dealing with Achilles tendinitis",
-        "Ongoing team kicking problems"
+        "Increased lead for NFC No. 1 seed",
+        "Beat Los Angeles Chargers 31-21",
+        "Ongoing kicker instability"
       ],
       "sources": [
         {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "deals": [
     {
       "title": "Kino Lorber Winter Wonderland Sale (4K UHD), final days",
@@ -93,74 +93,67 @@
       "url": "https://www.dealnews.com/s313/Amazon/22500273.html"
     },
     {
-      "title": "Amazon 4K UHD multi-buy: 3 for $33",
+      "title": "Amazon: 4K UHD Blu-ray Movies",
       "store": "Amazon",
-      "detail": "Select 4K UHD Blu-rays at 3 for $33 total, per a recent Slickdeals post; selection is limited.",
+      "detail": "3+ movies for $33 total",
       "ends": null,
       "url": "https://slickdeals.net/f/20556504-amazon-4k-uhd-blu-ray-movies-limited-selection-3-movies-for-33-total-up-to-100-in-discounts"
     },
     {
-      "title": "Arrow Video Winter Sale 2026 (4K UHD and Blu-ray)",
-      "store": "Arrow Video",
-      "detail": "Up to 50% off hundreds of 4K and Blu-ray titles, plus an extra 10% off sale items when you spend over $90. 4K discs featured include Robin Hood: Prince of Thieves, the TMNT Trilogy, Falling Down, Mortal Kombat Kollection and Trick 'r Treat. Arrow's page doesn't state an end date or per-disc prices in what I could read.",
-      "ends": null,
-      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
-    },
-    {
-      "title": "30% off 4K UHD movies and TV",
-      "store": "Barnes & Noble",
-      "detail": "B&N's 30%-off 4K category includes Evil Dead, Oppenheimer, Dune, Planet Earth III and Joker; Rockers 4K is listed at $34.99, down from $49.99. No end date is shown.",
-      "ends": null,
-      "url": "https://www.barnesandnoble.com/b/30-off-4k-video/movies-tv/_/N-2x0lZ8qh?page=2"
-    },
-    {
-      "title": "Up to 30% off Arrow Video titles (some 4K)",
-      "store": "Barnes & Noble",
-      "detail": "B&N's own Arrow Video markdown, up to 30% off select titles including some 4K UHD releases. Compare with Arrow's own Winter Sale, which goes up to 50%. No end date shown.",
-      "ends": null,
-      "url": "https://www.barnesandnoble.com/b/up-to-30-off-arrow-video-titles/_/N-2wa4"
-    },
-    {
-      "title": "A.I. Artificial Intelligence 25th Anniversary 4K UHD SteelBook",
+      "title": "Airplane! (4K + Blu Ray + Digital)",
       "store": "Amazon",
-      "detail": "$34.96, down from $39.99, per HD Report (Dec. 18); it's the film's first release on 4K disc.",
+      "detail": "$17.13",
       "ends": null,
-      "url": "https://hd-report.com/2026/12/18/a-i-artificial-intelligence-is-now-available-on-4k-blu-ray-in-steelbook-edition/"
+      "url": "https://slickdeals.net/f/20553696-airplane-4k-blu-ray-digital-17-15"
     },
     {
-      "title": "The Wes Anderson Archive, Criterion Collection 4K UHD box set",
+      "title": "Trading Places: 40th Anniversary (4K UHD + Blu-ray + Digital)",
       "store": "Amazon",
-      "detail": "$250 per Dealnews' price tracker, which says that matches Amazon's all-time low and is below its 90-day average of $328.",
+      "detail": "$12.20",
       "ends": null,
-      "url": "https://www.dealnews.com/products/Criterion-Collection/The-Wes-Anderson-Archive-The-Criterion-Collection-4-K-UHD-Blu-ray-Box-Set/566650.html"
+      "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
     },
     {
-      "title": "The Cat and the Canary (4K UHD)",
+      "title": "Gretel & Hansel - 4K Ultra HD + Blu-ray",
       "store": "Amazon",
-      "detail": "$17.76, about $2 under the $20 list, per Dealnews.",
+      "detail": "$16.49",
       "ends": null,
-      "url": "https://www.dealnews.com/s313/Amazon/22389333.html"
+      "url": "https://4kfind.com/deals"
     },
     {
-      "title": "Top Gun (4K UHD + Blu-ray + Digital)",
+      "title": "Sing 2 [4K UHD] [Blu-ray]",
       "store": "Amazon",
-      "detail": "$8.49 on Dealnews' Amazon Blu-ray deals page, posted a day earlier.",
+      "detail": "$11.49",
       "ends": null,
-      "url": "https://www.dealnews.com/c502/Movies-Music-Books/Movies-TV-Shows-Videos/Blu-Ray-Disc-Movies/s313/Amazon/"
+      "url": "https://4kfind.com/deals"
     },
     {
-      "title": "The Odyssey (4K UHD)",
+      "title": "Alligator - Collector's Edition 4K Ultra HD + Blu-ray",
       "store": "Amazon",
-      "detail": "$29.94, which 4K FIND says is at or near the lowest price it has tracked.",
+      "detail": "$16.49",
       "ends": null,
-      "url": "https://www.4kfind.com/movies/the-odyssey-4k/"
+      "url": "https://4kfind.com/deals"
     },
     {
-      "title": "Masters of the Universe (2026) (4K UHD)",
-      "store": "Amazon",
-      "detail": "$24.99, down from $37.99, flagged by 4K FIND as its lowest tracked Amazon price.",
+      "title": "Horizon: An American Saga Chapter 1 (4K Ultra HD) [UHD]",
+      "store": "GRUV",
+      "detail": "$14.99",
       "ends": null,
-      "url": "https://4kfind.com/movies/masters-of-the-universe-2026-4k/15214"
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Godzilla/Kong MV 5-Film Coll (4K Ultra HD) [UHD]",
+      "store": "Amazon",
+      "detail": "$49.99",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "3 for $33 4K UHD Blu-Ray sale",
+      "store": "Amazon",
+      "detail": "$11 each when buying at least three",
+      "ends": null,
+      "url": "https://kotaku.com/amazons-4k-uhd-blu-ray-deal-33-3-movies-sale-best-movies-list-2000657244"
     }
   ],
   "upcoming": [

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "updated_at": "2026-12-20T13:14:32Z",
+  "updated": "2026-12-21",
+  "updated_at": "2026-12-21T08:33:05Z",
   "analysis": {
     "headline": "Major indices surged as S&P 500 reclaimed 7,300 level.",
     "summary": "Stocks climbed across the board with Nasdaq leading gains. Treasury yields rose to 4.98%. Oil prices fell despite a yearly gain. Gold and Bitcoin both saw declines.",
@@ -34,20 +34,12 @@
     ]
   },
   "helium": {
-    "headline": "North American Helium brings Canada's largest helium field online.",
-    "summary": "The company opened Canada's largest helium purification facility in southwest Saskatchewan. A $100 million helium liquefier is planned for Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "headline": "North American Helium opened Canada's largest purification facility and started production.",
+    "summary": "The Stewart Valley plant began producing 73 million cubic feet annually on 2026-09-20. The company raised over $5.5 million through SWFF. A $100 million liquefaction facility is planned for Swift Current. Global supply concerns grow due to Qatar expansion delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNUJ4VHZCSkFUZFFDY0pmVFRMV0pOaDN0ZnBWcXUzVXl5SEUwRzJtQk52MV8yZW9nQkt0aGo0NUNfZnBCZldFMUYzTlc2UUdnRUdVVnNKdXpDMFR4QTZ1X01XSi1TS3M5WG1zbWZJc0taTUl4d2YxLVlGQmhVYUdVazFHb2d0cFVnZGQydTFEUFFRTzF3V0FZQWZfWUM0bkRnel9hdzFTNnZMb3lHZEttbUx3?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWFNN09zMzdJSWZ3aFpGSkdyeEktb1VLLTZwY0FBMVAtaE45dHR4M0I3Y0dzVWptV2FoMHZqNWoxTzBIREkzemtBS1EwRV9kOTdPZTJEUVIzdEF1dzU0UldMOE54bnhWeEs4bHZIN0kyUmlPQkRQR2hNcG15ZVYyRTFrOF9VTUhjSVRWcHV4UlFDZ1lYamYwNHhzZWVsYjdLRVE2ZFBub0dWTmdMUjJlRGdEdWhDY0M1bzVieS0xTk8?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ6X1FtMk5hQUhKRi1BLXdvWHNJNHJzMnVITEZSa0M2bG1ocktLRnBCVW90a0V1aUpiRGdUU2NNZ2RYdGNYZFdVaHY3QWxfRzMzY1lJQTdYU18wVlMwTllXcldQUHhNZEpfTmc5OEJZcXhnSVhRXzYzUHNVMXc1SWQ3ek9ub2Z2bG51cHdWNFJSRjNsaEZ6bVVUakR6OHdPd1Jfb0dvR2JidWMtbzFXZmZQVUg5YWhMNTBieUJNdlBLR01EWTc5cVpCRGM2cF90R1E?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -55,15 +47,29 @@
       },
       {
         "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVG13OGVTVmJvT1JtY1NTSGtLeFJpTF83SUpuRkhyOU5oeXN6dXozbVctYi1WcWRaZndfSE8zd2tDN2VIR09oai1ic0NabVJtNDlTeWVrYUF5NTFNUmVoeXppRnZqVm9BRnJHQkk3T2tWRTRnZDVvX1FGTGFWeTROSzZKbTdWejBnTThwckZNRzZ4Rmh3?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXIzSDl3clVoQldJOElfREVSQXpqMEZsZDVaREVzd3dOVE5hVFhUTzhFb3hKdnhxd0E3c1k0WjV2blhEbjc0djNQS2xaMmxoUW5ON1E1ZVJRSzhIaHE5TUZOaDAyQnVuTWthaG5mcFY2eFBhLUxXZFd0VmJtX1I4VlByMGlLTFY4cFpCWUg5VzhGdEh5LW5NUlctcW1mcEtl?oc=5"
       },
       {
         "name": "Google News: helium market",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5"
+      },
+      {
+        "name": "Web search: North American Helium",
+        "url": "https://www.linkedin.com/posts/helium-evolution_canadas-largest-helium-purification-facility-activity-7518685905176399872-Jv0x"
+      },
+      {
+        "name": "Web search: North American Helium",
+        "url": "https://nahelium.com/news"
       }
     ],
     "by": "local model",
     "items": [
+      {
+        "title": "Helium Evolution Incorporated (HEVI.V) Stock Price, News, Quote & History",
+        "date": "2026-12-18",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WcDdvVnNhWnctWFFTemY3TE5XS0RDZ3ZsSEtjNmQwZU9iZ1JhSHNMU3E1TFZEcUp5ZjR0YTA4OWV1d2RtbjRsdThoUG5TYmFvalNtOQ?oc=5",
+        "source": "Google News: helium market"
+      },
       {
         "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
         "date": "2026-12-18",
@@ -87,62 +93,42 @@
         "date": "2026-12-16",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdG9RRy1qSzhxSEp2Zjk2VWtWcDVPTTU3bWthZ3Z4VHhyZEF0WjF3azlPajREMHNFekllSVlIWDN3eFJKR3BYNEJ0R25hLU1Za3FmejVOaHM4WHF1aGZRU3pjWjltcnY3X2FVX2hxNUphQnVBbW81ZVNKQjhhSnJidEh6Y3hkaXNSS1FzZklRV3hLRGZfVkJxaERNNzZJemk0SzhzMEhRMGp1SW1hajJPZHNrT3RvNnhnUHc?oc=5",
         "source": "Google News: helium market"
-      },
-      {
-        "title": "REV Announces Special Dividend of MAX Power Shares to Rev Shareholders",
-        "date": "2026-12-10",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWVNjM0lLTW56ZU16OGxBVDl2ekdpal9UMDB2SkxsM3dxYUVhdHkwUUVOWGhjSTRRZGZiaTAzM0pnbWRvS2RKcWFkZ0Q4RFVGV1JjdWs0cEV1MXFLeG82OTh1b1JnYml4dERWTEFTbjU2VzJkdk9Ib3VkZjZJb284VlhORUt0R3VzYWVlTURoVUZOR1BCdDliY3Z1N3RneGVTOHAxVlFfZUpMMFhJTTdTU0xLOGNoNDNEbWs1Y19aQi1zZmNa?oc=5",
-        "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "Portland home sales are expected to fall significantly next year.",
-    "summary": "Home sales in the Portland area are expected to slow and fall faster than most US markets. Prices may stall or rise depending on market forecasts. Mortgage rates have recently seen fluctuations, with some reports showing 7.23% and others at 7.15%.",
+    "headline": "Portland's housing market is transitioning with slowing sales and steady prices.",
+    "summary": "In October 2026, the median sale price was $545,000. Closed sales fell 21.5% while inventory rose to 4.3 months. Mortgage rates reached approximately 7.3%.",
     "sources": [
       {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzhXV1JYdkdDZk9zblphSWF2cnhPckhfME11VmhhVk1mLTkwRWZCSzNfUmZleDFXQWRXOHNld3d6SWI2Q2lBRXFpTkdMcDV2VWk2VEptR2JKaU9qNF9IMXlIcG1WVFpfRkRYMmhzazA4S3JlcEJSQThQZTdTVVJTa256VHBHVmJpLWhGYm81ZDRsUQ?oc=5"
+        "name": "Web search: Portland housing data",
+        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
       },
       {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU1wWVZYZTlzRHV4MDVOUmk0ZEJ3bmZpajJnOFQwcmZNMEFuSXVSTXk4UlJ3UUNaOWlxTDkwcGYxd3B5aXJaYjh5TWp5UVB5Q2g2SXNGaEdNN1B2dnJ3aWdCcXV1Z2QwQkZkNUVUMVhTUVl6NEF1U2p4Zy0wRWt2aVQ3ckxrcS05QUw5VjVxcU50aWc1ZTZCXzJHSzhaUUhIUzdTYVlzTVhaRVIzenY5Y1JpZV9YX0JHbTJfaVJOQlJxVFNCRUlNR05B?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3NPYjBMYW83dUFLX1ZDbGE5Q1dST0pITVJmY0VKaVdfeXQ3MFA4bTB6UmdsRWZhYlZ3TlJWaWtHd3d1MVZjc3pCOGs0VTFsR2tJa2dvU0ZSU05PV05KOTVEUFkwemVTd1F6dEZING1zbFJLWnNkeEdfQ2lKZWJzaExlaGRwZFpaQVpDU3hwUjM5ZDdCUF9Bc2hhblltNTJ3b0FIUzdJUncyTVFEcEc5ZVZqUTB5Zw?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdDQ0SVl2VWhGYjVhRjZCeXdHN3AtY1ZMLWZGNHV0ZXhHeDB5Zk1OWU9tLTR3UHMxS1lvbXFwMUw0RWRyc1NOOXo5QTVlWEdHYXZQMG1keXdaSXNuUE5weTNWNEJxaVRvNmRnVF9TT3BWRE3SAXRBVV95cUxOMHRRUUFINjk0NkVUWTRuVzlFMWdFenIxUll1M3M5LUoxbUpsZDEwc1VBb1FVWFIxNHhXRGlsc2ljMjdqcU5rakJoZXlIU2lGOHJNenQ2aUc3WklnR3BlSnVtQ19LX2RiUFJLSnVRdGdSU1JuRQ?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaVJjalg0cm91SmJka3NiSktvRXkwbTlUY2ZVbzdlMWRlWk9Va2R1VmxzekszLU95OEFUSXZNXzZ4Q2FHLUMyOXRvajQ4RmllTC1mWVpJQlMzUlA2N08tTkRIcm5IMGJjLUR3S3lpRWVFblVUYTRlMDA0R0JabVo5Z0dtR3dyVk1tY3ZuMTNIYVY?oc=5"
-      },
-      {
-        "name": "The McCreith Team: November 2026 Market Action",
-        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
-      },
-      {
-        "name": "Cano Real Estate: Portland Metro market report, November 2026",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "name": "Redfin: Portland housing market",
-        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
-      },
-      {
-        "name": "WRE News: Freddie Mac rates, Dec 17, 2026",
-        "url": "https://wrenews.com/freddie-mac-mortgage-rates-december-17-2026/"
+        "name": "Web search: Portland housing data",
+        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
       }
     ],
     "by": "local model",
     "items": [
+      {
+        "title": "Mortgage rates today, Dec. 21, 2026",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lZ01oN3QxVGxheTc1TDMtZXpqbVhaaFlHb29LZVV0X0pFVGZjVW94c1lad09hNXJiNURrTDN5Zkc4OHMxYzJ5bWtxbTJuRkRabkFVYjV5Sm1LODR0SVdXbFd0M0o4bUgtVWVnandhVQ?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Today’s home equity loan and HELOC rates, Dec. 21, 2026",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSdl8tTHF3c0E2TmxfcE1QVVFEV253UHdEdjBMdWMxajZleC13ZHJJWmdpdVdkNXhxSmt1aXVMVFg1bV9pb2FkcEdEZnpLT1Y4NWNxc0puWmpOTTN6dW9ESmtMUHJobjdE?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Mortgage Digest: Home sales stumble, fixed rates edge higher",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRjdfYzBJb2xHWUZVT3Z3bzBBVmx6cm5nblU0ajVhWlJYTzgzWldLNmcydnB3MGJ6b1c0SGZPRDdTeHBZSnFTZnNVQm1BWXhxZEJuWUd6bHM4cEhJS2U1Zzg5SDJMTm1Vem9ydHNVYi1jOVRNSmxDaDNDSFpNTjA0YUJlRVRkZXJtQnpYMTFWUWNlRkw5Y0hkTGJscDhYT3ladWZZejhXSHJXZw?oc=5",
+        "source": "Google News: mortgage rates"
+      },
       {
         "title": "Mortgage and refinance interest rates today, Sunday, December 20, 2026: Purchase and refinance rates mixed compared to last week",
         "date": "2026-12-20",
@@ -154,68 +140,43 @@
         "date": "2026-12-20",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
         "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "30-Year Fixed Mortgage Rates Fall to 7.15% Despite Fed Rate Hike",
-        "date": "2026-12-20",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwdzdvdlZ4cmJKU0JvQlZZXzVGXzgwbHAwSmtqZFhPRXA2MXdPODdkQ3dfTUpLV21RUzNCeEpNVTBOZHJFNmNWMmFiSHlTUXA5RHFFRkpvRGNaMmNyX0JiWTVEQXdyanpEallvVTVJV3lHa1BIREIzdTZfaw?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Why this outsider is pouring hundreds of millions into Portland as others walk away",
-        "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYlNyVnQ3ZGsxT1dsZXpVaEl3cmpJNzl6bkZMU2hJeVI3RjEwNTZJR0pGWk5WWTBlS3U2QlhKbU1jQi1UMzUxUGlTM2VwLU9lVTlHU1ZLQTNyVHVfWnhraEI2RXdzYkVnMGUyU0EwT0x4SHRJYUI0d2ZLVndZdGpKTVVPMHRjNUdIcmkzTDlYRTlVYXp3Yi1rVHUtQUMzRktnVmVGZVljTVFXZ3ZHVHZhRHNCS0x2ZjlWS2dxMHR3S20yMFY5Ny1xSWRsUXPSAeABQVVfeXFMTURXdE80VjNvWTN4Sl8tRU1KbmQyOTFVRlZFZDMyUDFvMDFvQk1KY2thQ2Fvb2dZUFY4OEpwaE94Z3dYLWJjcG9PRHFkZUJlYW1RRVYtbGl5TlpYN0lxY2Fhd2c4aGdYcGFqbDVWLUhXaVdFdC1NTEFvVjRmbk1vM2lWcExGSEpIM2VxajdLX1FoRHduRHd4R3FLdm85OVRqdmRla3F3RHd5OHVUTnp6SXFaWWxMb3VRTzRsNFlycEt6bzlxZERXZU1mczlMSk9xSzV3UVJMbzJaWkJScmNlRXU?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "The average US 30-year mortgage rate eased to 7.15%, the lowest level since mid-November",
-        "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQXk2ckNjV2NBakRvMmtWQTBzb3E2Z05GNVN1NTVuYTFJamY5ZHlmbVFpY3FzeGQ0QVphOWZrTXBqbmlpOWF6ZXBwdjEwZTl2WVA4ZWEzdzVCYmMtMEhYMC1XVFpuZGxOS1VfSWhxdldnOGVRbXZhSEhjOGRyM1pVc0ZFeWVLSFVtcUtPR3U0Zl9zOE42dDVuR2F6clhvTXVYOEJUanVKSWNjU2hDTjNicjVfVDE2X2tHVDREQlhodlJ4RjJPUkZVcWd0c1pVWElOMkNOUUF5aEZjeG9HNnNYWUNkaGJ1aDdWeGdwSFRaVllORXY2S1RyclNB?oc=5",
-        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Median sale price (Portland metro, November, RMLS)",
-        "value": "$525,000",
-        "change": "-1.9% vs a year ago",
-        "source": "The McCreith Team, summarizing RMLS Market Action",
-        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+        "label": "Median sale price (Portland metro, October)",
+        "value": "$545,000",
+        "change": "up 0.9% vs a year ago",
+        "source": "momentouspnw.com",
+        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
       },
       {
-        "label": "Months of inventory (Portland metro, November, RMLS)",
-        "value": "5.3 months",
-        "change": "up from 3.8 a year ago",
-        "source": "The McCreith Team, summarizing RMLS Market Action",
-        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+        "label": "Closed sales (Portland metro, October)",
+        "value": "1,622",
+        "change": "Down 21.5%",
+        "source": "hillshirerealtygroup.com",
+        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
       },
       {
-        "label": "Pending sales (Portland metro, November, RMLS)",
-        "value": "1,210",
-        "change": "-25.7% vs a year ago",
-        "source": "Cano Real Estate, summarizing RMLS Market Action",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+        "label": "Median sale price (Portland metro, December)",
+        "value": "$535,000",
+        "change": "flat from last month but up nearly 2% year-over-year",
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
       },
       {
-        "label": "Average total market time (Portland metro, November, RMLS)",
-        "value": "76 days",
-        "change": "+4 days vs a year ago",
-        "source": "Cano Real Estate, summarizing RMLS Market Action",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+        "label": "Days on market (Portland metro, December)",
+        "value": "81 days",
+        "change": null,
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
       },
       {
-        "label": "Median sale price (Portland city, 3 months to November, Redfin)",
-        "value": "$510,000",
-        "change": "-1.0% vs a year ago",
-        "source": "Redfin",
-        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
-      },
-      {
-        "label": "30-year fixed mortgage rate (U.S., Freddie Mac, Dec 17)",
-        "value": "7.15%",
-        "change": "down from 7.23% a week earlier; 6.21% a year ago",
-        "source": "WRE News, reporting Freddie Mac's weekly survey",
-        "url": "https://wrenews.com/freddie-mac-mortgage-rates-december-17-2026/"
+        "label": "Total market time (Portland metro, October)",
+        "value": "67 days",
+        "change": "Down from 69 days",
+        "source": "hillshirerealtygroup.com",
+        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
       }
     ]
   }

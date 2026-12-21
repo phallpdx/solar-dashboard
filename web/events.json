@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -30,24 +30,6 @@
         {
           "name": "Travel Portland",
           "url": "https://travelportland.com/event/806447"
-        }
-      ]
-    },
-    {
-      "title": "Christmas Ships Parade",
-      "date": "2026-12-03",
-      "ends": "2026-12-20",
-      "venue": "Willamette and Columbia rivers",
-      "kind": "Parade",
-      "why": "Lit boat fleets sail different stretches of both rivers on most evenings, drawing crowds to riverfront parks and restaurants; the route changes nightly, so check the schedule.",
-      "sources": [
-        {
-          "name": "Travel Oregon",
-          "url": "https://traveloregon.com/things-to-do/events/culture-heritage-events/christmas-ships-parade/"
-        },
-        {
-          "name": "Christmas Ships",
-          "url": "https://www.christmasships.org/parade-schedule"
         }
       ]
     },

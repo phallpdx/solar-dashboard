@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "restaurants": [
+    {
+      "name": "Galleria & Grotto",
+      "neighborhood": "Portland",
+      "cuisine": "Dining, drinks and nightlife",
+      "price": "",
+      "opened": "",
+      "summary": "A two-story destination for dining and nightlife.",
+      "reviews": [
+        {
+          "outlet": "Your Oregon News",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaTNMR1BzTnlpTGJNNnNfZ3EtRHlZZEU4c290OHNCVzFNcUhseTdHWFpOLTRjS1hLWEhmR0RpRGhkMWNVVjN2WTVWOFRvdmFMRk1zdWZ1dVVFLTJjV25BZ0Y3UmFFOF9LSlViUnlfR1dGd0ZKSVgyNEtwbndudGx3TllBZ2lYbTVOcFVwSDdmdGlHTnR0bkhxcW1iNk54R3c2aW85N1hGbktGM0pCNmlQNUJRYVBEVnlCakkxdUM2VVc2SmI5N3Ew?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Plot Twist Bakery & Cafe",
+      "neighborhood": "Northwest Portland",
+      "cuisine": "Bakery & Cafe",
+      "price": "",
+      "opened": "",
+      "summary": "A new bakery and cafe opening in Northwest Portland.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcm0tYUNFZWV2LWtmbHZ0LS1ubURvUnBJUEVGczZjTW5oUEZsbzJjV19EV18xLXhiWFJqR3BGNkpjQXN5cGdnYmZONEVvbmhmZVg1ZGREUGw4WF9DODM1OTVuQ3g4eVh4dGc0UnVHMTRhd3E4VHJBcHZkNE5FTzlxQlVwNmZaSFFjUFNRN09DRERIcEJ1VkVBYjdoazhQSUE?oc=5"
+        }
+      ]
+    },
     {
       "name": "Basement Pub",
       "neighborhood": "",
@@ -238,6 +272,13 @@
       "summary": "A deli cart moving to a brick and mortar location.",
       "reviews": [
         {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEtVMHlHVzE1YkZFNU9LMTFLNVZZbVY5eGRNNUpaYkVJbmF6RGJ6b1JyUjUwOGktcnc3bkUtaG5aT0lHNE5hUVJmRzNualRKdWd5X2dPODIxME9zeXJFdkhCd0tvRW5MWDUtbnpOUGVIbTg2NlRxRW5GUmR3Sy12LWIwbmxVeDgxUnVlVlhwemxrOXdTRmFZUGE3UUUyODJLMUJj?oc=5"
+        },
+        {
           "outlet": "The Oregonian food",
           "critic": "",
           "verdict": "",
@@ -386,40 +427,6 @@
           "verdict": "",
           "date": "2026-12-03",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSU5DcTlRbXVocWpxLUlBV3h3VnhiTUhTbkxQOE05UWxQRzZyaTl2M0lyd3pEYzFlR0hRaUpDcXE1eExNa3MzVU1MZjdMYjhpdnhrbl9nVHFCY1d0TFFfN2V2U1dwX0tSazFNeTA1ZXRXYjgzRXhUd3U1Zm5wZXpFOHBUX0N0aWlsYk5YelFOdWV3SEg2ZXdNTlZ6aw?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "A Comer",
-      "neighborhood": "Northwest Portland",
-      "cuisine": "Mexico City eats",
-      "price": "",
-      "opened": "",
-      "summary": "Food truck bringing Mexico City eats to Northwest Portland.",
-      "reviews": [
-        {
-          "outlet": "Portland Mercury",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYzUyVDVMWklOS0V3d2Z6Mk9LOEFjOGlpT1F2ek1EcWl1N0VVRTNxalNjdjZ2amtLMDN6WGhRSnJlSDA0bWc5eHZ1VWJ6Rm5GVWlPSkxZUG9nSzF5Sk9tYXRpTUZvRW96NnFmNmxVZ2hBcUZleG1jSVMtV21HYXNWZEhsSWQtM0FpMnZCUXJYcUdXeHVUTFlldXdMSTRYSVBrcTFOSC1famxLbUl4bnhWbkNMcG4xbWhucXRWTmJOdjBhUU9LbmpTR1cxaUlDc1R2d1NPN3ZKVHhoRGJWcjB2SHBIOFI?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Lucky Duck",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Come for the croissants or stay for the weekend.",
-      "reviews": [
-        {
-          "outlet": "Portland Mercury",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkJ2TVRBcHo4LUhBbEUtNjVVZDJZNkdlUExpWmdZQlRiRWJnQlZ1LXZxbWgxMXo3SFN1cDR2VVBwNEQzU0hUVHo5bXowT3JWQmpmblBMQ3VSX2tDaHhTT1Y4RnprU0o1RU5IRm1qYlFONlFhWGxlNGxwQUh6YUZzQ3V3Nm5wUFljWnE1cHR4aHBTdzFSVWZFTUVielBoT2xOWnE5UGMwbkhGeUYwYVE?oc=5"
         }
       ]
     }

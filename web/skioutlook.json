@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "season": {
-    "summary": "A strong-to-very strong El Niño is likely through March 2027 with over an 81% chance. The next update is scheduled for 2027-01-14. Stronger El Niño events increase the chances of experiencing typical impacts.",
+    "summary": "A strong-to-very strong El Niño is likely through January-March 2027. A very strong peak is expected within one or two months. The next update is scheduled for 2027-01-14. Stronger El Niños increase the chances of experiencing typical El Niño impacts.",
     "sources": [
       {
         "name": "NOAA CPC ENSO diagnostic discussion",
@@ -30,7 +30,7 @@
       "resort": "Mt. Hood Meadows",
       "date": null,
       "status": "Open",
-      "note": "Opened on Dec 12.",
+      "note": "Opened on 2026-12-12.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",
@@ -54,7 +54,7 @@
       "resort": "Timberline",
       "date": null,
       "status": "Open",
-      "note": "Opened on Dec 12.",
+      "note": "Opened on 2026-12-12.",
       "sources": [
         {
           "name": "OnTheSnow Oregon projected openings",

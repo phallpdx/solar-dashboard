@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "shows": [
-    {
-      "artist": "The Sam Harris Band Performing Charlie Brown Christmas, and more",
-      "kind": "Local",
-      "date": "2026-12-20",
-      "time": "8:00 pm",
-      "venue": "Jack London Revue",
-      "price": null,
-      "what": "A performance of Charlie Brown Christmas.",
-      "tickets": "https://www.ticketweb.com/event/the-sam-harris-band-performing-jack-london-revue-tickets/15058813?pl=jacklondon&REFID=clientsitewp",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.ticketweb.com/event/the-sam-harris-band-performing-jack-london-revue-tickets/15058813?pl=jacklondon&REFID=clientsitewp"
-        }
-      ]
-    },
-    {
-      "artist": "Mel Brown B3 Organ Group",
-      "kind": "Local",
-      "date": "2026-12-20",
-      "time": "05:30 PM",
-      "venue": "The 1905's",
-      "price": "$30",
-      "what": "An all-star band of Oregon Music Hall of Fame inductees.",
-      "tickets": "https://the1905.turntabletickets.com/",
-      "sources": [
-        {
-          "name": "The 1905 (Turntable Tickets)",
-          "url": "https://the1905.turntabletickets.com/"
-        }
-      ]
-    },
     {
       "artist": "Tony Glausi Quartet",
       "kind": "Local",
@@ -418,6 +386,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.jacklondonrevue.com/tm-event/quube-featuring-chad-wackerman-jimmy-haslip-alex-machacek-and-steve-hunt/"
+        }
+      ]
+    },
+    {
+      "artist": "Biamp Portland Jazz Festival",
+      "kind": "Festival",
+      "date": "2027-03-04",
+      "time": null,
+      "venue": "Venues across Portland",
+      "price": null,
+      "what": "Ten days of extraordinary music, artists, and performances.",
+      "tickets": "https://www.instagram.com/pdxjazz?hl=en",
+      "sources": [
+        {
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://www.instagram.com/pdxjazz?hl=en"
         }
       ]
     }

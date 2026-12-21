@@ -390,18 +390,70 @@
       ]
     },
     {
-      "artist": "Biamp Portland Jazz Festival",
+      "artist": "2027 Biamp Portland Jazz Festival (tickets on sale)",
       "kind": "Festival",
-      "date": "2027-03-04",
+      "date": "2027-03-05",
       "time": null,
       "venue": "Venues across Portland",
       "price": null,
-      "what": "Ten days of extraordinary music, artists, and performances.",
-      "tickets": "https://www.instagram.com/pdxjazz?hl=en",
+      "what": "Tickets are already on sale for 2027 festival shows from March 5 to 10, including Emmylou Harris at the Arlene Schnitzer Concert Hall on March 5 and a Wednesday night at Alberta Rose Theatre on March 10; PDX Jazz's own full schedule was not reachable for this update.",
+      "tickets": "https://www.axs.com/events/1662525/2027-biamp-portland-jazz-festival-emmylou-harris-tickets",
       "sources": [
         {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://www.instagram.com/pdxjazz?hl=en"
+          "name": "AXS: 2027 Biamp Portland Jazz Festival, Emmylou Harris",
+          "url": "https://www.axs.com/events/1662525/2027-biamp-portland-jazz-festival-emmylou-harris-tickets"
+        },
+        {
+          "name": "AXS: 2027 Biamp Portland Jazz Festival, Wednesday (Alberta Rose)",
+          "url": "https://www.axs.com/events/1668454/2027-biamp-portland-jazz-festival-wednesday-tickets"
+        }
+      ]
+    },
+    {
+      "artist": "Lila Downs",
+      "kind": "Latin",
+      "date": "2027-03-06",
+      "time": null,
+      "venue": "Roseland Theater",
+      "price": null,
+      "what": "Billed as part of the 2027 Biamp Portland Jazz Festival; reported by a ticket aggregator, not yet confirmed on a venue or PDX Jazz page.",
+      "tickets": "https://nightout.com/events/v/2027-biamp-portland-jazz-festival-lila-downs-roseland-theater-portland-2027-03-06/tickets",
+      "sources": [
+        {
+          "name": "Nightout: 2027 Biamp Portland Jazz Festival, Lila Downs",
+          "url": "https://nightout.com/events/v/2027-biamp-portland-jazz-festival-lila-downs-roseland-theater-portland-2027-03-06/tickets"
+        }
+      ]
+    },
+    {
+      "artist": "Stumptown Sirens Jazz Orchestra",
+      "kind": "Big band",
+      "date": "2027-03-08",
+      "time": "8:00 pm",
+      "venue": "McMenamins Mission Theater",
+      "price": "$46.45 ($40.79 PDX Jazz members)",
+      "what": "A Biamp Portland Jazz Festival show presented by PDX Jazz, listed on Etix as all ages.",
+      "tickets": "https://www.etix.com/ticket/p/79530367/biamp-portland-jazz-festival-presented-by-pdx-jazz-stumptown-sirens-jazz-orchestra-portland-mcmenamins-mission-theater",
+      "sources": [
+        {
+          "name": "Etix: Stumptown Sirens Jazz Orchestra",
+          "url": "https://www.etix.com/ticket/p/79530367/biamp-portland-jazz-festival-presented-by-pdx-jazz-stumptown-sirens-jazz-orchestra-portland-mcmenamins-mission-theater"
+        }
+      ]
+    },
+    {
+      "artist": "Preservation Hall Jazz Band",
+      "kind": "Festival",
+      "date": "2027-03-09",
+      "time": "8:00 pm",
+      "venue": "Revolution Hall",
+      "price": null,
+      "what": "Listed as a 2027 Biamp Portland Jazz Festival show; reported by a resale ticket site, not yet confirmed on the venue's page.",
+      "tickets": "https://seatgeek.com/preservation-hall-jazz-band-tickets/portland-oregon-revolution-hall-portland-2027-03-09-8-pm/music-festival/18819852",
+      "sources": [
+        {
+          "name": "SeatGeek: Preservation Hall Jazz Band, Revolution Hall",
+          "url": "https://seatgeek.com/preservation-hall-jazz-band-tickets/portland-oregon-revolution-hall-portland-2027-03-09-8-pm/music-festival/18819852"
         }
       ]
     }

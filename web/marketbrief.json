@@ -1,33 +1,48 @@
 {
   "updated": "2026-12-21",
-  "updated_at": "2026-12-21T10:24:22Z",
+  "updated_at": "2026-12-21T12:24:11Z",
   "analysis": {
-    "headline": "Major indices rose to kick off a shortened Christmas trading week.",
-    "summary": "Stocks climbed across the S&P 500, Dow, and Nasdaq. Treasury yields rose to 4.98%. Oil fell despite yearly gains. Gold and Bitcoin both declined.",
+    "headline": "Stocks rose as investors weighed AI and inflation risks.",
+    "summary": "Stocks gained amid improved AI sentiment. Bonds saw yields rise on a hawkish Fed outlook. Gold slipped ahead of US inflation data. Bitcoin and gold both declined.",
     "sources": [
+      {
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
+      },
+      {
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5"
+      },
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNnlGWGt4RlFXellfZkNFcDJsTTRaMXFwaEJDaHhzU01vb29laWRGZDBicHprMnBVb2RGS1FZVWZxajZsbXpmMXByTllteXY3VmxhN1M1RXVpVHMyeUVseG5qM0RveDVqUS1PVFpGRHdTU1lOamYyaTRxbklmSnlTajBKQkpVRkEzYUpjbWlfUEl0OUVVaHd5Vy1fT0pMcmJVMVVCbXp4a1hBYjNUTTk4T210VURWNVRpNUQ4WEYzb2FnRV9JYVZRTmtleEh0U0JKRjNKek5wcTQwUHJZYThGalBNWVI?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzQ0NG1raE9IZjQtZkRYa3ZBdUpfSmtEX3phbHVqeVJnV1pKZDI2WXEtZ3NrSWM3ZWg5bjJNYTZKUEZFVGtabGdTQjczeFZuY2hxQ0tkZ0NXRFhZa0VMTU9aNWlNVkxoZWl3NGVyZHZCN2tkOThVbUJOOGpFUkVVY25zak04OUlPdlhkelhvUnJzQ2JIZkVITE1sTE9WVnJ1SWowQ3FobVJSZGVY?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-18",
     "drivers": [
-      "Shortened Christmas trading week"
+      "AI sentiment",
+      "Inflation risks and Fed outlook"
     ],
-    "watch": []
+    "watch": [
+      "US CPI data"
+    ]
   },
   "helium": {
     "headline": "North American Helium opened Canada's largest purification facility and started production.",
-    "summary": "The Stewart Valley plant began producing 73 million cubic feet annually on 2026-09-20. The company raised over $5.5 million through its SWFF. A planned $100 million liquefaction facility is expected in Swift Current. Global supply concerns grow due to delays in Qatar expansions.",
+    "summary": "The Stewart Valley plant began producing 73 million cubic feet annually on 2026-09-20. The company raised over $5.5 million through SWFF. A $100 million liquefaction facility is planned for Swift Current. Global supply concerns grow due to Qatar expansion delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWFNN09zMzdJSWZ3aFpGSkdyeEktb1VLLTZwY0FBMVAtaE45dHR4M0I3Y0dzVWptV2FoMHZqNWoxTzBIREkzemtBS1EwRV9kOTdPZTJEUVIzdEF1dzU0UldMOE54bnhWeEs4bHZIN0kyUmlPQkRQR2hNcG15ZVYyRTFrOF9VTUhjSVRWcHV4UlFDZ1lYamYwNHhzZWVsYjdLRVE2ZFBub0dWTmdMUjJlRGdEdWhDY0M1bzVieS0xTk8?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ6X1FtMk5hQUhKRi1BLXdvWHNJNHJzMnVITEZSa0M2bG1ocktLRnBCVW90a0V1aUpiRGdUU2NNZ2RYdGNYZFdVaHY3QWxfRzMzY1lJQTdYU18wVlMwTllXcldQUHhNZEpfTmc5OEJZcXhnSVhRXzYzUHNVMXc1SWQ3ek9ub2Z2bG51cHdWNFJSRjNsaEZ6bVVUakR6OHdPd1Jfb0dvR2JidWMtbzFXZmZQVUg5YWhMNTBieUJNdlBLR01EWTc5cVpCRGM2cF90R1E?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -36,6 +51,10 @@
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXIzSDl3clVoQldJOElfREVSQXpqMEZsZDVaREVzd3dOVE5hVFhUTzhFb3hKdnhxd0E3c1k0WjV2blhEbjc0djNQS2xaMmxoUW5ON1E1ZVJRSzhIaHE5TUZOaDAyQnVuTWthaG5mcFY2eFBhLUxXZFd0VmJtX1I4VlByMGlLTFY4cFpCWUg5VzhGdEh5LW5NUlctcW1mcEtl?oc=5"
+      },
+      {
+        "name": "Google News: helium market",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5"
       },
       {
         "name": "Web search: North American Helium",
@@ -102,7 +121,19 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Housing Week Ahead: Spotlight on Steamboat Springs, New-Home Sales, and Mortgage Rates",
+        "title": "Mortgage Rates Today: December 21, 2026 – Rates Climb",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9heE9jOUtnUmtRYWlsYms4WnNDM2ktNlk0d0x6eUg3QjhXRU1ycXB5OWV3M0VZTE1YY2ZYRm5OTmprbVBwVHgtaHVicUlGTW9HeU1iM0c2by1oZjEtYzd3cDBLci1WeW40bWUyd0RJcW9nZUU?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Mortgage Refinance Rates Today: December 21, 2026 – Rates Move Upward",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0l4QXRxUmtWS0x1RDZRZVBSUGVWc3FqU0xKM2ZybENJbE0xbF9hUTMxUXNsUWFadlRQN0NaUllsdmI2SUJadFZocWhhRllxOXFFU3VNdGJtdnBKcEdkRnJPaktNMy1RZ2UyT3Q2ZkNsLUtXMVVRaVdkZTlmWTNuVnpLQmRWREFZbTBRaEt3?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Housing Week Ahead: Steamboat Springs, New-Home Sales, Mortgage Rates",
         "date": "2026-12-21",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2V0MXRpRFBMZUE1TlEtT1FGV2E0bXBMbjlvVVEyMFNDbWdkUHhnV2NRRnZwem9YN3VyYkVyV2VhODFyWGdZNmxUZFRYdXF2Yi1qdnR2cEFMSlBhWFpxOEVDSnllMmdDZFFMNllkdTZhQm5MNUZ3SWlMTk8za1piUnRXZVI?oc=5",
         "source": "Google News: mortgage rates"
@@ -112,25 +143,13 @@
         "date": "2026-12-21",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TeDBpTmtzZ3hWQkJKVTNVNW1hcXN5cE5VMDU0YlBsQkgyem5VN09zckpTTlJleHhWRUktYXNPTnVBS2JzMkZRQ283MkpNRUM4ZVlzZ0E4cE1aTkxGM3FQMC1GSHhIbGh0WlBQSm54NHpNR2Zj?oc=5",
         "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Current ARM mortgage rates report for Dec. 21, 2026",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqUVNVQ1NxYUZHS09XTXkyMXFkMHdjS1owYThEcWxxV2laSkc0VDhYaG0xOGdzelgyRFQ2VExqLVY4SXUtX0NpWjhtbTREOWpqMTNUMDh2ZUdBalZjcDhIaXJNTk5XaFdLbUhLS25JNW1zdUk?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s home equity loan and HELOC rates, Dec. 21, 2026",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSdl8tTHF3c0E2TmxfcE1QVVFEV253UHdEdjBMdWMxajZleC13ZHJJWmdpdVdkNXhxSmt1aXVMVFg1bV9pb2FkcEdEZnpLT1Y4NWNxc0puWmpOTTN6dW9ESmtMUHJobjdE?oc=5",
-        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
         "label": "Median sale price (Portland metro, October)",
         "value": "$545,000",
-        "change": "up 0.9% vs a year ago",
+        "change": "+0.9% vs a year earlier",
         "source": "momentouspnw.com",
         "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
       },
@@ -142,25 +161,18 @@
         "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
       },
       {
-        "label": "Median sale price (Portland metro, December)",
-        "value": "$535,000",
-        "change": "flat from last month but up nearly 2% year-over-year",
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
-      },
-      {
-        "label": "Days on market (Portland metro, December)",
-        "value": "81 days",
-        "change": null,
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
-      },
-      {
         "label": "Total market time (Portland metro, October)",
         "value": "67 days",
         "change": "Down from 69 days",
         "source": "hillshirerealtygroup.com",
         "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
+      },
+      {
+        "label": "30-year mortgage rates (Portland metro, October)",
+        "value": "about 7.3%",
+        "change": null,
+        "source": "momentouspnw.com",
+        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
       }
     ]
   }

@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-21",
-  "updated_at": "2026-12-21T10:19:50Z",
+  "updated_at": "2026-12-21T12:19:34Z",
   "teams": {
     "blazers": {
       "mood": "Cautiously optimistic",
-      "pulse": "Fans are energized by recent clutch wins and national TV exposure. However, Jrue Holiday's shoulder injury remains a concern.",
+      "pulse": "Fans are energized by clutch wins and national TV exposure. However, Jrue Holiday's shoulder inflammation is a concern.",
       "storylines": [
         "Won 119-108 against Hornets in overtime",
         "#2Jrue Holiday is questionable with left shoulder inflammation",
-        "#3Potential buyers at the trade deadline",
-        "#4Matchup vs Magic on Jan 12 on NBC"
+        "#3Blazers may be buyers at trade deadline",
+        "#4Jan 12 game vs Magic on NBC"
       ],
       "sources": [
         {
@@ -42,7 +42,7 @@
       "mood": "optimistic academy focus",
       "pulse": "Fans are celebrating youth development and contract extensions. There is also reflection on club legends.",
       "storylines": [
-        "James Pantemis signed through 2029-12-31",
+        "James Pantemis signed through 2029-30 season",
         "Timbers2 lost in playoffs to Ventura County FC",
         "Eric Izoita signed first-team contract",
         "Preseason starts February 2027"
@@ -67,12 +67,13 @@
       ]
     },
     "f1": {
-      "mood": "celebratory and turbulent",
-      "pulse": "Fans celebrate Kimi Antonelli's historic title win as youngest champion. Ferrari instability causes concern following leadership departures.",
+      "mood": "Exhilarated and celebratory",
+      "pulse": "Fans are celebrating Kimi Antonelli's historic championship win. There is shock surrounding Fred Vasseur's sudden Ferrari resignation.",
       "storylines": [
-        "Kimi Antonelli became the youngest F1 World Champion in 2026.",
+        "Kimi Antonelli became F1's youngest World Champion at age 20.",
         "Fred Vasseur resigned as Ferrari Team Principal.",
-        "Matteo Togninalli left Ferrari after Vasseur's exit."
+        "Antonelli celebrated his title with a homecoming in Imola.",
+        "Pete Bonnington added another driver's title to his record."
       ],
       "sources": [
         {
@@ -98,10 +99,10 @@
       ]
     },
     "ducks": {
-      "mood": "mixed and expectant",
-      "pulse": "Fans are analyzing defensive metrics before the Houston matchup. Women's basketball fans feel disappointed after a loss to Montana State.",
+      "mood": "Mixed and expectant",
+      "pulse": "Football fans are analyzing defensive metrics ahead of their Houston matchup. Women's basketball fans feel disappointed after a loss to Montana State.",
       "storylines": [
-        "Defensive review ahead of San Antonio matchup against Houston",
+        "Football faces Houston in San Antonio",
         "Zero Ducks projected as 1st-rounders in ESPN mock draft",
         "Women's basketball lost to Montana State 54-49"
       ],
@@ -134,12 +135,10 @@
     },
     "niners": {
       "mood": "Optimistic and dominant",
-      "pulse": "Fans are celebrating an increased lead for the No. 1 seed. The team continues winning despite kicking issues.",
+      "pulse": "Fans are celebrating an increased lead for the No. 1 seed after beating the Chargers. They feel secure despite ongoing kicking issues.",
       "storylines": [
         "Increased lead for NFC No. 1 seed",
-        "Beat Los Angeles Chargers 31-21",
-        "Ongoing kicker instability with Eddy Piñeiro",
-        "Mike Evans dealing with Achilles tendinitis"
+        "Beat Los Angeles Chargers 31-21"
       ],
       "sources": [
         {

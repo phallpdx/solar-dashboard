@@ -2,6 +2,40 @@
   "updated": "2026-12-21",
   "restaurants": [
     {
+      "name": "Fresh Love Salad",
+      "neighborhood": "",
+      "cuisine": "Salad",
+      "price": "",
+      "opened": "",
+      "summary": "New salad establishment opening.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSG5LczRhWGR6dTJaeDhPZ3hPemFIeUxvZWQzSU1yVUtLQTBCU290dmN4bUk2QlJ2VW52NlJUbEg1LVBHVHpEWHBDTnZCeXlKd080Rk96ZHJhMlQ0X0pyVktRdVVhODFQaU5xRzF0QTR6Z3RQQXJ3VERYZndWZXlKNEJYVk94LUdsdm9UQnRjNUkzZDhuakdPa1BoU3A0Wlplc1ZxSlNYWkg?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Lucky Duck",
+      "neighborhood": "",
+      "cuisine": "Croissants",
+      "price": "",
+      "opened": "",
+      "summary": "A place to enjoy croissants and weekend dining.",
+      "reviews": [
+        {
+          "outlet": "Portland Mercury",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-15",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkJ2TVRBcHo4LUhBbEUtNjVVZDJZNkdlUExpWmdZQlRiRWJnQlZ1LXZxbWgxMXo3SFN1cDR2VVBwNEQzU0hUVHo5bXowT3JWQmpmblBMQ3VSX2tDaHhTT1Y4RnprU0o1RU5IRm1qYlFONlFhWGxlNGxwQUh6YUZzQ3V3Nm5wUFljWnE1cHR4aHBTdzFSVWZFTUVielBoT2xOWnE5UGMwbkhGeUYwYVE?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Galleria & Grotto",
       "neighborhood": "Portland",
       "cuisine": "Dining, drinks and nightlife",
@@ -393,47 +427,6 @@
           "verdict": "Will Take Over January 1st",
           "date": "2026-12-16",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPenZ4QW0zd0doeXNod2VnNU1JQUIwYVVzZXpmWi14Q2M1OC1RbmlRT1VwY0l5TTNrYkxYTzNwcEVNdS14SzVMTkZUUzJyUDJVMV9IdFotUGduTndLellLQ3hJVjJMcVoxVk5HUDZTZmppaXhxMWhZTnBGdXowQXh0OUpra01PTW9ucGJrVExtUEswYzZTajd1djRaeDFFTUxYa211TnhR?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "pFriem Family Brewers",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "New Portland bar and carts.",
-      "reviews": [
-        {
-          "outlet": "beervanablog.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPenZ4QW0zd0doeXNod2VnNU1JQUIwYVVzZXpmWi14Q2M1OC1RbmlRT1VwY0l5TTNrYkxYTzNwcEVNdS14SzVMTkZUUzJyUDJVMV9IdFotUGduTndLellLQ3hJVjJMcVoxVk5HUDZTZmppaXhxMWhZTnBGdXowQXh0OUpra01PTW9ucGJrVExtUEswYzZTajd1djRaeDFFTUxYa211TnhR?oc=5"
-        },
-        {
-          "outlet": "newschoolbeer.com",
-          "critic": "",
-          "verdict": "officially announces new bar and carts",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1FFbEx1UjNoMUE1OGJRSk5SbFo5NEJNZEFQOXJsN0JJTE5ESFNmeFBxUms2QUdSd3N0OXpadDlFYTl1UlA3YWp4V3JvbzJ6YkJjNC1BVnI3bURsOGw4QVQ3bzcwc0VpUWtFV0lVcS05MnhxeDM5YzRmNE1WR1NkMjJNX0lxanBRMG5QUHJyWHNwWmRHYnkyRThnanc4U2g3d25XVVprcw?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Kizza Me",
-      "neighborhood": "Southeast Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Plans a listening room in Southeast Portland.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-03",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSU5DcTlRbXVocWpxLUlBV3h3VnhiTUhTbkxQOE05UWxQRzZyaTl2M0lyd3pEYzFlR0hRaUpDcXE1eExNa3MzVU1MZjdMYjhpdnhrbl9nVHFCY1d0TFFfN2V2U1dwX0tSazFNeTA1ZXRXYjgzRXhUd3U1Zm5wZXpFOHBUX0N0aWlsYk5YelFOdWV3SEg2ZXdNTlZ6aw?oc=5"
         }
       ]
     }

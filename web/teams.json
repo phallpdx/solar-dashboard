@@ -1,170 +1,88 @@
 {
   "updated": "2026-12-21",
-  "updated_at": "2026-12-21T12:19:34Z",
+  "updated_at": "2026-12-21T13:10:38Z",
   "teams": {
     "blazers": {
-      "mood": "Cautiously optimistic",
-      "pulse": "Fans are energized by clutch wins and national TV exposure. However, Jrue Holiday's shoulder inflammation is a concern.",
+      "mood": "Fired up",
+      "pulse": "Two straight road wins have snapped the four-game skid, capped by Saturday's 119-108 overtime comeback in Charlotte. Portland is 17-11, but the Damian Lillard calf saga is still hanging over everything.",
       "storylines": [
-        "Won 119-108 against Hornets in overtime",
-        "#2Jrue Holiday is questionable with left shoulder inflammation",
-        "#3Blazers may be buyers at trade deadline",
-        "#4Jan 12 game vs Magic on NBC"
+        "Beat the Hornets 119-108 in OT on Dec 19: Ja Morant had a season-high 31, Toumani Camara hit the tying three with 3.3 seconds left and scored 8 in OT",
+        "Jrue Holiday back from a left shoulder strain after missing five games (9 pts, 9 reb, 6 ast)",
+        "Lillard says he doesn't have a blood clot, but he's still sidelined waiting on the NBA's Fitness to Play Panel to clear him",
+        "Win at Indiana 108-100 on Dec 17 ended the four-game losing streak"
       ],
       "sources": [
-        {
-          "name": "ABC News (AP)",
-          "url": "https://abcnews.com/Sports/wireStory/trail-blazers-beat-pacers-108-100-end-4-139026473"
-        },
-        {
-          "name": "TalkBasket",
-          "url": "https://www.talkbasket.net/234858-trail-blazers-beat-pacers-as-ja-morant-posts-21-points-13-assists"
-        },
-        {
-          "name": "NBA.com",
-          "url": "https://www.nba.com/news/nuggets-center-nikola-jokic-and-trail-blazers-guard-ja-morant-fined"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot"
-        },
-        {
-          "name": "KGW",
-          "url": "https://www.kgw.com/article/sports/nba/blazers/damian-lillard-blood-clot-nba-medical-clearance-trail-blazers/283-509a7595-3ee0-4d8f-a9bc-993c5f599fe6"
-        }
+        {"name": "Blazer's Edge", "url": "https://www.blazersedge.com/trail-blazers-analysis/120008/portland-trail-blazers-charlotte-hornets-final-score-stats-ja-morant-toumani-camara"},
+        {"name": "ABC News (AP)", "url": "https://abcnews.com/Sports/wireStory/toumani-camaras-points-ot-trail-blazers-end-hornets-139067929"},
+        {"name": "VAVEL (Pacers win)", "url": "https://www.vavel.com/en-us/nba/2026/12/17/1284185-trail-blazers-vs-pacers-live-score-updates-stats-and-nba-regular-season-play-by-play.html"},
+        {"name": "KGW", "url": "https://www.kgw.com/article/sports/nba/blazers/damian-lillard-blood-clot-nba-medical-clearance-trail-blazers/283-509a7595-3ee0-4d8f-a9bc-993c5f599fe6"},
+        {"name": "NBC Sports", "url": "https://www.nbcsports.com/nba/news/damian-lillard-says-he-does-not-have-blood-clot-in-calf-refuting-earlier-report"}
       ]
     },
     "timbers": {
-      "mood": "optimistic academy focus",
-      "pulse": "Fans are celebrating youth development and contract extensions. There is also reflection on club legends.",
+      "mood": "Quietly content",
+      "pulse": "It's the offseason, so the talk is roster moves. Fans got good news with James Pantemis locked up long term, and a fond farewell for Zac McGraw. Meanwhile, rival Vancouver just won MLS Cup.",
       "storylines": [
-        "James Pantemis signed through 2029-30 season",
-        "Timbers2 lost in playoffs to Ventura County FC",
-        "Eric Izoita signed first-team contract",
-        "Preseason starts February 2027"
+        "GK James Pantemis re-signed through 2029-30 after playing every regular-season minute and making 138 saves",
+        "Center back Zac McGraw retired at 29 after seven seasons, citing back problems",
+        "Vancouver Whitecaps are the new MLS Cup champions",
+        "Next up is the short 2027 MLS Sprint Season"
       ],
       "sources": [
-        {
-          "name": "Stumptown Footy",
-          "url": "https://stumptown-footy.ghost.io/report-portland-timbers-and-james-pantemis-agree-to-multi-year-contract-extension/"
-        },
-        {
-          "name": "Waking The Red",
-          "url": "https://wakingthered.com/2026/12/12/27865/canada-goalkeeper-james-pantemis-finalizing-long-term-contract-extension-with-portland-timbers-bogert/"
-        },
-        {
-          "name": "Waking The Red",
-          "url": "https://wakingthered.com/2026/12/13/27875/portland-timbers-canadian-defender-zac-mcgraw-retires/"
-        },
-        {
-          "name": "BVM Sports",
-          "url": "https://bvmsports.com/2026/12/13/zac-mcgraw-retires-at-29-after-seven-seasons-with-portland-timbers/"
-        }
+        {"name": "MLSsoccer.com", "url": "https://www.mlssoccer.com/news/portland-timbers-re-sign-goalkeeper-james-pantemis"},
+        {"name": "KATU", "url": "https://katu.com/sports/timbers/timbers-goalkeeper-set-to-return-ahead-of-2027-sprint-season-on-new-multi-year-contract-james-pantemis-mls-season"},
+        {"name": "Waking The Red", "url": "https://wakingthered.com/2026/12/13/27875/portland-timbers-canadian-defender-zac-mcgraw-retires/"},
+        {"name": "Waking The Red", "url": "https://wakingthered.com/2026/12/19/27949/ralph-prisos-vancouver-whitecaps-join-toronto-fc-as-canadian-mls-cup-champions"}
       ]
     },
     "f1": {
-      "mood": "Exhilarated and celebratory",
-      "pulse": "Fans are celebrating Kimi Antonelli's historic championship win. There is shock surrounding Fred Vasseur's sudden Ferrari resignation.",
+      "mood": "Celebratory",
+      "pulse": "The season is over and it's still Kimi Antonelli's moment: the youngest champion ever, and Italy's first since Ascari in 1953. The other big talk is Ferrari, where Fred Vasseur abruptly walked away.",
       "storylines": [
-        "Kimi Antonelli became F1's youngest World Champion at age 20.",
-        "Fred Vasseur resigned as Ferrari Team Principal.",
-        "Antonelli celebrated his title with a homecoming in Imola.",
-        "Pete Bonnington added another driver's title to his record."
+        "About 20,000 fans packed Imola on Dec 19 to celebrate Antonelli's title, with burnouts in a Mercedes",
+        "Vasseur resigned as Ferrari team principal on Dec 14, citing personal reasons; CEO Benedetto Vigna is in charge for now",
+        "Ferrari says it will name a new boss before the 2027 season. Christian Horner and Antonello Coletta are names in the press, not confirmed candidates",
+        "Antonelli won 10 races and wrapped up the title in Mexico City"
       ],
       "sources": [
-        {
-          "name": "RACER",
-          "url": "https://racer.com/2026/12/14/vasseur-resigns-as-ferrari-team-principal-with-immediate-effect-for-personal-reasons"
-        },
-        {
-          "name": "Formula1.com",
-          "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw"
-        },
-        {
-          "name": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied"
-        },
-        {
-          "name": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala"
-        },
-        {
-          "name": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/13/kimi-antonelli-f1-awards/"
-        }
+        {"name": "Motorsport Week", "url": "https://www.motorsportweek.com/2026/12/19/kimi-antonelli-italy-homecoming-celebrations/"},
+        {"name": "Auto Action", "url": "https://autoaction.com.au/2026/12/21/kimi-antonelli-f1-championship-imola-celebration"},
+        {"name": "Ferrari", "url": "https://www.ferrari.com/en-EN/formula1/articles/2026-vasseur-press-release"},
+        {"name": "RaceFans", "url": "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/"},
+        {"name": "Sky Sports", "url": "https://www.skysports.com/f1/news/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal"}
       ]
     },
     "ducks": {
-      "mood": "Mixed and expectant",
-      "pulse": "Football fans are analyzing defensive metrics ahead of their Houston matchup. Women's basketball fans feel disappointed after a loss to Montana State.",
+      "mood": "Excited",
+      "pulse": "Dante Moore deciding to come back for 2027 and reunite with new OC Chip Kelly has fans buzzing about next year. For now, it's No. 17 Oregon (8-4) against No. 18 Houston with no star opt-outs.",
       "storylines": [
-        "Football faces Houston in San Antonio",
-        "Zero Ducks projected as 1st-rounders in ESPN mock draft",
-        "Women's basketball lost to Montana State 54-49"
+        "Next game: Alamo Bowl vs Houston, Tuesday Dec 29, 6:00 PM PT on ESPN (Alamodome, San Antonio)",
+        "Dylan Raiola starts at QB; Moore isn't cleared from his concussion",
+        "Draft-eligible Jamari Johnson, Matayo Uiagalelei and Bear Alexander all say they'll play",
+        "Moore is returning for 2027 under Chip Kelly, his old UCLA coach"
       ],
       "sources": [
-        {
-          "name": "GoDucks",
-          "url": "https://goducks.com/news/2026/12/6/football-ducks-to-face-houston-in-valero-alamo-bowl"
-        },
-        {
-          "name": "Oregon Football (X)",
-          "url": "https://x.com/oregonfootball/status/2129655477881668049"
-        },
-        {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/oregon-fans-react-dante-moores-005539989.html"
-        },
-        {
-          "name": "SI (Ducks)",
-          "url": "https://www.si.com/college/oregon/football/oregon-ducks-dan-lanning-candid-reaction-dante-moore-return"
-        },
-        {
-          "name": "GoDucks",
-          "url": "https://goducks.com/news/2026/12/4/football-chip-kelly-returns-to-oregon-as-offensive-coordinator"
-        },
-        {
-          "name": "On3",
-          "url": "https://www.on3.com/teams/oregon-ducks/news/oregons-draft-eligible-trio-suiting-up-for-alamo-bowl-weve-never-backed-down-from-a-fight/"
-        }
+        {"name": "GoDucks", "url": "https://goducks.com/news/2026/12/6/football-ducks-to-face-houston-in-valero-alamo-bowl"},
+        {"name": "Valero Alamo Bowl", "url": "https://www.alamobowl.com/18-houston-to-face-17-oregon-in-2026-valero-alamo-bowl/"},
+        {"name": "ESPN", "url": "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season"},
+        {"name": "KLCC", "url": "https://www.klcc.org/news-briefs/2026-12-15/dante-moore-returns-oregon-ducks-2027-season-nfl-draft"},
+        {"name": "FishDuck", "url": "https://fishduck.com/2026/12/jamari-johnson-and-bear-alexander-will-play-in-the-alamo-bowl-leaving-oregon-without-star-opt-outs/"}
       ]
     },
     "niners": {
-      "mood": "Optimistic and dominant",
-      "pulse": "Fans are celebrating an increased lead for the No. 1 seed after beating the Chargers. They feel secure despite ongoing kicking issues.",
+      "mood": "Confident, a little nervous",
+      "pulse": "The 49ers are 13-1 after a 31-21 Thursday night win over the Chargers, their seventh straight. Mike Evans hurting his other Achilles and shaky kicking are keeping fans from fully relaxing.",
       "storylines": [
-        "Increased lead for NFC No. 1 seed",
-        "Beat Los Angeles Chargers 31-21"
+        "Next game: at Kansas City, Sunday Dec 27, 1:25 PM PT on CBS",
+        "Beat the Chargers 31-21 on Dec 17; Brock Purdy threw three TDs",
+        "Mike Evans left with a left Achilles injury and could miss a couple of weeks; he'll be evaluated before the Chiefs game",
+        "Kicker Pineiro has missed four field goals and an extra point in his last four games"
       ],
       "sources": [
-        {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-49ers-roll-043157566.html"
-        },
-        {
-          "name": "49ers.com",
-          "url": "https://49ers.com/news/49ers-extend-winning-streak-to-seven-on-thursday-night-football-takeaways-from-sfvslac"
-        },
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/"
-        },
-        {
-          "name": "49ers Webzone",
-          "url": "https://www.49erswebzone.com/articles/206319-shanahan-shares-samuel-updates-chargers/"
-        },
-        {
-          "name": "Paramount+",
-          "url": "https://www.paramountplus.com/sneak-peak/how-to-watch-49ers-games-live-nfl-schedule/"
-        },
-        {
-          "name": "CBS San Francisco",
-          "url": "https://www.cbsnews.com/sanfrancisco/news/the-49ers-clinch-the-nfc-west-with-a-27-12-victory-over-the-rams/"
-        }
+        {"name": "Sportscasting", "url": "https://www.sportscasting.com/news/49ers-beat-chargers-31-21-mike-evans-other-achilles-injury"},
+        {"name": "ClutchPoints", "url": "https://clutchpoints.com/nfl/san-francisco-49ers/49ers-news-kyle-shanahan-important-mike-evans-injury-update-chargers-game"},
+        {"name": "CBS Sports", "url": "https://www.cbssports.com/nfl/teams/SF/san-francisco-49ers/"},
+        {"name": "CableTV.com schedule", "url": "https://www.cabletv.com/nfl/san-francisco-49ers/schedule"}
       ]
     }
   }

@@ -1,17 +1,21 @@
 {
   "updated": "2026-12-22",
-  "updated_at": "2026-12-22T08:29:50Z",
+  "updated_at": "2026-12-22T10:20:38Z",
   "analysis": {
-    "headline": "Stocks rose as investors weighed AI and inflation risks.",
-    "summary": "Stocks gained amid improved AI sentiment. Bonds saw yields rise on a hawkish Fed outlook. Gold slipped ahead of US inflation data. Bitcoin and gold both declined.",
+    "headline": "Major indices rose on solid fundamentals and seasonal hope.",
+    "summary": "Stocks climbed as the S&P 500 and Nasdaq extended winning streaks. Treasury yields tested 5%. Oil prices increased significantly this year. Gold fell sharply, while Bitcoin saw a major yearly decline.",
     "sources": [
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmdGUVkzTHNXRE53dHZtMlhKOERxemFwdG43OFJpeDFtZVF4emdFckdkUWJidUhvTXl4elNpZ3JtY0dqWUM2QVJGT3Y0OXdjUHdmb1lnaGUxbFJjcW5NZVUwRDVlRV9EeFhRUTd0ang5S1RmM2FOcTZlczBaMmN5OWpjU0ZJRTZpSXQtQ3BmUy1vdkstNmFaRnRjU3Q4dXlrSHZzbUFQZk5qT184bkVqc2hobw?oc=5"
       },
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWTRwdzV6dG1uaDFhRTdZVG50VHNNZmFCVTN6anZVQjlPZnlSWktKQjhXYWdIcnNScEk2RXY5VFFma01MdnZndnlac0NWeE1FWWxYRkZ4a2lpclBTZWdzQzVMM1NhOWlwUzRheG11MUE5TUhGVHlUeXFWdXVlVk9oYVVoOXd6MW5XaE1KWXRoRXlRT3hyaEpfUzdZUm41QmVYd05TNVRENVhkV2Z4cnZKcVVDMWhyb2NZM3JNME5BVTNpZC15ajlRV3QyMXhxQ2hUSTZJX0JUT1JmQnc4THhaUmNIdEl1dlk4S040b2hpQ0w2M3FsWmQ5UTFVZWRzc2RsdFRhSEw2TUFuMzBpY3Y3U3JPeUl6MGM?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRzdYQW9qSzBiVnk2N0ltdDExaWxHWFktS2s2RnE0MEhaTEp4QlpFR1p4VE9wMzJjN3c0S0RQTk5oMVFWOGpqMW5STllCODlrQ3VhVUhvMl96dk56eFlYUkFmR1pGS1pNdzdRNnZMOW5uRHRjdG1LYmh2LTBCVU04TmcycDhlX3JZOHMwZ2tHTGlHZHg4V281QmRGWFJhaEhGbmZtMFZFQWhuYnc1UldwTi1xTFdmQVBsWXdCei1kUG9uakhtc0JfR2p1Y3hiMlFaOGRhcFNPb25wN2Yy?oc=5"
       },
       {
         "name": "Google News: stock market",
@@ -19,22 +23,15 @@
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNnlGWGt4RlFXellfZkNFcDJsTTRaMXFwaEJDaHhzU01vb29laWRGZDBicHprMnBVb2RGS1FZVWZxajZsbXpmMXByTllteXY3VmxhN1M1RXVpVHMyeUVseG5qM0RveDVqUS1PVFpGRHdTU1lOamYyaTRxbklmSnlTajBKQkpVRkEzYUpjbWlfUEl0OUVVaHd5Vy1fT0pMcmJVMVVCbXp4a1hBYjNUTTk4T210VURWNVRpNUQ4WEYzb2FnRV9JYVZRTmtleEh0U0JKRjNKek5wcTQwUHJZYThGalBNWVI?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzQ0NG1raE9IZjQtZkRYa3ZBdUpfSmtEX3phbHVqeVJnV1pKZDI2WXEtZ3NrSWM3ZWg5bjJNYTZKUEZFVGtabGdTQjczeFZuY2hxQ0tkZ0NXRFhZa0VMTU9aNWlNVkxoZWl3NGVyZHZCN2tkOThVbUJOOGpFUkVVY25zak04OUlPdlhkelhvUnJzQ2JIZkVITE1sTE9WVnJ1SWowQ3FobVJSZGVY?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcV9aZF9Pb0kzNFlOemI2aWtobUZnWWRMQ2FxdGdaaVVLSThGMUNqcWVvNDJYaVMxdXR6WDhsRTd2NWExRk5zLUhnS0Zka0k5UnNUNGphMG1yZlZNd2ZpU25pZU5OWVJQX19ydUFrS3BFN3JCQVp0T2dQS3U2S3Q1VnluWEdYMG04MTNrNDdpUlJ2ZXVHYXVDV0tjY0xnN1NyNjR5TVQxa190djFJWUtPbFhDSDFxdDdaclE?oc=5"
       }
     ],
     "by": "local model",
-    "session": "2026-12-18",
+    "session": "2026-12-21",
     "drivers": [
-      "AI sentiment",
-      "Inflation risks and Fed outlook"
+      "Solid fundamentals and seasonal hope"
     ],
-    "watch": [
-      "US CPI data"
-    ]
+    "watch": []
   },
   "helium": {
     "headline": "Canada's largest helium purification facility has opened in southwest Saskatchewan.",
@@ -55,10 +52,6 @@
       {
         "name": "Google News: helium market",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5"
-      },
-      {
-        "name": "Google News: helium market",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5"
       },
       {
         "name": "Google News: helium market",
@@ -100,8 +93,8 @@
     ]
   },
   "realestate": {
-    "headline": "New home sales surge as builders slash prices while Portland market faces slowing sales and price shifts.",
-    "summary": "Builders are slashing prices to move inventory amid surging new-home sales. Portland area home sales are expected to slow in 2027, with some forecasts predicting rising prices. Mortgage rates remain mostly stuck after the average U.S. 30-year rate eased to 7.15%.",
+    "headline": "Portland's housing market faces slowing sales and potential price shifts.",
+    "summary": "New-home sales surge as builders slash prices to move inventory. Home sales in the Portland area are expected to slow or fall faster than most US markets next year. Some forecasts suggest home prices could stall in 2027. Mortgage rates eased to 7.15%, with some lenders offering from 6.13%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -121,11 +114,11 @@
       },
       {
         "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRG1LVmR3NFJYUW1XZEYxVXZyOEs5SS1JM1N5NGVLNTRsSThsMUxNNkpNU2gyTTJUZFQ1YTVaT2s3SnJnLWcyWFE5VjJvMWFsNEI1WTcza1BOeUF2ZVJ2RnlEdS05WmIxVGN3UVpzTTdIOHAtMmJDVHRDTm4xeE83c19vVEthaXdrN2RqU0FiNGg?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Zmk0aXZ5a2ZBSDc0V1RtZUZWZzh5VWxrb2lGdE54VWJUU0VHOGxidFR2alhZWWNTSkZSdWJtMGxmeHFsYUl3enQ5WmpfYjQwTnpWYU1QOWs0ZC1pazdyNFNKbi12Sk9DclBKM1BDNA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
       }
     ],
     "by": "local model",
@@ -137,9 +130,9 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "Current refi mortgage rates report for Dec. 22, 2026",
         "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hN1hlYThtYmRqcW91ZTBvbWZPTERtdHJRSlhuQTRxZVVXclhzc1lJOXdnN3RBS0Zfa1QtZEEtaUpmbzFVTTNDalBwcElUU2hXcktnMTlKVmFBb2dTU2txYUFDZUF4cWNwSERpeGp1dE43Wmw5dWc?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
@@ -149,46 +142,32 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Mortgage Rates Fall in Freddie Mac’s Weekly Survey | Today, December 21, 2026",
+        "title": "Mortgage Lenders With The Best Rates This Week: From 6.13%",
         "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVUtFbTdBYUJ5QTRRLUFLdHlfMXk3SllQZDBGM2k3bElheTFmNk5iRFVHTGdTME1zTl9EVllSYjJ4c0pMRWxLZUdpYXU2cDBkdFo3UWRFYTNWR2ZLMWhGQWFXc3ppcTRXM2RKSkNURFRuT1JFd3o3ZEFsVVRpZURla05XUjdiaG5UWlZzOFhyRWk?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRG1LVmR3NFJYUW1XZEYxVXZyOEs5SS1JM1N5NGVLNTRsSThsMUxNNkpNU2gyTTJUZFQ1YTVaT2s3SnJnLWcyWFE5VjJvMWFsNEI1WTcza1BOeUF2ZVJ2RnlEdS05WmIxVGN3UVpzTTdIOHAtMmJDVHRDTm4xeE83c19vVEthaXdrN2RqU0FiNGg?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Median sale price (Portland metro, November)",
-        "value": "$525,000",
-        "change": "-1.9% vs a year ago (-3.7% vs October)",
-        "source": "Cano Real Estate (RMLS data)",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+        "label": "Mortgage rate (US, December)",
+        "value": "7.15%",
+        "change": "lowest level since mid-November",
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
       },
       {
-        "label": "Closed sales (Portland metro, November)",
-        "value": "1,228",
-        "change": "-19.2% vs a year ago (October: 1,622)",
-        "source": "Cano Real Estate (RMLS data)",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "label": "Inventory (Portland metro, November)",
-        "value": "5.3 months",
-        "change": "+1.0 month vs October",
-        "source": "Cano Real Estate (RMLS data)",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "label": "Average total market time (Portland metro, November)",
-        "value": "76 days",
+        "label": "Best mortgage rates (This week)",
+        "value": "From 6.13%",
         "change": null,
-        "source": "Cano Real Estate (RMLS data)",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRG1LVmR3NFJYUW1XZEYxVXZyOEs5SS1JM1N5NGVLNTRsSThsMUxNNkpNU2gyTTJUZFQ1YTVaT2s3SnJnLWcyWFE5VjJvMWFsNEI1WTcza1BOeUF2ZVJ2RnlEdS05WmIxVGN3UVpzTTdIOHAtMmJDVHRDTm4xeE83c19vVEthaXdrN2RqU0FiNGg?oc=5"
       }
     ]
   }

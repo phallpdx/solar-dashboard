@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "releases": [
+    {
+      "artist": "Unto Others",
+      "title": "Nothing Lasts Forever",
+      "type": "Album",
+      "local": true,
+      "genre": "",
+      "label": "BLKIIBLK",
+      "date": "",
+      "why": "The band is releasing a new album via BLKIIBLK.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMExROFY1a3VxTlN4cGtMX0JkY1ltZ2FxNFpxc3BlUzAxMmotVzR6eEE2Vi1xLVE4cjROZG95TUM1SG00aHdzNWJ6VXVZRlNlYkRFc0sxVHZNbU9qOFVUS1k2Nl9TSHdzVmkxX0lYQjViRTdia0VVMkFMc0t3eF9ub19CUVRUNEpidVRCXzBKeDNLZkdFa19HWnpGZzNnREh3?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Fernando Viciconte",
       "title": "The Lucky House",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMFRxbVNqS0FDM0pBUGt2UzZ0SllXeF9CZ3BPandKb2lvX0JldTFDdFlqUFNSZXBZdTR5a1RVUWliczNZV183Y3BmUk5aUGZmbXdMcU05NUowZVpSUlpPVHpMUmFXUkRNNEFmbTYxRm5SSDN0T29fMEJjclVMMHpta3QyLUZZZU5qYVcxNGltUUR5U2tkbGdtRVVield2VkNmcU9aY0dscVVGUEFkX1dCWDdsVFZSSlQtQXd5bldGcVZIZ2xhdnI2WVlR?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Julien Baker",
-      "title": "This World or the Next",
-      "type": "Album",
-      "local": true,
-      "genre": "New album",
-      "label": "",
-      "date": "",
-      "why": "Announces new album.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEs0NU9qdmpqV1JzUkRGbV8zWmhIOVY2NVJFZFRUSTJjUGxvWHlxWFJfQ3NCLWduUmNUZDRvM2FULXhvRGRlS0VWbG9IcHlHSnhPcGVGLVRZTDE2NDlNbVFWTmRTb0dZNUhHcDV2MjFCdlR5cDFjUW1FLW8zM0VYbDM1OXZEQzAtV2NULXplNXVncEw3X3dpandnRWFmYTBsUW04?oc=5"
         }
       ]
     }

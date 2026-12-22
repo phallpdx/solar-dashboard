@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-22",
-  "updated_at": "2026-12-22T08:27:50Z",
+  "updated_at": "2026-12-22T10:18:28Z",
   "teams": {
     "blazers": {
-      "mood": "disappointing and injury-plagued",
-      "pulse": "Fans are frustrated after a heavy loss to the Nets. Recent injuries have dampened momentum.",
+      "mood": "frustrated and concerned",
+      "pulse": "Fans are discouraged following a loss to the Nets. Injuries to Ja Morant and Robert Williams III add worry.",
       "storylines": [
         "Lost 112-95 to Brooklyn Nets on 2026-12-21",
         "Ja Morant (nose) and Robert Williams III (knee) exited with injuries",
@@ -36,12 +36,12 @@
     },
     "timbers": {
       "mood": "Future focused",
-      "pulse": "Fans are looking toward the 2027 SuperDraft and academy growth. There is also reflection on Timbers2's playoff loss.",
+      "pulse": "Fans are looking toward the 2027 SuperDraft and academy development. There is also reflection on Timbers2's playoff loss.",
       "storylines": [
         "Timbers selected three players in 2027 MLS SuperDraft",
         "James Pantemis signed to multi-year contract",
         "Eric Izoita signed to hybrid contract",
-        "Timbers2 lost 1-0 in MLS NEXT Pro Playoffs"
+        "Timbers2 lost 1-0 in Western Conference Semifinals"
       ],
       "sources": [
         {
@@ -66,10 +66,10 @@
       "mood": "Exhilarated and reflective",
       "pulse": "Fans are celebrating Kimi Antonelli's historic championship win. There is also reflection on Cadillac's debut season.",
       "storylines": [
-        "Kimi Antonelli became F1's youngest World Champion at 20.",
+        "Kimi Antonelli became youngest F1 World Champion at 20.",
         "Cadillac completed its first season in Formula 1.",
         "Andy Cowell departs Aston Martin at end of December.",
-        "Antonelli held a special homecoming event in Imola."
+        "Pecking order shifted throughout the 2026 season."
       ],
       "sources": [
         {
@@ -95,12 +95,11 @@
       ]
     },
     "ducks": {
-      "mood": "Analytical",
-      "pulse": "Fans are reviewing defensive metrics following the regular season. There is anticipation for the matchup against Houston.",
+      "mood": "Optimistic but analytical",
+      "pulse": "Fans are reviewing defensive metrics following the regular season. There is excitement regarding upcoming postseason matchups.",
       "storylines": [
-        "Postseason defensive statistical review completed",
-        "Upcoming matchup against Houston in San Antonio",
-        "Zero Ducks projected as 1st-rounders in ESPN mock draft"
+        "Reviewing postseason defensive statistical performance",
+        "Upcoming matchup against Houston in San Antonio"
       ],
       "sources": [
         {
@@ -127,12 +126,12 @@
     },
     "niners": {
       "mood": "Optimistic and dominant",
-      "pulse": "Fans are excited as the team has won seven straight games. They feel confident about securing the NFC's top seed.",
+      "pulse": "Fans are excited as the team has won seven straight games. They feel confident about clinching the top seed.",
       "storylines": [
-        "Purdy is an MVP favorite with -1250 odds.",
-        "Team can clinch No. 1 seed by beating Chiefs.",
-        "Potential loss of coordinators in offseason coaching cycle.",
-        "Fred Warner is a DPOY frontrunner."
+        "Purdy is a leading MVP favorite",
+        "-2.5 point favorites against Chiefs in Week 16",
+        "Team holds two-game NFC lead",
+        "Potential coaching staff departures discussed"
       ],
       "sources": [
         {

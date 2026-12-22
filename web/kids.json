@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -116,35 +116,27 @@
     },
     {
       "title": "Winter Village at Orenco Station",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ends": null,
-      "where": "Hillsboro, OR",
+      "where": "Hillsboro",
       "detail": "Outdoor ice skating rink with seasonal cheer and lessons. Price not listed.",
       "url": "https://pdxparent.com/series/winter-village-orenco-station/"
     },
     {
       "title": "Elephants Delicatessen Holiday Pop-Up Market",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ends": null,
-      "where": "Portland, OR",
+      "where": "Portland",
       "detail": "Holiday market featuring ornaments, gifts, and seasonal foods. Free.",
       "url": "https://pdxparent.com/series/elephants-delicatessen-holiday-pop-up-market/"
     },
     {
-      "title": "Finding Zen: A FREE Portland Family Scavenger Hunt!",
-      "date": "2026-12-21",
+      "title": "Sing, Sign & Play @ SWPMA PLAY!",
+      "date": "2026-12-22",
       "ends": null,
-      "where": "Portland Metro Area",
-      "detail": "A screen-free family adventure exploring local businesses. Free.",
-      "url": "https://pdxparent.com/series/finding-zen-a-free-portland-family-scavenger-hunt/"
-    },
-    {
-      "title": "Monday Mingle",
-      "date": "2026-12-21",
-      "ends": null,
-      "where": "Laurelhurst Studio",
-      "detail": "Community gathering with coffee and play equipment for littles. Free.",
-      "url": "https://pdxparent.com/series/monday-mingle/"
+      "where": "Portland",
+      "detail": "Playtime with singing and basic American Sign Language for young children. $5 – $25.",
+      "url": "https://pdxparent.com/series/sing-sign-play-swpma-play-at-the-multnomah-arts-ctr/"
     },
     {
       "title": "Low Sensory Hours",

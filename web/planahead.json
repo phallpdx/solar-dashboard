@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -228,6 +228,28 @@
       ]
     },
     {
+      "title": "Thorns 2027 home opener vs. Kansas City Current, Providence Park (Feb 13)",
+      "kind": "Tickets",
+      "action": "Single-match tickets are on sale now at thorns.com; buy the opener and any marquee dates direct from the club rather than resale.",
+      "starts": "2026-12-15",
+      "by": "2027-02-13",
+      "why": "The Thorns released the 2027 schedule on Dec 15 with single-match tickets going on public sale that afternoon; the opener against the reigning champion Current is the club's first at home since 2023, and 15 of 30 games are at Providence Park.",
+      "sources": [
+        {
+          "name": "Portland Thorns: 2027 NWSL schedule",
+          "url": "https://www.thorns.com/news/from-rose-city-to-the-world-portland-thorns-unveil-2027-nwsl-schedule"
+        },
+        {
+          "name": "Portland Thorns 2027 schedule",
+          "url": "https://www.thorns.com/2027-schedule"
+        },
+        {
+          "name": "Stumptown Footy: Thorns announce 2027 schedule",
+          "url": "https://stumptown-footy.ghost.io/portland-thorns-announce-2027-nwsl-regular-season-schedule-robert-vilahamn-ptfc-baonpdx/"
+        }
+      ]
+    },
+    {
       "title": "Oregon Ballet Theatre: Balanchine's The Nutcracker (Dec 5 to 24)",
       "kind": "Tickets",
       "action": "Running now through Dec 24; buy single tickets direct from OBT for face value rather than resale.",
@@ -264,28 +286,6 @@
         {
           "name": "Rose Quarter: Trail Blazers vs. Lakers",
           "url": "https://www.rosequarter.com/trail-blazers/trail-blazers-vs-lakers-jan-13-2027"
-        }
-      ]
-    },
-    {
-      "title": "Thorns 2027 home opener vs. Kansas City Current, Providence Park (Feb 13)",
-      "kind": "Tickets",
-      "action": "Single-match tickets are on sale now at thorns.com; buy the opener and any marquee dates direct from the club rather than resale.",
-      "starts": "2026-12-15",
-      "by": "2027-02-13",
-      "why": "The Thorns released the 2027 schedule on Dec 15 with single-match tickets going on public sale that afternoon; the opener against the reigning champion Current is the club's first at home since 2023, and 15 of 30 games are at Providence Park.",
-      "sources": [
-        {
-          "name": "Portland Thorns: 2027 NWSL schedule",
-          "url": "https://www.thorns.com/news/from-rose-city-to-the-world-portland-thorns-unveil-2027-nwsl-schedule"
-        },
-        {
-          "name": "Portland Thorns 2027 schedule",
-          "url": "https://www.thorns.com/2027-schedule"
-        },
-        {
-          "name": "Stumptown Footy: Thorns announce 2027 schedule",
-          "url": "https://stumptown-footy.ghost.io/portland-thorns-announce-2027-nwsl-regular-season-schedule-robert-vilahamn-ptfc-baonpdx/"
         }
       ]
     },

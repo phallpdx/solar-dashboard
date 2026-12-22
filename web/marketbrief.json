@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "updated_at": "2026-12-21T13:15:03Z",
+  "updated": "2026-12-22",
+  "updated_at": "2026-12-22T08:29:50Z",
   "analysis": {
     "headline": "Stocks rose as investors weighed AI and inflation risks.",
     "summary": "Stocks gained amid improved AI sentiment. Bonds saw yields rise on a hawkish Fed outlook. Gold slipped ahead of US inflation data. Bitcoin and gold both declined.",
@@ -37,46 +37,46 @@
     ]
   },
   "helium": {
-    "headline": "North American Helium opened Canada's largest purification facility and started production.",
-    "summary": "The Stewart Valley plant began producing 73 million cubic feet annually on 2026-09-20. The company raised over $5.5 million through SWFF. A $100 million liquefaction facility is planned for Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "headline": "Canada's largest helium purification facility has opened in southwest Saskatchewan.",
+    "summary": "A large purification facility recently opened in southwest Saskatchewan. Firms eye a 2027 restart of a Saskatchewan processing plant. Global supply concerns grow as Qatar expansion faces delays. Helium exploration is gathering pace in Saskatchewan.",
     "sources": [
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWFNN09zMzdJSWZ3aFpGSkdyeEktb1VLLTZwY0FBMVAtaE45dHR4M0I3Y0dzVWptV2FoMHZqNWoxTzBIREkzemtBS1EwRV9kOTdPZTJEUVIzdEF1dzU0UldMOE54bnhWeEs4bHZIN0kyUmlPQkRQR2hNcG15ZVYyRTFrOF9VTUhjSVRWcHV4UlFDZ1lYamYwNHhzZWVsYjdLRVE2ZFBub0dWTmdMUjJlRGdEdWhDY0M1bzVieS0xTk8?oc=5"
       },
       {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZWdDdrVHktZnZEcENsbElIR0FJMWtaZTFXclg2eWM3M0xRMWRaVUx6cnJsLWwzdXNNR3dSR0JqZTlfakpEZ2VuZjdoTkNmQlBxaS1Sd3Z0N3JnbzFxTDg0MzVEWE5hdnhCZEJIenU5Y3BNNm5idXZLZzZPdEc5MFdMZWV0THdQdzFOMHdtMElHaUhocnZN?oc=5"
+        "name": "Google News: helium market",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3IzRHJUbElUYnk0OFRmQ19TeHlaZzd1Sm5WSC1yTDEtR2JTdjRVcFN6eVFoWlZwNzNnRE42ZmUydkRhRVRFTHRCUXR0WDRpZE5PY194NDZkQ1JaZnFsUkVnWk9tNmJVeXZYMWpaWHgyM2Y5Tkd4NmVJWmFob1paX0N3VGM2QTk2U2hBRW1xaTl2dEZHU3Q5MnBIWkFxOThMbG1vRmJNUFhheW5OclpVek1lSG5ULTlNc2hr?oc=5"
       },
       {
         "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXIzSDl3clVoQldJOElfREVSQXpqMEZsZDVaREVzd3dOVE5hVFhUTzhFb3hKdnhxd0E3c1k0WjV2blhEbjc0djNQS2xaMmxoUW5ON1E1ZVJRSzhIaHE5TUZOaDAyQnVuTWthaG5mcFY2eFBhLUxXZFd0VmJtX1I4VlByMGlLTFY4cFpCWUg5VzhGdEh5LW5NUlctcW1mcEtl?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ6X1FtMk5hQUhKRi1BLXdvWHNJNHJzMnVITEZSa0M2bG1ocktLRnBCVW90a0V1aUpiRGdUU2NNZ2RYdGNYZFdVaHY3QWxfRzMzY1lJQTdYU18wVlMwTllXcldQUHhNZEpfTmc5OEJZcXhnSVhRXzYzUHNVMXc1SWQ3ek9ub2Z2bG51cHdWNFJSRjNsaEZ6bVVUakR6OHdPd1Jfb0dvR2JidWMtbzFXZmZQVUg5YWhMNTBieUJNdlBLR01EWTc5cVpCRGM2cF90R1E?oc=5"
       },
       {
         "name": "Google News: helium market",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlhkVkhCbktmLUlyVGdPajVLZDdLWXdIam9WTWpQRVVTbndRV1NFWW1fMUt2RnRnREYwUE9pSVVWOHQ5ZnhKZE1RREo2VkZYanY3Q2M3bzNYN2puNHByMGJsbVZnVmJrbmhJUmtDWE1YZTU0OHZXamRDdDJPMHlYbUhzMUVfOTRJNXhCeW5Wd1RjNlNqSWs0ak9GVnFHdWxuY2JOQUZRV1E2UElodnQ3ZnZVelBHSDFNR1RjelN3V1ZsZw?oc=5"
       },
       {
-        "name": "Web search: North American Helium",
-        "url": "https://www.linkedin.com/posts/helium-evolution_canadas-largest-helium-purification-facility-activity-7518685905176399872-Jv0x"
+        "name": "Google News: helium market",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5"
       },
       {
-        "name": "Web search: North American Helium",
-        "url": "https://nahelium.com/news"
+        "name": "Google News: helium market",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXlibFVnOUxhUS1qMW5rQ0NKUVhzWXFRQWk3UGRFbW40Tkt0REhsYXltSHkzVlM4ZGFpY3hxU3VWXzZCNjRoZFdxS3FHLU90LWRUUXgzTzRfSkVNVUxCN25jczNBTGQ3OS03VEtvb01RY2RUR3FEWktPX1JFRDVhSXJDSjVYbEFkSmZVY05hTlFDOUxHNUJiRTQ0WUpEUS01RlI2TWFnSQ?oc=5"
       }
     ],
     "by": "local model",
     "items": [
       {
-        "title": "Helium Evolution Incorporated (HEVI.V) Stock Price, News, Quote & History",
-        "date": "2026-12-18",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WcDdvVnNhWnctWFFTemY3TE5XS0RDZ3ZsSEtjNmQwZU9iZ1JhSHNMU3E1TFZEcUp5ZjR0YTA4OWV1d2RtbjRsdThoUG5TYmFvalNtOQ?oc=5",
+        "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
+        "date": "2026-12-21",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5",
         "source": "Google News: helium market"
       },
       {
-        "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
+        "title": "Top 5 Canadian Mining Stocks This Week: Tartisan Nickel Jumps 100 Percent",
         "date": "2026-12-18",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lOXdSczkwZ19VLWVZY0o3alpYS2t3Q2lxelZOUGVrQWdWNmc4cHZFSXd3d095cngtRFQ0OW5tOG1zc3pfRmhPZmVTRzVBMFlySllpb19R?oc=5",
         "source": "Google News: helium market"
       },
       {
@@ -100,52 +100,64 @@
     ]
   },
   "realestate": {
-    "headline": "Portland's housing market is transitioning with slowing sales and steady prices.",
-    "summary": "In October 2026, the median sale price was $545,000. Closed sales fell 21.5% while inventory rose to 4.3 months. Mortgage rates were approximately 7.3%.",
+    "headline": "New home sales surge as builders slash prices while Portland market faces slowing sales and price shifts.",
+    "summary": "Builders are slashing prices to move inventory amid surging new-home sales. Portland area home sales are expected to slow in 2027, with some forecasts predicting rising prices. Mortgage rates remain mostly stuck after the average U.S. 30-year rate eased to 7.15%.",
     "sources": [
       {
-        "name": "Cano Real Estate: Portland Metro Market Report, November 2026",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX3JzSi1GM3hVdVN6UjhnWURrMlZpWWR5TENZVnI2SVZrcU5OUFNONTEtbnF3WmJsQ19aZjFVZWZsQXJMdHlGaW5jQURrSGpUckhPQ0ZVQmRRYVNhWE5BSzY4ZmZsRjJBb0tOYjlOVHNJODVHMlBpT1R4NmZGN0VBZWxhNi1JaDVMcWc?oc=5"
       },
       {
-        "name": "Web search: Portland housing data",
-        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzhXV1JYdkdDZk9zblphSWF2cnhPckhfME11VmhhVk1mLTkwRWZCSzNfUmZleDFXQWRXOHNld3d6SWI2Q2lBRXFpTkdMcDV2VWk2VEptR2JKaU9qNF9IMXlIcG1WVFpfRkRYMmhzazA4S3JlcEJSQThQZTdTVVJTa256VHBHVmJpLWhGYm81ZDRsUQ?oc=5"
       },
       {
-        "name": "Web search: Portland housing data",
-        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU1wWVZYZTlzRHV4MDVOUmk0ZEJ3bmZpajJnOFQwcmZNMEFuSXVSTXk4UlJ3UUNaOWlxTDkwcGYxd3B5aXJaYjh5TWp5UVB5Q2g2SXNGaEdNN1B2dnJ3aWdCcXV1Z2QwQkZkNUVUMVhTUVl6NEF1U2p4Zy0wRWt2aVQ3ckxrcS05QUw5VjVxcU50aWc1ZTZCXzJHSzhaUUhIUzdTYVlzTVhaRVIzenY5Y1JpZV9YX0JHbTJfaVJOQlJxVFNCRUlNR05B?oc=5"
+      },
+      {
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1VDVU00OWlGVWRkNXdraXJGaV9oOGg4ZU1mWVZwVWoyOTRaWWY2a0VpUl9Qd1gtUXU4RUVFVnJqTGxyRE53T0U1dHFWbEJOVUhxWkdodk9Sb2pqMkhJZHQ3X3U3SEFqb1lwWUhCWm1CdGJndkNNbE1FSFZoa3lRLXRrNjByaUxNUVhfVTV5SQ?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Zmk0aXZ5a2ZBSDc0V1RtZUZWZzh5VWxrb2lGdE54VWJUU0VHOGxidFR2alhZWWNTSkZSdWJtMGxmeHFsYUl3enQ5WmpfYjQwTnpWYU1QOWs0ZC1pazdyNFNKbi12Sk9DclBKM1BDNA?oc=5"
       }
     ],
     "by": "local model",
     "items": [
       {
-        "title": "Mortgage rates today, Dec. 21, 2026",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lZ01oN3QxVGxheTc1TDMtZXpqbVhaaFlHb29LZVV0X0pFVGZjVW94c1lad09hNXJiNURrTDN5Zkc4OHMxYzJ5bWtxbTJuRkRabkFVYjV5Sm1LODR0SVdXbFd0M0o4bUgtVWVnandhVQ?oc=5",
+        "title": "Mortgage rates today, Dec. 22, 2026: Rates remain mostly stuck",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Zmk0aXZ5a2ZBSDc0V1RtZUZWZzh5VWxrb2lGdE54VWJUU0VHOGxidFR2alhZWWNTSkZSdWJtMGxmeHFsYUl3enQ5WmpfYjQwTnpWYU1QOWs0ZC1pazdyNFNKbi12Sk9DclBKM1BDNA?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Mortgage Rates Today: December 21, 2026 – Rates Climb",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9heE9jOUtnUmtRYWlsYms4WnNDM2ktNlk0d0x6eUg3QjhXRU1ycXB5OWV3M0VZTE1YY2ZYRm5OTmprbVBwVHgtaHVicUlGTW9HeU1iM0c2by1oZjEtYzd3cDBLci1WeW40bWUyd0RJcW9nZUU?oc=5",
+        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Mortgage Refinance Rates Today: December 21, 2026 – Rates Move Upward",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0l4QXRxUmtWS0x1RDZRZVBSUGVWc3FqU0xKM2ZybENJbE0xbF9hUTMxUXNsUWFadlRQN0NaUllsdmI2SUJadFZocWhhRllxOXFFU3VNdGJtdnBKcEdkRnJPaktNMy1RZ2UyT3Q2ZkNsLUtXMVVRaVdkZTlmWTNuVnpLQmRWREFZbTBRaEt3?oc=5",
+        "title": "Today’s home equity loan and HELOC rates, Dec. 22, 2026",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11WklIWVZuUVJxWF9pWlY2Mm1IdHVZdDRaUVFxSEpkV2UxUktaVk5YZXJoTUYtVVNiZUpMOVg0TkVsRFJSUE1vNUh0QWMwWVBNSkR0alQ1UGN3YnVFdnhkOVRZVmhjMWR6?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Housing Week Ahead: Steamboat Springs, New-Home Sales, Mortgage Rates",
+        "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
         "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2V0MXRpRFBMZUE1TlEtT1FGV2E0bXBMbjlvVVEyMFNDbWdkUHhnV2NRRnZwem9YN3VyYkVyV2VhODFyWGdZNmxUZFRYdXF2Yi1qdnR2cEFMSlBhWFpxOEVDSnllMmdDZFFMNllkdTZhQm5MNUZ3SWlMTk8za1piUnRXZVI?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current refi mortgage rates report for Dec. 21, 2026",
+        "title": "Mortgage Rates Fall in Freddie Mac’s Weekly Survey | Today, December 21, 2026",
         "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TeDBpTmtzZ3hWQkJKVTNVNW1hcXN5cE5VMDU0YlBsQkgyem5VN09zckpTTlJleHhWRUktYXNPTnVBS2JzMkZRQ283MkpNRUM4ZVlzZ0E4cE1aTkxGM3FQMC1GSHhIbGh0WlBQSm54NHpNR2Zj?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVUtFbTdBYUJ5QTRRLUFLdHlfMXk3SllQZDBGM2k3bElheTFmNk5iRFVHTGdTME1zTl9EVllSYjJ4c0pMRWxLZUdpYXU2cDBkdFo3UWRFYTNWR2ZLMWhGQWFXc3ppcTRXM2RKSkNURFRuT1JFd3o3ZEFsVVRpZURla05XUjdiaG5UWlZzOFhyRWk?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],

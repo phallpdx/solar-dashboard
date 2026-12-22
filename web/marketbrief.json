@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-22",
-  "updated_at": "2026-12-22T10:20:38Z",
+  "updated_at": "2026-12-22T12:19:56Z",
   "analysis": {
     "headline": "Major indices rose on solid fundamentals and seasonal hope.",
     "summary": "Stocks climbed as the S&P 500 and Nasdaq extended winning streaks. Treasury yields tested 5%. Oil prices increased significantly this year. Gold fell sharply, while Bitcoin saw a major yearly decline.",
@@ -35,7 +35,7 @@
   },
   "helium": {
     "headline": "Canada's largest helium purification facility has opened in southwest Saskatchewan.",
-    "summary": "A large purification facility recently opened in southwest Saskatchewan. Firms eye a 2027 restart of a Saskatchewan processing plant. Global supply concerns grow as Qatar expansion faces delays. Helium exploration is gathering pace in Saskatchewan.",
+    "summary": "A large purification facility recently opened in southwest Saskatchewan. Firms eye a 2027 restart for a processing plant. Global supply concerns grow as Qatar expansion faces delays. Helium exploration is gathering pace in Saskatchewan.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -93,8 +93,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland's housing market faces slowing sales and potential price shifts.",
-    "summary": "New-home sales surge as builders slash prices to move inventory. Home sales in the Portland area are expected to slow or fall faster than most US markets next year. Some forecasts suggest home prices could stall in 2027. Mortgage rates eased to 7.15%, with some lenders offering from 6.13%.",
+    "headline": "Portland's housing market faces declining sales and potential price stagnation.",
+    "summary": "New home sales surge as builders slash prices to move inventory. Portland-area home sales are expected to fall rapidly next year. Mortgage rates recently reached a 2-week high, with reports showing 7.15% or 7.23%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -106,19 +106,19 @@
       },
       {
         "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU1wWVZYZTlzRHV4MDVOUmk0ZEJ3bmZpajJnOFQwcmZNMEFuSXVSTXk4UlJ3UUNaOWlxTDkwcGYxd3B5aXJaYjh5TWp5UVB5Q2g2SXNGaEdNN1B2dnJ3aWdCcXV1Z2QwQkZkNUVUMVhTUVl6NEF1U2p4Zy0wRWt2aVQ3ckxrcS05QUw5VjVxcU50aWc1ZTZCXzJHSzhaUUhIUzdTYVlzTVhaRVIzenY5Y1JpZV9YX0JHbTJfaVJOQlJxVFNCRUlNR05B?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1VDVU00OWlGVWRkNXdraXJGaV9oOGg4ZU1mWVZwVWoyOTRaWWY2a0VpUl9Qd1gtUXU4RUVFVnJqTGxyRE53T0U1dHFWbEJOVUhxWkdodk9Sb2pqMkhJZHQ3X3U3SEFqb1lwWUhCWm1CdGJndkNNbE1FSFZoa3lRLXRrNjByaUxNUVhfVTV5SQ?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRG1LVmR3NFJYUW1XZEYxVXZyOEs5SS1JM1N5NGVLNTRsSThsMUxNNkpNU2gyTTJUZFQ1YTVaT2s3SnJnLWcyWFE5VjJvMWFsNEI1WTcza1BOeUF2ZVJ2RnlEdS05WmIxVGN3UVpzTTdIOHAtMmJDVHRDTm4xeE83c19vVEthaXdrN2RqU0FiNGg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdDQ0SVl2VWhGYjVhRjZCeXdHN3AtY1ZMLWZGNHV0ZXhHeDB5Zk1OWU9tLTR3UHMxS1lvbXFwMUw0RWRyc1NOOXo5QTVlWEdHYXZQMG1keXdaSXNuUE5weTNWNEJxaVRvNmRnVF9TT3BWRE3SAXRBVV95cUxOMHRRUUFINjk0NkVUWTRuVzlFMWdFenIxUll1M3M5LUoxbUpsZDEwc1VBb1FVWFIxNHhXRGlsc2ljMjdqcU5rakJoZXlIU2lGOHJNenQ2aUc3WklnR3BlSnVtQ19LX2RiUFJLSnVRdGdSU1JuRQ?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTJjMHZFN2JaOVNGSXZXbW04NEZBVkNZckctUFdYeGdCRkdyUWRxSGYzaXVQTmtvVi1BZFc2d09kVlFlcjRBMU9DSjhFOTdwLTNjQ1g0Q1JuVER2OWJvT2ZDSXEydExiVlNUTC1XU0FLdWxobHBIMmMzb25PdTJjNS1tTEY2bGwwbmI1bng0Smc?oc=5"
       }
     ],
     "by": "local model",
@@ -130,44 +130,44 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current refi mortgage rates report for Dec. 22, 2026",
+        "title": "Mortgage Rates Today: December 22, 2026 – Rates Climb For 3rd Straight Day",
         "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hN1hlYThtYmRqcW91ZTBvbWZPTERtdHJRSlhuQTRxZVVXclhzc1lJOXdnN3RBS0Zfa1QtZEEtaUpmbzFVTTNDalBwcElUU2hXcktnMTlKVmFBb2dTU2txYUFDZUF4cWNwSERpeGp1dE43Wmw5dWc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PbUFHYkZlU3pBa2VGQjVBZHdBSVJSTS1lMmJid0RtV2N2dGt3SzdodHJ4cElKVWlYWmw1YlBkc1pLY3h5SGJseGpzbXRIcTZGQ3Jxa3ZXakt5RGYwX0h6RjJRWlc3cXNHbHAxUFptdjhHRTQ?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s home equity loan and HELOC rates, Dec. 22, 2026",
+        "title": "Today's Mortgage Refinance Rates: December 22, 2026 - Conventional Mortgage Rates Rise, Jumbo Rates Fall",
         "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11WklIWVZuUVJxWF9pWlY2Mm1IdHVZdDRaUVFxSEpkV2UxUktaVk5YZXJoTUYtVVNiZUpMOVg0TkVsRFJSUE1vNUh0QWMwWVBNSkR0alQ1UGN3YnVFdnhkOVRZVmhjMWR6?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3o2RV84MUNiZGJ0YUtZdUJOU1BRZHBubDRuSGxCTzZsOXB3WlBYRXA1ODB2UmtJX3ZLOHFybWR3aHI5aVBkQTZkTk5xbUNsb01KUzV0ZG9VMUVsQzRUTncxVG1rZVNjeTFYalJucGJNcm1TMGZOOXVaaXBNb00yREFBUmZ6REVRaTlXVUR3?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "Mortgage and refinance interest rates today, Tuesday, December 22, 2026: Mortgage rates all higher than week-ago levels",
         "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMUJaZnlzRFFvV2tWQi1xcExQc09JVmVZb1hIWldQN25SdzhOM3ZlbDk3Yzg5b3hMaUNLdFpweFFoYWNxYm9SYVptMEwxYWtiMDlYYS0wTEFUSlFFaGQtTG9zWnVIN2FhZTRxaDFXYWltNVhUMUlmS1pBLVdSa0RGN1JEQVVoNDQ1U01sdC03czJlWEpwYV9WZU5wYkxpd3l1ZHRqUXl6b2F0Um91ZmU0UTRXSjV4SVFSUk5LX2tJZEthellpaDlReFAtZnRvUmh1WGZkLUgyMVZ6ZWQ4WWFOQWxUSkt1cV9VOFRxUnFuV0JfS21CTzlmdzh3TU05Qlloa1JiUTZjRUhSNV9MenVhaGFiOFhMN2tmYTVV?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Mortgage Lenders With The Best Rates This Week: From 6.13%",
-        "date": "2026-12-21",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRG1LVmR3NFJYUW1XZEYxVXZyOEs5SS1JM1N5NGVLNTRsSThsMUxNNkpNU2gyTTJUZFQ1YTVaT2s3SnJnLWcyWFE5VjJvMWFsNEI1WTcza1BOeUF2ZVJ2RnlEdS05WmIxVGN3UVpzTTdIOHAtMmJDVHRDTm4xeE83c19vVEthaXdrN2RqU0FiNGg?oc=5",
+        "title": "Current North Carolina Mortgage And Refinance Rates",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xcUtBREhZemctQVJlalQtVmlveXB1Qk1PZEEyOXhrZTZMSFRFcnR6UUtwM2hPZll3dFJEVHd5TU83MWtBODBxaU1fbWxZalZwdGM0QV9VS2pfLTBtTkxYZVQ2bzZjb1BkSFh1UjNwY3VPdHNZdk1kaDBR?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Mortgage rate (US, December)",
+        "label": "Average U.S. 30-year mortgage rate (US, December)",
         "value": "7.15%",
         "change": "lowest level since mid-November",
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
       },
       {
-        "label": "Best mortgage rates (This week)",
-        "value": "From 6.13%",
+        "label": "Mortgage Rates in Freddie Mac’s Weekly Survey (US, December)",
+        "value": "7.23%",
         "change": null,
         "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRG1LVmR3NFJYUW1XZEYxVXZyOEs5SS1JM1N5NGVLNTRsSThsMUxNNkpNU2gyTTJUZFQ1YTVaT2s3SnJnLWcyWFE5VjJvMWFsNEI1WTcza1BOeUF2ZVJ2RnlEdS05WmIxVGN3UVpzTTdIOHAtMmJDVHRDTm4xeE83c19vVEthaXdrN2RqU0FiNGg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTJjMHZFN2JaOVNGSXZXbW04NEZBVkNZckctUFdYeGdCRkdyUWRxSGYzaXVQTmtvVi1BZFc2d09kVlFlcjRBMU9DSjhFOTdwLTNjQ1g0Q1JuVER2OWJvT2ZDSXEydExiVlNUTC1XU0FLdWxobHBIMmMzb25PdTJjNS1tTEY2bGwwbmI1bng0Smc?oc=5"
       }
     ]
   }

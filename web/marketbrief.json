@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-22",
-  "updated_at": "2026-12-22T12:19:56Z",
+  "updated_at": "2026-12-22T13:14:56Z",
   "analysis": {
     "headline": "Major indices rose on solid fundamentals and seasonal hope.",
     "summary": "Stocks climbed as the S&P 500 and Nasdaq extended winning streaks. Treasury yields tested 5%. Oil prices increased significantly this year. Gold fell sharply, while Bitcoin saw a major yearly decline.",
@@ -24,6 +24,18 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcV9aZF9Pb0kzNFlOemI2aWtobUZnWWRMQ2FxdGdaaVVLSThGMUNqcWVvNDJYaVMxdXR6WDhsRTd2NWExRk5zLUhnS0Zka0k5UnNUNGphMG1yZlZNd2ZpU25pZU5OWVJQX19ydUFrS3BFN3JCQVp0T2dQS3U2S3Q1VnluWEdYMG04MTNrNDdpUlJ2ZXVHYXVDV0tjY0xnN1NyNjR5TVQxa190djFJWUtPbFhDSDFxdDdaclE?oc=5"
+      },
+      {
+        "name": "BEA release schedule",
+        "url": "https://bea.gov/bea/rels.htm"
+      },
+      {
+        "name": "NYSE Group 2025-2027 holiday and early closings calendar",
+        "url": "https://s2.q4cdn.com/154085107/files/doc_news/NYSE-Group-Announces-2025-2026-and-2027-Holiday-and-Early-Closings-Calendar-2024.pdf"
+      },
+      {
+        "name": "Yahoo Finance: stocks rise to kick off shortened Christmas week (Dec 21)",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
       }
     ],
     "by": "local model",
@@ -31,7 +43,11 @@
     "drivers": [
       "Solid fundamentals and seasonal hope"
     ],
-    "watch": []
+    "watch": [
+      "Wed Dec 23, 8:30 AM ET: November personal income and spending report with the PCE inflation gauge, plus the third estimate of third-quarter GDP, per the BEA release schedule.",
+      "Thu Dec 24: NYSE and Nasdaq close early at 1:00 PM ET for Christmas Eve, per the NYSE holiday calendar.",
+      "Fri Dec 25: U.S. stock and bond markets closed for Christmas; regular trading resumes Monday, Dec 28."
+    ]
   },
   "helium": {
     "headline": "Canada's largest helium purification facility has opened in southwest Saskatchewan.",
@@ -119,6 +135,26 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTJjMHZFN2JaOVNGSXZXbW04NEZBVkNZckctUFdYeGdCRkdyUWRxSGYzaXVQTmtvVi1BZFc2d09kVlFlcjRBMU9DSjhFOTdwLTNjQ1g0Q1JuVER2OWJvT2ZDSXEydExiVlNUTC1XU0FLdWxobHBIMmMzb25PdTJjNS1tTEY2bGwwbmI1bng0Smc?oc=5"
+      },
+      {
+        "name": "The McCreith Team: November 2026 Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "name": "Cano Real Estate: Portland Metro Market Report, November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "name": "Redfin: Portland housing market",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "name": "Freddie Mac: Mortgage rates (PMMS)",
+        "url": "https://www.freddiemac.com/pmms"
+      },
+      {
+        "name": "WRE News: Mortgage rates fall to 7.15%, Freddie Mac reports",
+        "url": "https://wrenews.com/freddie-mac-mortgage-rates-december-17-2026/"
       }
     ],
     "by": "local model",
@@ -156,18 +192,46 @@
     ],
     "stats": [
       {
-        "label": "Average U.S. 30-year mortgage rate (US, December)",
-        "value": "7.15%",
-        "change": "lowest level since mid-November",
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
+        "label": "Median sale price (Portland metro, November, RMLS)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago",
+        "source": "The McCreith Team, summarizing RMLS Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
       },
       {
-        "label": "Mortgage Rates in Freddie Mac’s Weekly Survey (US, December)",
-        "value": "7.23%",
+        "label": "Closed sales (Portland metro, November, RMLS)",
+        "value": "1,228",
+        "change": "down about 19% vs a year ago",
+        "source": "The McCreith Team, summarizing RMLS Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "Months of inventory (Portland metro, November, RMLS)",
+        "value": "5.3 months",
         "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMTJjMHZFN2JaOVNGSXZXbW04NEZBVkNZckctUFdYeGdCRkdyUWRxSGYzaXVQTmtvVi1BZFc2d09kVlFlcjRBMU9DSjhFOTdwLTNjQ1g0Q1JuVER2OWJvT2ZDSXEydExiVlNUTC1XU0FLdWxobHBIMmMzb25PdTJjNS1tTEY2bGwwbmI1bng0Smc?oc=5"
+        "source": "Cano Real Estate, summarizing RMLS Market Action",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Average total market time (Portland metro, November, RMLS)",
+        "value": "76 days",
+        "change": null,
+        "source": "Cano Real Estate, summarizing RMLS Market Action",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Median sale price (Portland city, November, Redfin)",
+        "value": "$509,630",
+        "change": "-1.0% vs a year ago",
+        "source": "Redfin",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "label": "30-year fixed mortgage rate (U.S., Freddie Mac, Dec 17)",
+        "value": "7.15%",
+        "change": "down from 7.23% a week earlier; 6.21% a year ago",
+        "source": "Freddie Mac Primary Mortgage Market Survey",
+        "url": "https://www.freddiemac.com/pmms"
       }
     ]
   }

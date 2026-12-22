@@ -92,20 +92,6 @@
       ]
     },
     {
-      "title": "Grotto Christmas Festival of Lights (Nov 27 to Dec 30)",
-      "kind": "Tickets",
-      "action": "Buy timed entry online ahead; general admission (12+) is $17.95 online, 5 to 9:30 p.m. nightly.",
-      "starts": "2026-11-27",
-      "by": "2026-12-30",
-      "why": "The Grotto's own page lists Nov 27 to Dec 30 (closed Christmas Day) with tickets sold through its site.",
-      "sources": [
-        {
-          "name": "The Grotto Christmas Festival of Lights",
-          "url": "https://thegrotto.org/christmas-festival-of-lights/"
-        }
-      ]
-    },
-    {
       "title": "Foo Fighters with Viagra Boys and Sprints, Providence Park (Aug 27, 2027)",
       "kind": "Tickets",
       "action": "General sale opened Thu Dec 10 at 10 a.m.; buy face value through the official ticket link rather than resale.",
@@ -482,6 +468,24 @@
         {
           "name": "SnowBrains: Ikon Pass extends lowest price to April 19",
           "url": "https://snowbrains.com/april-16-ikon-pass-2026-27/"
+        }
+      ]
+    },
+    {
+      "title": "Indy Pass 2027-28 (renewals and waitlist first)",
+      "kind": "Deadline",
+      "action": "Join the Indy Pass waitlist now if you want next season's pass; last year renewals opened Feb 25 and the public sale sold out almost at once.",
+      "starts": null,
+      "by": null,
+      "why": "Indy opened 2026-27 renewals to existing holders on Feb 25, 2026, then offered passes to the waitlist, and says the public sale sold out in 37 minutes on Apr 3, 2026; 2027-28 dates aren't announced yet.",
+      "sources": [
+        {
+          "name": "Indy Pass: Sells out in 37 minutes during 26/27 public sale",
+          "url": "https://www.indyskipass.com/this-is-indy/news/indy-pass-sells-out-in-37-minutes-during-record-breaking-2627-public-sale"
+        },
+        {
+          "name": "SAM: Indy Pass adds 16 partners, launches auto-renewal for 2026-27",
+          "url": "https://www.saminfo.com/news/sam-headline-news/indy-pass-adds-16-partners-launches-auto-renewal-requirement-for-2026-27-sales"
         }
       ]
     },

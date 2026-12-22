@@ -1,31 +1,26 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "items": [
     {
-      "name": "pFriem Family Brewers Portland taproom",
-      "maker": "pFriem",
+      "name": "Peanut Butter Cookie Dough and Dark Chocolate Mint Chip ice creams",
+      "maker": "Tillamook County Creamery Association (Tillamook)",
       "kind": "New product",
-      "what": "first Portland location with 5 food carts",
-      "where_to_buy": [],
-      "date": "2026-12-17",
-      "sources": [
+      "what": "Two new Tillamook flavors land in stores on January 1, 2027 in 1.5-quart Family Size tubs: a limited-time peanut butter ice cream with cookie dough chunks, and Dark Chocolate Mint Chip, a dark chocolate base with fudge ribbons and white mint chips that joins the permanent Chocolate Collection.",
+      "where_to_buy": [
         {
-          "name": "pFriem is opening its first Portland taproom",
-          "url": "https://www.oregonlive.com/retail/2026/12/se-portland-food-cart-pod-finds-new-owner-in-oregon-brewery.html"
+          "store": "Major grocery retailers nationwide (from Jan. 1, 2027)",
+          "url": null
         }
-      ]
-    },
-    {
-      "name": "Rose Garden Stitch Co.",
-      "maker": "Rose Garden Stitch Co.",
-      "kind": "New brand",
-      "what": "Needlepoint supplies, canvases, and classes",
-      "where_to_buy": [],
-      "date": "2026-12-11",
+      ],
+      "date": "2027-01-01",
       "sources": [
         {
-          "name": "In search of a winter hobby? Rose Garden Stitch Co. offers a colorful crash course in needlepoint",
-          "url": "https://www.oregonlive.com/retail/2026/12/in-search-of-a-winter-hobby-rose-garden-stitch-co-offers-a-colorful-crash-course-in-needlepoint.html"
+          "name": "Allrecipes via AOL: Tillamook is releasing 2 new ice cream flavors, and we tried them early",
+          "url": "https://www.aol.com/articles/tillamook-releasing-2-ice-cream-100000000.html"
+        },
+        {
+          "name": "Sporked: Tillamook's new ice cream flavors feel like instant classics",
+          "url": "https://sporked.com/article/tillamook-ice-cream-new-flavors/"
         }
       ]
     },
@@ -72,16 +67,16 @@
       ]
     },
     {
-      "name": "Wildwood",
-      "maker": "Laika",
+      "name": "2024 L'Ensemble Pinot Noir, Platinum at Sip Magazine's Best of the Northwest",
+      "maker": "Nicolas-Jay (Newberg, Willamette Valley)",
       "kind": "Award",
-      "what": "Golden Globe nominations for best animated picture and original song",
+      "what": "Nicolas-Jay's 2024 L'Ensemble, a $75 reserve Pinot Noir, took the Platinum award for Pinot Noir in Sip Magazine's 15th annual Best of the Northwest wine competition, judged blind in November.",
       "where_to_buy": [],
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "sources": [
         {
-          "name": "Portland's own 'Wildwood' has already scored 6 award nominations — and you can watch it at home now",
-          "url": "https://www.oregonlive.com/entertainment/2026/12/portlands-wildwood-film-now-streaming-as-award-nominations-roll-in.html"
+          "name": "Sip Magazine: Sip Magazine's 2026 wine winners (15th annual)",
+          "url": "https://sipmagazine.com/sip-magazines-2026-wine-winners-15th-annual/"
         }
       ]
     },

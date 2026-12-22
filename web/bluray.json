@@ -2,20 +2,6 @@
   "updated": "2026-12-22",
   "deals": [
     {
-      "title": "Kino Lorber Winter Wonderland Sale (4K UHD), final days",
-      "store": "Kino Lorber",
-      "detail": "700+ titles on 4K UHD, Blu-ray and DVD from $4.99; 4K examples: The Apartment 4K $17.99 and The Antichrist 4K $16.99, with Rollercoaster, Mimic, Stone Cold, A Bridge Too Far and The Bone Collector 4K also featured. Free US shipping on $60+. Ends at noon Dec. 22, per Media Play News.",
-      "ends": "2026-12-22",
-      "url": "https://www.mediaplaynews.com/kino-lorbers-winter-wonderland-disc-sale-enters-final-week/"
-    },
-    {
-      "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "Dealnews listed it at $26.36 and notes the price has since risen to $29.50, still under Criterion's own 30%-off price of about $35; expires Dec. 23.",
-      "ends": "2026-12-23",
-      "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
-    },
-    {
       "title": "Criterion Holiday Sale: 30% off everything, 4K UHD included",
       "store": "Criterion",
       "detail": "Criterion says everything at criterion.com is 30% off through Dec. 25, preorders included, so a $49.95 4K UHD + Blu-ray edition comes to about $35 (Billboard lists The Shop Around the Corner at $34.96, was $49.95). The new 4K of The Shining (spine 1350) is among the preorders the sale covers.",
@@ -23,11 +9,18 @@
       "url": "https://x.com/Criterion/status/2131912301947084838"
     },
     {
-      "title": "Imaginary (4K UHD)",
-      "store": "Amazon",
-      "detail": "$9.61, $3 under list, per Dealnews; expires Dec. 28.",
-      "ends": "2026-12-28",
-      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
+      "title": "Kino Lorber Winter Wonderland Sale (4K UHD), final days",
+      "store": "Kino Lorber",
+      "detail": "700+ titles on 4K UHD, Blu-ray and DVD from $4.99; 4K examples: The Apartment 4K $17.99 and The Antichrist 4K $16.99, with Rollercoaster, Mimic, Stone Cold, A Bridge Too Far and The Bone Collector 4K also featured. Free US shipping on $60+. Ends at noon Dec. 22, per Media Play News.",
+      "ends": "2026-12-22",
+      "url": "https://www.mediaplaynews.com/kino-lorbers-winter-wonderland-disc-sale-enters-final-week/"
+    },
+    {
+      "title": "Arrow Video Winter Sale 2026: up to 50% off 4K UHD and Blu-ray",
+      "store": "Arrow Video",
+      "detail": "Arrow's own sale page offers up to 50% off hundreds of 4K and Blu-ray titles, with 4K discs such as Waterworld, Conan the Barbarian and Stranger Things: The Complete Series, plus an extra 10% off sale items when you spend over $90 (preorders don't count). No end date is shown on the page.",
+      "ends": null,
+      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
     },
     {
       "title": "Vinegar Syndrome Partners Only Month (4K UHD and Blu-ray)",
@@ -37,18 +30,32 @@
       "url": "https://support.vinegarsyndrome.com/en-US/partners-only-month---december-2026---faq-9460824"
     },
     {
-      "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
-      "store": "Amazon",
-      "detail": "$18.49 per Dealnews; expires Dec. 30.",
-      "ends": "2026-12-30",
-      "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
-    },
-    {
       "title": "Severin Films sale: 50% off, 4K UHD included",
       "store": "Barnes & Noble",
       "detail": "Barnes & Noble's sale page has Severin titles at half price, with 4K UHD discs such as Threads, Opera and The Ugly Stepsister. B&N says the sale ends 1/3/27 and doesn't combine with the Premium Member discount. Per-disc sale prices weren't shown in what I could read.",
       "ends": "2027-01-03",
       "url": "https://www.barnesandnoble.com/shop/50-off-severin-films-10920"
+    },
+    {
+      "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "Dealnews listed it at $26.36 and notes the price has since risen to $29.50, still under Criterion's own 30%-off price of about $35; expires Dec. 23.",
+      "ends": "2026-12-23",
+      "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
+    },
+    {
+      "title": "Imaginary (4K UHD)",
+      "store": "Amazon",
+      "detail": "$9.61, $3 under list, per Dealnews; expires Dec. 28.",
+      "ends": "2026-12-28",
+      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
+    },
+    {
+      "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$18.49 per Dealnews; expires Dec. 30.",
+      "ends": "2026-12-30",
+      "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
     },
     {
       "title": "The Haunting Collector's Edition (4K UHD + Blu-ray)",
@@ -93,88 +100,18 @@
       "url": "https://www.dealnews.com/s313/Amazon/22500273.html"
     },
     {
-      "title": "No Country for Old Men 4K UHD",
-      "store": "Criterion",
-      "detail": "One of my first 4K discs",
-      "ends": null,
-      "url": "https://www.nomadovernormal.com/blog/best-boutique-blu-ray-labels"
+      "title": "The Little Mermaid (4K UHD)",
+      "store": "Amazon",
+      "detail": "$32.26 per Dealnews; listing expires Jan. 13.",
+      "ends": "2027-01-13",
+      "url": "https://www.dealnews.com/s313/Amazon/22504471.html"
     },
     {
-      "title": "Deep Red 4K UHD",
-      "store": "Arrow Video",
-      "detail": "Argento's full Italian cut restored from original negative",
+      "title": "Trading Places 40th Anniversary (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$12.19, down from $14.35, per a Slickdeals front-page post.",
       "ends": null,
-      "url": "https://www.nomadovernormal.com/blog/best-boutique-blu-ray-labels"
-    },
-    {
-      "title": "Black Sunday 4K UHD",
-      "store": "Scream Factory",
-      "detail": "Mario Bava's 1960 breakthrough",
-      "ends": null,
-      "url": "https://www.nomadovernormal.com/blog/best-boutique-blu-ray-labels"
-    },
-    {
-      "title": "Tank Girl 4K UHD",
-      "store": "Vinegar Syndrome",
-      "detail": "2026 4K set of the 1995 cult comic book movie",
-      "ends": null,
-      "url": "https://www.nomadovernormal.com/blog/best-boutique-blu-ray-labels"
-    },
-    {
-      "title": "Invasion of the Body Snatchers 4K UHD",
-      "store": "Kino Lorber",
-      "detail": "The 1978 remake on 4K and Blu-ray",
-      "ends": null,
-      "url": "https://www.nomadovernormal.com/blog/best-boutique-blu-ray-labels"
-    },
-    {
-      "title": "Cemetery Man 4K UHD",
-      "store": "Severin",
-      "detail": "2-disc collector's edition of Michele Soavi's horror comedy",
-      "ends": null,
-      "url": "https://www.nomadovernormal.com/blog/best-boutique-blu-ray-labels"
-    },
-    {
-      "title": "Hi, Mom! 4K UHD",
-      "store": "Radiance",
-      "detail": "Early Brian De Palma with a young Robert De Niro",
-      "ends": null,
-      "url": "https://www.nomadovernormal.com/blog/best-boutique-blu-ray-labels"
-    },
-    {
-      "title": "Sleepless 4K",
-      "store": "FINN-torget",
-      "detail": "400kr",
-      "ends": null,
-      "url": "https://www.finn.no/435410340"
-    },
-    {
-      "title": "The Stendhal Syndrome 4K",
-      "store": "FINN-torget",
-      "detail": "450kr",
-      "ends": null,
-      "url": "https://www.finn.no/435410340"
-    },
-    {
-      "title": "Troll 2 4K",
-      "store": "FINN-torget",
-      "detail": "420kr",
-      "ends": null,
-      "url": "https://www.finn.no/435410340"
-    },
-    {
-      "title": "Virtuosity 4K (VSU boks)",
-      "store": "FINN-torget",
-      "detail": "380kr",
-      "ends": null,
-      "url": "https://www.finn.no/435410340"
-    },
-    {
-      "title": "Ark of the sun god 4K (med slipcover)",
-      "store": "FINN-torget",
-      "detail": "220kr",
-      "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
     }
   ],
   "upcoming": [],

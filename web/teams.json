@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-22",
-  "updated_at": "2026-12-22T12:17:01Z",
+  "updated": "2026-12-23",
+  "updated_at": "2026-12-23T08:25:30Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and concerned",
-      "pulse": "Fans are discouraged following a heavy loss to the Nets. Injuries to Ja Morant and Robert Williams III add significant worry.",
+      "pulse": "Fans are discouraged after losing to the Nets. Injuries to Morant and Williams add significant worry.",
       "storylines": [
-        "Lost 112-95 to Brooklyn Nets on 2026-12-21",
-        "Ja Morant (nose contusion) and Robert Williams III (knee) exited with injuries",
-        "Damian Lillard donating 2,100 tickets to local nonprofits",
-        "Potential trade activity during NBA Trade season"
+        "Loss to Brooklyn Nets 112-95",
+        "Morant doubtful with nasal fracture",
+        "Williams questionable with knee soreness"
       ],
       "sources": [
         {
@@ -35,13 +34,12 @@
       ]
     },
     "timbers": {
-      "mood": "Future focused",
-      "pulse": "Fans are looking toward the 2027 SuperDraft and academy growth. There is also reflection on recent Timbers2 playoff losses.",
+      "mood": "Optimistic and developmental",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
       "storylines": [
-        "Timbers selected three players in 2027 MLS SuperDraft",
-        "James Pantemis signed to multi-year contract",
-        "Eric Izoita signed to hybrid contract",
-        "Timbers2 lost 1-0 in Western Conference Semifinals"
+        "Eric Miller re-signed for 2027 season",
+        "Timbers select three players in 2027 MLS SuperDraft",
+        "James Pantemis signed to multi-year contract"
       ],
       "sources": [
         {
@@ -63,13 +61,13 @@
       ]
     },
     "f1": {
-      "mood": "exhilarated and reflective",
-      "pulse": "Fans are celebrating Kimi Antonelli's historic championship win. There is also reflection on Cadillac's debut season.",
+      "mood": "Exhilarated and reflective",
+      "pulse": "Fans are celebrating Kimi Antonelli's historic title win. There is also reflection on a riveting season of team shifts.",
       "storylines": [
-        "Kimi Antonelli became youngest F1 World Champion at 20.",
+        "Kimi Antonelli became F1's youngest-ever World Champion at age 20.",
+        "Aston Martin finished 10th in the Constructors' Championship.",
         "Cadillac completed its first season in Formula 1.",
-        "Andy Cowell departs Aston Martin at end of December.",
-        "Pecking order changed throughout the 2026 season."
+        "Andy Cowell departs Aston Martin at the end of December."
       ],
       "sources": [
         {
@@ -95,12 +93,12 @@
       ]
     },
     "ducks": {
-      "mood": "Analytical",
-      "pulse": "Fans are reviewing defensive metrics following the regular season. There is anticipation for the matchup against Houston.",
+      "mood": "Anticipatory bowl excitement",
+      "pulse": "Fans are focused on the upcoming Alamo Bowl against Houston. The team is participating in bowl season instead of CFP.",
       "storylines": [
-        "Postseason defensive statistical review completed",
-        "Upcoming matchup against Houston in San Antonio",
-        "Zero Ducks projected as 1st-rounders in ESPN mock draft"
+        "Facing Houston in the Alamo Bowl",
+        "Participating in bowl season instead of CFP",
+        "Reviewing postseason defensive statistics"
       ],
       "sources": [
         {
@@ -126,13 +124,13 @@
       ]
     },
     "niners": {
-      "mood": "Optimistic and dominant",
-      "pulse": "Fans are excited as the team has won seven straight games. They hold a two-game lead for the NFC's top seed.",
+      "mood": "Optimistic but cautious",
+      "pulse": "Fans are excited about clinching the top seed after a 13-1 start. Concerns remain regarding kicker struggles and injury management.",
       "storylines": [
-        "Purdy is a leading MVP favorite",
-        "-1000 odds",
-        "Niners face Chiefs in Week 16",
-        "Potential coaching staff departures"
+        "Seeking No. 1 NFC seed in Week 16",
+        "Tryouts for three new kickers",
+        "Week 16 matchup against Kansas City Chiefs",
+        "Potential sitting of Mike Evans and Deebo Samuel"
       ],
       "sources": [
         {

@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "restaurants": [
+    {
+      "name": "Vincenzo’s Pizza",
+      "neighborhood": "Northeast Portland",
+      "cuisine": "Pizza",
+      "price": "",
+      "opened": "",
+      "summary": "The pizza shop is returning to Northeast.",
+      "reviews": [
+        {
+          "outlet": "KGW",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTliVmJpbnRhMW40TWZQUkpIY3plb21ZV21aWGV6SVg2MDBtZnY5cFFCb0ZGVjE3TUpCdE9XN0xGcHVqaHppTkNaSG9RTWM0NUw5bkRvbllhZGdaZTNCWFRrai1kSWFtVHQtbDZKZHdOQkw1SjFGLWRZVlZHc0hCZDY1YzV4bXRrVnpUZ2dhVmx1Wnd2QmpBWGI3eGhNN0VKLU16cjFJcEFoLWUwb2FncnVGbkRtbE5EX1oySmFB?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Forest Park drive-in",
+      "neighborhood": "Portland",
+      "cuisine": "Burgers, hot dogs and soft serve",
+      "price": "",
+      "opened": "about to open",
+      "summary": "A long-vacant drive-in returning with burgers, hot dogs and seasonal soft serve.",
+      "reviews": [
+        {
+          "outlet": "The Oregonian food",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-21",
+          "url": "https://www.oregonlive.com/dining/2026/12/a-landmark-portland-drive-in-is-set-to-make-a-comeback.html"
+        }
+      ]
+    },
     {
       "name": "Fresh Love Salad",
       "neighborhood": "",
@@ -330,6 +364,13 @@
       "summary": "Returning to SE Portland four months after closing.",
       "reviews": [
         {
+          "outlet": "Your Oregon News",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXRRTzJqRkszM3Z2eWZDNDktbTJNLW5iRTctMWxKY0NJNDljREVvbWlqVW5aNXlNMjVRbXMtMTE4aEIyRUd3TEExNmRvQXVJUUxMTURDTzQtNm9Rd1dxN3piOTJ4Z2N5aFV4TmFvLXRFcm1mZ2RJakdGZ3RHWC1UZFY2aGFPVkIxWlZaY05NRUxFYkpXbE9YeWNKbDJGWXJocFN0WHhhNnRoeHQ0d3R6anlTQUk0TV9yQkJlajBERVpCZ3lvY05SZzBGaw?oc=5"
+        },
+        {
           "outlet": "OregonLive.com",
           "critic": "",
           "verdict": "",
@@ -393,40 +434,6 @@
           "verdict": "opening its first Portland taproom",
           "date": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVV90N3BuU0lTYlB2MTBDTjNETWN6TjFFTmNoYk9McmxmTEVWeE5UWXdVUXMzSDlOZUZoZzYzazBjQUdrMDZONmN0eWkyd1NVdnpZbGtoV0N0X2dzcmtjM0NwSG84TVdpWDZLNmVjc1phS1huWlNsemVpbVdGeXFQTlM0ZzlFb1ZmVkZERVZTTENmUVEtQWl2Z1pySU10aXByUHM0OUNFdDFGQQ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Case Study Coffee",
-      "neighborhood": "Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Planning a new drive-thru cafe.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "Planning a Drive-Thru Cafe",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUlLUi0zNHMzR1V6MXhuMFJycXR5bjc1TG4wRnZXMkNxMlB3eDBkMjhVNHgzYi10bmZVYjgyQ2hObk5lb0dIV3pBNnp4d0E3TGNzZ1QyUl83ZUI5bjlwNGs5NmU2dGhQQVVSeUJwQnUwNlo3MGNrVWpVYjM4dkVBd0k0VTdwQi1KNC01andIRVpwQ05lanpJdHZ5N1lWV1BEZjdZ?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Hinterland Food Cart",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "2027-01-01",
-      "summary": "pFriem will take over this food cart location.",
-      "reviews": [
-        {
-          "outlet": "beervanablog.com",
-          "critic": "",
-          "verdict": "Will Take Over January 1st",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPenZ4QW0zd0doeXNod2VnNU1JQUIwYVVzZXpmWi14Q2M1OC1RbmlRT1VwY0l5TTNrYkxYTzNwcEVNdS14SzVMTkZUUzJyUDJVMV9IdFotUGduTndLellLQ3hJVjJMcVoxVk5HUDZTZmppaXhxMWhZTnBGdXowQXh0OUpra01PTW9ucGJrVExtUEswYzZTajd1djRaeDFFTUxYa211TnhR?oc=5"
         }
       ]
     }

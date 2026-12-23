@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -116,35 +116,43 @@
     },
     {
       "title": "Winter Village at Orenco Station",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "ends": null,
       "where": "Hillsboro",
-      "detail": "Outdoor ice skating rink with seasonal cheer and lessons. Price not listed.",
+      "detail": "Enjoy outdoor ice skating, lessons, and seasonal events at the plaza.",
       "url": "https://pdxparent.com/series/winter-village-orenco-station/"
     },
     {
-      "title": "Elephants Delicatessen Holiday Pop-Up Market",
-      "date": "2026-12-22",
+      "title": "Blue Block Play @ SWPMA PLAY!",
+      "date": "2026-12-23",
       "ends": null,
       "where": "Portland",
-      "detail": "Holiday market featuring ornaments, gifts, and seasonal foods. Free.",
-      "url": "https://pdxparent.com/series/elephants-delicatessen-holiday-pop-up-market/"
+      "detail": "Active indoor playtime with large blocks for children ages 0-5. Price is $1-$10.",
+      "url": "https://pdxparent.com/series/blue-block-play-swpma-play-inside-the-multnomah-arts-ctr/"
     },
     {
-      "title": "Sing, Sign & Play @ SWPMA PLAY!",
-      "date": "2026-12-22",
+      "title": "Popsicle Stick Sled Racing at FLIP Hillsboro",
+      "date": "2026-12-23",
+      "ends": null,
+      "where": "Hillsboro",
+      "detail": "Build and race mini popsicle stick sleds down a ramp for $10.",
+      "url": "https://pdxparent.com/series/popsicle-stick-sled-racing-at-flip-hillsboro-2/"
+    },
+    {
+      "title": "Bonjour Bebes",
+      "date": "2026-12-23",
       "ends": null,
       "where": "Portland",
-      "detail": "Playtime with singing and basic American Sign Language for young children. $5 – $25.",
-      "url": "https://pdxparent.com/series/sing-sign-play-swpma-play-at-the-multnomah-arts-ctr/"
+      "detail": "French language activities for children ages 0-36 months. Price is $10-$20 per family.",
+      "url": "https://pdxparent.com/series/bonjour-bebes/"
     },
     {
-      "title": "Finding Zen: A Free Portland Family Scavenger Hunt!",
-      "date": "2026-12-22",
+      "title": "Morning Music with Mr. Ben at The Heist",
+      "date": "2026-12-23",
       "ends": null,
-      "where": "Portland Metro Area",
-      "detail": "A screen-free family adventure finding a mascot at local businesses. Free.",
-      "url": "https://pdxparent.com/series/finding-zen-a-free-portland-family-scavenger-hunt/"
+      "where": "Portland",
+      "detail": "Interactive family singalong and music for babies and toddlers. Free event.",
+      "url": "https://pdxparent.com/series/morning-music-with-mr-ben-at-the-heist/"
     },
     {
       "title": "Low Sensory Hours",

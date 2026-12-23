@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -26,20 +26,20 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcjBCZldRVEZPMV9LUXR3azE5cW9mNk5NaFZWXy1MZl9wT2tTREdyZDVxa3UyQVJEWUN4OUlIMTJrcTRTRWgycWVtQ0VrWWljSDBsRFZPSmNpamFiVmxobTR6VFlYRnBUaW1ldzg4YTFGV3ZQQTVxeEVwUXQtUXR1M0sxMmdDbFhVRGZFM0RfdUF3WU9UQzlmOHI5X2F0MlItNEJFZlBYRW5CWnVheHBkY213S1FqRkVNMkNpeEM2dWlESllnNDRz?oc=5"
     },
     {
-      "name": "Seaside Girls Varsity Basketball @ Elmira",
-      "date": "2026-12-22",
-      "end": null,
-      "town": "Seaside",
-      "summary": "Varsity girls basketball game against Elmira.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSTNpSFh5MWJHYzFLWDFUSVNzdk9EMERXZkJWMHZqdWdqSWhhaUJmcmp0cUxIaWhVdTRqckZNZXlhd1RxeW1iODhUei1RbHhVM2xaekhHTTlkX01pLXlYM1diNDVjTndqM2dmNFlqREMtYW5CXzBXQjV4SXllOV9YOGdwa1F3SFB3Y1RSM0MtME9peXp4aTZlMEVXQkRRN2JNeHJIcWFjc0lJTWdqVDhiQ242dTFIVV91Snc?oc=5"
-    },
-    {
       "name": "Holiday Dining",
       "date": "2026-12-25",
       "end": null,
       "town": "Gearhart",
       "summary": "Christmas dinner served at various locations.",
       "url": "https://www.seasideor.com/event/holiday-dining-2/"
+    },
+    {
+      "name": "CloudShine live at The Lyons Den",
+      "date": "2026-12-26",
+      "end": "2026-12-26",
+      "town": "Seaside",
+      "summary": "Indie Pop/Rock performance from 6:00 pm to 8:00 pm for $5.00.",
+      "url": "https://www.seasideor.com/event/cloudshine-live-at-the-lyons-den/"
     },
     {
       "name": "Winter Whale Watch Week 2026",
@@ -88,6 +88,14 @@
       "town": "Seaside",
       "summary": "Monthly volunteer beach cleanup from 9:00 am to 11:00 am.",
       "url": "https://www.seasideor.com/series/treasure-the-beach-community-beach-cleanup/"
+    },
+    {
+      "name": "Seaside Luminaria",
+      "date": "2027-01-02",
+      "end": "2027-01-02",
+      "town": "Seaside",
+      "summary": "Floating lanterns on the Necanicum River at 6:00 pm. Free.",
+      "url": "https://www.seasideor.com/event/seaside-luminaria/"
     },
     {
       "name": "Emerald Cat Club Cat Show",

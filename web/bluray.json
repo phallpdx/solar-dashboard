@@ -1,47 +1,19 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "deals": [
-    {
-      "title": "Criterion Holiday Sale: 30% off everything, 4K UHD included",
-      "store": "Criterion",
-      "detail": "Criterion says everything at criterion.com is 30% off through Dec. 25, preorders included, so a $49.95 4K UHD + Blu-ray edition comes to about $35 (Billboard lists The Shop Around the Corner at $34.96, was $49.95). The new 4K of The Shining (spine 1350) is among the preorders the sale covers.",
-      "ends": "2026-12-25",
-      "url": "https://x.com/Criterion/status/2131912301947084838"
-    },
-    {
-      "title": "Kino Lorber Winter Wonderland Sale (4K UHD), final days",
-      "store": "Kino Lorber",
-      "detail": "700+ titles on 4K UHD, Blu-ray and DVD from $4.99; 4K examples: The Apartment 4K $17.99 and The Antichrist 4K $16.99, with Rollercoaster, Mimic, Stone Cold, A Bridge Too Far and The Bone Collector 4K also featured. Free US shipping on $60+. Ends at noon Dec. 22, per Media Play News.",
-      "ends": "2026-12-22",
-      "url": "https://www.mediaplaynews.com/kino-lorbers-winter-wonderland-disc-sale-enters-final-week/"
-    },
-    {
-      "title": "Arrow Video Winter Sale 2026: up to 50% off 4K UHD and Blu-ray",
-      "store": "Arrow Video",
-      "detail": "Arrow's own sale page offers up to 50% off hundreds of 4K and Blu-ray titles, with 4K discs such as Waterworld, Conan the Barbarian and Stranger Things: The Complete Series, plus an extra 10% off sale items when you spend over $90 (preorders don't count). No end date is shown on the page.",
-      "ends": null,
-      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
-    },
-    {
-      "title": "Vinegar Syndrome Partners Only Month (4K UHD and Blu-ray)",
-      "store": "Vinegar Syndrome",
-      "detail": "Live now: only partner-label releases are on the site, with 37 new disc releases plus catalog discounts. Runs Dec. 3 to Dec. 29 at 10 AM ET per Vinegar Syndrome's FAQ. Per-title 4K prices weren't listed in what I could read.",
-      "ends": "2026-12-29",
-      "url": "https://support.vinegarsyndrome.com/en-US/partners-only-month---december-2026---faq-9460824"
-    },
-    {
-      "title": "Severin Films sale: 50% off, 4K UHD included",
-      "store": "Barnes & Noble",
-      "detail": "Barnes & Noble's sale page has Severin titles at half price, with 4K UHD discs such as Threads, Opera and The Ugly Stepsister. B&N says the sale ends 1/3/27 and doesn't combine with the Premium Member discount. Per-disc sale prices weren't shown in what I could read.",
-      "ends": "2027-01-03",
-      "url": "https://www.barnesandnoble.com/shop/50-off-severin-films-10920"
-    },
     {
       "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
       "store": "Amazon",
       "detail": "Dealnews listed it at $26.36 and notes the price has since risen to $29.50, still under Criterion's own 30%-off price of about $35; expires Dec. 23.",
       "ends": "2026-12-23",
       "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
+    },
+    {
+      "title": "Criterion Holiday Sale: 30% off everything, 4K UHD included",
+      "store": "Criterion",
+      "detail": "Criterion says everything at criterion.com is 30% off through Dec. 25, preorders included, so a $49.95 4K UHD + Blu-ray edition comes to about $35 (Billboard lists The Shop Around the Corner at $34.96, was $49.95). The new 4K of The Shining (spine 1350) is among the preorders the sale covers.",
+      "ends": "2026-12-25",
+      "url": "https://x.com/Criterion/status/2131912301947084838"
     },
     {
       "title": "Imaginary (4K UHD)",
@@ -51,11 +23,25 @@
       "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
     },
     {
+      "title": "Vinegar Syndrome Partners Only Month (4K UHD and Blu-ray)",
+      "store": "Vinegar Syndrome",
+      "detail": "Live now: only partner-label releases are on the site, with 37 new disc releases plus catalog discounts. Runs Dec. 3 to Dec. 29 at 10 AM ET per Vinegar Syndrome's FAQ. Per-title 4K prices weren't listed in what I could read.",
+      "ends": "2026-12-29",
+      "url": "https://support.vinegarsyndrome.com/en-US/partners-only-month---december-2026---faq-9460824"
+    },
+    {
       "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
       "store": "Amazon",
       "detail": "$18.49 per Dealnews; expires Dec. 30.",
       "ends": "2026-12-30",
       "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
+    },
+    {
+      "title": "Severin Films sale: 50% off, 4K UHD included",
+      "store": "Barnes & Noble",
+      "detail": "Barnes & Noble's sale page has Severin titles at half price, with 4K UHD discs such as Threads, Opera and The Ugly Stepsister. B&N says the sale ends 1/3/27 and doesn't combine with the Premium Member discount. Per-disc sale prices weren't shown in what I could read.",
+      "ends": "2027-01-03",
+      "url": "https://www.barnesandnoble.com/shop/50-off-severin-films-10920"
     },
     {
       "title": "The Haunting Collector's Edition (4K UHD + Blu-ray)",
@@ -107,9 +93,23 @@
       "url": "https://www.dealnews.com/s313/Amazon/22504471.html"
     },
     {
-      "title": "Trading Places 40th Anniversary (4K UHD + Blu-ray + Digital)",
+      "title": "4K UHD Blu-ray Movies (Limited Selection)",
       "store": "Amazon",
-      "detail": "$12.19, down from $14.35, per a Slickdeals front-page post.",
+      "detail": "3+ movies for $33 total",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20556504-amazon-4k-uhd-blu-ray-movies-limited-selection-3-movies-for-33-total-up-to-100-in-discounts"
+    },
+    {
+      "title": "Airplane!",
+      "store": "Amazon",
+      "detail": "$17.15 for 4K + Blu Ray + Digital",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553696-airplane-4k-blu-ray-digital-17-15"
+    },
+    {
+      "title": "Trading Places: 40th Anniversary",
+      "store": "Amazon",
+      "detail": "$12.19 for 4K UHD + Blu-ray + Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
@@ -232,6 +232,20 @@
         {
           "name": "Stumptown Footy: Thorns announce 2027 schedule",
           "url": "https://stumptown-footy.ghost.io/portland-thorns-announce-2027-nwsl-regular-season-schedule-robert-vilahamn-ptfc-baonpdx/"
+        }
+      ]
+    },
+    {
+      "title": "Foo Fighters tickets on sale today",
+      "kind": "Tickets",
+      "action": "Buy Foo Fighters tickets",
+      "starts": "2026-12-23",
+      "by": null,
+      "why": "Portland show #3",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAya3ZiOUNGNlpjOUNzc0UtUFYtR3gxM2Q2TlY3RjFYMGQ0ODdpOXMzNm5oaW56cEVyemZfbWZ3SGgyY1ZzOGFSNk10aWU1TDVWeTc4Z0xVYXJBQTdSRU9pblhNSmxla1ZLOXpGZUxxTTNHaWxkS2EtdmdaQlllZnc?oc=5"
         }
       ]
     },
@@ -486,28 +500,6 @@
         {
           "name": "SAM: Indy Pass adds 16 partners, launches auto-renewal for 2026-27",
           "url": "https://www.saminfo.com/news/sam-headline-news/indy-pass-adds-16-partners-launches-auto-renewal-requirement-for-2026-27-sales"
-        }
-      ]
-    },
-    {
-      "title": "Coast state park campsites",
-      "kind": "Book",
-      "action": "Book Fort Stevens or Nehalem Bay exactly six months before your arrival date on the state's reservation site, so this week opens dates in mid-June 2027.",
-      "starts": null,
-      "by": null,
-      "why": "Oregon State Parks takes reservations up to six months ahead, and Axios reports prime coast spots like Fort Stevens often sell out within minutes; Cape Lookout's campground has been closed for improvements since Aug 3, 2026.",
-      "sources": [
-        {
-          "name": "Fort Stevens State Park",
-          "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129"
-        },
-        {
-          "name": "Cape Lookout State Park",
-          "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=134"
-        },
-        {
-          "name": "Axios Portland: summer permits book fast",
-          "url": "https://www.axios.com/local/portland/2026/02/11/plan-oregon-summer-camping-hiking-permits"
         }
       ]
     }

@@ -1,14 +1,15 @@
 {
   "updated": "2026-12-23",
-  "updated_at": "2026-12-23T08:25:30Z",
+  "updated_at": "2026-12-23T10:16:49Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and concerned",
-      "pulse": "Fans are discouraged after losing to the Nets. Injuries to Morant and Williams add significant worry.",
+      "pulse": "Fans are discouraged after losing to the Brooklyn Nets. Injuries to Morant and Williams add significant worry.",
       "storylines": [
         "Loss to Brooklyn Nets 112-95",
-        "Morant doubtful with nasal fracture",
-        "Williams questionable with knee soreness"
+        "Ja Morant doubtful (nasal fracture)",
+        "Robert Williams III questionable (knee soreness)",
+        "Deni Avdija averaging 23.3 points per game"
       ],
       "sources": [
         {
@@ -61,13 +62,13 @@
       ]
     },
     "f1": {
-      "mood": "Exhilarated and reflective",
-      "pulse": "Fans are celebrating Kimi Antonelli's historic title win. There is also reflection on a riveting season of team shifts.",
+      "mood": "Reflective and anticipatory",
+      "pulse": "Fans are reviewing a riveting season while looking toward 2027. There is excitement regarding new team launches and championship legacies.",
       "storylines": [
-        "Kimi Antonelli became F1's youngest-ever World Champion at age 20.",
+        "Kimi Antonelli became the youngest-ever World Champion in 2026.",
         "Aston Martin finished 10th in the Constructors' Championship.",
-        "Cadillac completed its first season in Formula 1.",
-        "Andy Cowell departs Aston Martin at the end of December."
+        "Andy Cowell departs Aston Martin at end of December.",
+        "Alpine announces Gucci as title partner for 2027."
       ],
       "sources": [
         {
@@ -94,11 +95,11 @@
     },
     "ducks": {
       "mood": "Anticipatory bowl excitement",
-      "pulse": "Fans are focused on the upcoming Alamo Bowl against Houston. The team is participating in bowl season instead of CFP.",
+      "pulse": "Fans are looking toward the Alamo Bowl after an up-and-down season. Focus is on postseason defensive metrics.",
       "storylines": [
         "Facing Houston in the Alamo Bowl",
         "Participating in bowl season instead of CFP",
-        "Reviewing postseason defensive statistics"
+        "Reviewing regular season defensive performance"
       ],
       "sources": [
         {
@@ -125,12 +126,11 @@
     },
     "niners": {
       "mood": "Optimistic but cautious",
-      "pulse": "Fans are excited about clinching the top seed after a 13-1 start. Concerns remain regarding kicker struggles and injury management.",
+      "pulse": "Fans are celebrating a 13-1 season and high odds for the No. 1 seed. Kicker struggles cause concern.",
       "storylines": [
-        "Seeking No. 1 NFC seed in Week 16",
-        "Tryouts for three new kickers",
-        "Week 16 matchup against Kansas City Chiefs",
-        "Potential sitting of Mike Evans and Deebo Samuel"
+        "Seeking No. 1 seed in Week 16 against Chiefs",
+        "Trying out three kickers after Eddy Piniero's struggles",
+        "Mike Evans may play in Week 16 despite injury hints"
       ],
       "sources": [
         {

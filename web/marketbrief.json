@@ -1,13 +1,25 @@
 {
   "updated": "2026-12-23",
-  "updated_at": "2026-12-23T08:27:42Z",
+  "updated_at": "2026-12-23T10:19:00Z",
   "analysis": {
-    "headline": "Stocks stumble as US chip curbs revive AI doubts.",
-    "summary": "Nasdaq fell due to new US chip export restrictions affecting AI stocks. S&P 500 and Dow rose despite the tech drag. Oil and Bitcoin declined significantly. Gold saw a slight gain.",
+    "headline": "Major indices declined as chip export curbs and upcoming inflation data weighed on markets.",
+    "summary": "Stocks fell due to new US AI chip export limits and Nvidia's decline. Treasury yields rose while oil prices dropped following signals of no immediate strikes on Iran. Gold increased slightly, whereas Bitcoin saw a significant decrease. The broader trend shows market caution ahead of PCE inflation reports.",
     "sources": [
       {
         "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5"
+      },
+      {
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0RxUUVKOXdIQkpZMHByQTdGVlg0eEhDZFc2a3BFd09fUVZETDA1WDItQUlaZHAtUThuNGtZNXJib0ZJNHBWS1pPUFM1MHNYMUcwYjlHV0hRdEpiTW1va0VMMTUtLWFORS10eFhzYXdWZHdORUpvaVJUTzJIelVidzhVOHBNbC1WblJTZFZpb2p3LWJOR3FEQ291aC1sU25tc3Y5eGVrT1lISXlkMDlYbmVxbTNEenJybFhRMmRGSnRDdTg?oc=5"
+      },
+      {
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3FkN3FCWkZSZEYxUVVFTGYxcnVPcncza0JlUDB3aUJaWjZVbHJoZnJNaERXYzZQamtBa3NVcEZ5OTgzVGZjZlJnTVdzUmhIQnM2ZUM5WHN5dTB5SndJR3NJcGVBOWI5UDE5YWJyb0lYdzZXNFJGdDNqR2R0U1lSeVVNV29sVXI2RWdVMnliaFhnYk9PRFNfZUtncTJ5Q2lWS1duSFlqOEpRaUduSWtYUXEwYy1PV2ZE?oc=5"
+      },
+      {
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5"
       },
       {
         "name": "Google News: stock market",
@@ -15,27 +27,21 @@
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnhHaDE4RlZxekQybHducmE0Z3lMQlR0enRWZjhSU0dLOWxiRWtTQjJ1bzRVRXNDWDdKWEsyOWtMNWR3Rk9iT3JJOEtDZ1pJTW1kMl92akgyT0FBNGlLN01xSzM2bGdlTVliQjdGNU1yNTNsWlZRVmNMckdsNUxLV3dyYkV0ckkwRTEwUHZhNWpKeTlGU004TTFkZlJhaENIa0JfSlUzdw?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdjY4aC1KdzlDXzQ1S2h5WHBTTG83aUlnajFrTmpEUWlqTlk1SXY5UVU3Tl9CTGh2ZV9yMUQxOU15T0J5R2U2cUsyRjBVQ1JOSGxwaFp2MEtqZnB2WjZwOFZIelYwOUFTU3J3a0ViUE1sQ2ZBcDVlQXZrc0Q3c21LYk1tVExpSjc3UUVRYWMzdGp0ZlBMVUlDcnpwLWJ4cTBraGpzb0lGdWYxcDk3WWRZSjl6ek9UVHFBbHFDMzhVQWFLMjJJRkFRbk9LOGpGUUhPSWFFQjBMeG41Smg0U2J3cVpB?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVHlxcHJWNjNGaF9YYmJ3XzM3SWFvYmg5UVpNR3p3ZTBkQjF4V1lqSDBYd3U3UVluRjhTaDNiblVsU0dlVHdWcFhwU0twRm1LcHRkcFlNYy1ldjlQZW4yM3dMRWRpYUtQSzdaMzNMamVYQmxYeFR4N1JzS2ZDczlFN3dhYlBncjZwU1VpNDQ0S0pDVGRiTV9GbjFBeTZObklkUzdiMkVIODhtVTROY0xVdHRTZnU5YVBnZUxac1VxTlp1UV9lb09YVGRQelRBQjlXSVJmTDdFMjhYTU1LdWpBcVhYYk9fa1dlRmdB?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5"
       }
     ],
     "by": "local model",
-    "session": "2026-12-21",
+    "session": "2026-12-22",
     "drivers": [
-      "US chip export curbs on China"
+      "US AI chip export curbs"
     ],
-    "watch": []
+    "watch": [
+      "PCE inflation report"
+    ]
   },
   "helium": {
     "headline": "Canada's largest helium purification facility has opened in southwest Saskatchewan.",
-    "summary": "A new large purification facility opened in southwest Saskatchewan. Firms eye a 2027 restart of a Saskatchewan processing plant. Global supply concerns grow as Qatar expansion faces delays. Helium exploration is gathering pace in Saskatchewan.",
+    "summary": "A major purification facility recently opened in southwest Saskatchewan. Firms are eyeing a 2027 restart of a Saskatchewan processing plant. Global supply concerns grow as Qatar expansion faces delays. Helium exploration is gathering pace in Saskatchewan.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -93,8 +99,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland's housing market faces slowing sales and uncertain price trends.",
-    "summary": "New-home sales surge as builders slash prices to move inventory. Home sales in the Portland area are expected to fall faster than almost anywhere in the US next year. Prices may stall or rise depending on forecasts. Mortgage rates have recently edged up to two-week highs.",
+    "headline": "Portland's housing market shows surging new home sales and potential price stalls or rises.",
+    "summary": "New-home sales are surging as builders slash prices to move inventory. Home sales in the Portland area are expected to slow in 2027, while some forecasts predict rising prices. Average U.S. 30-year mortgage rates eased to 7.15%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -114,7 +120,7 @@
       },
       {
         "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdDQ0SVl2VWhGYjVhRjZCeXdHN3AtY1ZMLWZGNHV0ZXhHeDB5Zk1OWU9tLTR3UHMxS1lvbXFwMUw0RWRyc1NOOXo5QTVlWEdHYXZQMG1keXdaSXNuUE5weTNWNEJxaVRvNmRnVF9TT3BWRE3SAXRBVV95cUxOMHRRUUFINjk0NkVUWTRuVzlFMWdFenIxUll1M3M5LUoxbUpsZDEwc1VBb1FVWFIxNHhXRGlsc2ljMjdqcU5rakJoZXlIU2lGOHJNenQ2aUc3WklnR3BlSnVtQ19LX2RiUFJLSnVRdGdSU1JuRQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
       }
     ],
     "by": "local model",
@@ -126,27 +132,27 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Mortgage Rates Today: December 23, 2026 – Rates Climb For 4th Straight Day",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XYWVfQnUxZ0JJMWdsMUNUUkthVG1qS3VXQ24yd1NEdlpXQ1hLTkN5eUxLMlpTb0RZbmVGZnlfNzZVNkRCWjdHYWZCV3FKRHNfR29yWVo3TUx1a0RwS1B0THB2QzROMkEybGxPcVA0RmoydWM?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current refi mortgage rates report for Dec. 23, 2026",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KM042S1hHOWQtODlGTkVhalVWSzB2QlVlZWh4aFh4NDV3ei1NUnlvVkNrOS1PZjQ3UGdQZjk1d080eDZveWNpZEJlM3hUSVBELWtYbjJnUDJzZGpUcmRlVUpPMmRhNGl1MHMwUFFRUFF0ak9F?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current ARM mortgage rates report for Dec. 23, 2026",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4N3NiUWFpN0dXNHhFY0s1bFpEM05RUnY2dHItU0hMbldDdlFodFJWMWpVeHQwWUZwd0lQOGplcTduMmJRbHIxTkV4TVlXOGF2QWEzTjBZc3Jlckh6Vkt3YnYyU1RaNWZKeGVFbXRaZTVoemc?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-23",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s home equity loan and HELOC rates, Dec. 23, 2026",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NMkVudE52Q2M3eThpdlQ2LWg5VElzYUUtZ0R0Q3BNLTExdW5rZjdsa3llaGRDcUlYd2w4Z2d1SmI0XzlyUERZdV9nZEV4V1IxY214Vks4XzMtSXB3VmpJOWppMmcycTRi?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage rates today, Dec. 22, 2026: Rates remain mostly stuck",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Zmk0aXZ5a2ZBSDc0V1RtZUZWZzh5VWxrb2lGdE54VWJUU0VHOGxidFR2alhZWWNTSkZSdWJtMGxmeHFsYUl3enQ5WmpfYjQwTnpWYU1QOWs0ZC1pazdyNFNKbi12Sk9DclBKM1BDNA?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],

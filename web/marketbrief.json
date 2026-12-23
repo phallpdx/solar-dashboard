@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-23",
-  "updated_at": "2026-12-23T12:19:25Z",
+  "updated_at": "2026-12-23T13:14:58Z",
   "analysis": {
     "headline": "Major indices fell as chip export curbs and AI stock declines weighed on markets.",
     "summary": "Nasdaq dropped due to new US curbs on AI chips and Nvidia's decline. Oil prices fell while gold rose slightly. Bitcoin declined alongside broader tech weakness. Investors await upcoming PCE inflation data.",
@@ -118,6 +118,26 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
+      },
+      {
+        "name": "RMLS Market Action via Cano Real Estate",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "name": "RMLS Market Action via The McCreith Team",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "name": "Living Room Realty: 2026 year in review",
+        "url": "https://www.livingroomre.com/stephanie-domurat/portland-real-estate-market-2026-year-in-review-what-to-know-heading-into-2027/"
+      },
+      {
+        "name": "Redfin: Portland housing market",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "name": "Freddie Mac: Mortgage rates fall to 7.15%",
+        "url": "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html"
       }
     ],
     "by": "local model",
@@ -155,11 +175,46 @@
     ],
     "stats": [
       {
-        "label": "Mortgage rate (US, December)",
+        "label": "Median sale price (Portland metro, November, RMLS)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago",
+        "source": "Cano Real Estate, summarizing RMLS Market Action",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Closed sales (Portland metro, November, RMLS)",
+        "value": "1,228",
+        "change": "-19.3% vs a year ago (1,520)",
+        "source": "The McCreith Team, summarizing RMLS Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "Months of inventory (Portland metro, November, RMLS)",
+        "value": "5.3 months",
+        "change": "up from 3.8 months a year ago",
+        "source": "Living Room Realty, citing RMLS Market Action",
+        "url": "https://www.livingroomre.com/stephanie-domurat/portland-real-estate-market-2026-year-in-review-what-to-know-heading-into-2027/"
+      },
+      {
+        "label": "Average total market time (Portland metro, November, RMLS)",
+        "value": "76 days",
+        "change": "4 days longer than a year ago",
+        "source": "The McCreith Team, summarizing RMLS Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "Median sale price (Portland city, November, Redfin)",
+        "value": "$509,630",
+        "change": "-1.0% vs a year ago",
+        "source": "Redfin",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+      },
+      {
+        "label": "30-year fixed mortgage rate (U.S., Freddie Mac, Dec 17)",
         "value": "7.15%",
-        "change": "lowest level since mid-November",
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXl2cjYyT0hwZTYtaGxkWmFoTXFlQjBmdkI3aE81ZW5jcHF0VGRBYUE3NTliRGVYb2dvZ05vMFRWZ1M3MWFkR0puZllYV0YwWU9OZUJhclNfcUgwUTNEcktEVE5OeXdadG11bzRPMHhzbk85MFVRTzVDWVBfX09zZlNyT0NHbWdJcWpoN1FScHd0ZktGanlONmdnb2ZaNmdHbE9ONmVxNGdGX3B4MzZXNVpGa2RlMFk?oc=5"
+        "change": "down from 7.23% a week earlier; 6.21% a year ago",
+        "source": "Freddie Mac press release",
+        "url": "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html"
       }
     ]
   }

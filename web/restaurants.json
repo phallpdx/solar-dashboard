@@ -2,6 +2,23 @@
   "updated": "2026-12-23",
   "restaurants": [
     {
+      "name": "pFriem Family Brewers Taproom",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "2027-01-01",
+      "summary": "A new taproom featuring five food carts.",
+      "reviews": [
+        {
+          "outlet": "OregonLive.com",
+          "critic": "",
+          "verdict": "Will Take Over Hinterland Food Cart",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVV90N3BuU0lTYlB2MTBDTjNETWN6TjFFTmNoYk9McmxmTEVWeE5UWXdVUXMzSDlOZUZoZzYzazBjQUdrMDZONmN0eWkyd1NVdnpZbGtoV0N0X2dzcmtjM0NwSG84TVdpWDZLNmVjc1phS1huWlNsemVpbVdGeXFQTlM0ZzlFb1ZmVkZERVZTTENmUVEtQWl2Z1pySU10aXByUHM0OUNFdDFGQQ?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Case Study Coffee",
       "neighborhood": "",
       "cuisine": "Coffee",
@@ -410,23 +427,6 @@
           "verdict": "",
           "date": "2026-12-09",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS193c1BLR21rd2oyQUhKVVRFUG9JWkZVNG1VeFdKbF81bkJSUllKNkFiRHllNUZzbzBmZ1F3LWlITjBTY3hmUTgwQzFIWkZDamlacEpscEJUYmJKVUJ2WmcyNURzYndTbFRrZjkzdHRYQzV6YldfOEhja0FoU01xSjF0UU50eGR5ZzBpc09yUE5JaFUtajE3NA?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Alberta Donut Cafe, Pamana and More",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "",
-      "reviews": [
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1Y5X1gzV2tXZXJ6M0Y1ZzVISE5obEtobWhEZ2lhWERBSHpSWTV3NUFud1o1WGJ4QXBuSFg3cjFkOFBNMWt6aktlaHZaZkJTRlpkNG5UcW9RN1NINzBJMDhlZ0VDUVowYU9ibjB5aVljSjVjbHhuYkVNVDVObkR1ZkVkMkRua2VDNXdvYkUwQWNISzlrb2hVOHVObjRuUnEwQi05M1hvdks2NG1pUXc?oc=5"
         }
       ]
     }

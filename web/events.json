@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -71,7 +71,7 @@
       "ends": "2027-01-01",
       "venue": "Pioneer Courthouse Square, downtown Portland",
       "kind": "Festival",
-      "why": "Free city celebration, newly announced for its third year, with a dance party from 8 p.m., a drone show at 9 p.m. and a second at the midnight countdown (weather permitting), so expect big downtown crowds and busy MAX trains late into the n",
+      "why": "Free city celebration, now in its third year, with a dance party from 8 p.m., a drone show at 9 p.m. and a second at the midnight countdown (weather permitting), so expect big downtown crowds and busy MAX trains late into the night.",
       "sources": [
         {
           "name": "KGW",
@@ -260,6 +260,52 @@
         {
           "name": "Wikipedia (2026 attendance)",
           "url": "https://en.wikipedia.org/wiki/Portland_Winter_Light_Festival"
+        }
+      ]
+    },
+    {
+      "title": "Phoebe Bridgers: The Lost Tour",
+      "date": "2027-02-17",
+      "ends": null,
+      "venue": "Moda Center, Rose Quarter",
+      "kind": "Concert",
+      "why": "Opening night of the 2027 North American leg of her arena tour, with Portland's own Grouper opening, so expect a sold-out-size Rose Quarter crowd and busy MAX trains that evening.",
+      "sources": [
+        {
+          "name": "Pollstar",
+          "url": "https://news.pollstar.com/2026/11/12/phoebe-bridgers-extends-the-lost-tour-with-2027-dates/"
+        },
+        {
+          "name": "Rose Quarter",
+          "url": "https://www.rosequarter.com/calendar-events/phoebe-bridgers-feb-17-2027"
+        }
+      ]
+    },
+    {
+      "title": "Oregon International Auto Show 2027",
+      "date": "2027-02-17",
+      "ends": "2027-02-21",
+      "venue": "Oregon Convention Center, Lloyd District",
+      "kind": "Expo",
+      "why": "The region's big annual new-car show fills every exhibit hall at the convention center; the venue lists Feb. 17 to 21, though some of its listings show a Feb. 18 opening with a charity preview, so check before going.",
+      "sources": [
+        {
+          "name": "Oregon Convention Center",
+          "url": "https://www.oregoncc.org/attend/events/2027/02/2027-oregon-international-auto-show"
+        }
+      ]
+    },
+    {
+      "title": "Pacific Northwest Sportsmen's Show",
+      "date": "2027-02-17",
+      "ends": "2027-02-21",
+      "venue": "Portland Expo Center, North Portland",
+      "kind": "Expo",
+      "why": "Billed as the largest sportsmen's show west of the Mississippi, it runs five days the same week as the Auto Show, so expect busy I-5 exits near Delta Park and full MAX Yellow Line trains.",
+      "sources": [
+        {
+          "name": "Portland Expo Center",
+          "url": "https://www.expocenter.org/events/pacific-northwest-sportsmens-show-0"
         }
       ]
     }

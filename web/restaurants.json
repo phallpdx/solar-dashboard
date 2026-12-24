@@ -2,6 +2,23 @@
   "updated": "2026-12-24",
   "restaurants": [
     {
+      "name": "Judah’s Delicatessen",
+      "neighborhood": "The Zipper",
+      "cuisine": "Deli",
+      "price": "",
+      "opened": "",
+      "summary": "Opening their first storefront in The Zipper.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0VKRWhYZFJZMVBFSm53dko4aVVQUnI4eFR2b1BqMFVaS3lFNlpxZEp2Q3poSnlJb0F1RWpyaThlYlU0ZWxIc3FzTFRvSEI4ZW5JaTZKT0FkSmpjVUZ5aE04VHE5b0x6SHA0UExqcTN4MU5QeXFwbHpoMlBvcDhhYUNtbF9kQVhZN2xDVEdRdFY1TGpHYXhmUk1GNA?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Robo Taco",
       "neighborhood": "",
       "cuisine": "",
@@ -111,6 +128,13 @@
       "opened": "about to open",
       "summary": "A long-vacant drive-in returning with burgers, hot dogs and seasonal soft serve.",
       "reviews": [
+        {
+          "outlet": "KOIN.com",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQWlSU3JiSkEzcVlDR040dkxjX3FyTTdqUEY2X1pmWlU3ZWVKd09zb0M0S2xQQzJYUjB2OVdEZHZqbTZQR0IybjNOemVlUTR5V3doVzBXTUp0eUJSSGlEbGhxRWtzbkpkX2ZzNmYtQTl6Y2JUNkFqS0VtSVIzZ1BOWlYzVzd2WFZFRHhBM3FFclZaMW0yM0V4bkpmTVJuaVNiNnk5TlVRTFpaVmFiYW9WV3VNUlrSAboBQVVfeXFMTXFFZkpwbUQxTWVycUZvUmJPOWlpaW9BejBSMHdZWDl6YWxFVjRYX1BjSkYtNktmR3JvLVF3QkpOblBMcFBSY24zLVBqd1VlMExOX0xCbXlJN1ZmOVNuQVJna3JsY2QwWXM5Z3hQR3k3emsyTVVVcUcwU0tBcGNaR2FRSS14RTFhUkJGc3pRWElDaTloUWs1N0VXMEhCdXBlQWVrNVBISEVJMzJFcDgyeXZ4S1dQNlNWd3Zn?oc=5"
+        },
         {
           "outlet": "The Oregonian food",
           "critic": "",
@@ -396,23 +420,6 @@
           "verdict": "",
           "date": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM3RlZTdQRjJnTHZSZmduVWZxSjJHR21ibzdIbDhaLVNWNlVBbDRjWHluQnlNaWI4M2NfcnY2R3BTZVJaUmpkWVNWdjRuYWRDUnNjT0xGQTFHdVBZYlB2NWFGcnQtSVJETWtfRGtPMUVpZWtuLWNfbmFOUVowRkJOdXlFeXlaMkhvZjRvLTZubkxrNVlnWWduNHY2R2VDQ3NjdDJIZUlGbHlJanJvT01MWkRWVkUwQXhHc0tTVkxNUy1KT2tCcndPbGVfSklWRzZ5VUFkYlJ0QVJ4WXhyME83V1hIUVV2bFVKN1VFbg?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Unnamed restaurant at former Doug Fir Lounge",
-      "neighborhood": "Portland",
-      "cuisine": "Steaks, seafood towers, and caviar chicken nuggets",
-      "price": "",
-      "opened": "",
-      "summary": "Global cuisine arriving in a former lounge space.",
-      "reviews": [
-        {
-          "outlet": "The Oregonian food",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-15",
-          "url": "https://www.oregonlive.com/dining/2026/12/galleria-grotto-brings-contemporary-global-cuisine-to-former-doug-fir-lounge-see-inside.html"
         }
       ]
     }

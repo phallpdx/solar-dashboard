@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-24",
-  "updated_at": "2026-12-24T10:24:57Z",
+  "updated_at": "2026-12-24T12:19:33Z",
   "analysis": {
-    "headline": "Major indices rose as tech rebounded and trade truce sentiment bolstered year-end rallies.",
-    "summary": "Stocks climbed led by tech rebounds and Anthropic excitement. Bonds saw rising 10-year yields while oil prices fell. Gold and Bitcoin both posted gains despite different yearly trends. Overall, markets showed holiday rebound strength.",
+    "headline": "Major indices rose as tech rebounds and a trade truce extension bolstered markets.",
+    "summary": "Stocks gained driven by tech rebounds and the US-China trade truce extension. Treasury yields increased while oil prices fell. Gold and Bitcoin saw mixed performance amid broader market trends.",
     "sources": [
       {
         "name": "Google News: Business",
@@ -11,29 +11,28 @@
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURXIxclFqSDV3WHl1SjZhMEcxbllCbldGSkIybWpPci1mN1lNbG9scDJ1T0RiVDZmVU00OFRWREpYdkVrbTY1Z1FURUNoLTZYWjRkc1hXUm5kWF82UDhRS0hnUTd1RlZiaEcwQzJOcHlsOUNtTUJIRXF3TQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5"
       },
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUNLWlVCaEdwNG02VWFaeEpxUlRyaGdTVWphS0RGeDNpMkJlUkt6NWZpSEUzTGZUSUJWVEV2cGdlYkRRWUtnejhKNHB1eEJnNHVnc2MtUy1VTkstYmZnRzdEay12MHRycWlQelB5UzdmOHhaS2lna0VZaG9KZW95RzAyX0sxSlFEY3FvUWQyUVUzZjR6?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-23",
     "drivers": [
-      "Tech rebound and Anthropic stock surge",
-      "China trade truce extension",
-      "Falling oil prices"
+      "Tech rebound and Anthropic surge",
+      "US-China trade truce extension"
     ],
     "watch": []
   },
   "helium": {
     "headline": "Canada's largest helium purification facility opens in southwest Saskatchewan.",
-    "summary": "A major purification facility is open in southwest Saskatchewan, with a processing plant restart eyed for 2027. Helium Evolution identified ten drilling targets amid tightening supply. Global concerns grow as Qatar expansion faces delays.",
+    "summary": "A large purification facility is open in southwest Saskatchewan. Firms eye a 2027 restart of a processing plant. Helium supply tightens as global concerns grow due to Qatar expansion delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -54,6 +53,12 @@
     ],
     "by": "local model",
     "items": [
+      {
+        "title": "Why Mendell Helium Plc (LSE:MDH) Prioritised North American Helium Appraisal Milestones",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjhPWDBldkZKSEpqemEzMXRkcE5meVBmWWdFT2o2ZllvS05Mam5ROU9ZUmJ5aGVpZWxyYkdYdG1mbXY3amxCVFJEODlqNTZCSGVFOVN4NTVnRVZ4a2dPcFh2enJMczBHRE13bDMwazM3MGN6eW5DTE5hbGtoSjZXS0RDYWtmT2RFNnNEaHdLUmxEZkI5dW1fdV9mVm5OaDBBemQ5VHo1OFRVbmZTRmRBTnlSSnJMRlBpOWc?oc=5",
+        "source": "Google News: North American Helium"
+      },
       {
         "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
         "date": "2026-12-23",
@@ -76,12 +81,6 @@
         "title": "Paramount Helium eyes new merger with Nasdaq-listed tech firm",
         "date": "2026-12-17",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalQzUTZzc0JrSlB2V0g2d1JiX2FhSHdSaXVWa2hzMU43UkpCWDBla19aaTU5YXcyVjl4QWFTZnpkdURLT3Nsd3hzU00xSDlyXzNkcl95bTFBdUl2Rjk5Q1ZHYy1YNk54cVctNlpIbFVRWXZVUjRBN3Ryb3NIbmdkdU9aR1pXYWoxWHQyMkpuOXZpcFdSakZ0VXNfSC1ac1htTGlrRl9GWTZHazRERVE?oc=5",
-        "source": "Google News: helium market"
-      },
-      {
-        "title": "U.K. company gets licence to explore for natural hydrogen, helium in Manitoba",
-        "date": "2026-12-16",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN1FpVkJyZHRlbEQ4T2swNjdDUU81ZW4xb0pEcnVsaU1KSjRKbVQzNTdnOElyMGF0WXNXS2ZVV3UyZVVaRTVRVVpsTlEtbDhoeWVSN2FBNzhla28zRExVVHl5eWg0akl2Z09pMkdMN3pweFVaVTczbUN4dTR1cVZVYWh2aXNRbjFfRWpyaXJ1dDJNTzktSnhIdnBoMjE?oc=5",
         "source": "Google News: helium market"
       }
     ]
@@ -108,27 +107,27 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Mortgage Rates Today: December 24, 2026 – Rates Climb For 5th Straight Day",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBdG8tcEhTci15Z0lqSDNpVmMzVnUxU0Q3QmFHZHB2ajEyRWlYVVl1MnZKMGdCNUhNRWh4ZWZ2SUVZNWlfSlhHeGxlQUZHdzVFSXNQRUpmS0djUjRkME9BMmFLV3JTazRnTktKZEFMUzMyVXM?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current refi mortgage rates report for Dec. 24, 2026",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FcXZJUEFGTnVteG1Jb05SUHAwRXNJbVhjcUxzZ3hLdVpBVGQ2dTRXWUF0UkZ5MWlWVVUwMDJNSWNIREhPeHFSTkhvcFdXNEtWLXRoT0dEWm5paW84MnlPcThfZ1pYVzgyQU0zdHl6TERUeUFsOEE?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current Alaska Mortgage And Refinance Rates",
+        "date": "2026-12-24",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tZjE2cmM2RDhCQ1RoYWNMemVxSENCM2dMcE1QUmQwczNTVEhJVUF2TW1DeXQteVBOeGhmZHZBc3BmNzJuWEtsRkdKQjJGd3Z0TF9QMjdYS0hsQ1RvRTdlX19mRllJbm5ZREplVUNiUQ?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s home equity loan and HELOC rates, Dec. 24, 2026",
         "date": "2026-12-24",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aaEVCNE54QzlNQTk4Q1FkSUZrZVM4alExbWJ2WkI0VllWM2N4Zl9Ld1A0Qm1XM0JhUVJEY2ktU3ZQMzc3Z1ZUUlIxQjRmMXR4QWFlUzNYOFdlRlFsVTZHcmxDdnlBdGZh?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Applications Decrease in Latest MBA Weekly Survey",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa1R2ZWJOR25NaEtZb052a1lhUjQ5ZFI5d0RBcHpjUFAwUmFFY19DTldKaXd5VV9fNDZ6VTlBc0NhRURkVU5RWmR1bl82WGZMWmFwX1hxb1BMSTJwbHY0VW1lM1dfa3RHelhyTzRFUUd1Zk9KRWZ3UHVkR1Rjd3FOcU5vWnItbXhFTS14NThlc1JuamdJc2RUZjRGaUxaamNQd2lWVUVzdmpqdTQ?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage rates today, Dec. 23, 2026: Rates remain stubborn",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FLTk1aUxmTHYwQVdQYmZRdHFLdDRjOTNuSm1IX0JJaHhXQi1kQUZBQ2NtNVEzOXFBZWxNRHdoRTk1cnRZb0NfS3M0NHhNSGJsSEo3XzMwN0RPSWRtcUV4ZXJCVGtPdmVZVUtfc1NWZw?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],

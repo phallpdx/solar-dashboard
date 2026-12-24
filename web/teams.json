@@ -1,14 +1,14 @@
 {
   "updated": "2026-12-24",
-  "updated_at": "2026-12-24T10:19:37Z",
+  "updated_at": "2026-12-24T12:16:35Z",
   "teams": {
     "blazers": {
       "mood": "Resilient but frustrated",
-      "pulse": "Fans are encouraged by competitive play against top teams like Boston. However, recent overtime losses and owner controversy cause tension.",
+      "pulse": "Fans are encouraged by competitive defensive efforts against top teams. However, recent overtime losses and ownership controversies cause frustration.",
       "storylines": [
         "Lost 107-104 in overtime to Celtics on 2026-12-23",
-        "Robert Williams III available despite knee soreness",
-        "Six players named to The Ringer Top 100 list"
+        "Robert Williams III is available despite knee soreness",
+        "#Six players named to The Ringer Top 100 list"
       ],
       "sources": [
         {
@@ -35,11 +35,12 @@
     },
     "timbers": {
       "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing talent for 2027.",
       "storylines": [
-        "Eric Miller re-signed for 2027 season",
+        "Eric Miller re-signed through 2028",
+        "James Pantemis signed multi-year contract",
         "Timbers select three players in SuperDraft",
-        "James Pantemis signed to multi-year contract"
+        "T2 lost to Ventura County FC"
       ],
       "sources": [
         {
@@ -61,13 +62,13 @@
       ]
     },
     "f1": {
-      "mood": "Reflective and anticipatory",
-      "pulse": "Fans are reviewing 2026 season highlights and team performance. Interest is shifting toward 2027 preparations.",
+      "mood": "Reflective and dramatic",
+      "pulse": "Fans are reviewing a riveting 2026 season filled with intense intra-team battles. There is anticipation regarding team performance shifts and upcoming 2027 launches.",
       "storylines": [
-        "Williams had a challenging 2026 season after finishing fifth in 2025.",
+        "Audi narrowly missed P7 in the Teams' Championship.",
         "Aston Martin finished 10th in the Constructors' Championship.",
-        "Andy Cowell departs Aston Martin at the end of December.",
-        "Alpine announced their 2027 season launch date with Gucci partner."
+        "Alpine announced their 2027 season launch date.",
+        "Intense intra-team battles occurred throughout the year."
       ],
       "sources": [
         {
@@ -94,10 +95,10 @@
     },
     "ducks": {
       "mood": "Bowl anticipation",
-      "pulse": "Fans are looking toward the Alamo Bowl after an up-and-down season. They missed out on the CFP.",
+      "pulse": "Fans are focused on the Alamo Bowl after missing the CFP. There is excitement about playing Houston in San Antonio.",
       "storylines": [
-        "Facing Houston in the Alamo Bowl",
-        "Missed College Football Playoff",
+        "Not competing in CFP",
+        "Facing Houston in Alamo Bowl",
         "Potential fit for Bryce Underwood"
       ],
       "sources": [
@@ -127,9 +128,10 @@
       "mood": "Super Bowl or bust",
       "pulse": "Fans are focused on securing the number one seed and a first-round bye. There is high pressure for a championship run.",
       "storylines": [
-        "Targeting the NFC number one seed against the Chiefs",
-        "Brock Purdy named most accurate passer by ESPN",
-        "Fred Warner appearing on injury report"
+        "Targeting NFC number one seed via Chiefs win",
+        "Fred Warner on injury report;#4",
+        "Potential GM candidates Tariq Ahmad and Josh Schefter;#6",
+        "Brock Purdy named most accurate passer;#7"
       ],
       "sources": [
         {

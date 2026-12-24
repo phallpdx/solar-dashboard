@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-24",
-  "updated_at": "2026-12-24T12:16:35Z",
+  "updated_at": "2026-12-24T13:10:04Z",
   "teams": {
     "blazers": {
       "mood": "Resilient but frustrated",
@@ -94,29 +94,30 @@
       ]
     },
     "ducks": {
-      "mood": "Bowl anticipation",
-      "pulse": "Fans are focused on the Alamo Bowl after missing the CFP. There is excitement about playing Houston in San Antonio.",
+      "mood": "Bowl-ready, eyeing 2027",
+      "pulse": "Oregon (8-4, No. 17) missed the playoff and closes the year against No. 18 Houston in the Alamo Bowl. The big mood lift is Dante Moore coming back for 2027 under new OC Chip Kelly, even though his concussion keeps him out of the bowl, so Dylan Raiola starts.",
       "storylines": [
-        "Not competing in CFP",
-        "Facing Houston in Alamo Bowl",
-        "Potential fit for Bryce Underwood"
+        "Next game: Alamo Bowl vs. Houston, Tue Dec 29, 6 p.m. PT on ESPN (Alamodome, San Antonio)",
+        "Dante Moore skips the NFL draft and returns for 2027",
+        "Moore not medically cleared for the bowl; Dylan Raiola gets the start",
+        "No star opt-outs: Jamari Johnson and Bear Alexander say they'll play; Teitum Tuioti out injured"
       ],
       "sources": [
         {
-          "name": "GoDucks",
-          "url": "https://goducks.com/news/2026/12/6/football-ducks-to-face-houston-in-valero-alamo-bowl"
+          "name": "Valero Alamo Bowl schedule",
+          "url": "https://www.alamobowl.com/media/media-schedule-information/"
         },
         {
-          "name": "Valero Alamo Bowl",
-          "url": "https://www.alamobowl.com/18-houston-to-face-17-oregon-in-2026-valero-alamo-bowl/"
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/oregon-football-set-face-houston-191402472.html"
         },
         {
           "name": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season"
         },
         {
-          "name": "KLCC",
-          "url": "https://www.klcc.org/news-briefs/2026-12-15/dante-moore-returns-oregon-ducks-2027-season-nfl-draft"
+          "name": "Central Oregon Daily",
+          "url": "https://www.centraloregondaily.com/sports/oregon_ducks/dante-moore-wont-play-dylan-raiola-to-start-for-oregon-in-alamo-bowl/article_e8bdd409-c63c-515e-b7c8-b4b2fdcfdf3a.html"
         },
         {
           "name": "FishDuck",
@@ -125,13 +126,13 @@
       ]
     },
     "niners": {
-      "mood": "Super Bowl or bust",
-      "pulse": "Fans are focused on securing the number one seed and a first-round bye. There is high pressure for a championship run.",
+      "mood": "Confident, wary of injuries",
+      "pulse": "The Niners are riding a 31-21 road win over the Chargers and are chasing the NFC's No. 1 seed. The worry this week is the receiver room, with Mike Evans and Deebo Samuel both missing Wednesday's practice ahead of Kansas City.",
       "storylines": [
-        "Targeting NFC number one seed via Chiefs win",
-        "Fred Warner on injury report;#4",
-        "Potential GM candidates Tariq Ahmad and Josh Schefter;#6",
-        "Brock Purdy named most accurate passer;#7"
+        "Next game: at Chiefs, Sun Dec 27, 1:25 p.m. PT on CBS (Paramount+)",
+        "Beat the Chargers 31-21 on the road last time out",
+        "Mike Evans (Achilles tendinitis) and Deebo Samuel missed Wednesday practice",
+        "No. 1 seed in the NFC is the goal down the stretch"
       ],
       "sources": [
         {
@@ -139,16 +140,16 @@
           "url": "https://www.sportscasting.com/news/49ers-beat-chargers-31-21-mike-evans-other-achilles-injury"
         },
         {
-          "name": "ClutchPoints",
-          "url": "https://clutchpoints.com/nfl/san-francisco-49ers/49ers-news-kyle-shanahan-important-mike-evans-injury-update-chargers-game"
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/49ers-concerning-injury-mike-evans-235411872.html"
         },
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/teams/SF/san-francisco-49ers/"
+          "name": "NFL Games Hub",
+          "url": "https://nflgameshub.com/game/49ers-vs-chiefs-2026-12-27/"
         },
         {
-          "name": "CableTV.com schedule",
-          "url": "https://www.cabletv.com/nfl/san-francisco-49ers/schedule"
+          "name": "Paramount+",
+          "url": "https://www.paramountplus.com/sneak-peak/nfl-49ers-vs-chiefs-week-16-2026-how-to-watch/"
         }
       ]
     }

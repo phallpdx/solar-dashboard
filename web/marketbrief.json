@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-24",
-  "updated_at": "2026-12-24T12:19:33Z",
+  "updated_at": "2026-12-24T13:14:47Z",
   "analysis": {
     "headline": "Major indices rose as tech rebounds and a trade truce extension bolstered markets.",
     "summary": "Stocks gained driven by tech rebounds and the US-China trade truce extension. Treasury yields increased while oil prices fell. Gold and Bitcoin saw mixed performance amid broader market trends.",
@@ -20,6 +20,26 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ0wzbDZmVjAyQkkycF9JWXNDcl84eXdxclkxaGVhaG9GZ3F5SGFrVFlUZ2EzM2RZd2ZUV1NCM2wwTk1sb1d3eW5sQmZJOXlmOVJSMGxmRW96Q0hjRWFZYjRfRllIQTJTb1p0WXJJckxHaldwaEdpNC0wMEVKNzNwQ2NFMUpYQnc0ZFozeXgtZ2h4aXRvVzc2T29WNHZtdGF0dFozaXVLMkJpUWY1OU9xQnVXT2txM3Y2M0tOdWF3?oc=5"
+      },
+      {
+        "name": "NYSE: Holidays & Trading Hours",
+        "url": "https://www.nyse.com/trade/hours-calendars"
+      },
+      {
+        "name": "Nasdaq: US stock market holiday schedule",
+        "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+      },
+      {
+        "name": "SIFMA: Christmas Day close recommendations (2026)",
+        "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026"
+      },
+      {
+        "name": "SIFMA: Holiday schedule",
+        "url": "https://www.sifma.org/resources/guides-playbooks/holiday-schedule"
+      },
+      {
+        "name": "SIFMA: New Year's Day close recommendations (2026)",
+        "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026"
       }
     ],
     "by": "local model",
@@ -28,7 +48,11 @@
       "Tech rebound and Anthropic surge",
       "US-China trade truce extension"
     ],
-    "watch": []
+    "watch": [
+      "Today (Thu, Dec 24): NYSE and Nasdaq close early at 1:00 p.m. ET (10 a.m. Pacific); SIFMA recommends bond markets close at 2:00 p.m. ET.",
+      "Friday, Dec 25: U.S. stock and bond markets are closed for Christmas.",
+      "Next Thursday, Dec 31: SIFMA recommends a 2:00 p.m. ET early close for bonds, with bond markets fully closed Friday, Jan 1."
+    ]
   },
   "helium": {
     "headline": "Canada's largest helium purification facility opens in southwest Saskatchewan.",

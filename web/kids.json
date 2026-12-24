@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -115,44 +115,44 @@
       "url": "https://pdxparent.com/event-single/pop-outside-to-portland-parks/2026-12-19/"
     },
     {
-      "title": "Winter Village at Orenco Station",
-      "date": "2026-12-23",
-      "ends": null,
-      "where": "Hillsboro",
-      "detail": "Enjoy outdoor ice skating, lessons, and seasonal events at the plaza.",
-      "url": "https://pdxparent.com/series/winter-village-orenco-station/"
-    },
-    {
-      "title": "Blue Block Play @ SWPMA PLAY!",
-      "date": "2026-12-23",
+      "title": "Mike Bennett’s Dead Media Holiday Special",
+      "date": "2026-12-24",
       "ends": null,
       "where": "Portland",
-      "detail": "Active indoor playtime with large blocks for children ages 0-5. Price is $1-$10.",
-      "url": "https://pdxparent.com/series/blue-block-play-swpma-play-inside-the-multnomah-arts-ctr/"
+      "detail": "Enjoy VHS-themed holiday decorations and photo ops. Free.",
+      "url": "https://pdxparent.com/event-single/mike-bennetts-holiday-pop-up/2026-12-24/"
+    },
+    {
+      "title": "Elephants Delicatessen Holiday Pop-Up Market",
+      "date": "2026-12-24",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Shop for ornaments, gifts, and seasonal holiday foods. Free.",
+      "url": "https://pdxparent.com/event-single/elephants-delicatessen-holiday-pop-up-market/2026-12-24/"
+    },
+    {
+      "title": "Finding Zen: A Free Portland Family Scavenger Hunt!",
+      "date": "2026-12-24",
+      "ends": null,
+      "where": "Portland Metro Area",
+      "detail": "A screen-free family adventure finding a mascot at local businesses. Free.",
+      "url": "https://pdxparent.com/event-single/finding-zen-a-free-portland-family-scavenger-hunt/2026-12-24/"
     },
     {
       "title": "Popsicle Stick Sled Racing at FLIP Hillsboro",
-      "date": "2026-12-23",
-      "ends": null,
+      "date": "2026-12-24",
+      "ends": "2026-12-24",
       "where": "Hillsboro",
-      "detail": "Build and race mini popsicle stick sleds down a ramp for $10.",
-      "url": "https://pdxparent.com/series/popsicle-stick-sled-racing-at-flip-hillsboro-2/"
+      "detail": "Build and race mini popsicle stick sleds down a ramp. $10.",
+      "url": "https://pdxparent.com/event-single/popsicle-stick-sled-racing-at-flip-hillsboro-2/2026-12-24/"
     },
     {
-      "title": "Bonjour Bebes",
-      "date": "2026-12-23",
+      "title": "Morning Music with Mr. Ben at ModHaus",
+      "date": "2026-12-24",
       "ends": null,
       "where": "Portland",
-      "detail": "French language activities for children ages 0-36 months. Price is $10-$20 per family.",
-      "url": "https://pdxparent.com/series/bonjour-bebes/"
-    },
-    {
-      "title": "Morning Music with Mr. Ben at The Heist",
-      "date": "2026-12-23",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Interactive family singalong and music for babies and toddlers. Free event.",
-      "url": "https://pdxparent.com/series/morning-music-with-mr-ben-at-the-heist/"
+      "detail": "Interactive family singalong for babies, toddlers, and preschoolers. Free (tips appreciated).",
+      "url": "https://pdxparent.com/event-single/morning-music-with-mr-ben-at-modhaus-2/2026-12-24/"
     },
     {
       "title": "Low Sensory Hours",

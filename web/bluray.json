@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "deals": [
-    {
-      "title": "Blow Out, Criterion Collection (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "Dealnews listed it at $26.36 and notes the price has since risen to $29.50, still under Criterion's own 30%-off price of about $35; expires Dec. 23.",
-      "ends": "2026-12-23",
-      "url": "https://www.dealnews.com/s313/Amazon/22424961.html"
-    },
     {
       "title": "Best Buy 48-Hour Flash Sale on 4K UHD movies",
       "store": "Best Buy",
@@ -100,18 +93,53 @@
       "url": "https://www.dealnews.com/s313/Amazon/22504471.html"
     },
     {
-      "title": "Airplane! (4K UHD)",
+      "title": "Who Framed Roger Rabbit",
       "store": "Amazon",
-      "detail": "$17.15 (4K + Blu Ray + Digital)",
+      "detail": "$19.20 (4K Ultra HD + Blu-Ray + Digital)",
       "ends": null,
-      "url": "https://slickdeals.net/f/20553696-airplane-4k-blu-ray-digital-17-15"
+      "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com"
     },
     {
-      "title": "Trading Places: 40th Anniversary (4K UHD)",
+      "title": "Amazon: 4K UHD Blu-ray Movies",
       "store": "Amazon",
-      "detail": "$12.20 (4K UHD + Blu-ray + Digital); Slickdeals' Blu-ray page also shows it at $12.19.",
+      "detail": "3+ Movies for $33 Total",
       "ends": null,
-      "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
+      "url": "https://slickdeals.net/f/20556504-amazon-4k-uhd-blu-ray-movies-limited-selection-3-movies-for-33-total-up-to-100-in-discounts"
+    },
+    {
+      "title": "Certain UHD BDs Sale",
+      "store": "Best Buy",
+      "detail": "$14.99 sale on certain UHD BDs",
+      "ends": null,
+      "url": "https://forum.dvdtalk.com/blu-ray-bargains/633425-4k-ultra-hd-blu-ray-discounts-deals-15-printthread.html"
+    },
+    {
+      "title": "Beetlejuice (Walmart Exclusive) (Steelbook)",
+      "store": "Amazon",
+      "detail": "$33.40; includes 4K Ultra HD + Blu-ray + Digital",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Dragon: The Bruce Lee Story",
+      "store": "Amazon",
+      "detail": "$18.33; includes 4K Ultra HD + Blu-ray",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Dr. Jekyll and the Werewolf (4K UHD)",
+      "store": "Orbit",
+      "detail": "$15.99",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Gretel & Hansel",
+      "store": "Amazon",
+      "detail": "$16.49; includes 4K Ultra HD + Blu-ray",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
     }
   ],
   "upcoming": [],

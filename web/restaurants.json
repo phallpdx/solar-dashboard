@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "restaurants": [
+    {
+      "name": "Obon Shokudo",
+      "neighborhood": "Southeast Ankeny",
+      "cuisine": "Vegan Japanese",
+      "price": "",
+      "opened": "",
+      "summary": "Moving to Southeast Ankeny.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZmdEQ2x4UDlqSUZGZTNjaVBRamNRbm41TVFNTWxZUFYzREdBMHhWTWlEa2FRZ3lZT2xvaElNeEg3MHllZnRTVHkzMEEybFNfS2NmcmcxdDFaZXI1X2hWMnZsdG1kUXpOQi10RXBZT05yenprc0VUemdwdnZ4YmtFRUtjSGlCTkRvQTdULUM3dkpkc1FENUozZU0zbjZfVUJINFYtRmhHNjBPRzNFVHFR?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Pal’s",
+      "neighborhood": "Forest Park",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Reviving a 1960s snack bar.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPem9FcG5FNWZCbUc4Z0tuT19PTTZhbGhJWF90SHJOMUYwc0tRYTkwOENrTG9FQ0s4MUhCbUZfUWRzZGpZaWo2dlNPQlREdE1jVGpFUkMxTHJZTEFCYllNbS1odFRnUUFFYWtfQ1g1RkZfSVZHbGpONVFkYXZQbjRtWDhib09ua0xjTWt5S0JoX1pMb0xJZEpPVjBvQQ?oc=5"
+        }
+      ]
+    },
     {
       "name": "pFriem Family Brewers Taproom",
       "neighborhood": "",
@@ -374,6 +408,13 @@
       "summary": "A deli cart moving to a brick and mortar location.",
       "reviews": [
         {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0VKRWhYZFJZMVBFSm53dko4aVVQUnI4eFR2b1BqMFVaS3lFNlpxZEp2Q3poSnlJb0F1RWpyaThlYlU0ZWxIc3FzTFRvSEI4ZW5JaTZKT0FkSmpjVUZ5aE04VHE5b0x6SHA0UExqcTN4MU5QeXFwbHpoMlBvcDhhYUNtbF9kQVhZN2xDVEdRdFY1TGpHYXhmUk1GNA?oc=5"
+        },
+        {
           "outlet": "Bridgetown Bites",
           "critic": "",
           "verdict": "",
@@ -386,47 +427,6 @@
           "verdict": "",
           "date": "2026-12-17",
           "url": "https://www.oregonlive.com/food/2026/12/portlands-best-reuben-sandwich-is-getting-a-brick-and-mortar-home.html"
-        }
-      ]
-    },
-    {
-      "name": "Robo Taco",
-      "neighborhood": "SE Portland",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Returning to SE Portland four months after closing.",
-      "reviews": [
-        {
-          "outlet": "Your Oregon News",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXRRTzJqRkszM3Z2eWZDNDktbTJNLW5iRTctMWxKY0NJNDljREVvbWlqVW5aNXlNMjVRbXMtMTE4aEIyRUd3TEExNmRvQXVJUUxMTURDTzQtNm9Rd1dxN3piOTJ4Z2N5aFV4TmFvLXRFcm1mZ2RJakdGZ3RHWC1UZFY2aGFPVkIxWlZaY05NRUxFYkpXbE9YeWNKbDJGWXJocFN0WHhhNnRoeHQ0d3R6anlTQUk0TV9yQkJlajBERVpCZ3lvY05SZzBGaw?oc=5"
-        },
-        {
-          "outlet": "OregonLive.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWdaV0NyNWZpUDNyTUhmenNCVEtmZmRCNFNxSjlJdWk1NEEwa1dUQWs1YVNNeGYwbVgtcWp0YlFESXlKTFg2UV9idE05RGFhNGVzOVRDUThYaGdWZmZQdFdsTEtwa1RUSUd5WEFlemplRGdJYlVXZzd5TWVqdkFkN3dlQkQ5eUJjMWtBOW1PQ2hZeVhNR2ZsQXFZTnhKbXNuYlZsa3JMb1o4Zw?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Von Ebert Brewing",
-      "neighborhood": "Concordia",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Planning a fourth taproom in Concordia.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS193c1BLR21rd2oyQUhKVVRFUG9JWkZVNG1VeFdKbF81bkJSUllKNkFiRHllNUZzbzBmZ1F3LWlITjBTY3hmUTgwQzFIWkZDamlacEpscEJUYmJKVUJ2WmcyNURzYndTbFRrZjkzdHRYQzV6YldfOEhja0FoU01xSjF0UU50eGR5ZzBpc09yUE5JaFUtajE3NA?oc=5"
         }
       ]
     }

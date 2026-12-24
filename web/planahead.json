@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "title": "Gracie Abrams with Del Water Gap, Moda Center (Jan 31 and Feb 1, 2027)",
+      "kind": "Tickets",
+      "action": "On sale now; buy through Ticketmaster, the official seller, for either night rather than resale.",
+      "starts": "2026-06-05",
+      "by": "2027-01-31",
+      "why": "Portland is an early stop on the Look at My Life Tour's North American leg with two Moda Center nights; general sale began June 5 and resale listings start around $71 to $77.",
+      "sources": [
+        {
+          "name": "KOIN: Gracie Abrams bringing the Look at My Life Tour to Moda Center for two nights",
+          "url": "https://www.koin.com/news/portland/gracie-abrams-bringing-the-look-at-my-life-tour-to-moda-center-for-two-nights/amp/"
+        },
+        {
+          "name": "SeatGeek: Look at My Life Tour dates and ticket info",
+          "url": "https://seatgeek.com/blog/gracie-abrams-the-look-at-my-life-tour-dates-opening-acts-and-ticket-info"
+        },
+        {
+          "name": "EventWorld: Gracie Abrams, Jan 31, 2027",
+          "url": "https://www.eventworld.com/gracie-abrams-portland-tickets-01-31-2027/event/429198"
+        }
+      ]
+    },
     {
       "title": "Mt. Hood National Forest Christmas tree permit",
       "kind": "Permit",
@@ -272,28 +294,6 @@
         {
           "name": "Rose Quarter: Trail Blazers vs. Lakers",
           "url": "https://www.rosequarter.com/trail-blazers/trail-blazers-vs-lakers-jan-13-2027"
-        }
-      ]
-    },
-    {
-      "title": "Gracie Abrams with Del Water Gap, Moda Center (Jan 31 and Feb 1, 2027)",
-      "kind": "Tickets",
-      "action": "On sale now; buy through Ticketmaster, the official seller, for either night rather than resale.",
-      "starts": "2026-06-05",
-      "by": "2027-01-31",
-      "why": "Portland is an early stop on the Look at My Life Tour's North American leg with two Moda Center nights; general sale began June 5 and resale listings start around $71 to $77.",
-      "sources": [
-        {
-          "name": "KOIN: Gracie Abrams bringing the Look at My Life Tour to Moda Center for two nights",
-          "url": "https://www.koin.com/news/portland/gracie-abrams-bringing-the-look-at-my-life-tour-to-moda-center-for-two-nights/amp/"
-        },
-        {
-          "name": "SeatGeek: Look at My Life Tour dates and ticket info",
-          "url": "https://seatgeek.com/blog/gracie-abrams-the-look-at-my-life-tour-dates-opening-acts-and-ticket-info"
-        },
-        {
-          "name": "EventWorld: Gracie Abrams, Jan 31, 2027",
-          "url": "https://www.eventworld.com/gracie-abrams-portland-tickets-01-31-2027/event/429198"
         }
       ]
     },

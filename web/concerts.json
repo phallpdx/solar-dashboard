@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-24",
   "note": "Artists playing the Portland area who are touring a well-reviewed new album. Scores are Metacritic where one exists; otherwise the strongest critic reviews found. Check the venue before buying.",
   "shows": [
     {
@@ -84,6 +84,46 @@
     }
   ],
   "missing": [
+    {
+      "artist": "Fontaines D.C.",
+      "album": "Dopamine Chamber",
+      "score": 84,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/music",
+      "why": "No Portland date found yet"
+    },
+    {
+      "artist": "Gorillaz",
+      "album": "The Mountain",
+      "score": 86,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/music",
+      "why": "No Portland date found yet"
+    },
+    {
+      "artist": "Olivia Rodrigo",
+      "album": "you seem pretty sad for a girl so in love",
+      "score": 87,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/music",
+      "why": "No Portland date found yet"
+    },
+    {
+      "artist": "Charli xcx",
+      "album": "Music, Fashion, Film",
+      "score": 81,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/music",
+      "why": "No Portland date found yet"
+    },
+    {
+      "artist": "Shabazz Palaces",
+      "album": "It's A Style Sport",
+      "score": 78,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/music",
+      "why": "No Portland date found yet"
+    },
     {
       "artist": "U2",
       "album": "Carnaval De Luz",

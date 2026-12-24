@@ -1,14 +1,12 @@
 {
-  "updated": "2026-12-23",
-  "updated_at": "2026-12-23T12:16:41Z",
+  "updated": "2026-12-24",
+  "updated_at": "2026-12-24T08:31:53Z",
   "teams": {
     "blazers": {
-      "mood": "frustrated and concerned",
-      "pulse": "Fans are discouraged after losing to the Nets. Injuries to Morant and Williams add significant worry.",
+      "mood": "Resilient but frustrated",
+      "pulse": "Fans are encouraged by competitive defensive efforts against top teams. However, late-game collapses and ownership controversies cause frustration.",
       "storylines": [
-        "Loss to Brooklyn Nets 112-95",
-        "Morant doubtful with nasal fracture",
-        "Williams questionable with knee soreness"
+        "Lost 107-104 in overtime to Celtics"
       ],
       "sources": [
         {
@@ -38,7 +36,7 @@
       "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
       "storylines": [
         "Eric Miller re-signed for 2027 season",
-        "Timbers select three players in 2027 MLS SuperDraft",
+        "Timbers select three players in SuperDraft",
         "James Pantemis signed to multi-year contract"
       ],
       "sources": [
@@ -62,13 +60,12 @@
     },
     "f1": {
       "mood": "Reflective and anticipatory",
-      "pulse": "Fans are reviewing a riveting season while looking toward 2027. There is excitement regarding new team launches and championship legacies.",
+      "pulse": "Fans are reviewing 2026 season highlights and team performances. Interest is shifting toward 2027 preparations.",
       "storylines": [
-        "Kimi Antonelli became the youngest-ever F1 World Champion at age 20.",
-        "Aston Martin finished 10th in the Constructors' Championship.",
+        "Williams had a challenging 2026 season after finishing fifth in 2025.",
+        "Aston Martin finished 10th in the 2026 Constructors' Championship.",
         "Andy Cowell departs Aston Martin at the end of December.",
-        "Alpine announced their 2027 season launch date with Gucci.",
-        "Cadillac completed its first season in Formula 1."
+        "Alpine announced their 2027 season launch date with Gucci as partner."
       ],
       "sources": [
         {
@@ -94,12 +91,12 @@
       ]
     },
     "ducks": {
-      "mood": "Anticipatory bowl excitement",
-      "pulse": "Fans are looking toward the Alamo Bowl after an up-and-down season. Focus is on postseason defensive metrics and transfer portal news.",
+      "mood": "anticipatory bowl season",
+      "pulse": "Fans are focused on the Alamo Bowl after an up-and-down season. They look forward to playing Houston in San Antonio.",
       "storylines": [
-        "Facing Houston in the Alamo Bowl",
-        "Participating in bowl season instead of CFP",
-        "Analyzing regular season defensive performance"
+        "Participating in the Alamo Bowl against Houston",
+        "Not competing in the CFP",
+        "Potential fit for Bryce Underwood in transfer portal"
       ],
       "sources": [
         {
@@ -125,13 +122,12 @@
       ]
     },
     "niners": {
-      "mood": "Optimistic but cautious",
-      "pulse": "Fans are celebrating a 13-1 record and high odds for the No. 1 seed. Kicker struggles create tension.",
+      "mood": "Super Bowl or bust",
+      "pulse": "Fans are focused on securing the number one seed and a first-round bye. There is high pressure for a championship run.",
       "storylines": [
-        "Chasing NFC No. 1 seed",
-        "Week 16 matchup against Chiefs",
-        "Kicker position instability",
-        "Mike Evans injury update"
+        "Targeting the NFC number one seed against the Chiefs",
+        "Brock Purdy named most accurate passer by ESPN",
+        "Fred Warner appears on injury report"
       ],
       "sources": [
         {

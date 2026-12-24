@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "shows": [
-    {
-      "artist": "The Three Ds: A Christmas Nog II",
-      "kind": "Latin",
-      "date": "2026-12-23",
-      "time": "8:00 pm",
-      "venue": "Jack London Revue",
-      "price": null,
-      "what": "Soul'd Out presents a Brazilian jazz group mixing in American songbook surprises for a holiday night (21+); reported by an event-listing site, not confirmed on the venue's own page.",
-      "tickets": null,
-      "sources": [
-        {
-          "name": "Happening Next listing",
-          "url": "https://happeningnext.com/event/the-three-ds-eid3fkad1xfa4"
-        }
-      ]
-    },
     {
       "artist": "Kat Edmonson",
       "kind": "Vocal",

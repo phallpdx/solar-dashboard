@@ -3,6 +3,14 @@
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
+      "title": "Toddler Storytime at St. Johns Library",
+      "date": null,
+      "ends": null,
+      "where": "St. Johns Library, North Portland",
+      "detail": "Weekly toddler storytime listed on Tuesdays, 12:30 to 1:15 p.m.; free tickets are handed out 15 minutes before the start. The branch also lists Tiny Tots (Mondays 10:30 a.m., for 1-year-olds) and Black Family Storytime. Check the library's calendar for holiday-week changes.",
+      "url": "https://multcolib.org/hours-and-locations/st-johns-library"
+    },
+    {
       "title": "OMSI On Ice",
       "date": "2026-11-14",
       "ends": "2027-01-03",
@@ -63,7 +71,7 @@
       "date": "2026-11-27",
       "ends": "2026-12-27",
       "where": "Oregon Rail Heritage Center (next to OMSI), Portland",
-      "detail": "45-minute round trips behind the 1912 Polson #2 steam locomotive with Santa aboard. Remaining dates listed by Travel Portland: Dec. 18 to 23, 26 and 27. The rail foundation's page lists adults $34 and kids 3 to 13 $25, with under-3s free on a lap, but says the 2026 schedule is still coming, so confi",
+      "detail": "45-minute round trips behind the 1912 Polson #2 steam locomotive with Santa aboard. Remaining dates listed by Travel Portland: Dec. 26 and 27. The rail foundation's page lists adults $34 and kids 3 to 13 $25, with under-3s free on a lap, but said the 2026 schedule was still coming, so confirm before going.",
       "url": "https://www.travelportland.com/event/68e59add9e59c06d9820eb57/"
     },
     {
@@ -99,52 +107,12 @@
       "url": "https://pdxparent.com/series/free-toddler-ballet-class/"
     },
     {
-      "title": "Santa at Cedar Hills Crossing",
-      "date": "2026-12-19",
-      "ends": "2026-12-24",
-      "where": "Beaverton",
-      "detail": "Visit Santa Claus with special themed days available. Price not listed.",
-      "url": "https://pdxparent.com/events-calendar/"
-    },
-    {
       "title": "Pop Outside to Portland Parks",
       "date": "2026-12-19",
       "ends": "2026-12-30",
       "where": "Portland",
       "detail": "Explore park ecology with pop-up signs at six parks across the city for free.",
       "url": "https://pdxparent.com/event-single/pop-outside-to-portland-parks/2026-12-19/"
-    },
-    {
-      "title": "Mike Bennett’s Dead Media Holiday Special",
-      "date": "2026-12-24",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Enjoy VHS-themed holiday decorations and photo ops. Free.",
-      "url": "https://pdxparent.com/event-single/mike-bennetts-holiday-pop-up/2026-12-24/"
-    },
-    {
-      "title": "Elephants Delicatessen Holiday Pop-Up Market",
-      "date": "2026-12-24",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Shop for ornaments, gifts, and seasonal holiday foods. Free.",
-      "url": "https://pdxparent.com/event-single/elephants-delicatessen-holiday-pop-up-market/2026-12-24/"
-    },
-    {
-      "title": "Finding Zen: A Free Portland Family Scavenger Hunt!",
-      "date": "2026-12-24",
-      "ends": null,
-      "where": "Portland Metro Area",
-      "detail": "A screen-free family adventure finding a mascot at local businesses. Free.",
-      "url": "https://pdxparent.com/event-single/finding-zen-a-free-portland-family-scavenger-hunt/2026-12-24/"
-    },
-    {
-      "title": "Popsicle Stick Sled Racing at FLIP Hillsboro",
-      "date": "2026-12-24",
-      "ends": "2026-12-24",
-      "where": "Hillsboro",
-      "detail": "Build and race mini popsicle stick sleds down a ramp. $10.",
-      "url": "https://pdxparent.com/event-single/popsicle-stick-sled-racing-at-flip-hillsboro-2/2026-12-24/"
     },
     {
       "title": "Morning Music with Mr. Ben at ModHaus",
@@ -155,12 +123,44 @@
       "url": "https://pdxparent.com/event-single/morning-music-with-mr-ben-at-modhaus-2/2026-12-24/"
     },
     {
+      "title": "Noon Year's Eve Party at Multnomah County libraries",
+      "date": "2026-12-31",
+      "ends": null,
+      "where": "Several Multnomah County library branches",
+      "detail": "Free, family-friendly late-morning party for families with little ones 0 to 6, with balloons, music, activities and crafts and a countdown at noon. Event guides list branches including Capitol Hill (11 a.m.) and Kenton in North Portland (10:30 a.m., per a guide, not confirmed by the library), so check the library calendar for your branch.",
+      "url": "https://multcolib.org/events-classes/noon-years-eve-party"
+    },
+    {
+      "title": "O-Shogatsu Family Studio at the Portland Japanese Garden",
+      "date": "2027-01-02",
+      "ends": "2027-01-09",
+      "where": "Portland Japanese Garden, Washington Park",
+      "detail": "Japanese New Year family activities: a New Year's decoration scavenger hunt and daruma origami, Jan. 1 to 9 (Jan. 1 is members-only). Included with garden admission.",
+      "url": "https://japanesegarden.org/pjg-events/family-studio-in-celebration-of-o-shogatsu-festival/2027-01-01/"
+    },
+    {
+      "title": "Gift Making for Ages 3-6",
+      "date": "2027-01-02",
+      "ends": "2027-01-30",
+      "where": "Tea Art Studio, Kenton (North Portland)",
+      "detail": "Parent-and-child craft workshop on Saturdays at 10 a.m. (Jan. 2, 9, 16, 23 and 30), per PDX Parent. Aimed at ages 3 to 6, so best for older toddlers; price not listed.",
+      "url": "https://pdxparent.com/series/gift-making-for-ages-3-6/"
+    },
+    {
       "title": "Low Sensory Hours",
       "date": "2027-01-14",
       "ends": null,
       "where": "Portland, OR",
       "detail": "A sensory-friendly museum experience from 6 to 8:30 pm.",
       "url": "https://omsi.edu/events/low-sensory-hours/"
+    },
+    {
+      "title": "OMSI $5 Day",
+      "date": "2027-01-25",
+      "ends": null,
+      "where": "OMSI, Portland",
+      "detail": "OMSI's $5-day schedule lists Monday, Jan. 25 as a $5 admission day (next one Feb. 7). A third-party guide describes $5 days as first Sundays, so confirm the date on OMSI's page before going.",
+      "url": "https://omsi.edu/events/5-day/"
     }
   ]
 }

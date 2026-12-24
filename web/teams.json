@@ -1,12 +1,14 @@
 {
   "updated": "2026-12-24",
-  "updated_at": "2026-12-24T08:31:53Z",
+  "updated_at": "2026-12-24T10:19:37Z",
   "teams": {
     "blazers": {
       "mood": "Resilient but frustrated",
-      "pulse": "Fans are encouraged by competitive defensive efforts against top teams. However, late-game collapses and ownership controversies cause frustration.",
+      "pulse": "Fans are encouraged by competitive play against top teams like Boston. However, recent overtime losses and owner controversy cause tension.",
       "storylines": [
-        "Lost 107-104 in overtime to Celtics"
+        "Lost 107-104 in overtime to Celtics on 2026-12-23",
+        "Robert Williams III available despite knee soreness",
+        "Six players named to The Ringer Top 100 list"
       ],
       "sources": [
         {
@@ -60,12 +62,12 @@
     },
     "f1": {
       "mood": "Reflective and anticipatory",
-      "pulse": "Fans are reviewing 2026 season highlights and team performances. Interest is shifting toward 2027 preparations.",
+      "pulse": "Fans are reviewing 2026 season highlights and team performance. Interest is shifting toward 2027 preparations.",
       "storylines": [
         "Williams had a challenging 2026 season after finishing fifth in 2025.",
-        "Aston Martin finished 10th in the 2026 Constructors' Championship.",
+        "Aston Martin finished 10th in the Constructors' Championship.",
         "Andy Cowell departs Aston Martin at the end of December.",
-        "Alpine announced their 2027 season launch date with Gucci as partner."
+        "Alpine announced their 2027 season launch date with Gucci partner."
       ],
       "sources": [
         {
@@ -91,12 +93,12 @@
       ]
     },
     "ducks": {
-      "mood": "anticipatory bowl season",
-      "pulse": "Fans are focused on the Alamo Bowl after an up-and-down season. They look forward to playing Houston in San Antonio.",
+      "mood": "Bowl anticipation",
+      "pulse": "Fans are looking toward the Alamo Bowl after an up-and-down season. They missed out on the CFP.",
       "storylines": [
-        "Participating in the Alamo Bowl against Houston",
-        "Not competing in the CFP",
-        "Potential fit for Bryce Underwood in transfer portal"
+        "Facing Houston in the Alamo Bowl",
+        "Missed College Football Playoff",
+        "Potential fit for Bryce Underwood"
       ],
       "sources": [
         {
@@ -127,7 +129,7 @@
       "storylines": [
         "Targeting the NFC number one seed against the Chiefs",
         "Brock Purdy named most accurate passer by ESPN",
-        "Fred Warner appears on injury report"
+        "Fred Warner appearing on injury report"
       ],
       "sources": [
         {

@@ -2,6 +2,23 @@
   "updated": "2026-12-24",
   "restaurants": [
     {
+      "name": "Robo Taco",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "Taco spot reopening after closure announcement.",
+      "reviews": [
+        {
+          "outlet": "Your Oregon News",
+          "critic": "",
+          "verdict": "Reopens in Portland",
+          "date": "2026-12-10",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXRRTzJqRkszM3Z2eWZDNDktbTJNLW5iRTctMWxKY0NJNDljREVvbWlqVW5aNXlNMjVRbXMtMTE4aEIyRUd3TEExNmRvQXVJUUxMTURDTzQtNm9Rd1dxN3piOTJ4Z2N5aFV4TmFvLXRFcm1mZ2RJakdGZ3RHWC1UZFY2aGFPVkIxWlZaY05NRUxFYkpXbE9YeWNKbDJGWXJocFN0WHhhNnRoeHQ0d3R6anlTQUk0TV9yQkJlajBERVpCZ3lvY05SZzBGaw?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Obon Shokudo",
       "neighborhood": "Southeast Ankeny",
       "cuisine": "Vegan Japanese",
@@ -396,37 +413,6 @@
           "verdict": "",
           "date": "2026-12-15",
           "url": "https://www.oregonlive.com/dining/2026/12/galleria-grotto-brings-contemporary-global-cuisine-to-former-doug-fir-lounge-see-inside.html"
-        }
-      ]
-    },
-    {
-      "name": "Judah's",
-      "neighborhood": "Portland",
-      "cuisine": "Corned beef and pastrami sandwiches",
-      "price": "",
-      "opened": "",
-      "summary": "A deli cart moving to a brick and mortar location.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-23",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0VKRWhYZFJZMVBFSm53dko4aVVQUnI4eFR2b1BqMFVaS3lFNlpxZEp2Q3poSnlJb0F1RWpyaThlYlU0ZWxIc3FzTFRvSEI4ZW5JaTZKT0FkSmpjVUZ5aE04VHE5b0x6SHA0UExqcTN4MU5QeXFwbHpoMlBvcDhhYUNtbF9kQVhZN2xDVEdRdFY1TGpHYXhmUk1GNA?oc=5"
-        },
-        {
-          "outlet": "Bridgetown Bites",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEtVMHlHVzE1YkZFNU9LMTFLNVZZbVY5eGRNNUpaYkVJbmF6RGJ6b1JyUjUwOGktcnc3bkUtaG5aT0lHNE5hUVJmRzNualRKdWd5X2dPODIxME9zeXJFdkhCd0tvRW5MWDUtbnpOUGVIbTg2NlRxRW5GUmR3Sy12LWIwbmxVeDgxUnVlVlhwemxrOXdTRmFZUGE3UUUyODJLMUJj?oc=5"
-        },
-        {
-          "outlet": "The Oregonian food",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-17",
-          "url": "https://www.oregonlive.com/food/2026/12/portlands-best-reuben-sandwich-is-getting-a-brick-and-mortar-home.html"
         }
       ]
     }

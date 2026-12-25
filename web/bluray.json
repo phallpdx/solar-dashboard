@@ -4,16 +4,9 @@
     {
       "title": "Criterion Holiday Sale: 30% off everything, 4K UHD included",
       "store": "Criterion",
-      "detail": "Criterion's homepage and shop say everything at criterion.com is 30% off through Dec. 25, preorders and gift cards included, so a $49.95 4K UHD + Blu-ray edition comes to about $35. Covers new 4Ks and preorders such as The Shining (spine 1350) and Deliverance (due Jan. 26). Last day is tomorrow.",
+      "detail": "Criterion's homepage and shop say everything at criterion.com is 30% off through Dec. 25, preorders and gift cards included, so a $49.95 4K UHD + Blu-ray edition comes to about $35. Covers new 4Ks and preorders such as The Shining (spine 1350) and Deliverance (due Jan. 26). Today, Dec. 25, is the last day.",
       "ends": "2026-12-25",
       "url": "https://x.com/Criterion/status/2131912301947084838"
-    },
-    {
-      "title": "Imaginary (4K UHD)",
-      "store": "Amazon",
-      "detail": "$9.61, $3 under list, per Dealnews; expires Dec. 28.",
-      "ends": "2026-12-28",
-      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
     },
     {
       "title": "Vinegar Syndrome Partners Only Month (4K UHD and Blu-ray)",
@@ -23,6 +16,20 @@
       "url": "https://support.vinegarsyndrome.com/en-US/partners-only-month---december-2026---faq-9460824"
     },
     {
+      "title": "Severin Films sale: 50% off, 4K UHD included",
+      "store": "Barnes & Noble",
+      "detail": "Dealnews and Barnes & Noble's sale page list 50% off 400+ Severin titles on Blu-ray and 4K UHD, including 4K discs such as Threads, Opera and The Ugly Stepsister. B&N's page gave an end date of 1/3/27 when last read; per-disc sale prices weren't shown in what I could read.",
+      "ends": "2027-01-03",
+      "url": "https://www.barnesandnoble.com/shop/50-off-severin-films-10920"
+    },
+    {
+      "title": "Imaginary (4K UHD)",
+      "store": "Amazon",
+      "detail": "$9.61, $3 under list, per Dealnews; expires Dec. 28.",
+      "ends": "2026-12-28",
+      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
+    },
+    {
       "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
       "store": "Amazon",
       "detail": "$18.49 per Dealnews; expires Dec. 30.",
@@ -30,11 +37,11 @@
       "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
     },
     {
-      "title": "Severin Films sale: 50% off, 4K UHD included",
-      "store": "Barnes & Noble",
-      "detail": "Dealnews and Barnes & Noble's sale page list 50% off 400+ Severin titles on Blu-ray and 4K UHD, including 4K discs such as Threads, Opera and The Ugly Stepsister. B&N's page gave an end date of 1/3/27 when last read; per-disc sale prices weren't shown in what I could read.",
-      "ends": "2027-01-03",
-      "url": "https://www.barnesandnoble.com/shop/50-off-severin-films-10920"
+      "title": "Fight Club (4K UHD)",
+      "store": "Amazon",
+      "detail": "$32.45 per Dealnews; expires Jan. 4.",
+      "ends": "2027-01-04",
+      "url": "https://www.dealnews.com/s313/Amazon/22467594.html"
     },
     {
       "title": "The Haunting Collector's Edition (4K UHD + Blu-ray)",
@@ -58,13 +65,6 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
     },
     {
-      "title": "The Da Vinci Code 20th Anniversary 4K UHD SteelBook",
-      "store": "Amazon",
-      "detail": "$29.59, about $8 under the $37.99 list, per Dealnews; expires Jan. 11.",
-      "ends": "2027-01-11",
-      "url": "https://www.dealnews.com/s313/Amazon/22493812.html"
-    },
-    {
       "title": "Breakdown (4K UHD)",
       "store": "Amazon",
       "detail": "$25.43 per Dealnews (a modest cut from the $27.45 list); expires Jan. 12.",
@@ -86,6 +86,20 @@
       "url": "https://www.dealnews.com/s313/Amazon/22504471.html"
     },
     {
+      "title": "A Quiet Place: Day One (4K UHD)",
+      "store": "Amazon",
+      "detail": "$24.78 per Dealnews; expires Jan. 18.",
+      "ends": "2027-01-18",
+      "url": "https://www.dealnews.com/s313/Amazon/22522140.html"
+    },
+    {
+      "title": "Abraham's Boys: A Dracula Story (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$22.50 per Dealnews; expires Jan. 20.",
+      "ends": "2027-01-20",
+      "url": "https://www.dealnews.com/s313/Amazon/22526225.html"
+    },
+    {
       "title": "Scream 4 (4K UHD + Digital)",
       "store": "Amazon",
       "detail": "$20.49 per Dealnews; listing expires Jan. 22.",
@@ -93,88 +107,109 @@
       "url": "https://www.dealnews.com/s313/Amazon/22533194.html"
     },
     {
-      "title": "Close Encounters of the Third Kind 40th Anniversary Edition",
+      "title": "Tulsa King Season One SteelBook (4K UHD + Blu-ray)",
       "store": "Amazon",
-      "detail": "$15.83 for 4K Ultra HD + Blu-ray",
+      "detail": "$14.99 per Dealnews; expires Jan. 22.",
+      "ends": "2027-01-22",
+      "url": "https://www.dealnews.com/s313/Amazon/22534957.html"
+    },
+    {
+      "title": "The Gambler (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$24.99 per Dealnews, which gives an expiry of Jan. 23 (another line on the same page says the offer ends Jan. 2).",
+      "ends": "2027-01-23",
+      "url": "https://www.dealnews.com/s313/Amazon/22535389.html"
+    },
+    {
+      "title": "Close Encounters of the Third Kind 40th Anniversary Edition (4K UHD)",
+      "store": "Amazon",
+      "detail": "$15.83 for the 4K Ultra HD + Blu-ray set, per a Slickdeals post.",
       "ends": null,
       "url": "https://slickdeals.net/f/20581416-close-encounters-of-the-third-kind-40th-anniversary-edition-4k-uhd-blu-ray-15-85"
     },
     {
-      "title": "Who Framed Roger Rabbit",
+      "title": "Who Framed Roger Rabbit (4K UHD)",
       "store": "Amazon",
-      "detail": "$19.20 for 4K Ultra HD + Blu-Ray + Digital",
+      "detail": "$19.20 for 4K Ultra HD + Blu-ray + Digital, per a Slickdeals post.",
       "ends": null,
       "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com"
     },
     {
-      "title": "The incredible melting man 4K",
-      "store": "FINN-torget",
-      "detail": "320kr",
+      "title": "The Da Vinci Code (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$13.36 for the standard 4K UHD + Blu-ray, 30% off the $18.99 list, per DealCatcher. The 20th Anniversary 4K SteelBook is $29.59 at Amazon per Dealnews (expires Jan. 11).",
       "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/the-da-vinci-code-uhd-473990"
     },
     {
-      "title": "Mac and me 4K VSU",
-      "store": "FINN-torget",
-      "detail": "450kr",
+      "title": "Trading Places 40th Anniversary (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$12.19 per a Dec. 18 Slickdeals front-page post; Walmart matched the price.",
       "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
     },
     {
-      "title": "Madman 4K",
-      "store": "FINN-torget",
-      "detail": "280kr",
+      "title": "It's a Wonderful Life (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$16.99 per a Dec. 18 Slickdeals post.",
       "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://slickdeals.net/f/20553753-it-s-a-wonderful-life-4k-uhd-blu-ray-digital-16-99-amazon-com"
     },
     {
-      "title": "Murderrock 4K",
-      "store": "FINN-torget",
-      "detail": "350kr",
+      "title": "Cinderella (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$19.19 per a Dec. 23 Slickdeals post.",
       "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://slickdeals.net/f/20580219-cinderella-4k-uhd-blu-ray-digital-19-19-amazon-com"
     },
     {
-      "title": "Prophecy collection 4K",
-      "store": "FINN-torget",
-      "detail": "550kr",
+      "title": "Gladiator II (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$12.59, down from the $37.99 list (67% off), per DealCatcher; no code needed, while supplies last.",
       "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/gladiator-ii-uhd-blu-ray-digital-512300"
     },
     {
-      "title": "Ruby 4K",
-      "store": "FINN-torget",
-      "detail": "280kr",
+      "title": "Airplane! (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$17.13, 30% off the $24.49 list, per DealCatcher.",
       "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/uhd-blu-ray-digital-512475"
     },
     {
-      "title": "Schizoid/ x-ray 4K",
-      "store": "FINN-torget",
-      "detail": "450kr",
+      "title": "Top Secret! (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$13.99 per DealCatcher.",
       "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/top-uhd-blu-ray-512312"
     },
     {
-      "title": "Sidekicks 4k",
-      "store": "FINN-torget",
-      "detail": "350kr",
+      "title": "Roman Holiday (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$14.24, 45% off the $25.99 list, per DealCatcher.",
       "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/roman-holiday-uhd-blu-ray-digital-512306"
     },
     {
-      "title": "Sleepless 4K",
-      "store": "FINN-torget",
-      "detail": "400kr",
+      "title": "White Christmas (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$14.99, 42% off the $25.99 list, per DealCatcher.",
       "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/white-christmas-uhd-blu-ray-digital-copy-503564"
     },
     {
-      "title": "The Stendhal Syndrome 4K",
-      "store": "FINN-torget",
-      "detail": "450kr",
+      "title": "The Muppets Take Manhattan (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$19.19, 45% off the $34.99 list, per DealCatcher.",
       "ends": null,
-      "url": "https://www.finn.no/435410340"
+      "url": "https://www.dealcatcher.com/deals/games-entertainment/movies/the-muppets-take-manhattan-ultra-hd-blu-ray-514151"
+    },
+    {
+      "title": "10 Cloverfield Lane 4K UHD SteelBook",
+      "store": "Barnes & Noble",
+      "detail": "$29.99, marked down from $43.99 on B&N's product page; 4KFind also tracks Amazon at $29.99.",
+      "ends": null,
+      "url": "https://www.barnesandnoble.com/w/dvd-10-cloverfield-lane-dan-trachtenberg/29320731"
     }
   ],
   "upcoming": [

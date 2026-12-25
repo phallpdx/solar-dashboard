@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-24",
-  "updated_at": "2026-12-24T13:10:04Z",
+  "updated": "2026-12-25",
+  "updated_at": "2026-12-25T08:24:09Z",
   "teams": {
     "blazers": {
-      "mood": "Resilient but frustrated",
-      "pulse": "Fans are encouraged by competitive defensive efforts against top teams. However, recent overtime losses and ownership controversies cause frustration.",
+      "mood": "frustrated and struggling",
+      "pulse": "Fans are dealing with a disappointing 3-7 December record. The bottom of the rotation is being steamrolled by opposition.",
       "storylines": [
-        "Lost 107-104 in overtime to Celtics on 2026-12-23",
-        "Robert Williams III is available despite knee soreness",
-        "#Six players named to The Ringer Top 100 list"
+        "Lost 104-107 in overtime to Celtics",
+        "Bottom of rotation underperforming",
+        "Six players on Ringer Top 100 list",
+        "Owner Tom Dundon named Rogue of the Year"
       ],
       "sources": [
         {
@@ -35,12 +36,11 @@
     },
     "timbers": {
       "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing talent for 2027.",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing veterans and integrating young talent.",
       "storylines": [
-        "Eric Miller re-signed through 2028",
-        "James Pantemis signed multi-year contract",
+        "Eric Miller re-signed for 2027 season",
         "Timbers select three players in SuperDraft",
-        "T2 lost to Ventura County FC"
+        "James Pantemis signed to multi-year contract"
       ],
       "sources": [
         {
@@ -63,12 +63,12 @@
     },
     "f1": {
       "mood": "Reflective and dramatic",
-      "pulse": "Fans are reviewing a riveting 2026 season filled with intense intra-team battles. There is anticipation regarding team performance shifts and upcoming 2027 launches.",
+      "pulse": "Fans are reviewing a riveting 2026 season. The focus is shifting toward 2027 preparations.",
       "storylines": [
-        "Audi narrowly missed P7 in the Teams' Championship.",
+        "Audi narrowly missed P7 in Teams' Championship.",
         "Aston Martin finished 10th in the Constructors' Championship.",
         "Alpine announced their 2027 season launch date.",
-        "Intense intra-team battles occurred throughout the year."
+        "Intense intra-team battles occurred during the year."
       ],
       "sources": [
         {
@@ -94,13 +94,12 @@
       ]
     },
     "ducks": {
-      "mood": "Bowl-ready, eyeing 2027",
-      "pulse": "Oregon (8-4, No. 17) missed the playoff and closes the year against No. 18 Houston in the Alamo Bowl. The big mood lift is Dante Moore coming back for 2027 under new OC Chip Kelly, even though his concussion keeps him out of the bowl, so Dylan Raiola starts.",
+      "mood": "Mixed and expectant",
+      "pulse": "Fans are processing an up-and-down season. They look forward to the Alamo Bowl.",
       "storylines": [
-        "Next game: Alamo Bowl vs. Houston, Tue Dec 29, 6 p.m. PT on ESPN (Alamodome, San Antonio)",
-        "Dante Moore skips the NFL draft and returns for 2027",
-        "Moore not medically cleared for the bowl; Dylan Raiola gets the start",
-        "No star opt-outs: Jamari Johnson and Bear Alexander say they'll play; Teitum Tuioti out injured"
+        "Not competing in CFP",
+        "Facing Houston in Alamo Bowl",
+        "Potential Bryce Underwood transfer"
       ],
       "sources": [
         {
@@ -126,13 +125,13 @@
       ]
     },
     "niners": {
-      "mood": "Confident, wary of injuries",
-      "pulse": "The Niners are riding a 31-21 road win over the Chargers and are chasing the NFC's No. 1 seed. The worry this week is the receiver room, with Mike Evans and Deebo Samuel both missing Wednesday's practice ahead of Kansas City.",
+      "mood": "Anxious but ambitious",
+      "pulse": "Fans are focused on securing the number one seed against the Chiefs. Concerns exist regarding multiple key players on the injury report.",
       "storylines": [
-        "Next game: at Chiefs, Sun Dec 27, 1:25 p.m. PT on CBS (Paramount+)",
-        "Beat the Chargers 31-21 on the road last time out",
-        "Mike Evans (Achilles tendinitis) and Deebo Samuel missed Wednesday practice",
-        "No. 1 seed in the NFC is the goal down the stretch"
+        "Targeting first-round bye and number one NFC seed.",
+        "Mike Evans, Deebo Samuel, and others missed Thursday practice.",
+        "Tariq Ahmad and Josh McDaniels named as potential GM candidates.",
+        "Brock Purdy ranked most accurate passer."
       ],
       "sources": [
         {

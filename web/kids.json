@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
-    {
-      "title": "Toddler Storytime at St. Johns Library",
-      "date": null,
-      "ends": null,
-      "where": "St. Johns Library, North Portland",
-      "detail": "Weekly toddler storytime listed on Tuesdays, 12:30 to 1:15 p.m.; free tickets are handed out 15 minutes before the start. The branch also lists Tiny Tots (Mondays 10:30 a.m., for 1-year-olds) and Black Family Storytime. Check the library's calendar for holiday-week changes.",
-      "url": "https://multcolib.org/hours-and-locations/st-johns-library"
-    },
     {
       "title": "OMSI On Ice",
       "date": "2026-11-14",
@@ -35,22 +27,6 @@
       "url": "https://oregonzoo.org/lights"
     },
     {
-      "title": "Bridgeport Village Letters to Santa",
-      "date": "2026-11-21",
-      "ends": "2026-12-24",
-      "where": "Bridgeport Village",
-      "detail": "Write letters to Santa at the Gingerbread Cottage and drop them in the magic mailbox. Free.",
-      "url": "https://pdxparent.com/series/bridgeport-village-letters-to-santa/"
-    },
-    {
-      "title": "Santa Photos | An Elf™ Christmas Experience at Vancouver Mall",
-      "date": "2026-11-21",
-      "ends": "2026-12-24",
-      "where": "Vancouver Mall",
-      "detail": "Magical holiday photo experience with Santa.",
-      "url": "https://pdxparent.com/series/santa-photos-an-elf-christmas-experience-at-vancouver-mall/"
-    },
-    {
       "title": "Winter Wonderland drive-through lights",
       "date": "2026-11-27",
       "ends": "2026-12-31",
@@ -71,7 +47,7 @@
       "date": "2026-11-27",
       "ends": "2026-12-27",
       "where": "Oregon Rail Heritage Center (next to OMSI), Portland",
-      "detail": "45-minute round trips behind the 1912 Polson #2 steam locomotive with Santa aboard. Remaining dates listed by Travel Portland: Dec. 26 and 27. The rail foundation's page lists adults $34 and kids 3 to 13 $25, with under-3s free on a lap, but said the 2026 schedule was still coming, so confirm before going.",
+      "detail": "45-minute round trips behind the 1912 Polson #2 steam locomotive with Santa aboard. Remaining dates listed by Travel Portland: Dec. 26 and 27. The rail foundation's page lists adults $34 and kids 3 to 13 $25, with under-3s free on a lap, but said the 2026 schedule was still coming, so confirm before",
       "url": "https://www.travelportland.com/event/68e59add9e59c06d9820eb57/"
     },
     {
@@ -115,20 +91,20 @@
       "url": "https://pdxparent.com/event-single/pop-outside-to-portland-parks/2026-12-19/"
     },
     {
-      "title": "Morning Music with Mr. Ben at ModHaus",
-      "date": "2026-12-24",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Interactive family singalong for babies, toddlers, and preschoolers. Free (tips appreciated).",
-      "url": "https://pdxparent.com/event-single/morning-music-with-mr-ben-at-modhaus-2/2026-12-24/"
-    },
-    {
       "title": "Noon Year's Eve Party at Multnomah County libraries",
       "date": "2026-12-31",
       "ends": null,
       "where": "Several Multnomah County library branches",
-      "detail": "Free, family-friendly late-morning party for families with little ones 0 to 6, with balloons, music, activities and crafts and a countdown at noon. Event guides list branches including Capitol Hill (11 a.m.) and Kenton in North Portland (10:30 a.m., per a guide, not confirmed by the library), so check the library calendar for your branch.",
+      "detail": "Free, family-friendly late-morning party for families with little ones 0 to 6, with balloons, music, activities and crafts and a countdown at noon. Event guides list branches including Capitol Hill (11 a.m.) and Kenton in North Portland (10:30 a.m., per a guide, not confirmed by the library), so che",
       "url": "https://multcolib.org/events-classes/noon-years-eve-party"
+    },
+    {
+      "title": "Santa Clones",
+      "date": "2026-12-31",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Find hundreds of glowing vintage Santa Claus statues hidden at secret locations. Free.",
+      "url": "https://pdxparent.com/event-single/santa-clones/2026-12-24/"
     },
     {
       "title": "O-Shogatsu Family Studio at the Portland Japanese Garden",
@@ -161,6 +137,14 @@
       "where": "OMSI, Portland",
       "detail": "OMSI's $5-day schedule lists Monday, Jan. 25 as a $5 admission day (next one Feb. 7). A third-party guide describes $5 days as first Sundays, so confirm the date on OMSI's page before going.",
       "url": "https://omsi.edu/events/5-day/"
+    },
+    {
+      "title": "Toddler Storytime at St. Johns Library",
+      "date": null,
+      "ends": null,
+      "where": "St. Johns Library, North Portland",
+      "detail": "Weekly toddler storytime listed on Tuesdays, 12:30 to 1:15 p.m.; free tickets are handed out 15 minutes before the start. The branch also lists Tiny Tots (Mondays 10:30 a.m., for 1-year-olds) and Black Family Storytime. Check the library's calendar for holiday-week changes.",
+      "url": "https://multcolib.org/hours-and-locations/st-johns-library"
     }
   ]
 }

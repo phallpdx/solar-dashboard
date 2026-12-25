@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -30,20 +30,6 @@
         {
           "name": "Travel Portland",
           "url": "https://travelportland.com/event/806447"
-        }
-      ]
-    },
-    {
-      "title": "Oregon Ballet Theatre: George Balanchine's The Nutcracker",
-      "date": "2026-12-11",
-      "ends": "2026-12-24",
-      "venue": "Keller Auditorium, downtown Portland",
-      "kind": "Ballet",
-      "why": "Remaining performances of the 18-show holiday run are Dec. 11 to 13 and 19 to 24, mostly 2 p.m. and 7:30 p.m. with live orchestra, filling downtown garages near the Keller.",
-      "sources": [
-        {
-          "name": "Oregon Ballet Theatre",
-          "url": "https://www.obt.org/event/the-nutcracker-2026-27/"
         }
       ]
     },

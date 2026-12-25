@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "deals": [
     {
       "title": "Criterion Holiday Sale: 30% off everything, 4K UHD included",
@@ -93,46 +93,88 @@
       "url": "https://www.dealnews.com/s313/Amazon/22533194.html"
     },
     {
-      "title": "Arrow Video Winter Sale 2026: up to 50% off 4K UHD",
-      "store": "Arrow Video",
-      "detail": "Up to 50% off hundreds of 4K UHD and Blu-ray titles, plus an extra 10% off sale items on orders over $90. Sale prices on Arrow's pages include The Eye Limited Edition 4K $30 (RRP $49.99), Deep Blue Sea Limited Edition 4K $30 (RRP $59.99), Robin Hood: Prince of Thieves 4K $35, Excalibur 4K $45 and the TMNT Trilogy 4K $70 (RRP $99.99). Arrow also runs 2 for $60 on selected UHDs. End date not shown.",
-      "ends": null,
-      "url": "https://www.arrowvideo.com/c/campaigns/arrow-winter-sale-2026/"
-    },
-    {
-      "title": "Gruv Steelbook Steals: 4K SteelBooks $14.99 to $16.99",
-      "store": "Gruv",
-      "detail": "Limited-time SteelBook sale posted to Slickdeals Dec. 22. Gruv's page lists 4K SteelBooks at $14.99 or $16.99, including Color Out of Space, In a Violent Nature, Brawl in Cell Block 99, Mayhem, The Spine of Night and Clown in a Cornfield. End date not stated.",
-      "ends": null,
-      "url": "https://gruv.com/collections/steelbook-offers"
-    },
-    {
-      "title": "Gruv December 4K Deals: 3 for $39.99",
-      "store": "Gruv",
-      "detail": "Mix-and-match 4K UHD multi-buy; titles listed include Weapons, Normal, They Will Kill You and All the President's Men. Limited time; no end date shown.",
-      "ends": null,
-      "url": "https://gruv.com/collections/4k-uhd-multi-buy-offers"
-    },
-    {
-      "title": "Trading Places: 40th Anniversary (4K UHD + Blu-ray + Digital)",
+      "title": "Close Encounters of the Third Kind 40th Anniversary Edition",
       "store": "Amazon",
-      "detail": "$12.19 per a Slickdeals post from Dec. 18 (it had been around $14.35 in the fall). Prices move often; check before buying.",
+      "detail": "$15.85 (4K UHD + Blu-ray)",
       "ends": null,
-      "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
+      "url": "https://slickdeals.net/f/20581416-close-encounters-of-the-third-kind-40th-anniversary-edition-4k-uhd-blu-ray-15-85"
     },
     {
-      "title": "Who Framed Roger Rabbit (4K UHD + Blu-ray + Digital)",
-      "store": "Walmart / Amazon",
-      "detail": "$19.19 per a Slickdeals post from Dec. 22; the post's title names Amazon but its text names Walmart, so check both. Best Buy has listed it at $23.99.",
+      "title": "Who Framed Roger Rabbit",
+      "store": "Amazon",
+      "detail": "$19.19 (4K Ultra HD + Blu-Ray + Digital)",
       "ends": null,
       "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com"
     },
     {
-      "title": "Maurice (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$20.24 vs. a $44.95 list price, per Dealnews.",
+      "title": "The incredible melting man 4K",
+      "store": "FINN-torget",
+      "detail": "320kr",
       "ends": null,
-      "url": "https://www.dealnews.com/s313/Amazon/22389318.html"
+      "url": "https://www.finn.no/435410340"
+    },
+    {
+      "title": "Mac and me 4K VSU",
+      "store": "FINN-torget",
+      "detail": "450kr",
+      "ends": null,
+      "url": "https://www.finn.no/435410340"
+    },
+    {
+      "title": "Madman 4K",
+      "store": "FINN-torget",
+      "detail": "280kr",
+      "ends": null,
+      "url": "https://www.finn.no/435410340"
+    },
+    {
+      "title": "Murderrock 4K",
+      "store": "FINN-torget",
+      "detail": "350kr",
+      "ends": null,
+      "url": "https://www.finn.no/435410340"
+    },
+    {
+      "title": "Prophecy collection 4K",
+      "store": "FINN-torget",
+      "detail": "550kr",
+      "ends": null,
+      "url": "https://www.finn.no/435410340"
+    },
+    {
+      "title": "Ruby 4K",
+      "store": "FINN-torget",
+      "detail": "280kr",
+      "ends": null,
+      "url": "https://www.finn.no/435410340"
+    },
+    {
+      "title": "Schizoid/ x-ray 4K",
+      "store": "FINN-torget",
+      "detail": "450kr",
+      "ends": null,
+      "url": "https://www.finn.no/435410340"
+    },
+    {
+      "title": "Sidekicks 4k",
+      "store": "FINN-torget",
+      "detail": "350kr",
+      "ends": null,
+      "url": "https://www.finn.no/435410340"
+    },
+    {
+      "title": "Sleepless 4K",
+      "store": "FINN-torget",
+      "detail": "400kr",
+      "ends": null,
+      "url": "https://www.finn.no/435410340"
+    },
+    {
+      "title": "The Stendhal Syndrome 4K",
+      "store": "FINN-torget",
+      "detail": "450kr",
+      "ends": null,
+      "url": "https://www.finn.no/435410340"
     }
   ],
   "upcoming": [

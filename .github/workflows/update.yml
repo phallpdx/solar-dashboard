@@ -107,6 +107,12 @@ jobs:
         run: |
           git config user.name "solar-dashboard bot"
           git config user.email "actions@users.noreply.github.com"
+          # PGE files are added to the data branch by hand while this run works from an older clone.
+          # Take the branch's current pge/ folder so the force-push below doesn't drop a newly added bill.
+          if git fetch --quiet --depth 1 \
+              "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data 2>/dev/null; then
+            git checkout --quiet FETCH_HEAD -- pge 2>/dev/null || true
+          fi
           git checkout --quiet --orphan snapshot
           git add -A
           git commit --quiet -m "Data as of $(date -u +%FT%TZ)"

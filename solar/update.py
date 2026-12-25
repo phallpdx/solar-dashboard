@@ -414,7 +414,7 @@ def bills_view(bills, today, solar_daily):
             days = (dt.date.fromisoformat(nb["end"]) - dt.date.fromisoformat(nb["start"])).days or 1
             per_day = (nb["grid"] - nb["sent"]) / days
             bank["net_per_day"] = round(per_day, 1)
-            if per_day > 0:
+            if per_day > 0 and nb["bank"] > 0:  # an empty bank has nothing left to run out
                 bank["runs_out"] = (dt.date.fromisoformat(nb["end"])
                                     + dt.timedelta(days=int(nb["bank"] // per_day))).isoformat()
 

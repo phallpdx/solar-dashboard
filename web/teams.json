@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-25",
-  "updated_at": "2026-12-25T08:24:09Z",
+  "updated_at": "2026-12-25T10:18:56Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and struggling",
@@ -36,7 +36,7 @@
     },
     "timbers": {
       "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing veterans and integrating young talent.",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting young players.",
       "storylines": [
         "Eric Miller re-signed for 2027 season",
         "Timbers select three players in SuperDraft",
@@ -63,12 +63,11 @@
     },
     "f1": {
       "mood": "Reflective and dramatic",
-      "pulse": "Fans are reviewing a riveting 2026 season. The focus is shifting toward 2027 preparations.",
+      "pulse": "Fans are reviewing the 2026 season through year-end reports. Discussions focus on driver performances and team outcomes.",
       "storylines": [
-        "Audi narrowly missed P7 in Teams' Championship.",
-        "Aston Martin finished 10th in the Constructors' Championship.",
-        "Alpine announced their 2027 season launch date.",
-        "Intense intra-team battles occurred during the year."
+        "Audi narrowly missed P7 in debut season",
+        "Aston Martin finished 10th in Constructors' Championship",
+        "Alpine announced 2027 launch date"
       ],
       "sources": [
         {
@@ -94,12 +93,12 @@
       ]
     },
     "ducks": {
-      "mood": "Mixed and expectant",
-      "pulse": "Fans are processing an up-and-down season. They look forward to the Alamo Bowl.",
+      "mood": "anticipatory bowl season",
+      "pulse": "Fans are focused on the Alamo Bowl after missing the CFP. There is excitement about playing in San Antonio.",
       "storylines": [
-        "Not competing in CFP",
-        "Facing Houston in Alamo Bowl",
-        "Potential Bryce Underwood transfer"
+        "Facing Houston in the Alamo Bowl",
+        "Missed out on College Football Playoff competition",
+        "Potential interest in QB Bryce Underwood via transfer portal"
       ],
       "sources": [
         {
@@ -125,13 +124,12 @@
       ]
     },
     "niners": {
-      "mood": "Anxious but ambitious",
-      "pulse": "Fans are focused on securing the number one seed against the Chiefs. Concerns exist regarding multiple key players on the injury report.",
+      "mood": "Super Bowl or bust",
+      "pulse": "Fans are focused on securing the number one seed and a first-round bye. There is high pressure for championship success.",
       "storylines": [
-        "Targeting first-round bye and number one NFC seed.",
-        "Mike Evans, Deebo Samuel, and others missed Thursday practice.",
-        "Tariq Ahmad and Josh McDaniels named as potential GM candidates.",
-        "Brock Purdy ranked most accurate passer."
+        "Targeting NFC number one seed against Chiefs",
+        "Fred Warner listed on injury report",
+        "Brock Purdy named most accurate passer"
       ],
       "sources": [
         {

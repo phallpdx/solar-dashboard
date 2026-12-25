@@ -1,33 +1,46 @@
 {
   "updated": "2026-12-25",
-  "updated_at": "2026-12-25T08:26:10Z",
+  "updated_at": "2026-12-25T10:21:07Z",
   "analysis": {
-    "headline": "Stocks rose amid easing trade tensions and Santa Claus rally hopes.",
-    "summary": "Stocks climbed as China trade-truce extension fueled optimism. Bonds saw yields fall while 10-year Treasury yield sat at 5.03%. Oil prices dropped despite significant yearly growth. Gold and Bitcoin both declined on the day.",
+    "headline": "U.S. stocks climbed as easing trade tensions fueled Santa Claus rally hopes.",
+    "summary": "Stocks rose amid trade optimism and the start of the Santa Claus rally window. Treasury yields fell while oil prices declined. Gold and Bitcoin saw mixed performance against yearly trends.",
     "sources": [
       {
         "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1NVaFE0eVNmYXJGTFFGMXdxTGRrMTlyTnhZSE90a0RxWVpWcHdBZEFnODlOQ0lfWjR4dzljbHFnY010Tk1kbTh6M2Nwak01YnlSaTFyNjNYVXQ1ek9jLVI5aFlreExMM2lPeDFwSVl5ajQ4NDQzZVg0QWtHWkwxbzcyRFd4RTdBRnMxTHFqUkRhelBEUXVjMlNMZVFHdXhObDhjUlhfM1laYWRqcklLNERHZWtlNW84amlz?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2QyUHlIaTRfdUYzNWFSWXEzRXFHZXdaM0I3eXZVMm9wNTFydVhMdWdKb3dKYU9VQjRfLWhzM2dQb3pWUGs0OC1FTGF2S2NxZTl3dFh0OGZuMlJiUzN3aldsVGtreHd5VU1aYWxMeW1vMWROZlMwQmNTSUtvblg5d0RmMWtOTXNJMVdTXzZhQURPUQ?oc=5"
       },
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWhidzRWRGtxYUJtM3dHbDhaMzEzRTB6T3o3aE9OVmkwU2ZoZ19HSlQ4R2hLcVRNekloeE0wb0lFX2M4aFZvSXFaSC1la3ZSOWIwYnBQMDZIMmd6MFZFUHJCb1VRSG1PQUg4VEpnRXlGdGluOEI1TkU2NHRHTG82ZG1XWnB4UkV1QVYxTEdUcUFLVVJjc2l1ZzJ3WldwUzdOc2FsRllTS3h2T2w0eXNtVVFXcmZ0T1Ro?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzVaVUQydTIxN3VqTmlfNHB3eXpCNnFMZzRqRHVNRWFSaGhJeXJtdk80eVZIMFlNdWdoRjFkOGxhalpDYkx6UUVpTHZ3eklIcTJpQllKTUlmZzkyYU9VQzRUOGRJZGg0NVI0SlM0MWFuRkdyMDdRbTZ3V0lvWk1XWENvaDNFMVItVkF6SnZRTW80SWd1Vms0SUF5RHcxNU9meU9nal9WXzJ1X0g2cTRjT0F6TDFXS0JKbWVIaExETQ?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeXRvU3c2Vy12bENlWmlFWDlSelNEZjRJVm9CRWhqZXlHZHBGWURpbGpCYjhsRXM4SlRXWTR1LUl4MlZaRzAyWXUxbXZTQnF4OGQ4Ym1lRC1XZFdDa2E5TmQyR216dWc4WjFuX3pvNUZfcmkzZmQtdHZPWGFGcnRwY1RKZER2cWdxWEtqOGNOR0ZISW9UZjZHSWFFMUxUN21Ed3FiRk9MOTFCVExWVDBSVG5pQmtybzFGdWZsblFvR1NRNW9LRkpWdjU5QjExVGw0T2hsbmp2LThqQ3dFMVZ0MlVsTjM0ck1leWhyMktB?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-24",
     "drivers": [
-      "China trade-truce extension lifting sentiment"
+      "Easing trade tensions",
+      "Santa Claus rally window opening"
     ],
     "watch": []
   },
   "helium": {
-    "headline": "North American Helium's SWFF has surpassed $5.5 million raised.",
-    "summary": "Saskatchewan processing plant restart is eyed for 2027. Swift Current could host a $100 million helium liquefier. Global supply concerns grow as Qatar expansion faces delays.",
+    "headline": "North American Helium's SWFF has raised over $5.5 million.",
+    "summary": "Saskatchewan is seeing a new purification facility and potential $100 million liquefier project. A processing plant restart is eyed for 2027. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3IzRHJUbElUYnk0OFRmQ19TeHlaZzd1Sm5WSC1yTDEtR2JTdjRVcFN6eVFoWlZwNzNnRE42ZmUydkRhRVRFTHRCUXR0WDRpZE5PY194NDZkQ1JaZnFsUkVnWk9tNmJVeXZYMWpaWHgyM2Y5Tkd4NmVJWmFob1paX0N3VGM2QTk2U2hBRW1xaTl2dEZHU3Q5MnBIWkFxOThMbG1vRmJNUFhheW5OclpVek1lSG5ULTlNc2hr?oc=5"
+      },
+      {
+        "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ6X1FtMk5hQUhKRi1BLXdvWHNJNHJzMnVITEZSa0M2bG1ocktLRnBCVW90a0V1aUpiRGdUU2NNZ2RYdGNYZFdVaHY3QWxfRzMzY1lJQTdYU18wVlMwTllXcldQUHhNZEpfTmc5OEJZcXhnSVhRXzYzUHNVMXc1SWQ3ek9ub2Z2bG51cHdWNFJSRjNsaEZ6bVVUakR6OHdPd1Jfb0dvR2JidWMtbzFXZmZQVUg5YWhMNTBieUJNdlBLR01EWTc5cVpCRGM2cF90R1E?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -77,28 +90,30 @@
     ]
   },
   "realestate": {
-    "headline": "Portland permitting levels fall short of housing needs.",
-    "summary": "US home sales reached a 16-year low and prices are slipping as sales hit decade lows. Average US 30-year mortgage rates inched up to 7.21% this week.",
+    "headline": "Portland housing market sales have plunged by 21.5%.",
+    "summary": "Sales in Portland saw a 21.5% plunge. Mortgage rates remain stubborn and near 2026 highs, though some 30-year rates dropped to 7.28%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ0dnTTh5S3FzQ2ZOdk1jbHYtX1hNamFtS3pMcHk3VXJnU0V6ZXZsU0k3WEFsZHRmaUw3WC1IN2tibEZaTS1zcHVLaHZjd0VfT3NMMm42eVNYNEJJTmd3bWhtSTR4cEFUekRrZVdOUk1fcVFLV3Y2UUltMEVld2dETlhYbmp1d09uQ3ZoejNScE1wSW9IdjVjSDE5b2VyRFVGeW94WlNGQUxfb3kzTG1yd0k5aV83TVNyRF9ucjhZQQ?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFlTSEt6VDlRWlRLU2NiZjZFSnotZ3ZsM2ZxVnR6QnFTRnJJUWRBZzNfaDZhV05La2FxcVlWejhjLXJ5LVRqZ1dDbnlaNWlFeGlFdkpKSUxuWEl6cU1Ddk9sRldWM3NIcnF3R2Y3Q2pnR0hhRHdGaXJVdHpiX1FmSmt6dWdZNUN0THB0empYZHFzOXVmbjMwZFNzZkNMeDFFSUdZbVVJUmZlNVU?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1ZDQjgwSnppOE1LUzBtYWgxb2RYZEhPcEs3NWExeHRXQjFXblQ1UUtvYUt3Vl9UcUlwQ2x0UFdXMjltMDR1ZFdVNkpoWnp0Zzc5NjZpX3hqNDQ1UWJaemRXNzdTaVFTN0g2MkdtY0tmRGtFLUtLd185OFdkaXZPZ1RkN2hJVkh2Q21uSEo3MlAwcTdzQnE5UTdWTm1TeGhiNk9PNmtmUzJFLVp1R3FjWHk2OVNKODNzdEJtTS1TU0d5Zw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcERVRXBhUWtSLVdrMGJNVFdMQzBobDZDN0hjdDZmTlRwNU1zR0hDdHdjMGRQb3ZqRTJzSXROSEFpd0lSVHc3c1BiMUFHbWNyRWxCNVRsMnFueWtUSFRJcDhpU1dxMTQtakVsRXlrMnVIb0FPeUJrd2E5Nllla0huVUhuTVJBTkRXSkVWQ0x0R1lpM01FZ1U40gGcAUFVX3lxTE83MHRUQnVUc282ckRKQXBaYVAtaUZGeThRTl8zZ1JGcmxaNmM1TlRqZm44OE9pM0k4MlBkczBQYjRVdHdURmFKU2h3dWplaTNnUWZPaGFOWWdlMlJZLTl4YUR3Vnk5YldPbVM4VHAzX0NsTk1Yc1VGRDR5TkUzXzd5d2diSUpnclFISVV3R2UxYWp1Z1ptZWpyU3NhSA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSHZVTGJkOG85a2xBSlJyd3JpQTFRR2pLbkh3akFmXy1sZmFvajhGSGpFVEpFa1FwNlFzTm5lUmR3MUdjUndFdk13M0tQcTF4SGFrMU9BWWxJX3dJYTF0cS1SYjU1ODlvSW5sV0JfdHJVc0tjYVN2Mmo4ODNhYWxCMkViM0RfelhzMUcxa0lB?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FLTk1aUxmTHYwQVdQYmZRdHFLdDRjOTNuSm1IX0JJaHhXQi1kQUZBQ2NtNVEzOXFBZWxNRHdoRTk1cnRZb0NfS3M0NHhNSGJsSEo3XzMwN0RPSWRtcUV4ZXJCVGtPdmVZVUtfc1NWZw?oc=5"
       }
     ],
     "by": "local model",
     "items": [
+      {
+        "title": "30-year mortgage continues to climb - Northwest Arkansas Democrat-Gazette",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdlpCdi1KNGozNUhEM0xMTnV5dmNZM1QwVVlUUENiMkRHRHZqQUkwVy1wbTY1UlhhbWJVZnpzSTIwR1JkQXhFQjBEamtnN1prZjJIbThIZGdoUVJSb0FJOVZ4cmNWT0EtUXV4RlJXbzJndHktSWFOSE5VNC1yRkZnMWZpOE92QQ?oc=5",
+        "source": "Google News: Portland housing"
+      },
       {
         "title": "When will mortgage rates go down? Why 7% could be the new normal.",
         "date": "2026-12-25",
@@ -106,28 +121,22 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Average U.S. 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers",
+        "title": "Average US 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers",
         "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRVhSTXZWR0RLelIzT0JoSGZSZjJ0YlhVbm1wcVhxN2ZxdzMtWXcxcWo1ZmxWSnhpTERLcHVzQVhMVGJtWXpmVUhVdTNoLWhsSVFHNlR6Wlp3c3RjSFdWSzhQdVp0OEZDcnMxTU1qc2s2MmpZbEI2dHJSV2p1aEtXd0dpaDAydkRHRUFwbEFnal9rQ0tkMmZKMg?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0RYZ2hJMWFGQ0toeTRRX1phMldhSEpYd3RtM2pTM3UwNlFXRWtveDNtenMxM05XVEtLVXk3RjhFc0ZtUk9GRmdMaXFNTEdmaFBUQVdsejdMUDJRZ1BsM1JRa01iLUtvLV94aFZkUzY3SElteElmVXZ0eUpwdHJHWGR6NF8yREFuNHRiOFpEeWRaZklfTzM3Nk9fVC13UkVQZnhGT2RB?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "30-year mortgage continues to climb - Northwest Arkansas Democrat-Gazette",
         "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdlpCdi1KNGozNUhEM0xMTnV5dmNZM1QwVVlUUENiMkRHRHZqQUkwVy1wbTY1UlhhbWJVZnpzSTIwR1JkQXhFQjBEamtnN1prZjJIbThIZGdoUVJSb0FJOVZ4cmNWT0EtUXV4RlJXbzJndHktSWFOSE5VNC1yRkZnMWZpOE92QQ?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Average US 30-year mortgage rate inched up this week, remaining a hurdle for homebuyers",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMnQySkkzQnFoT0F0V3Y5dWpOUXBoYW5TdWFYdEJ4c1lPN2xGOHpsUnJTS20yUXE0UHAydENSOGIwREtxUlhQc0dselpxNXU4clBUbVFrTU9OMnJwVEdNSlRsZGxhcklFRFo0anp2VE1aZHZyR2RvNnlXN3dPVmVqV1FYTWFzUlVVZC1fQm54X3MtaWJzT3g0MUIxR3g1el91Rll1NUNEenB1NkxXZkswZFZhOVRWVzVnWFhmMmk5ZnZUTmZBR2dvQmZ0Y1o5aElOVmhWRi1fUFFVMVlI?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Home shoppers have options for taking some of the sting out of sharply higher mortgage rates",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oMGh6WU5jbHFwNndwMFdVYkg1UEdxQ3dlam8yc3llZ3VvUXQ5WVdxVHF1bGlrU2NwRHZGdnpTUVBSY2pyMUlUR2tnd1V0T0hwemhJVXJtZXk1Y2tQUXAyclYyeVRRTTRqZmsxUkc4QWZIMmFsblhwSEFjQQ?oc=5",
-        "source": "Google News: Portland housing"
+        "title": "30-year mortgage continues to climb - Northwest Arkansas Democrat-Gazette",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTmpVWm5UR1M3RkRNeFFlelNfbnROZldqVXhMRjNTelNGM21hV3I4dUcxdjZvQVQyTXhIMWthb05LOERuM2NmNjRoWE1CUFU2RjlKVklIRy1kY1RYOE9fTUZkMjJtT2ZVbVBBZXNxQU9sZWp4N25OYlFSUWFTc0Etbl9qRGp5MFpwc2p5S19Bd2F5QQ?oc=5",
+        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [

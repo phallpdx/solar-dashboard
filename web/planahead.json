@@ -492,6 +492,28 @@
           "url": "https://www.saminfo.com/news/sam-headline-news/indy-pass-adds-16-partners-launches-auto-renewal-requirement-for-2026-27-sales"
         }
       ]
+    },
+    {
+      "title": "Summer 2027 Oregon coast campsites (Fort Stevens, Cape Lookout)",
+      "kind": "Book",
+      "action": "Book on the Oregon State Parks reservation site at 6 a.m. exactly six months before your arrival date; July arrivals start opening in early January.",
+      "starts": "2027-01-01",
+      "by": null,
+      "why": "Oregon State Parks takes reservations up to six months ahead with new dates released at 6 a.m. daily, and Axios reports prime spots like Cape Lookout and Fort Stevens often book out within minutes.",
+      "sources": [
+        {
+          "name": "Oregon State Parks: Reservations",
+          "url": "https://stateparks.oregon.gov/index.cfm?do=reserve.make"
+        },
+        {
+          "name": "Axios Portland: Oregon summer plans start now as permits book fast",
+          "url": "https://www.axios.com/local/portland/2026/02/11/plan-oregon-summer-camping-hiking-permits"
+        },
+        {
+          "name": "Portland Monthly: Oregon summer campsite reservations",
+          "url": "https://www.pdxmonthly.com/articles/oregon-summer-campsite-reservations"
+        }
+      ]
     }
   ]
 }

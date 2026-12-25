@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-25",
-  "updated_at": "2026-12-25T12:19:25Z",
+  "updated_at": "2026-12-25T13:15:09Z",
   "analysis": {
     "headline": "U.S. stocks climbed as the Santa Claus rally window opened amid trade optimism.",
     "summary": "Major indices rose fueled by easing trade tensions and holiday hopes. Oil prices fell while gold and Bitcoin saw mixed performance. Treasury yields declined despite being higher than at the start of the year.",
@@ -12,6 +12,18 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWhidzRWRGtxYUJtM3dHbDhaMzEzRTB6T3o3aE9OVmkwU2ZoZ19HSlQ4R2hLcVRNekloeE0wb0lFX2M4aFZvSXFaSC1la3ZSOWIwYnBQMDZIMmd6MFZFUHJCb1VRSG1PQUg4VEpnRXlGdGluOEI1TkU2NHRHTG82ZG1XWnB4UkV1QVYxTEdUcUFLVVJjc2l1ZzJ3WldwUzdOc2FsRllTS3h2T2w0eXNtVVFXcmZ0T1Ro?oc=5"
+      },
+      {
+        "name": "Federal Reserve: December 2026 calendar",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      },
+      {
+        "name": "NYSE Group 2026-2028 holiday calendar (Mondo Visione)",
+        "url": "https://mondovisione.com/media-and-resources/news/nyse-group-announces-2026-2027-and-2028-holiday-and-early-closings-calendar-20251223"
+      },
+      {
+        "name": "Freddie Mac: Mortgage Rates Average 7.21% (Dec 24, 2026)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
       }
     ],
     "by": "local model",
@@ -20,7 +32,12 @@
       "Easing trade tensions",
       "Santa Claus rally window opening"
     ],
-    "watch": []
+    "watch": [
+      "Today (Dec 25): U.S. stock and bond markets are closed for Christmas; the Fed says releases set for Christmas Day move to Monday, Dec 28.",
+      "Wed, Dec 30, 11 a.m. Pacific: minutes of the Fed's Dec 8-9 meeting, per the Fed's December calendar.",
+      "Thu, Dec 31, 9 a.m. Pacific: Freddie Mac's final weekly mortgage-rate survey of 2026.",
+      "Fri, Jan 1: NYSE closed for New Year's Day; trading resumes Mon, Jan 4."
+    ]
   },
   "helium": {
     "headline": "North American Helium's SWFF has surpassed $5.5 million raised.",
@@ -79,7 +96,7 @@
   },
   "realestate": {
     "headline": "Portland housing market sees sales plunge 21.5%.",
-    "summary": "Sales in the Portland housing market have plunged by 21.5%. Mortgage rates remain stubborn, with 30-year rates rising to 7.35% on 2026-12-24.",
+    "summary": "Sales in the Portland housing market have plunged by 21.5%. Mortgage rates remain stubborn: Freddie Mac's 30-year average rose to 7.21% on 2026-12-24, up from 7.15% the week before.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -88,6 +105,18 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
+      },
+      {
+        "name": "Cano Real Estate: Portland Metro market report, November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "name": "Carver Home Team: Portland Metro housing market, November 2026",
+        "url": "https://www.carverhometeam.com/post/portland-metro-housing-market-november-2026"
+      },
+      {
+        "name": "Freddie Mac: Mortgage Rates Average 7.21% (Dec 24, 2026)",
+        "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
       }
     ],
     "by": "local model",
@@ -125,18 +154,39 @@
     ],
     "stats": [
       {
-        "label": "Closed sales (Portland, November)",
-        "value": "Plunge 21.5%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+        "label": "Median sale price (Portland metro, November)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "30-Year mortgage rate (US, December)",
-        "value": "7.35%",
+        "label": "Pending sales (Portland metro, November)",
+        "value": "1,210",
+        "change": "-25.7% vs November 2025",
+        "source": "Carver Home Team (RMLS data)",
+        "url": "https://www.carverhometeam.com/post/portland-metro-housing-market-november-2026"
+      },
+      {
+        "label": "Months of inventory (Portland metro, November)",
+        "value": "5.3 months",
+        "change": "+1.0 month vs October",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Average market time (Portland metro, November)",
+        "value": "76 days",
         "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "30-year fixed mortgage rate (US, Freddie Mac, Dec 24)",
+        "value": "7.21%",
+        "change": "up from 7.15% a week earlier; 6.18% a year ago",
+        "source": "Freddie Mac via GlobeNewswire",
+        "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
       }
     ]
   }

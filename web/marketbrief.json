@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-25",
-  "updated_at": "2026-12-25T10:21:07Z",
+  "updated_at": "2026-12-25T12:19:25Z",
   "analysis": {
-    "headline": "U.S. stocks climbed as easing trade tensions fueled Santa Claus rally hopes.",
-    "summary": "Stocks rose amid trade optimism and the start of the Santa Claus rally window. Treasury yields fell while oil prices declined. Gold and Bitcoin saw mixed performance against yearly trends.",
+    "headline": "U.S. stocks climbed as the Santa Claus rally window opened amid trade optimism.",
+    "summary": "Major indices rose fueled by easing trade tensions and holiday hopes. Oil prices fell while gold and Bitcoin saw mixed performance. Treasury yields declined despite being higher than at the start of the year.",
     "sources": [
       {
         "name": "Google News: Business",
@@ -12,14 +12,6 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWhidzRWRGtxYUJtM3dHbDhaMzEzRTB6T3o3aE9OVmkwU2ZoZ19HSlQ4R2hLcVRNekloeE0wb0lFX2M4aFZvSXFaSC1la3ZSOWIwYnBQMDZIMmd6MFZFUHJCb1VRSG1PQUg4VEpnRXlGdGluOEI1TkU2NHRHTG82ZG1XWnB4UkV1QVYxTEdUcUFLVVJjc2l1ZzJ3WldwUzdOc2FsRllTS3h2T2w0eXNtVVFXcmZ0T1Ro?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzVaVUQydTIxN3VqTmlfNHB3eXpCNnFMZzRqRHVNRWFSaGhJeXJtdk80eVZIMFlNdWdoRjFkOGxhalpDYkx6UUVpTHZ3eklIcTJpQllKTUlmZzkyYU9VQzRUOGRJZGg0NVI0SlM0MWFuRkdyMDdRbTZ3V0lvWk1XWENvaDNFMVItVkF6SnZRTW80SWd1Vms0SUF5RHcxNU9meU9nal9WXzJ1X0g2cTRjT0F6TDFXS0JKbWVIaExETQ?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeXRvU3c2Vy12bENlWmlFWDlSelNEZjRJVm9CRWhqZXlHZHBGWURpbGpCYjhsRXM4SlRXWTR1LUl4MlZaRzAyWXUxbXZTQnF4OGQ4Ym1lRC1XZFdDa2E5TmQyR216dWc4WjFuX3pvNUZfcmkzZmQtdHZPWGFGcnRwY1RKZER2cWdxWEtqOGNOR0ZISW9UZjZHSWFFMUxUN21Ed3FiRk9MOTFCVExWVDBSVG5pQmtybzFGdWZsblFvR1NRNW9LRkpWdjU5QjExVGw0T2hsbmp2LThqQ3dFMVZ0MlVsTjM0ck1leWhyMktB?oc=5"
       }
     ],
     "by": "local model",
@@ -31,13 +23,9 @@
     "watch": []
   },
   "helium": {
-    "headline": "North American Helium's SWFF has raised over $5.5 million.",
-    "summary": "Saskatchewan is seeing a new purification facility and potential $100 million liquefier project. A processing plant restart is eyed for 2027. Global supply concerns grow as Qatar expansion faces delays.",
+    "headline": "North American Helium's SWFF has surpassed $5.5 million raised.",
+    "summary": "Canada's largest helium purification facility opens in Saskatchewan. A $100 million helium liquefier could be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3IzRHJUbElUYnk0OFRmQ19TeHlaZzd1Sm5WSC1yTDEtR2JTdjRVcFN6eVFoWlZwNzNnRE42ZmUydkRhRVRFTHRCUXR0WDRpZE5PY194NDZkQ1JaZnFsUkVnWk9tNmJVeXZYMWpaWHgyM2Y5Tkd4NmVJWmFob1paX0N3VGM2QTk2U2hBRW1xaTl2dEZHU3Q5MnBIWkFxOThMbG1vRmJNUFhheW5OclpVek1lSG5ULTlNc2hr?oc=5"
-      },
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ6X1FtMk5hQUhKRi1BLXdvWHNJNHJzMnVITEZSa0M2bG1ocktLRnBCVW90a0V1aUpiRGdUU2NNZ2RYdGNYZFdVaHY3QWxfRzMzY1lJQTdYU18wVlMwTllXcldQUHhNZEpfTmc5OEJZcXhnSVhRXzYzUHNVMXc1SWQ3ek9ub2Z2bG51cHdWNFJSRjNsaEZ6bVVUakR6OHdPd1Jfb0dvR2JidWMtbzFXZmZQVUg5YWhMNTBieUJNdlBLR01EWTc5cVpCRGM2cF90R1E?oc=5"
@@ -90,8 +78,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland housing market sales have plunged by 21.5%.",
-    "summary": "Sales in Portland saw a 21.5% plunge. Mortgage rates remain stubborn and near 2026 highs, though some 30-year rates dropped to 7.28%.",
+    "headline": "Portland housing market sees sales plunge 21.5%.",
+    "summary": "Sales in the Portland housing market have plunged by 21.5%. Mortgage rates remain stubborn, with 30-year rates rising to 7.35% on 2026-12-24.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -99,11 +87,7 @@
       },
       {
         "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSHZVTGJkOG85a2xBSlJyd3JpQTFRR2pLbkh3akFmXy1sZmFvajhGSGpFVEpFa1FwNlFzTm5lUmR3MUdjUndFdk13M0tQcTF4SGFrMU9BWWxJX3dJYTF0cS1SYjU1ODlvSW5sV0JfdHJVc0tjYVN2Mmo4ODNhYWxCMkViM0RfelhzMUcxa0lB?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FLTk1aUxmTHYwQVdQYmZRdHFLdDRjOTNuSm1IX0JJaHhXQi1kQUZBQ2NtNVEzOXFBZWxNRHdoRTk1cnRZb0NfS3M0NHhNSGJsSEo3XzMwN0RPSWRtcUV4ZXJCVGtPdmVZVUtfc1NWZw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
       }
     ],
     "by": "local model",
@@ -141,25 +125,18 @@
     ],
     "stats": [
       {
-        "label": "Median sale price (Portland metro, October)",
-        "value": "$545,000",
-        "change": "Up 0.9%",
-        "source": "hillshirerealtygroup.com",
-        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
+        "label": "Closed sales (Portland, November)",
+        "value": "Plunge 21.5%",
+        "change": null,
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
       },
       {
-        "label": "Closed sales (Portland metro, October)",
-        "value": "1,622",
-        "change": "Down 21.5% vs October 2025",
-        "source": "hillshirerealtygroup.com",
-        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
-      },
-      {
-        "label": "Days on market (Portland metro, October)",
-        "value": "67 days",
-        "change": "Down from 69 days",
-        "source": "hillshirerealtygroup.com",
-        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
+        "label": "30-Year mortgage rate (US, December)",
+        "value": "7.35%",
+        "change": null,
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
       }
     ]
   }

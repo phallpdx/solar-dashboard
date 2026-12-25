@@ -1,15 +1,14 @@
 {
   "updated": "2026-12-25",
-  "updated_at": "2026-12-25T10:18:56Z",
+  "updated_at": "2026-12-25T12:17:00Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and struggling",
-      "pulse": "Fans are dealing with a disappointing 3-7 December record. The bottom of the rotation is being steamrolled by opposition.",
+      "pulse": "Fans are facing a disappointing 3-7 December record. The team is currently on a two-game losing streak.",
       "storylines": [
         "Lost 104-107 in overtime to Celtics",
-        "Bottom of rotation underperforming",
-        "Six players on Ringer Top 100 list",
-        "Owner Tom Dundon named Rogue of the Year"
+        "Bottom of rotation getting steamrolled",
+        "Six players made The Ringer Top 100 list"
       ],
       "sources": [
         {
@@ -36,10 +35,10 @@
     },
     "timbers": {
       "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting young players.",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
       "storylines": [
         "Eric Miller re-signed for 2027 season",
-        "Timbers select three players in SuperDraft",
+        "Timbers select three players in 2027 SuperDraft",
         "James Pantemis signed to multi-year contract"
       ],
       "sources": [
@@ -63,11 +62,12 @@
     },
     "f1": {
       "mood": "Reflective and dramatic",
-      "pulse": "Fans are reviewing the 2026 season through year-end reports. Discussions focus on driver performances and team outcomes.",
+      "pulse": "Fans are reviewing the 2026 season through year-end reports. Discussions focus on driver performances and team shifts.",
       "storylines": [
         "Audi narrowly missed P7 in debut season",
         "Aston Martin finished 10th in Constructors' Championship",
-        "Alpine announced 2027 launch date"
+        "Alpine announced 2027 launch with Gucci partner",
+        "Intense intra-team battles occurred throughout the year"
       ],
       "sources": [
         {
@@ -94,11 +94,11 @@
     },
     "ducks": {
       "mood": "anticipatory bowl season",
-      "pulse": "Fans are focused on the Alamo Bowl after missing the CFP. There is excitement about playing in San Antonio.",
+      "pulse": "Fans are focused on the upcoming Alamo Bowl. They are processing an up-and-down season that missed the CFP.",
       "storylines": [
-        "Facing Houston in the Alamo Bowl",
-        "Missed out on College Football Playoff competition",
-        "Potential interest in QB Bryce Underwood via transfer portal"
+        "Participating in the Alamo Bowl against Houston",
+        "Missed out on College Football Playoff",
+        "Potential recruitment of QB Bryce Underwood"
       ],
       "sources": [
         {
@@ -124,12 +124,13 @@
       ]
     },
     "niners": {
-      "mood": "Super Bowl or bust",
-      "pulse": "Fans are focused on securing the number one seed and a first-round bye. There is high pressure for championship success.",
+      "mood": "Anxious but hopeful",
+      "pulse": "Fans are focused on securing the number one seed. Concerns exist regarding injuries to Mike Evans and Deebo Samuel.",
       "storylines": [
-        "Targeting NFC number one seed against Chiefs",
-        "Fred Warner listed on injury report",
-        "Brock Purdy named most accurate passer"
+        "Targeting the NFC number one seed and first-round bye.",
+        "Mike Evans' Achilles injury may not fully heal.",
+        "Upcoming Week 16 matchup against the Kansas City Chiefs.",
+        "Potential loss of top executives in GM searches."
       ],
       "sources": [
         {

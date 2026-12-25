@@ -1,12 +1,12 @@
 {
   "date": "2026-12-25",
-  "ran_at": "2026-12-25T10:28:51Z",
+  "ran_at": "2026-12-25T12:28:34Z",
   "lists": {
     "jazz": "unchanged",
     "concerts": "unchanged",
     "events": "unchanged",
-    "kids": "changed",
-    "bluray": "unchanged",
+    "kids": "unchanged",
+    "bluray": "changed",
     "foodfinds": "unchanged",
     "planahead": "unchanged",
     "skioutlook": "changed",

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-26",
-  "updated_at": "2026-12-26T10:20:00Z",
+  "updated_at": "2026-12-26T12:20:24Z",
   "analysis": {
     "headline": "U.S. stocks climbed as the Santa Claus rally window opened amid trade optimism.",
     "summary": "Major indices rose fueled by easing trade tensions and holiday hopes. Oil prices fell while gold and Bitcoin saw mixed performance. Treasury yields declined despite being higher than at the start of the year.",
@@ -41,7 +41,7 @@
   },
   "helium": {
     "headline": "North American Helium opens Canada's largest purification facility and raises over $5.5 million via SWFF.",
-    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million through its SWFF. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
+    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million through SWFF. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow due to Qatar expansion delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -50,10 +50,6 @@
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3IzRHJUbElUYnk0OFRmQ19TeHlaZzd1Sm5WSC1yTDEtR2JTdjRVcFN6eVFoWlZwNzNnRE42ZmUydkRhRVRFTHRCUXR0WDRpZE5PY194NDZkQ1JaZnFsUkVnWk9tNmJVeXZYMWpaWHgyM2Y5Tkd4NmVJWmFob1paX0N3VGM2QTk2U2hBRW1xaTl2dEZHU3Q5MnBIWkFxOThMbG1vRmJNUFhheW5OclpVek1lSG5ULTlNc2hr?oc=5"
-      },
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ6X1FtMk5hQUhKRi1BLXdvWHNJNHJzMnVITEZSa0M2bG1ocktLRnBCVW90a0V1aUpiRGdUU2NNZ2RYdGNYZFdVaHY3QWxfRzMzY1lJQTdYU18wVlMwTllXcldQUHhNZEpfTmc5OEJZcXhnSVhRXzYzUHNVMXc1SWQ3ek9ub2Z2bG51cHdWNFJSRjNsaEZ6bVVUakR6OHdPd1Jfb0dvR2JidWMtbzFXZmZQVUg5YWhMNTBieUJNdlBLR01EWTc5cVpCRGM2cF90R1E?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -118,6 +114,18 @@
     "by": "local model",
     "items": [
       {
+        "title": "Mortgage and refinance interest rates today, Saturday, December 26, 2026: 30-year rates well over 7%",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONzJCVy1Sb3p2S2ROOGZKR1RIb29uX3Rub3pYNjVreHVWWHFFNkhvNHFfOEEtNmdiOUlIcXJIZkY2RWNqTXhjYy1vUzZsc3JMaXdGU1c3RHBvTkFSbFFjbFFBak9ubHRPNTdNMmtTZ0NGYlVlN3hwQmcyT1RwRjFCRGtEZDhHaE1qNFhYdEZTbEhnOUtSSWtyZE12cWxIVlRqZnh6S1ZXS0pmVFR0TmxRb2hBSFpEeThlcUhnUE1hWHhHOE13Z1laRUZVVGN1LXFKN3RsTnI5Mlcwa3kwcUM1SEM1dXVoUWZFUzQ0RnpENmF4VzBBSVNLalZzUGxjWTRf?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Adjustable-rate mortgages return. Some owners could see payments jump by $1,066 a month in 2027",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMHd0bEVrSDVHd0VrVXFBMXNSck9QRzdKZjgxbmhaT1ZGZHR1aDJTNWU5UllXSGZ4ZERGRlI3NDBRekYzZkVQdmtzMUR2T0YxM1p2aElfNG5KZFhFSUJmaG9aYXZLcmp0eXF5RzY3UGx6NnhTS2lNSFBtSy02RVJiU3FPU3oxanBVWVZLRA?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-26",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
@@ -134,18 +142,6 @@
         "date": "2026-12-25",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDdXT0RQSnMxUjhtLUR2eUJFQU5iQ3pHOENvSUIyWjh6Ym1jUzJpd3VZblpfTU80Q1IyS0did04xSVJUUzV6WDZkbU1aWDFINWpGV2ZxTjVMTXZtLTNZcjNqdkFYWnF2aWJ5ZlRhVTlTdVhzb3FkNW5oaWpiU0NSV3BGOEZIblFneWphNFZGMWM?oc=5",
         "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today's Mortgage Rates: December 25, 2026",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage rates hit highest level in 20 months - ABC News",
-        "date": "2026-12-25",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaGlaUEo5dHhaTmdhc3NhS1Z3UHo2SjRsTWhIQmFlRGdxaG5NRWhWRkxOcG1xWDdXUHRRNlNpS21NN25nbm9RX1FWRjJCeThQRVVSVmpodERyVElldXhpQ1p1SGVIa0xiZnF0WmFLY3paUWZYU2hWZmJ6TUtpVk5ZQXBDUW9EdndiSHdkWXJvUzFWYkZl0gGaAUFVX3lxTE9sbVpPaFF1UkhDRGljeTQzbTRrSHdwMWNUZlo1aDZ1dDV6c0lNVkVVTV9FOGFPbUlreFZXTjVqSHE1V1RGUFFqcTEzUmhXUzQ2UzhLQ29sUERyQTJPa1d1VDM3Z0VwbW9VSjBBbEhUTTF1dlUzN3J1U2ZwTmlYOEFMNWt4SW5vYk5mcV9JdDRYWHl0Y0w3T3NiTVE?oc=5",
-        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
@@ -157,9 +153,9 @@
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
       },
       {
-        "label": "Mortgage rate (US, December)",
+        "label": "30-Year mortgage rate (US, December)",
         "value": "7.35%",
-        "change": "Rise",
+        "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
       }

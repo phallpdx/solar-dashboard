@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -26,14 +26,6 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcjBCZldRVEZPMV9LUXR3azE5cW9mNk5NaFZWXy1MZl9wT2tTREdyZDVxa3UyQVJEWUN4OUlIMTJrcTRTRWgycWVtQ0VrWWljSDBsRFZPSmNpamFiVmxobTR6VFlYRnBUaW1ldzg4YTFGV3ZQQTVxeEVwUXQtUXR1M0sxMmdDbFhVRGZFM0RfdUF3WU9UQzlmOHI5X2F0MlItNEJFZlBYRW5CWnVheHBkY213S1FqRkVNMkNpeEM2dWlESllnNDRz?oc=5"
     },
     {
-      "name": "Holiday Dining",
-      "date": "2026-12-25",
-      "end": null,
-      "town": "Gearhart",
-      "summary": "Christmas dinner served at various locations.",
-      "url": "https://www.seasideor.com/event/holiday-dining-2/"
-    },
-    {
       "name": "CloudShine live at The Lyons Den",
       "date": "2026-12-26",
       "end": "2026-12-26",
@@ -50,12 +42,28 @@
       "url": "https://www.seasideor.com/event/winter-whale-watch-week-2026/"
     },
     {
+      "name": "Menagerie Gift Shop Spring Maker's Market",
+      "date": "2026-12-28",
+      "end": "2027-08-15",
+      "town": "Astoria",
+      "summary": "Market with 22 vendors from 11 a.m. to 3 p.m. Free.",
+      "url": "https://www.beachconnection.net/news/seaside_cbeach_asto_events.php"
+    },
+    {
       "name": "Tea and plum pudding at Astoria’s Flavel House",
       "date": "2026-12-30",
       "end": "2026-12-30",
       "town": "Astoria",
       "summary": "Holiday tradition featuring tea and plum pudding.",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcjBCZldRVEZPMV9LUXR3azE5cW9mNk5NaFZWXy1MZl9wT2tTREdyZDVxa3UyQVJEWUN4OUlIMTJrcTRTRWgycWVtQ0VrWWljSDBsRFZPSmNpamFiVmxobTR6VFlYRnBUaW1ldzg4YTFGV3ZQQTVxeEVwUXQtUXR1M0sxMmdDbFhVRGZFM0RfdUF3WU9UQzlmOHI5X2F0MlItNEJFZlBYRW5CWnVheHBkY213S1FqRkVNMkNpeEM2dWlESllnNDRz?oc=5"
+    },
+    {
+      "name": "Seaside Farmers Market",
+      "date": "2026-12-30",
+      "end": null,
+      "town": "Seaside",
+      "summary": "Vendors offer fresh produce and artisan products from 2–6 p.m.",
+      "url": "https://www.beachconnection.net/news/astcbnew_events.php"
     },
     {
       "name": "THE BREWERS BALL",

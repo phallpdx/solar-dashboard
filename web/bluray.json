@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "deals": [
     {
-      "title": "Criterion Holiday Sale: 30% off everything, 4K UHD included",
-      "store": "Criterion",
-      "detail": "Criterion's homepage and shop say everything at criterion.com is 30% off through Dec. 25, preorders and gift cards included, so a $49.95 4K UHD + Blu-ray edition comes to about $35. Covers new 4Ks and preorders such as The Shining (spine 1350) and Deliverance (due Jan. 26). Today, Dec. 25, is the last day.",
-      "ends": "2026-12-25",
-      "url": "https://x.com/Criterion/status/2131912301947084838"
+      "title": "Imaginary (4K UHD)",
+      "store": "Amazon",
+      "detail": "$9.61, $3 under list, per Dealnews; expires Dec. 28.",
+      "ends": "2026-12-28",
+      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
     },
     {
       "title": "Vinegar Syndrome Partners Only Month (4K UHD and Blu-ray)",
@@ -16,25 +16,18 @@
       "url": "https://support.vinegarsyndrome.com/en-US/partners-only-month---december-2026---faq-9460824"
     },
     {
-      "title": "Severin Films sale: 50% off, 4K UHD included",
-      "store": "Barnes & Noble",
-      "detail": "Dealnews and Barnes & Noble's sale page list 50% off 400+ Severin titles on Blu-ray and 4K UHD, including 4K discs such as Threads, Opera and The Ugly Stepsister. B&N's page gave an end date of 1/3/27 when last read; per-disc sale prices weren't shown in what I could read.",
-      "ends": "2027-01-03",
-      "url": "https://www.barnesandnoble.com/shop/50-off-severin-films-10920"
-    },
-    {
-      "title": "Imaginary (4K UHD)",
-      "store": "Amazon",
-      "detail": "$9.61, $3 under list, per Dealnews; expires Dec. 28.",
-      "ends": "2026-12-28",
-      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
-    },
-    {
       "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
       "store": "Amazon",
       "detail": "$18.49 per Dealnews; expires Dec. 30.",
       "ends": "2026-12-30",
       "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
+    },
+    {
+      "title": "Severin Films sale: 50% off, 4K UHD included",
+      "store": "Barnes & Noble",
+      "detail": "Dealnews and Barnes & Noble's sale page list 50% off 400+ Severin titles on Blu-ray and 4K UHD, including 4K discs such as Threads, Opera and The Ugly Stepsister. B&N's page gave an end date of 1/3/27 when last read; per-disc sale prices weren't shown in what I could read.",
+      "ends": "2027-01-03",
+      "url": "https://www.barnesandnoble.com/shop/50-off-severin-films-10920"
     },
     {
       "title": "Fight Club (4K UHD)",

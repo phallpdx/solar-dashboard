@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "releases": [
+    {
+      "artist": "Eric John Kaiser Band",
+      "title": "20 years later",
+      "type": "Album",
+      "local": true,
+      "genre": "French music",
+      "label": "album release party",
+      "date": "2026-11-20",
+      "why": "An album release party celebrating two decades of French music.",
+      "links": [
+        {
+          "name": "Web search: Portland album releases",
+          "url": "https://dailyoregoncity.com/events/evt_QPtxjmtYr391"
+        }
+      ]
+    },
     {
       "artist": "Trio Subtonic",
       "title": "unnamed",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc0Y3QkJ2WnVkbUx2QWhZdU80VGFDS2xKdGM1M2JfVV8wS18wM3VFYXdJMGpXMmc1X3oxdkluNmVJRFVrZldrMWNxTE93cnpHT0xSX21aSmMyeHNuMEhoQ1BoenZ5bGVCLU1rekRZeGtUN2I0b0w4MjVFLTVwQ2plQUJhaG5hdDZ1djBEdDB6Tl9kUHBhMmxaLUo1X3IwdzN4d0FKVkpwQjE3bzJNMHZyTlkxa3VtV1d6aUhaMldiU0dVWHp6UWE2UXA1UnU3N0h6OGg2SkJJNG1UXzN6SWZKbjBhZ3ZZelN5Q2kyLVFlSTVpNHd2dTU3ZTJB?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Liz Harris",
-      "title": "Music for Two Films About Water",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Album review for Liz Harris.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTVNVdzFQeFBPb0pwTVY0TTdoZU4xa3p4TzV0bjh6b0JDOFJPMG16NURKMVlUR3pNWU1ZUkNWbmpJR09LN1V4Q1ZNb3JURDEyS3NSb3puY1JIRE9LbmdtODRGYlF5X0FkX0ZYN09pLVRDcWF6MmJ1U1czM3VLZDBib0lzVFpEZWs?oc=5"
         }
       ]
     }

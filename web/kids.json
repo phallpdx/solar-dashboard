@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -91,30 +91,6 @@
       "url": "https://pdxparent.com/event-single/pop-outside-to-portland-parks/2026-12-19/"
     },
     {
-      "title": "Mike Bennett’s Holiday Pop Up",
-      "date": "2026-12-25",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Enjoy twinkling lights, cartoon characters, and photo ops. Free.",
-      "url": "https://pdxparent.com/series/mike-bennetts-holiday-pop-up/"
-    },
-    {
-      "title": "Elephants Delicatessen Holiday Pop-Up Market",
-      "date": "2026-12-25",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Shop for ornaments, gifts, and seasonal holiday foods. Free.",
-      "url": "https://pdxparent.com/series/elephants-delicatessen-holiday-pop-up-market/"
-    },
-    {
-      "title": "Santa Clones",
-      "date": "2026-12-25",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Find hundreds of glowing vintage Santa Claus statues at secret locations. Free.",
-      "url": "https://pdxparent.com/series/santa-clones-2/"
-    },
-    {
       "title": "CHAP Art Club",
       "date": "2026-12-26",
       "ends": null,
@@ -137,6 +113,62 @@
       "where": "Portland",
       "detail": "A holiday breakfast cruise with storytelling, music, and magic. 9 am - 11:30 am. $72.",
       "url": "https://pdxparent.com/series/cinnamon-bear-breakfast-cruise-2/"
+    },
+    {
+      "title": "Mike Bennett’s Dead Media Holiday Special",
+      "date": "2026-12-26",
+      "ends": null,
+      "where": "Portland",
+      "detail": "A VHS-themed holiday pop up with lights and photo ops. Free.",
+      "url": "https://pdxparent.com/event-single/mike-bennetts-holiday-pop-up/2026-12-26/"
+    },
+    {
+      "title": "Elephants Delicatessen Holiday Pop-Up Market",
+      "date": "2026-12-26",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Holiday pop up market featuring ornaments and gifts. Free.",
+      "url": "https://pdxparent.com/event-single/elephants-delicatessen-holiday-pop-up-market/2026-12-26/"
+    },
+    {
+      "title": "Finding Zen: A Free Portland Family Scavenger Hunt!",
+      "date": "2026-12-26",
+      "ends": null,
+      "where": "Portland",
+      "detail": "A fun, screen-free family scavenger hunt to find a mascot. Free.",
+      "url": "https://pdxparent.com/event-single/finding-zen-a-free-portland-family-scavenger-hunt/2026-12-26/"
+    },
+    {
+      "title": "Open Play at Laurelhurst Studio!",
+      "date": "2026-12-26",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Drop-in playtime for families to settle in and play. $10.",
+      "url": "https://pdxparent.com/event-single/open-play-at-laurelhurst-studio/2026-12-26/"
+    },
+    {
+      "title": "Family-Friendly Bike Rides to PSU Farmers Market",
+      "date": "2026-12-26",
+      "ends": null,
+      "where": "Southeast Portland",
+      "detail": "All-ages bike rides from Southeast Portland to the market. Free.",
+      "url": "https://pdxparent.com/event-single/family-friendly-bike-rides-to-psu-farmers-market/2026-12-26/"
+    },
+    {
+      "title": "Tree Time! Preschool Walks",
+      "date": "2026-12-26",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Guided walks and stories on nature trails at Hoyt Arboretum. $5 – $8.",
+      "url": "https://pdxparent.com/event-single/tree-time-preschool-walks/2026-12-26/"
+    },
+    {
+      "title": "Gift Making for Ages 3-6",
+      "date": "2026-12-26",
+      "ends": null,
+      "where": "North Portland",
+      "detail": "Parent-child workshop creating handmade gifts from natural materials. Price not listed.",
+      "url": "https://pdxparent.com/event-single/gift-making-for-ages-3-6/2026-12-26/"
     },
     {
       "title": "Noon Year's Eve Party at Multnomah County libraries",
@@ -169,30 +201,6 @@
       "where": "Tea Art Studio, Kenton (North Portland)",
       "detail": "Parent-and-child craft workshop on Saturdays at 10 a.m. (Jan. 2, 9, 16, 23 and 30), per PDX Parent. Aimed at ages 3 to 6, so best for older toddlers; price not listed.",
       "url": "https://pdxparent.com/series/gift-making-for-ages-3-6/"
-    },
-    {
-      "title": "Low Sensory Hours",
-      "date": "2027-01-14",
-      "ends": null,
-      "where": "Portland, OR",
-      "detail": "A sensory-friendly museum experience from 6 to 8:30 pm.",
-      "url": "https://omsi.edu/events/low-sensory-hours/"
-    },
-    {
-      "title": "OMSI $5 Day",
-      "date": "2027-01-25",
-      "ends": null,
-      "where": "OMSI, Portland",
-      "detail": "OMSI's $5-day schedule lists Monday, Jan. 25 as a $5 admission day (next one Feb. 7). A third-party guide describes $5 days as first Sundays, so confirm the date on OMSI's page before going.",
-      "url": "https://omsi.edu/events/5-day/"
-    },
-    {
-      "title": "Toddler Storytime at St. Johns Library",
-      "date": null,
-      "ends": null,
-      "where": "St. Johns Library, North Portland",
-      "detail": "Weekly toddler storytime listed on Tuesdays, 12:30 to 1:15 p.m.; free tickets are handed out 15 minutes before the start. The branch also lists Tiny Tots (Mondays 10:30 a.m., for 1-year-olds) and Black Family Storytime. Check the library's calendar for holiday-week changes.",
-      "url": "https://multcolib.org/hours-and-locations/st-johns-library"
     }
   ]
 }

@@ -1,6 +1,40 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "restaurants": [
+    {
+      "name": "Kau Kau Onolicious Grindz",
+      "neighborhood": "Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "2025-02",
+      "summary": "",
+      "reviews": [
+        {
+          "outlet": "Yelp",
+          "critic": "Mary N.",
+          "verdict": "",
+          "date": "2026-12-26",
+          "url": "https://www.yelp.com/topic/portland-openings-2025"
+        }
+      ]
+    },
+    {
+      "name": "Face Plant",
+      "neighborhood": "NoPo",
+      "cuisine": "Vegan burger fast food",
+      "price": "",
+      "opened": "2025-02",
+      "summary": "A new vegan burger drive-thru in a low traffic area.",
+      "reviews": [
+        {
+          "outlet": "Yelp",
+          "critic": "Mary N.",
+          "verdict": "",
+          "date": "2026-12-26",
+          "url": "https://www.yelp.com/topic/portland-openings-2025"
+        }
+      ]
+    },
     {
       "name": "Judah’s Delicatessen",
       "neighborhood": "The Zipper",
@@ -9,6 +43,13 @@
       "opened": "",
       "summary": "Opening their first storefront in The Zipper.",
       "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEtVMHlHVzE1YkZFNU9LMTFLNVZZbVY5eGRNNUpaYkVJbmF6RGJ6b1JyUjUwOGktcnc3bkUtaG5aT0lHNE5hUVJmRzNualRKdWd5X2dPODIxME9zeXJFdkhCd0tvRW5MWDUtbnpOUGVIbTg2NlRxRW5GUmR3Sy12LWIwbmxVeDgxUnVlVlhwemxrOXdTRmFZUGE3UUUyODJLMUJj?oc=5"
+        },
         {
           "outlet": "Whatnow",
           "critic": "",
@@ -379,47 +420,6 @@
           "verdict": "",
           "date": "2026-12-16",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzNVNzNJdUdIWnZiVEdnODI1cXJ3RWRxUjBFUm05MnFzVTVkYk1ycmM4cmQ0emtCcjRhdUJmTVZiVHB3OEJ4c2tQNlJWZ3JFZ0VRcHJ4TkRkWnI1NlFsdDZkbGQ2VDFQTUZRWHpwR0N6a1VRX3RKamF3ZGwycGNtTWV3VkVQUW80YW8yWEhiX3NydVg1aDBmVTFuc2c1NlNybm1fLWE3THAzb0E?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Pamana East",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "New opening in Portland.",
-      "reviews": [
-        {
-          "outlet": "Web search: new Portland restaurants",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-19",
-          "url": "https://pdxtoday.6amcity.com/culture/new-coming-soon-restaurants-portland-or"
-        },
-        {
-          "outlet": "Portland Mercury",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM3RlZTdQRjJnTHZSZmduVWZxSjJHR21ibzdIbDhaLVNWNlVBbDRjWHluQnlNaWI4M2NfcnY2R3BTZVJaUmpkWVNWdjRuYWRDUnNjT0xGQTFHdVBZYlB2NWFGcnQtSVJETWtfRGtPMUVpZWtuLWNfbmFOUVowRkJOdXlFeXlaMkhvZjRvLTZubkxrNVlnWWduNHY2R2VDQ3NjdDJIZUlGbHlJanJvT01MWkRWVkUwQXhHc0tTVkxNUy1KT2tCcndPbGVfSklWRzZ5VUFkYlJ0QVJ4WXhyME83V1hIUVV2bFVKN1VFbg?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Sichuan City Dumpling",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "New opening in Portland.",
-      "reviews": [
-        {
-          "outlet": "Portland Mercury",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM3RlZTdQRjJnTHZSZmduVWZxSjJHR21ibzdIbDhaLVNWNlVBbDRjWHluQnlNaWI4M2NfcnY2R3BTZVJaUmpkWVNWdjRuYWRDUnNjT0xGQTFHdVBZYlB2NWFGcnQtSVJETWtfRGtPMUVpZWtuLWNfbmFOUVowRkJOdXlFeXlaMkhvZjRvLTZubkxrNVlnWWduNHY2R2VDQ3NjdDJIZUlGbHlJanJvT01MWkRWVkUwQXhHc0tTVkxNUy1KT2tCcndPbGVfSklWRzZ5VUFkYlJ0QVJ4WXhyME83V1hIUVV2bFVKN1VFbg?oc=5"
         }
       ]
     }

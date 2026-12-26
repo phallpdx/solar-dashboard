@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-25",
-  "updated_at": "2026-12-25T12:17:00Z",
+  "updated": "2026-12-26",
+  "updated_at": "2026-12-26T08:24:36Z",
   "teams": {
     "blazers": {
-      "mood": "frustrated and struggling",
-      "pulse": "Fans are facing a disappointing 3-7 December record. The team is currently on a two-game losing streak.",
+      "mood": "Skeptical and weary",
+      "pulse": "Fans are grappling with a 3-7 December record and roster weaknesses. There is mixed sentiment regarding management's moves.",
       "storylines": [
-        "Lost 104-107 in overtime to Celtics",
-        "Bottom of rotation getting steamrolled",
-        "Six players made The Ringer Top 100 list"
+        "Ja Morant available for Wizards game",
+        "Potential signing of Gary Trent, Jr.",
+        "Bottom of rotation struggling against opposition",
+        "Team on two-game losing streak"
       ],
       "sources": [
         {
@@ -35,11 +36,12 @@
     },
     "timbers": {
       "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing talent for 2027.",
       "storylines": [
-        "Eric Miller re-signed for 2027 season",
-        "Timbers select three players in 2027 SuperDraft",
-        "James Pantemis signed to multi-year contract"
+        "Eric Miller re-signed for 2027",
+        "Timbers select three players in SuperDraft",
+        "James Pantemis signed to multi-year contract",
+        "T2 lost 1-0 in playoffs"
       ],
       "sources": [
         {
@@ -62,12 +64,12 @@
     },
     "f1": {
       "mood": "Reflective and dramatic",
-      "pulse": "Fans are reviewing the 2026 season through year-end reports. Discussions focus on driver performances and team shifts.",
+      "pulse": "Fans are reviewing the 2026 season through year-end reports. Discussions focus on driver performances and team transitions.",
       "storylines": [
-        "Audi narrowly missed P7 in debut season",
-        "Aston Martin finished 10th in Constructors' Championship",
-        "Alpine announced 2027 launch with Gucci partner",
-        "Intense intra-team battles occurred throughout the year"
+        "Audi narrowly missed P7 in their debut season.",
+        "Aston Martin finished 10th in the Constructors' Championship.",
+        "Alpine announced their 2027 season launch date.",
+        "Intra-team battles were highly dramatic this year."
       ],
       "sources": [
         {
@@ -93,12 +95,12 @@
       ]
     },
     "ducks": {
-      "mood": "anticipatory bowl season",
-      "pulse": "Fans are focused on the upcoming Alamo Bowl. They are processing an up-and-down season that missed the CFP.",
+      "mood": "Mixed anticipation",
+      "pulse": "Fans are processing an up-and-down season. They look forward to the Alamo Bowl against Houston.",
       "storylines": [
-        "Participating in the Alamo Bowl against Houston",
-        "Missed out on College Football Playoff",
-        "Potential recruitment of QB Bryce Underwood"
+        "Not competing in CFP",
+        "Participating in Alamo Bowl",
+        "Facing Houston in San Antonio"
       ],
       "sources": [
         {
@@ -124,13 +126,13 @@
       ]
     },
     "niners": {
-      "mood": "Anxious but hopeful",
-      "pulse": "Fans are focused on securing the number one seed. Concerns exist regarding injuries to Mike Evans and Deebo Samuel.",
+      "mood": "Anxious and cautious",
+      "pulse": "Fans are worried about significant injuries to key starters. There is tension regarding the upcoming matchup against the Chiefs.",
       "storylines": [
-        "Targeting the NFC number one seed and first-round bye.",
-        "Mike Evans' Achilles injury may not fully heal.",
-        "Upcoming Week 16 matchup against the Kansas City Chiefs.",
-        "Potential loss of top executives in GM searches."
+        "Four starters ruled out for Chiefs game",
+        "Mike Evans, Deebo Samuel, Lenoir, Puni injured",
+        "Chasing No. 1 seed in NFC",
+        "Next game: Kansas City Chiefs"
       ],
       "sources": [
         {

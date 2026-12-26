@@ -1,15 +1,14 @@
 {
   "updated": "2026-12-26",
-  "updated_at": "2026-12-26T08:24:36Z",
+  "updated_at": "2026-12-26T10:17:41Z",
   "teams": {
     "blazers": {
       "mood": "Skeptical and weary",
-      "pulse": "Fans are grappling with a 3-7 December record and roster weaknesses. There is mixed sentiment regarding management's moves.",
+      "pulse": "Fans are navigating a difficult 3-7 December with roster weaknesses exposed. Some feel skeptical or grumpy regarding the season.",
       "storylines": [
-        "Ja Morant available for Wizards game",
+        "Ja Morant available for Wizards game after nasal fracture",
         "Potential signing of Gary Trent, Jr.",
-        "Bottom of rotation struggling against opposition",
-        "Team on two-game losing streak"
+        "Bottom rotation depth is a major weakness"
       ],
       "sources": [
         {
@@ -39,9 +38,9 @@
       "pulse": "Fans are focused on roster building and academy success. The club is securing talent for 2027.",
       "storylines": [
         "Eric Miller re-signed for 2027",
-        "Timbers select three players in SuperDraft",
-        "James Pantemis signed to multi-year contract",
-        "T2 lost 1-0 in playoffs"
+        "Three players selected in SuperDraft",
+        "James Pantemis signed multi-year contract",
+        "Timbers2 lost in playoffs"
       ],
       "sources": [
         {
@@ -63,13 +62,13 @@
       ]
     },
     "f1": {
-      "mood": "Reflective and dramatic",
-      "pulse": "Fans are reviewing the 2026 season through year-end reports. Discussions focus on driver performances and team transitions.",
+      "mood": "Dramatic and reflective",
+      "pulse": "Fans are reflecting on a dramatic 2026 season. The year concluded with Kimi Antonelli's championship triumph.",
       "storylines": [
-        "Audi narrowly missed P7 in their debut season.",
-        "Aston Martin finished 10th in the Constructors' Championship.",
-        "Alpine announced their 2027 season launch date.",
-        "Intra-team battles were highly dramatic this year."
+        "Kimi Antonelli won the championship",
+        "Audi narrowly missed P7 in debut season",
+        "Alpine finished sixth after improving from 2025",
+        "Intense intra-team battles occurred throughout the year"
       ],
       "sources": [
         {
@@ -99,7 +98,7 @@
       "pulse": "Fans are processing an up-and-down season. They look forward to the Alamo Bowl against Houston.",
       "storylines": [
         "Not competing in CFP",
-        "Participating in Alamo Bowl",
+        "Participating in bowl season",
         "Facing Houston in San Antonio"
       ],
       "sources": [
@@ -127,12 +126,12 @@
     },
     "niners": {
       "mood": "Anxious and cautious",
-      "pulse": "Fans are worried about significant injuries to key starters. There is tension regarding the upcoming matchup against the Chiefs.",
+      "pulse": "Fans are concerned about significant injuries to key starters. There is tension regarding the upcoming matchup against the Chiefs.",
       "storylines": [
         "Four starters ruled out for Chiefs game",
-        "Mike Evans, Deebo Samuel, Lenoir, Puni injured",
-        "Chasing No. 1 seed in NFC",
-        "Next game: Kansas City Chiefs"
+        "Mike Evans dealing with Achilles injury",
+        "Deebo Samuel sidelined with shoulder issue",
+        "Quest for No. 1 seed continues"
       ],
       "sources": [
         {

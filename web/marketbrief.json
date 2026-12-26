@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-26",
-  "updated_at": "2026-12-26T08:26:51Z",
+  "updated_at": "2026-12-26T10:20:00Z",
   "analysis": {
     "headline": "U.S. stocks climbed as the Santa Claus rally window opened amid trade optimism.",
     "summary": "Major indices rose fueled by easing trade tensions and holiday hopes. Oil prices fell while gold and Bitcoin saw mixed performance. Treasury yields declined despite being higher than at the start of the year.",
@@ -41,7 +41,7 @@
   },
   "helium": {
     "headline": "North American Helium opens Canada's largest purification facility and raises over $5.5 million via SWFF.",
-    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million through its SWFF. A processing plant restart is eyed for 2027, while a potential $100 million liquefier is planned for Swift Current. Global supply concerns grow due to delays in Qatar expansion.",
+    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million through its SWFF. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -104,15 +104,11 @@
   },
   "realestate": {
     "headline": "Portland housing market sales have plunged by 21.5%.",
-    "summary": "Sales in Portland saw a 21.5% plunge. US home prices are slipping as sales fall to decade-lows. Mortgage rates remain near 2026 highs, with the 30-year rate reaching 7.35%.",
+    "summary": "Sales in Portland saw a 21.5% plunge. Mortgage rates remain stubborn, with the 30-year rate rising to 7.35% on 2026-12-24.",
     "sources": [
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1ZDQjgwSnppOE1LUzBtYWgxb2RYZEhPcEs3NWExeHRXQjFXblQ1UUtvYUt3Vl9UcUlwQ2x0UFdXMjltMDR1ZFdVNkpoWnp0Zzc5NjZpX3hqNDQ1UWJaemRXNzdTaVFTN0g2MkdtY0tmRGtFLUtLd185OFdkaXZPZ1RkN2hJVkh2Q21uSEo3MlAwcTdzQnE5UTdWTm1TeGhiNk9PNmtmUzJFLVp1R3FjWHk2OVNKODNzdEJtTS1TU0d5Zw?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
@@ -154,11 +150,18 @@
     ],
     "stats": [
       {
-        "label": "Closed sales (Portland)",
+        "label": "Closed sales (Portland, November)",
         "value": "Plunge 21.5%",
         "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+      },
+      {
+        "label": "Mortgage rate (US, December)",
+        "value": "7.35%",
+        "change": "Rise",
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
       }
     ]
   }

@@ -2,6 +2,40 @@
   "updated": "2026-12-26",
   "restaurants": [
     {
+      "name": "Pamana East",
+      "neighborhood": "",
+      "cuisine": "",
+      "price": "",
+      "opened": "",
+      "summary": "A new establishment opening in Portland.",
+      "reviews": [
+        {
+          "outlet": "Portland Mercury",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM3RlZTdQRjJnTHZSZmduVWZxSjJHR21ibzdIbDhaLVNWNlVBbDRjWHluQnlNaWI4M2NfcnY2R3BTZVJaUmpkWVNWdjRuYWRDUnNjT0xGQTFHdVBZYlB2NWFGcnQtSVJETWtfRGtPMUVpZWtuLWNfbmFOUVowRkJOdXlFeXlaMkhvZjRvLTZubkxrNVlnWWduNHY2R2VDQ3NjdDJIZUlGbHlJanJvT01MWkRWVkUwQXhHc0tTVkxNUy1KT2tCcndPbGVfSklWRzZ5VUFkYlJ0QVJ4WXhyME83V1hIUVV2bFVKN1VFbg?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "Sichuan City Dumpling",
+      "neighborhood": "",
+      "cuisine": "Sichuan",
+      "price": "",
+      "opened": "",
+      "summary": "New Sichuan dumpling restaurant opening.",
+      "reviews": [
+        {
+          "outlet": "Portland Mercury",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOM3RlZTdQRjJnTHZSZmduVWZxSjJHR21ibzdIbDhaLVNWNlVBbDRjWHluQnlNaWI4M2NfcnY2R3BTZVJaUmpkWVNWdjRuYWRDUnNjT0xGQTFHdVBZYlB2NWFGcnQtSVJETWtfRGtPMUVpZWtuLWNfbmFOUVowRkJOdXlFeXlaMkhvZjRvLTZubkxrNVlnWWduNHY2R2VDQ3NjdDJIZUlGbHlJanJvT01MWkRWVkUwQXhHc0tTVkxNUy1KT2tCcndPbGVfSklWRzZ5VUFkYlJ0QVJ4WXhyME83V1hIUVV2bFVKN1VFbg?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Kau Kau Onolicious Grindz",
       "neighborhood": "Portland",
       "cuisine": "",
@@ -386,40 +420,6 @@
           "verdict": "",
           "date": "2026-12-17",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1lUSlhwNkpKWlREWmRSbFVibUxyUkJiOXNZckhLT1dqM3VjblE4U3dVb20xSWNzV0ZiOGtJcF96WkhhdEtyVHNLMC13cEQ3UUEzdGVPYm1heHUtN0FYb0NqN0h1UktaX1R3WkQtMFlVT3llSC0taUNYYmdHSHp5Y2JqWGVleV9seDJ5SjAtTDVDYTY5RWNDZUdNeG1TT1pBQnJNMWVXMU9Hc0U1aVVR?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Lulu",
-      "neighborhood": "",
-      "cuisine": "Hawaiian-inspired street food",
-      "price": "",
-      "opened": "",
-      "summary": "Hawaiian-inspired street food in Portland.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS2V0TnRZQUg1RThSR2NXZzFpWmhLSVYzYzh3dEl6NFhLMnAyNjhzTncxdmM1clpqREE0bDNCWUh2eWRuRnJKSmhiR3RzTy04bUdhNlBmYUZsRnBtX2dJYjFSVzR5TTRvRFRDaERYY3dzc1liN0c4VEYwdGNCWW5nTF9fNHVYZ2VFQkk5elNPX05fN1dHaHFLaDZZNA?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Acropolis Steakhouse",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Gets new owners after 50 years.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzNVNzNJdUdIWnZiVEdnODI1cXJ3RWRxUjBFUm05MnFzVTVkYk1ycmM4cmQ0emtCcjRhdUJmTVZiVHB3OEJ4c2tQNlJWZ3JFZ0VRcHJ4TkRkWnI1NlFsdDZkbGQ2VDFQTUZRWHpwR0N6a1VRX3RKamF3ZGwycGNtTWV3VkVQUW80YW8yWEhiX3NydVg1aDBmVTFuc2c1NlNybm1fLWE3THAzb0E?oc=5"
         }
       ]
     }

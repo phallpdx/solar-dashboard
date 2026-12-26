@@ -280,20 +280,6 @@
       ]
     },
     {
-      "title": "Holy Fawn Portland tickets",
-      "kind": "Tickets",
-      "action": "Buy Holy Fawn tickets",
-      "starts": "2027-01-08",
-      "by": null,
-      "why": "Mississippi Studios show",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcU55RmlnWkNpa1ZHQUNoSm5WNzJCcUU1dVFWUm5wZEl6REltV2NCNXJjMFNaX2drQUp0Z0lpQ0NXcjRVTTJDMnQtMlp5SXhibFFHQW40XzhMWEJlZGtNcS1GUm5pbGlKcVpwSkFFNHgxaUMwdmRkYUhxM0FKV0J6eWRrcnRDUWxWQTlGMmdGYnREakNpUmVMVjBOTTU?oc=5"
-        }
-      ]
-    },
-    {
       "title": "Trail Blazers vs. Lakers, Moda Center (Jan 13, 2027)",
       "kind": "Tickets",
       "action": "Buy through Ticketmaster or the Blazers' official game page; Ticketmaster lists seats from about $41 to $277 for the 7 p.m. tip.",
@@ -312,6 +298,28 @@
         {
           "name": "Rose Quarter: Trail Blazers vs. Lakers",
           "url": "https://www.rosequarter.com/trail-blazers/trail-blazers-vs-lakers-jan-13-2027"
+        }
+      ]
+    },
+    {
+      "title": "Hadestown, Keller Auditorium (Jan 26 to 31, 2027)",
+      "kind": "Tickets",
+      "action": "Check Broadway in Portland for face-value seats now; the Sunday Jan 31 start time differs between listings, so confirm before buying.",
+      "starts": null,
+      "by": "2027-01-26",
+      "why": "Broadway in Portland lists the run Jan 26 to 31 as a season option sold separately from the 2026-27 package; resale listings show limited inventory for some performances.",
+      "sources": [
+        {
+          "name": "BroadwayWorld: Broadway in Portland 2026-27 season",
+          "url": "https://www.broadwayworld.com/article/HELLS-KITCHEN-THE-OUTSIDERS-and-More-Set-for-Broadway-in-Portland-2026-27-Season-20260121"
+        },
+        {
+          "name": "Tours to You: Broadway in Portland announces 2026/2027 season",
+          "url": "https://tourstoyou.org/2026/01/21/broadway-in-portland-announces-the-2026-2027-season/"
+        },
+        {
+          "name": "SeatGeek: Hadestown Portland listings",
+          "url": "https://seatgeek.com/hadestown-tickets/portland"
         }
       ]
     },

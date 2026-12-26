@@ -1,122 +1,119 @@
 {
   "updated": "2026-12-26",
-  "updated_at": "2026-12-26T12:18:00Z",
+  "updated_at": "2026-12-26T13:10:33Z",
   "teams": {
     "blazers": {
-      "mood": "Skeptical and grumpy",
-      "pulse": "Fans are navigating a difficult 3-7 December following recent losses. There is debate over roster depth and management decisions.",
+      "mood": "Frustrated",
+      "pulse": "The Blazers lost 107-104 in overtime at Boston on Dec. 23, their second straight road loss after a 112-95 thumping in Brooklyn. Deni Avdija's 27 points, 12 rebounds and 9 assists weren't enough, and Portland sits at 17-12. It stings after the fun of the overtime win in Charlotte a few nights earlier.",
       "storylines": [
-        "Ja Morant returning from nasal fracture",
-        "Potential signing of Gary Trent, Jr.",
-        "Team struggling with rotation depth",
-        "Next game against Washington Wizards"
+        "Lost 107-104 in OT at Boston on Dec. 23; Avdija had 27-12-9",
+        "Lost 112-95 at Brooklyn on Dec. 21",
+        "Ja Morant scored a season-high 31 in the Dec. 19 OT win at Charlotte, with Toumani Camara forcing OT with a late 3",
+        "Jrue Holiday sat out the Dec. 17 win at Indiana with an injury"
       ],
       "sources": [
         {
-          "name": "Blazer's Edge",
-          "url": "https://www.blazersedge.com/trail-blazers-analysis/120008/portland-trail-blazers-charlotte-hornets-final-score-stats-ja-morant-toumani-camara"
+          "name": "Legion Report",
+          "url": "https://legionreport.com/trail-blazers-vs-celtics-recap-december-23-2026/"
         },
         {
-          "name": "ABC News (AP)",
-          "url": "https://abcnews.com/Sports/wireStory/toumani-camaras-points-ot-trail-blazers-end-hornets-139067929"
+          "name": "VAVEL",
+          "url": "https://www.vavel.com/en-us/nba/2026/12/23/1284959-celtics-vs-trail-blazers-live-score-nba.html"
         },
         {
-          "name": "VAVEL (Pacers win)",
-          "url": "https://www.vavel.com/en-us/nba/2026/12/17/1284185-trail-blazers-vs-pacers-live-score-updates-stats-and-nba-regular-season-play-by-play.html"
+          "name": "ESPN",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910162/trail-blazers-nets"
         },
         {
-          "name": "KGW",
-          "url": "https://www.kgw.com/article/sports/nba/blazers/damian-lillard-blood-clot-nba-medical-clearance-trail-blazers/283-509a7595-3ee0-4d8f-a9bc-993c5f599fe6"
+          "name": "ESPN",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910145"
         },
         {
-          "name": "NBC Sports",
-          "url": "https://www.nbcsports.com/nba/news/damian-lillard-says-he-does-not-have-blood-clot-in-calf-refuting-earlier-report"
+          "name": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910130"
         }
       ]
     },
     "timbers": {
-      "mood": "Developmental and roster focused",
-      "pulse": "Fans are watching academy success and new signings. The club is securing talent for 2027.",
+      "mood": "Offseason mode",
+      "pulse": "It's a quiet offseason, with the club locking in familiar faces for the 2027 Sprint Season. Fans also marked the loss of original Timber Jimmy Kelly.",
       "storylines": [
-        "Eric Miller re-signed for 2027 season",
-        "Three players selected in 2027 MLS SuperDraft",
-        "James Pantemis signed to multi-year contract"
+        "Defender Eric Miller re-signed through the 2027 Sprint Season, with a club option for 2027-28",
+        "Goalkeeper James Pantemis back on a new multi-year deal",
+        "Original Timber Jimmy Kelly died at 72"
       ],
       "sources": [
         {
-          "name": "MLSsoccer.com",
-          "url": "https://www.mlssoccer.com/news/portland-timbers-re-sign-goalkeeper-james-pantemis"
+          "name": "OurSports Central",
+          "url": "https://www.oursportscentral.com/services/releases/timbers-re-sign-defender-eric-miller/n-6431234"
         },
         {
           "name": "KATU",
           "url": "https://katu.com/sports/timbers/timbers-goalkeeper-set-to-return-ahead-of-2027-sprint-season-on-new-multi-year-contract-james-pantemis-mls-season"
         },
         {
-          "name": "Waking The Red",
-          "url": "https://wakingthered.com/2026/12/13/27875/portland-timbers-canadian-defender-zac-mcgraw-retires/"
+          "name": "MLSsoccer.com",
+          "url": "https://www.mlssoccer.com/news/portland-timbers-re-sign-goalkeeper-james-pantemis"
         },
         {
-          "name": "Waking The Red",
-          "url": "https://wakingthered.com/2026/12/19/27949/ralph-prisos-vancouver-whitecaps-join-toronto-fc-as-canadian-mls-cup-champions"
+          "name": "KPTV",
+          "url": "https://www.kptv.com/2026/12/16/jimmy-kelly-an-original-portland-timber-dies-72/"
         }
       ]
     },
     "f1": {
-      "mood": "Dramatic and reflective",
-      "pulse": "Fans are reflecting on a dramatic season with intense intra-team battles. Kimi Antonelli won the championship.",
+      "mood": "Winter break",
+      "pulse": "It's the offseason, and the talk is still about Kimi Antonelli, who got his trophy at the FIA awards on Dec. 12 as the youngest champion in F1 history. Mercedes took both titles, and attention is turning to whether anyone can catch them in 2027.",
       "storylines": [
-        "Kimi Antonelli won the 2026 championship",
-        "Audi narrowly missed P7 in their debut season",
-        "Alpine finished sixth after improving from 2025",
-        "Intense intra-team clashes occurred during the season"
+        "Antonelli is champion with 442 points and 10 wins, 101 clear of Max Verstappen",
+        "Mercedes won the constructors' title too",
+        "Antonelli is taking a break after an 'intense' season, with homecoming celebrations in Italy",
+        "2027 outlook: George Russell seen as the main internal threat, Verstappen as Red Bull's best hope"
       ],
       "sources": [
         {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/f1/news/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned"
+        },
+        {
+          "name": "Sofascore",
+          "url": "https://www.sofascore.com/news/f1-2026-season-review-antonelli-makes-history-as-mercedes-returns-to-the-top"
+        },
+        {
+          "name": "Crash.net",
+          "url": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season"
+        },
+        {
           "name": "Motorsport Week",
           "url": "https://www.motorsportweek.com/2026/12/19/kimi-antonelli-italy-homecoming-celebrations/"
-        },
-        {
-          "name": "Auto Action",
-          "url": "https://autoaction.com.au/2026/12/21/kimi-antonelli-f1-championship-imola-celebration"
-        },
-        {
-          "name": "Ferrari",
-          "url": "https://www.ferrari.com/en-EN/formula1/articles/2026-vasseur-press-release"
-        },
-        {
-          "name": "RaceFans",
-          "url": "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/"
-        },
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/f1/news/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal"
         }
       ]
     },
     "ducks": {
-      "mood": "Mixed anticipation",
-      "pulse": "Fans are focused on the Alamo Bowl after missing the CFP. There is excitement regarding transfer portal recruitment.",
+      "mood": "Looking ahead",
+      "pulse": "After an 8-4 season and no playoff spot, fans are focused on the Alamo Bowl and on 2027. The big lift is Dante Moore saying he'll return next year, though a concussion keeps him out of the bowl.",
       "storylines": [
-        "Participating in the Alamo Bowl against Houston",
-        "Missed out on College Football Playoff",
-        "Potential fit for QB Bryce Underwood"
+        "Next game: Alamo Bowl vs. No. 18 Houston, Tuesday Dec. 29, 6:00 PM PT on ESPN",
+        "Dylan Raiola starts at QB; Dan Lanning says Moore is out with a concussion",
+        "Dante Moore is returning to Oregon for 2027",
+        "No announced opt-outs: Jamari Johnson and Bear Alexander say they'll play"
       ],
       "sources": [
         {
-          "name": "Valero Alamo Bowl schedule",
-          "url": "https://www.alamobowl.com/media/media-schedule-information/"
+          "name": "GoDucks",
+          "url": "https://goducks.com/news/2026/12/6/football-ducks-to-face-houston-in-valero-alamo-bowl"
         },
         {
           "name": "Yahoo Sports",
           "url": "https://sports.yahoo.com/college-football/articles/oregon-football-set-face-houston-191402472.html"
         },
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season"
-        },
-        {
           "name": "Central Oregon Daily",
           "url": "https://www.centraloregondaily.com/sports/oregon_ducks/dante-moore-wont-play-dylan-raiola-to-start-for-oregon-in-alamo-bowl/article_e8bdd409-c63c-515e-b7c8-b4b2fdcfdf3a.html"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season"
         },
         {
           "name": "FishDuck",
@@ -125,25 +122,30 @@
       ]
     },
     "niners": {
-      "mood": "anxious and cautious",
-      "pulse": "Fans are worried about four starters ruled out for Sunday's game against the Chiefs. There is focus on securing the number one seed.",
+      "mood": "Rolling",
+      "pulse": "The 49ers are 13-1 after beating the Chargers 31-21 for their seventh straight win, with Brock Purdy throwing for 327 yards and three touchdowns. The mood is good, but injuries are the worry heading to Kansas City.",
       "storylines": [
-        "Four starters ruled out against Chiefs",
-        "Mike Evans and Deebo Samuel sidelined with injuries",
-        "Chasing the No. 1 seed in NFC standings"
+        "Next game: at Chiefs, Sunday Dec. 27, 1:25 PM PT on CBS (also Paramount+)",
+        "Beat the Chargers 31-21 for a seventh straight win; now 13-1",
+        "Purdy 327 yards and 3 TDs; Christian McCaffrey 152 scrimmage yards",
+        "Mike Evans listed questionable for Sunday on ESPN's game page"
       ],
       "sources": [
         {
-          "name": "Sportscasting",
-          "url": "https://www.sportscasting.com/news/49ers-beat-chargers-31-21-mike-evans-other-achilles-injury"
+          "name": "Sactown Sports",
+          "url": "https://sactownsports.com/nfl/san-francisco-49ers/49ers-chargers-week-15-31-21-win"
         },
         {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/49ers-concerning-injury-mike-evans-235411872.html"
+          "name": "NBC Sports Bay Area",
+          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-los-angeles-chargers/1988729/"
         },
         {
-          "name": "NFL Games Hub",
-          "url": "https://nflgameshub.com/game/49ers-vs-chiefs-2026-12-27/"
+          "name": "ESPN",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs"
+        },
+        {
+          "name": "AFC West",
+          "url": "https://afcwest.co/scores/2026-12-27-49ers-chiefs"
         },
         {
           "name": "Paramount+",

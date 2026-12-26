@@ -58,6 +58,13 @@
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
     },
     {
+      "title": "The Sting (4K UHD)",
+      "store": "Amazon",
+      "detail": "$33.93 per Dealnews for the 4K restoration of the 1973 film; expires Jan. 11.",
+      "ends": "2027-01-11",
+      "url": "https://www.dealnews.com/s313/Amazon/22493026.html"
+    },
+    {
       "title": "Breakdown (4K UHD)",
       "store": "Amazon",
       "detail": "$25.43 per Dealnews (a modest cut from the $27.45 list); expires Jan. 12.",
@@ -114,18 +121,81 @@
       "url": "https://www.dealnews.com/s313/Amazon/22535389.html"
     },
     {
+      "title": "10 Cloverfield Lane 10th Anniversary Limited Edition 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$26.81 vs. $30 list per Dealnews; includes 4K and Blu-ray discs; expires Jan. 23.",
+      "ends": "2027-01-23",
+      "url": "https://www.dealnews.com/s313/Amazon/22535683.html"
+    },
+    {
       "title": "Close Encounters of the Third Kind 40th Anniversary Edition",
       "store": "Amazon",
-      "detail": "$15.83 (4K Ultra HD + Blu-ray)",
+      "detail": "$15.83 (4K UHD + Blu-ray); the same price shows in Blu-ray.com's Dec. 20 deals list.",
       "ends": null,
       "url": "https://slickdeals.net/f/20581416-close-encounters-of-the-third-kind-40th-anniversary-edition-4k-uhd-blu-ray-15-85"
     },
     {
       "title": "Who Framed Roger Rabbit",
       "store": "Amazon",
-      "detail": "$19.19 (4K Ultra HD + Blu-Ray + Digital)",
+      "detail": "$19.19 (4K UHD + Blu-ray + Digital); the same price shows in Blu-ray.com's Dec. 20 deals list.",
       "ends": null,
       "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com"
+    },
+    {
+      "title": "Trading Places 40th Anniversary (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$12.19 per a Slickdeals frontpage post from Dec. 18 (Walmart matched it); first time on 4K, supervised by John Landis.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
+    },
+    {
+      "title": "It's a Wonderful Life (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$16.99 per a Slickdeals post from Dec. 18.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553753-it-s-a-wonderful-life-4k-uhd-blu-ray-digital-16-99-amazon-com"
+    },
+    {
+      "title": "Cinderella (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$19.19 per a Slickdeals post from Dec. 23.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20580219-cinderella-4k-uhd-blu-ray-digital-19-19-amazon-com"
+    },
+    {
+      "title": "Akira (4K UHD)",
+      "store": "Blu-ray.com price listing",
+      "detail": "$10.99, 63% off, in the deals list of Blu-ray.com's Dec. 20 'This Week on Blu-ray' roundup. Store isn't named in what I could read.",
+      "ends": null,
+      "url": "https://www.blu-ray.com/news/?id=39481"
+    },
+    {
+      "title": "Interstellar (4K UHD)",
+      "store": "Blu-ray.com price listing",
+      "detail": "$14.21, 45% off, in the deals list of Blu-ray.com's Dec. 20 roundup. Store isn't named in what I could read.",
+      "ends": null,
+      "url": "https://www.blu-ray.com/news/?id=39481"
+    },
+    {
+      "title": "The Hunger Games: The Ballad of Songbirds and Snakes (4K UHD)",
+      "store": "Blu-ray.com price listing",
+      "detail": "$18.73 in the deals list of Blu-ray.com's Dec. 20 roundup. Store isn't named in what I could read.",
+      "ends": null,
+      "url": "https://www.blu-ray.com/news/?id=39481"
+    },
+    {
+      "title": "Michael (4K UHD)",
+      "store": "Blu-ray.com price listing",
+      "detail": "$21.49 in the deals list of Blu-ray.com's Dec. 20 roundup. Store isn't named in what I could read.",
+      "ends": null,
+      "url": "https://www.blu-ray.com/news/?id=39481"
+    },
+    {
+      "title": "GRUV December 4K multi-buy: 3 for $39.99",
+      "store": "GRUV",
+      "detail": "Limited-time December offer: any 3 eligible 4K UHD discs for $39.99. Titles on the page include Pressure, Disclosure Day and Interview with the Vampire. No end date given beyond 'December'.",
+      "ends": null,
+      "url": "https://gruv.com/collections/4k-uhd-multi-buy-offers"
     }
   ],
   "upcoming": [

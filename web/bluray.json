@@ -144,23 +144,30 @@
     {
       "title": "National Treasure 2-Movie Collection (Digital 4K UHD)",
       "store": "",
-      "detail": "$7.99 for two films in 4K UHD digital",
+      "detail": "$7.99 for two films",
       "ends": null,
       "url": "https://slickdeals.net/f/20578521-national-treasure-2-movie-collection-4k-uhd-digital-8-fandango-vudu"
     },
     {
-      "title": "Paramount Unwrap A Bundle Mix/Match",
-      "store": "",
-      "detail": "Chinatown and Juice are UHD; others HD",
+      "title": "Paramount Unwrap A Bundle Mix/Match (4K/HD Digital Films)",
+      "store": "FanFlix",
+      "detail": "10 for $12 or less",
       "ends": null,
       "url": "https://slickdeals.net/f/20577630-fanflix-10-paramount-digital-movies-for-10-8"
     },
     {
-      "title": "Who Framed Roger Rabbit",
+      "title": "Who Framed Roger Rabbit (4K Ultra HD + Blu-Ray + Digital)",
       "store": "Amazon",
-      "detail": "$19.20 (4K Ultra HD + Blu-Ray + Digital)",
+      "detail": "$19.20 for 4K UHD, Blu-Ray and Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com"
+    },
+    {
+      "title": "Spider-Man: Brand New Day (4K UHD Digital)",
+      "store": "Amazon or Fandango at Home",
+      "detail": "$10 for 4K digital",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20566704-spider-man-brand-new-day-2026-4k-uhd-digital-film-ma-9-99-via-amazon-fandango-at-home"
     }
   ],
   "upcoming": [

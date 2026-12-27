@@ -1,16 +1,14 @@
 {
   "updated": "2026-12-27",
-  "updated_at": "2026-12-27T10:23:17Z",
+  "updated_at": "2026-12-27T12:17:56Z",
   "teams": {
     "blazers": {
-      "mood": "frustrated and directionless",
-      "pulse": "Fans feel lost after three straight losses including a defeat to the Wizards. Roster instability and injuries have led to inconsistent play.",
+      "mood": "directionless and frustrated",
+      "pulse": "Fans feel lost after three straight losses including a defeat to the Wizards. Recent poor play contributes to this sentiment.",
       "storylines": [
         "Lost 123-113 to Washington Wizards on 2026-12-26",
         "Ja Morant returning from nasal fracture",
-        "Jayson Kent starting over Sidy Cissoko due to injuries",
-        "Potential signing of Gary Trent Jr.",
-        "Rumors regarding Anthony Davis"
+        "Jayson Kent starting over Sidy Cissoko due to injuries"
       ],
       "sources": [
         {
@@ -64,12 +62,12 @@
     },
     "f1": {
       "mood": "Reflective and celebratory",
-      "pulse": "Fans are reviewing the dramatic 2026 season through awards and statistics. The atmosphere is lighthearted as people celebrate highlights and funny moments.",
+      "pulse": "Fans are reflecting on a dramatic 2026 season through awards and statistics. The mood is lighthearted as they celebrate driver achievements and funny moments.",
       "storylines": [
-        "Kimi Antonelli achieved a championship triumph.",
-        "Racing Bulls finished P5 in Teams' Championship.",
-        "Alpine improved to sixth place.",
-        "Audi narrowly missed P7 in debut season."
+        "Kimi Antonelli achieved championship triumph",
+        "Racing Bulls finished P5 in Teams' Championship",
+        "Alpine improved to sixth place",
+        "Audi narrowly missed P7 in debut season"
       ],
       "sources": [
         {
@@ -123,13 +121,10 @@
       ]
     },
     "niners": {
-      "mood": "Anxious and cautious",
-      "pulse": "Fans are focused on securing the No. 1 seed against Kansas City. Concerns exist due to four starters being ruled out.",
+      "mood": "Anxious but hopeful",
+      "pulse": "Fans are focused on securing the number one seed against Kansas City. Concerns exist due to four starters being ruled out.",
       "storylines": [
-        "Playoff race for NFC No. 1 seed",
-        "Four starters ruled out for Chiefs game",
-        "Isaac Guerendo awaiting debut",
-        "Matchup against Kansas City Chiefs"
+        "Play for NFC No. 1 seed vs Chiefs"
       ],
       "sources": [
         {

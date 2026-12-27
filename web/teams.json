@@ -1,14 +1,16 @@
 {
   "updated": "2026-12-27",
-  "updated_at": "2026-12-27T08:24:39Z",
+  "updated_at": "2026-12-27T10:23:17Z",
   "teams": {
     "blazers": {
-      "mood": "directionless and frustrated",
-      "pulse": "Fans feel lost after three straight losses including a defeat to Washington. The team appears struggling with consistency and injuries.",
+      "mood": "frustrated and directionless",
+      "pulse": "Fans feel lost after three straight losses including a defeat to the Wizards. Roster instability and injuries have led to inconsistent play.",
       "storylines": [
-        "Lost 123-113 to Wizards on 2026-12-26",
+        "Lost 123-113 to Washington Wizards on 2026-12-26",
         "Ja Morant returning from nasal fracture",
-        "Jayson Kent starting over Sidy Cissoko"
+        "Jayson Kent starting over Sidy Cissoko due to injuries",
+        "Potential signing of Gary Trent Jr.",
+        "Rumors regarding Anthony Davis"
       ],
       "sources": [
         {
@@ -35,12 +37,11 @@
     },
     "timbers": {
       "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing talent for 2027.",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
       "storylines": [
-        "Eric Miller re-signed for 2027",
-        "Three players selected in SuperDraft",
-        "James Pantemis signed to multi-year contract",
-        "Timbers2 lost in playoffs"
+        "Eric Miller re-signed for 2027 season",
+        "Timbers select three players in SuperDraft",
+        "James Pantemis signed to multi-year contract"
       ],
       "sources": [
         {
@@ -62,13 +63,13 @@
       ]
     },
     "f1": {
-      "mood": "Reflective and dramatic",
-      "pulse": "Fans are processing a dramatic season with intense intra-team battles. Kimi Antonelli has achieved championship triumph.",
+      "mood": "Reflective and celebratory",
+      "pulse": "Fans are reviewing the dramatic 2026 season through awards and statistics. The atmosphere is lighthearted as people celebrate highlights and funny moments.",
       "storylines": [
-        "Kimi Antonelli won the 2026 championship",
-        "Audi narrowly missed P7 in their debut season",
-        "Alpine finished sixth after improving from 2025",
-        "Intense intra-team clashes occurred throughout the year"
+        "Kimi Antonelli achieved a championship triumph.",
+        "Racing Bulls finished P5 in Teams' Championship.",
+        "Alpine improved to sixth place.",
+        "Audi narrowly missed P7 in debut season."
       ],
       "sources": [
         {
@@ -122,13 +123,13 @@
       ]
     },
     "niners": {
-      "mood": "Anxious but hopeful",
-      "pulse": "Fans are focused on clinching the number one seed and home-field advantage. Significant injuries to key starters have caused concern.",
+      "mood": "Anxious and cautious",
+      "pulse": "Fans are focused on securing the No. 1 seed against Kansas City. Concerns exist due to four starters being ruled out.",
       "storylines": [
-        "Can clinch No. 1 seed against Chiefs",
-        "Four starters ruled out for Sunday's game",
-        "Mike Evans dealing with Achilles injury",
-        "Next game is against Kansas City"
+        "Playoff race for NFC No. 1 seed",
+        "Four starters ruled out for Chiefs game",
+        "Isaac Guerendo awaiting debut",
+        "Matchup against Kansas City Chiefs"
       ],
       "sources": [
         {

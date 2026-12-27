@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-27",
-  "updated_at": "2026-12-27T08:26:41Z",
+  "updated_at": "2026-12-27T10:25:18Z",
   "analysis": {
     "headline": "U.S. stocks climbed as the Santa Claus rally window opened amid trade optimism.",
     "summary": "Major indices rose fueled by easing trade tensions and holiday hopes. Oil prices fell while gold and Bitcoin saw mixed performance. Treasury yields declined despite being higher than at the start of the year.",
@@ -40,7 +40,7 @@
   },
   "helium": {
     "headline": "North American Helium opens Canada's largest purification facility and raises over $5.5 million via SWFF.",
-    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current, with a processing plant restart eyed for 2027. The company raised over $5.5 million through its SWFF. Global supply concerns grow as Qatar expansion faces delays and supply tightens.",
+    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. A $100 million liquefier may be built in Swift Current, with a processing plant restart eyed for 2027. The company raised over $5.5 million through its SWFF. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -102,8 +102,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland housing market sales have plunged 21.5%.",
-    "summary": "Sales in Portland dropped by 21.5%. Home prices are slipping as sales hit decade lows. Average US 30-year mortgage rates rose to 7.21% or 7.35%.",
+    "headline": "Portland housing market sales have plunged.",
+    "summary": "Sales in Portland plummeted by 21.5%. Home prices are slipping as sales hit decade lows. Average US 30-year mortgage rates rose to 7.21% or 7.35%.",
     "sources": [
       {
         "name": "Google News: Portland housing",

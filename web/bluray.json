@@ -93,6 +93,20 @@
       "url": "https://www.dealnews.com/s313/Amazon/22504471.html"
     },
     {
+      "title": "The Autopsy of Jane Doe (4K UHD)",
+      "store": "Amazon",
+      "detail": "$22.49 per Dealnews; expires Jan. 13.",
+      "ends": "2027-01-13",
+      "url": "https://www.dealnews.com/s313/Amazon/22500478.html"
+    },
+    {
+      "title": "OCN Distribution sale: 50% off, 4K UHD included",
+      "store": "Barnes & Noble",
+      "detail": "Dealnews lists 50% off 600+ OCN Distribution films on Blu-ray and 4K UHD at Barnes & Noble, with 4K discs such as Showgirls and From Beyond at $22. Free shipping on $60+. Expires Jan. 17.",
+      "ends": "2027-01-17",
+      "url": "https://www.dealnews.com/Barnes-Noble-OCN-Distribution-Blu-ray-4-K-Ultra-HD-Deals-50-off-free-shipping-w-60/22458465.html"
+    },
+    {
       "title": "A Quiet Place: Day One (4K UHD)",
       "store": "Amazon",
       "detail": "$24.78 per Dealnews; expires Jan. 18.",
@@ -105,6 +119,13 @@
       "detail": "$22.50 per Dealnews; expires Jan. 20.",
       "ends": "2027-01-20",
       "url": "https://www.dealnews.com/s313/Amazon/22526225.html"
+    },
+    {
+      "title": "Rider on the Rain (4K UHD)",
+      "store": "Amazon",
+      "detail": "$30.80, about half the $60 list, per Dealnews; expires Jan. 20.",
+      "ends": "2027-01-20",
+      "url": "https://www.dealnews.com/s313/Amazon/22526176.html"
     },
     {
       "title": "Scream 4 (4K UHD + Digital)",
@@ -135,25 +156,18 @@
       "url": "https://www.dealnews.com/s313/Amazon/22535683.html"
     },
     {
+      "title": "MaXXXine (4K UHD + Digital)",
+      "store": "Amazon",
+      "detail": "$17.94 per Dealnews; expires Jan. 25.",
+      "ends": "2027-01-25",
+      "url": "https://www.dealnews.com/s313/Amazon/22540199.html"
+    },
+    {
       "title": "Close Encounters of the Third Kind 40th Anniversary Edition",
       "store": "Amazon",
       "detail": "$15.85 for 4K UHD + Blu-ray",
       "ends": null,
       "url": "https://slickdeals.net/f/20581416-close-encounters-of-the-third-kind-40th-anniversary-edition-4k-uhd-blu-ray-15-85"
-    },
-    {
-      "title": "National Treasure 2-Movie Collection (Digital 4K UHD)",
-      "store": "",
-      "detail": "$7.99 for two films",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20578521-national-treasure-2-movie-collection-4k-uhd-digital-8-fandango-vudu"
-    },
-    {
-      "title": "Paramount Unwrap A Bundle Mix/Match (4K/HD Digital Films)",
-      "store": "FanFlix",
-      "detail": "10 for $12 or less",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20577630-fanflix-10-paramount-digital-movies-for-10-8"
     },
     {
       "title": "Who Framed Roger Rabbit (4K Ultra HD + Blu-Ray + Digital)",
@@ -163,11 +177,18 @@
       "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com"
     },
     {
-      "title": "Spider-Man: Brand New Day (4K UHD Digital)",
-      "store": "Amazon or Fandango at Home",
-      "detail": "$10 for 4K digital",
+      "title": "Trading Places 40th Anniversary (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$12.19 per a Dec. 18 Slickdeals post; Walmart had the same price.",
       "ends": null,
-      "url": "https://slickdeals.net/f/20566704-spider-man-brand-new-day-2026-4k-uhd-digital-film-ma-9-99-via-amazon-fandango-at-home"
+      "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
+    },
+    {
+      "title": "Cinderella (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$19.19 per a Dec. 23 Slickdeals post.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20580219-cinderella-4k-uhd-blu-ray-digital-19-19-amazon-com"
     }
   ],
   "upcoming": [

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-27",
-  "updated_at": "2026-12-27T12:20:30Z",
+  "updated_at": "2026-12-27T13:14:21Z",
   "analysis": {
     "headline": "U.S. stocks climbed as the Santa Claus rally window opened amid trade optimism.",
     "summary": "Major indices rose fueled by easing trade tensions and holiday hopes. Oil prices fell while gold and Bitcoin saw mixed performance. Treasury yields declined despite being higher than at the start of the year.",
@@ -112,6 +112,18 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
+      },
+      {
+        "name": "The McCreith Team: November 2026 Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "name": "Cano Real Estate: Portland Metro Market Report, November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "name": "WLTX: 30-year mortgage rates climb to 7.21% (Freddie Mac)",
+        "url": "https://www.newsbreak.com/news19-wltx-524558/5092826248272-30-year-mortgage-rates-climb-to-7-21-more-than-a-point-higher-than-a-year-ago-freddie-mac-says"
       }
     ],
     "by": "local model",
@@ -149,11 +161,39 @@
     ],
     "stats": [
       {
-        "label": "Closed sales (Portland, November)",
-        "value": "Plunge 21.5%",
+        "label": "Median sale price (Portland metro, November, RMLS)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago",
+        "source": "The McCreith Team: November 2026 Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "Closed sales (Portland metro, November, RMLS)",
+        "value": "1,228",
+        "change": "-19.2% vs a year ago (1,520)",
+        "source": "The McCreith Team: November 2026 Market Action",
+        "url": "https://www.themccreithteam.com/post/a-notable-shift-november-2026-market-action"
+      },
+      {
+        "label": "Average market time (Portland metro, November, RMLS)",
+        "value": "76 days",
         "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
+        "source": "Cano Real Estate: Portland Metro Market Report, November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Inventory (Portland metro, November, RMLS)",
+        "value": "5.3 months",
+        "change": "up 1 month from October",
+        "source": "Cano Real Estate: Portland Metro Market Report, November 2026",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "30-year fixed mortgage rate (Freddie Mac, Dec 24)",
+        "value": "7.21%",
+        "change": "up from 7.15% last week; 6.18% a year ago",
+        "source": "WLTX via NewsBreak",
+        "url": "https://www.newsbreak.com/news19-wltx-524558/5092826248272-30-year-mortgage-rates-climb-to-7-21-more-than-a-point-higher-than-a-year-ago-freddie-mac-says"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -91,92 +91,52 @@
       "url": "https://pdxparent.com/event-single/pop-outside-to-portland-parks/2026-12-19/"
     },
     {
-      "title": "CHAP Art Club",
-      "date": "2026-12-26",
-      "ends": null,
-      "where": "Hillsboro",
-      "detail": "Art workshops designed for children with medical challenges.",
-      "url": "https://pdxparent.com/series/chap-art-club/"
-    },
-    {
-      "title": "Winter Village at Orenco Station",
-      "date": "2026-12-26",
-      "ends": null,
-      "where": "Hillsboro",
-      "detail": "An outdoor ice-skating rink offering sessions and special events.",
-      "url": "https://pdxparent.com/series/winter-village-orenco-station/"
-    },
-    {
-      "title": "Cinnamon Bear Breakfast Cruise",
-      "date": "2026-12-26",
-      "ends": null,
-      "where": "Portland",
-      "detail": "A holiday breakfast cruise with storytelling, music, and magic. 9 am - 11:30 am. $72.",
-      "url": "https://pdxparent.com/series/cinnamon-bear-breakfast-cruise-2/"
-    },
-    {
-      "title": "Mike Bennett’s Dead Media Holiday Special",
-      "date": "2026-12-26",
-      "ends": null,
-      "where": "Portland",
-      "detail": "A VHS-themed holiday pop up with lights and photo ops. Free.",
-      "url": "https://pdxparent.com/event-single/mike-bennetts-holiday-pop-up/2026-12-26/"
-    },
-    {
       "title": "Elephants Delicatessen Holiday Pop-Up Market",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "ends": null,
       "where": "Portland",
-      "detail": "Holiday pop up market featuring ornaments and gifts. Free.",
+      "detail": "A holiday market featuring ornaments, gifts, and seasonal foods. Free.",
       "url": "https://pdxparent.com/event-single/elephants-delicatessen-holiday-pop-up-market/2026-12-26/"
     },
     {
-      "title": "Finding Zen: A Free Portland Family Scavenger Hunt!",
-      "date": "2026-12-26",
+      "title": "Cinnamon Bear Breakfast Cruise",
+      "date": "2026-12-27",
       "ends": null,
       "where": "Portland",
-      "detail": "A fun, screen-free family scavenger hunt to find a mascot. Free.",
-      "url": "https://pdxparent.com/event-single/finding-zen-a-free-portland-family-scavenger-hunt/2026-12-26/"
+      "detail": "A magical breakfast cruise with storytelling, music and magic for kids. $72.",
+      "url": "https://pdxparent.com/event-single/cinnamon-bear-breakfast-cruise/2026-12-27/"
     },
     {
-      "title": "Open Play at Laurelhurst Studio!",
-      "date": "2026-12-26",
+      "title": "Centennial Farmers Market",
+      "date": "2026-12-27",
       "ends": null,
       "where": "Portland",
-      "detail": "Drop-in playtime for families to settle in and play. $10.",
-      "url": "https://pdxparent.com/event-single/open-play-at-laurelhurst-studio/2026-12-26/"
+      "detail": "Support local farmers at the Chop Chop Food Pod market. Price not listed.",
+      "url": "https://pdxparent.com/event-single/centennial-farmers-market/2026-12-27/"
     },
     {
-      "title": "Family-Friendly Bike Rides to PSU Farmers Market",
-      "date": "2026-12-26",
-      "ends": null,
-      "where": "Southeast Portland",
-      "detail": "All-ages bike rides from Southeast Portland to the market. Free.",
-      "url": "https://pdxparent.com/event-single/family-friendly-bike-rides-to-psu-farmers-market/2026-12-26/"
-    },
-    {
-      "title": "Tree Time! Preschool Walks",
-      "date": "2026-12-26",
+      "title": "Mr. Ben at Wonderwood Springs",
+      "date": "2026-12-27",
       "ends": null,
       "where": "Portland",
-      "detail": "Guided walks and stories on nature trails at Hoyt Arboretum. $5 – $8.",
-      "url": "https://pdxparent.com/event-single/tree-time-preschool-walks/2026-12-26/"
+      "detail": "An interactive singalong designed for babies, toddlers, and preschoolers. Free.",
+      "url": "https://pdxparent.com/event-single/music-singalongs-with-mr-ben-at-mike-bennetts-wonderwood-springs/2026-12-27/"
     },
     {
-      "title": "Gift Making for Ages 3-6",
-      "date": "2026-12-26",
+      "title": "Little Lab Coats — Science for Preschoolers",
+      "date": "2026-12-27",
       "ends": null,
-      "where": "North Portland",
-      "detail": "Parent-child workshop creating handmade gifts from natural materials. Price not listed.",
-      "url": "https://pdxparent.com/event-single/gift-making-for-ages-3-6/2026-12-26/"
+      "where": "Portland",
+      "detail": "Science lessons for little ones including free museum admission. $12.",
+      "url": "https://pdxparent.com/event-single/little-lab-coats-science-for-preschoolers/2026-12-27/"
     },
     {
-      "title": "Kids’ Mornings at Oaks Park Roller Rink",
-      "date": "2026-12-26",
-      "ends": "2026-12-26",
+      "title": "Visit Leach Botanical Garden",
+      "date": "2026-12-27",
+      "ends": null,
       "where": "Portland",
-      "detail": "Kid-centered skating session with music and a special guest. $13.",
-      "url": "https://pdxparent.com/event-single/kids-mornings-at-oaks-park-roller-rink/2026-12-26/"
+      "detail": "Explore gardens featuring an aerial tree walk and gathering meadow. Free – $8.",
+      "url": "https://pdxparent.com/event-single/visit-leach-botanical-garden/2026-12-27/"
     },
     {
       "title": "Noon Year's Eve Party at Multnomah County libraries",
@@ -201,6 +161,14 @@
       "where": "Portland Japanese Garden, Washington Park",
       "detail": "Japanese New Year family activities: a New Year's decoration scavenger hunt and daruma origami, Jan. 1 to 9 (Jan. 1 is members-only). Included with garden admission.",
       "url": "https://japanesegarden.org/pjg-events/family-studio-in-celebration-of-o-shogatsu-festival/2027-01-01/"
+    },
+    {
+      "title": "Low Sensory Hours",
+      "date": "2027-01-14",
+      "ends": null,
+      "where": "Portland, OR",
+      "detail": "A sensory-friendly museum experience from 6 to 8:30 pm.",
+      "url": "https://tickets.omsi.edu/events/01981457-0091-ef17-e49d-f0d55d195d0c"
     }
   ]
 }

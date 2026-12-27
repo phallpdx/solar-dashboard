@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-26",
-  "updated_at": "2026-12-26T13:10:33Z",
+  "updated": "2026-12-27",
+  "updated_at": "2026-12-27T08:24:39Z",
   "teams": {
     "blazers": {
-      "mood": "Frustrated",
-      "pulse": "The Blazers lost 107-104 in overtime at Boston on Dec. 23, their second straight road loss after a 112-95 thumping in Brooklyn. Deni Avdija's 27 points, 12 rebounds and 9 assists weren't enough, and Portland sits at 17-12. It stings after the fun of the overtime win in Charlotte a few nights earlier.",
+      "mood": "directionless and frustrated",
+      "pulse": "Fans feel lost after three straight losses including a defeat to Washington. The team appears struggling with consistency and injuries.",
       "storylines": [
-        "Lost 107-104 in OT at Boston on Dec. 23; Avdija had 27-12-9",
-        "Lost 112-95 at Brooklyn on Dec. 21",
-        "Ja Morant scored a season-high 31 in the Dec. 19 OT win at Charlotte, with Toumani Camara forcing OT with a late 3",
-        "Jrue Holiday sat out the Dec. 17 win at Indiana with an injury"
+        "Lost 123-113 to Wizards on 2026-12-26",
+        "Ja Morant returning from nasal fracture",
+        "Jayson Kent starting over Sidy Cissoko"
       ],
       "sources": [
         {
@@ -35,12 +34,13 @@
       ]
     },
     "timbers": {
-      "mood": "Offseason mode",
-      "pulse": "It's a quiet offseason, with the club locking in familiar faces for the 2027 Sprint Season. Fans also marked the loss of original Timber Jimmy Kelly.",
+      "mood": "Optimistic and developmental",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing talent for 2027.",
       "storylines": [
-        "Defender Eric Miller re-signed through the 2027 Sprint Season, with a club option for 2027-28",
-        "Goalkeeper James Pantemis back on a new multi-year deal",
-        "Original Timber Jimmy Kelly died at 72"
+        "Eric Miller re-signed for 2027",
+        "Three players selected in SuperDraft",
+        "James Pantemis signed to multi-year contract",
+        "Timbers2 lost in playoffs"
       ],
       "sources": [
         {
@@ -62,13 +62,13 @@
       ]
     },
     "f1": {
-      "mood": "Winter break",
-      "pulse": "It's the offseason, and the talk is still about Kimi Antonelli, who got his trophy at the FIA awards on Dec. 12 as the youngest champion in F1 history. Mercedes took both titles, and attention is turning to whether anyone can catch them in 2027.",
+      "mood": "Reflective and dramatic",
+      "pulse": "Fans are processing a dramatic season with intense intra-team battles. Kimi Antonelli has achieved championship triumph.",
       "storylines": [
-        "Antonelli is champion with 442 points and 10 wins, 101 clear of Max Verstappen",
-        "Mercedes won the constructors' title too",
-        "Antonelli is taking a break after an 'intense' season, with homecoming celebrations in Italy",
-        "2027 outlook: George Russell seen as the main internal threat, Verstappen as Red Bull's best hope"
+        "Kimi Antonelli won the 2026 championship",
+        "Audi narrowly missed P7 in their debut season",
+        "Alpine finished sixth after improving from 2025",
+        "Intense intra-team clashes occurred throughout the year"
       ],
       "sources": [
         {
@@ -122,13 +122,13 @@
       ]
     },
     "niners": {
-      "mood": "Rolling",
-      "pulse": "The 49ers are 13-1 after beating the Chargers 31-21 for their seventh straight win, with Brock Purdy throwing for 327 yards and three touchdowns. The mood is good, but injuries are the worry heading to Kansas City.",
+      "mood": "Anxious but hopeful",
+      "pulse": "Fans are focused on clinching the number one seed and home-field advantage. Significant injuries to key starters have caused concern.",
       "storylines": [
-        "Next game: at Chiefs, Sunday Dec. 27, 1:25 PM PT on CBS (also Paramount+)",
-        "Beat the Chargers 31-21 for a seventh straight win; now 13-1",
-        "Purdy 327 yards and 3 TDs; Christian McCaffrey 152 scrimmage yards",
-        "Mike Evans listed questionable for Sunday on ESPN's game page"
+        "Can clinch No. 1 seed against Chiefs",
+        "Four starters ruled out for Sunday's game",
+        "Mike Evans dealing with Achilles injury",
+        "Next game is against Kansas City"
       ],
       "sources": [
         {

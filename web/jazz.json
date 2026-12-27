@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "shows": [
     {
       "artist": "Kat Edmonson",
@@ -66,6 +66,22 @@
         {
           "name": "Jack London Revue",
           "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/"
+        }
+      ]
+    },
+    {
+      "artist": "Greg Goebel Trio",
+      "kind": "Local",
+      "date": "2027-01-02",
+      "time": "06:30 pm",
+      "venue": "The 1905",
+      "price": "$25",
+      "what": "Pianist Greg Goebel performs straight ahead jazz, funk and pop.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
         }
       ]
     },

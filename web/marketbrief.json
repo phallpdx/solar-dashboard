@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "updated_at": "2026-12-26T12:20:24Z",
+  "updated": "2026-12-27",
+  "updated_at": "2026-12-27T08:26:41Z",
   "analysis": {
     "headline": "U.S. stocks climbed as the Santa Claus rally window opened amid trade optimism.",
     "summary": "Major indices rose fueled by easing trade tensions and holiday hopes. Oil prices fell while gold and Bitcoin saw mixed performance. Treasury yields declined despite being higher than at the start of the year.",
@@ -40,7 +40,7 @@
   },
   "helium": {
     "headline": "North American Helium opens Canada's largest purification facility and raises over $5.5 million via SWFF.",
-    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million through SWFF. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. A $100 million helium liquefier may be built in Swift Current, with a processing plant restart eyed for 2027. The company raised over $5.5 million through its SWFF. Global supply concerns grow as Qatar expansion faces delays and supply tightens.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -49,6 +49,10 @@
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3IzRHJUbElUYnk0OFRmQ19TeHlaZzd1Sm5WSC1yTDEtR2JTdjRVcFN6eVFoWlZwNzNnRE42ZmUydkRhRVRFTHRCUXR0WDRpZE5PY194NDZkQ1JaZnFsUkVnWk9tNmJVeXZYMWpaWHgyM2Y5Tkd4NmVJWmFob1paX0N3VGM2QTk2U2hBRW1xaTl2dEZHU3Q5MnBIWkFxOThMbG1vRmJNUFhheW5OclpVek1lSG5ULTlNc2hr?oc=5"
+      },
+      {
+        "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPajZ6X1FtMk5hQUhKRi1BLXdvWHNJNHJzMnVITEZSa0M2bG1ocktLRnBCVW90a0V1aUpiRGdUU2NNZ2RYdGNYZFdVaHY3QWxfRzMzY1lJQTdYU18wVlMwTllXcldQUHhNZEpfTmc5OEJZcXhnSVhRXzYzUHNVMXc1SWQ3ek9ub2Z2bG51cHdWNFJSRjNsaEZ6bVVUakR6OHdPd1Jfb0dvR2JidWMtbzFXZmZQVUg5YWhMNTBieUJNdlBLR01EWTc5cVpCRGM2cF90R1E?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -66,16 +70,16 @@
     "by": "local model",
     "items": [
       {
+        "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
         "title": "Why Mendell Helium Plc (LSE:MDH) Prioritised North American Helium Appraisal Milestones",
         "date": "2026-12-24",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjhPWDBldkZKSEpqemEzMXRkcE5meVBmWWdFT2o2ZllvS05Mam5ROU9ZUmJ5aGVpZWxyYkdYdG1mbXY3amxCVFJEODlqNTZCSGVFOVN4NTVnRVZ4a2dPcFh2enJMczBHRE13bDMwazM3MGN6eW5DTE5hbGtoSjZXS0RDYWtmT2RFNnNEaHdLUmxEZkI5dW1fdV9mVm5OaDBBemQ5VHo1OFRVbmZTRmRBTnlSSnJMRlBpOWc?oc=5",
         "source": "Google News: North American Helium"
-      },
-      {
-        "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
-        "date": "2026-12-23",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5",
-        "source": "Google News: helium market"
       },
       {
         "title": "Top 5 Canadian Mining Stocks This Week: Tartisan Nickel Jumps 100 Percent",
@@ -98,9 +102,13 @@
     ]
   },
   "realestate": {
-    "headline": "Portland housing market sales have plunged by 21.5%.",
-    "summary": "Sales in Portland saw a 21.5% plunge. Mortgage rates remain stubborn, with the 30-year rate rising to 7.35% on 2026-12-24.",
+    "headline": "Portland housing market sales have plunged 21.5%.",
+    "summary": "Sales in Portland dropped by 21.5%. Home prices are slipping as sales hit decade lows. Average US 30-year mortgage rates rose to 7.21% or 7.35%.",
     "sources": [
+      {
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1ZDQjgwSnppOE1LUzBtYWgxb2RYZEhPcEs3NWExeHRXQjFXblQ1UUtvYUt3Vl9UcUlwQ2x0UFdXMjltMDR1ZFdVNkpoWnp0Zzc5NjZpX3hqNDQ1UWJaemRXNzdTaVFTN0g2MkdtY0tmRGtFLUtLd185OFdkaXZPZ1RkN2hJVkh2Q21uSEo3MlAwcTdzQnE5UTdWTm1TeGhiNk9PNmtmUzJFLVp1R3FjWHk2OVNKODNzdEJtTS1TU0d5Zw?oc=5"
+      },
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
@@ -113,27 +121,27 @@
     "by": "local model",
     "items": [
       {
-        "title": "Mortgage and refinance interest rates today, Saturday, December 26, 2026: 30-year rates well over 7%",
-        "date": "2026-12-26",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONzJCVy1Sb3p2S2ROOGZKR1RIb29uX3Rub3pYNjVreHVWWHFFNkhvNHFfOEEtNmdiOUlIcXJIZkY2RWNqTXhjYy1vUzZsc3JMaXdGU1c3RHBvTkFSbFFjbFFBak9ubHRPNTdNMmtTZ0NGYlVlN3hwQmcyT1RwRjFCRGtEZDhHaE1qNFhYdEZTbEhnOUtSSWtyZE12cWxIVlRqZnh6S1ZXS0pmVFR0TmxRb2hBSFpEeThlcUhnUE1hWHhHOE13Z1laRUZVVGN1LXFKN3RsTnI5Mlcwa3kwcUM1SEM1dXVoUWZFUzQ0RnpENmF4VzBBSVNLalZzUGxjWTRf?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
         "title": "Adjustable-rate mortgages return. Some owners could see payments jump by $1,066 a month in 2027",
         "date": "2026-12-26",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMHd0bEVrSDVHd0VrVXFBMXNSck9QRzdKZjgxbmhaT1ZGZHR1aDJTNWU5UllXSGZ4ZERGRlI3NDBRekYzZkVQdmtzMUR2T0YxM1p2aElfNG5KZFhFSUJmaG9aYXZLcmp0eXF5RzY3UGx6NnhTS2lNSFBtSy02RVJiU3FPU3oxanBVWVZLRA?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "Today's Mortgage Rates, December 26: Purchase Rates Ease but Remain Well Above Last Week",
         "date": "2026-12-26",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUHI4NFh0MmJHeE1mMWRHM3c0Skp6U24tUXVnWDd4RHNlTTNQN2tWLU9MZmVFVTM4OFFZcUVTZGNuSmhKdXVmUVc5bzhtVmQ0bkFHNE1ZdWJoNW1YcUIxamRrX0x5cHNMaWU1RDYxMUlsYVJxX0FBRnc1eENIVll2T19pWVowRjJNQmFSNw?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
         "title": "30-year mortgage continues to climb - Northwest Arkansas Democrat-Gazette",
         "date": "2026-12-25",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdlpCdi1KNGozNUhEM0xMTnV5dmNZM1QwVVlUUENiMkRHRHZqQUkwVy1wbTY1UlhhbWJVZnpzSTIwR1JkQXhFQjBEamtnN1prZjJIbThIZGdoUVJSb0FJOVZ4cmNWT0EtUXV4RlJXbzJndHktSWFOSE5VNC1yRkZnMWZpOE92QQ?oc=5",
+        "source": "Google News: Portland housing"
+      },
+      {
+        "title": "Average US 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0RYZ2hJMWFGQ0toeTRRX1phMldhSEpYd3RtM2pTM3UwNlFXRWtveDNtenMxM05XVEtLVXk3RjhFc0ZtUk9GRmdMaXFNTEdmaFBUQVdsejdMUDJRZ1BsM1JRa01iLUtvLV94aFZkUzY3SElteElmVXZ0eUpwdHJHWGR6NF8yREFuNHRiOFpEeWRaZklfTzM3Nk9fVC13UkVQZnhGT2RB?oc=5",
         "source": "Google News: Portland housing"
       },
       {
@@ -150,13 +158,6 @@
         "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS1Y4SHRURjgzVW4tTnR1cFUzMXhUX09udnJRRzN3eXhHUWtQQXE3Q0pIemxmX19yMW1zUldIYXZveWRHLTItNVNCTDB6czVRWHk2QUdoXzN5OERxNEVnUE9KcmFtS3R1SHdEWWREdnNxaEZMdmVaRUFkSmtJM2RwNlpBOEdqR0lDWUUxVHBGbEU3b04tbnF0dw?oc=5"
-      },
-      {
-        "label": "30-Year mortgage rate (US, December)",
-        "value": "7.35%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
       }
     ]
   }

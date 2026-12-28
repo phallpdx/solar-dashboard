@@ -1,14 +1,15 @@
 {
   "updated": "2026-12-28",
-  "updated_at": "2026-12-28T10:23:56Z",
+  "updated_at": "2026-12-28T12:18:43Z",
   "teams": {
     "blazers": {
-      "mood": "disillusioned and directionless",
+      "mood": "directionless and messy",
       "pulse": "Fans are disillusioned after a December collapse following a strong November. The team's recent losing streak has left supporters feeling hopeless.",
       "storylines": [
-        "Lost to Wizards 123-113 on 2026-12-26",
-        "Three-game losing streak heading into Pistons game",
-        "December record is 3-8"
+        "Lost three straight games including losses to Wizards and Pistons",
+        "December record is 3-8 compared to 14-6 in November",
+        "Ja Morant and Donovan Clingan struggling to secure wins",
+        "Backcourt injuries leading to roster experimentation"
       ],
       "sources": [
         {
@@ -34,13 +35,13 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic and building",
-      "pulse": "Fans are focused on roster transitions and academy growth. The club is securing talent for 2027.",
+      "mood": "Optimistic and developmental",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
       "storylines": [
-        "Eric Miller re-signed for 2027",
-        "Three players selected in SuperDraft",
+        "Eric Miller re-signed for 2027 season",
+        "Timbers select three players in 2027 MLS SuperDraft",
         "James Pantemis signed to multi-year contract",
-        "Timbers2 lost 1-0 to Ventura County"
+        "Timbers2 lost in MLS NEXT Pro playoffs"
       ],
       "sources": [
         {
@@ -65,10 +66,11 @@
       "mood": "Reflective and celebratory",
       "pulse": "Fans are reviewing an action-packed 2026 season with many big talking points. There is excitement regarding driver achievements and team improvements.",
       "storylines": [
-        "McLaren missed third in Teams' Championship",
-        "Racing Bulls finished P5 in championship",
-        "Alpine rose to sixth place",
-        "Kimi Antonelli achieved championship triumph"
+        "Kimi Antonelli achieved a championship triumph.",
+        "Racing Bulls finished P5 in Teams' Championship.",
+        "McLaren missed third place in Teams' Championship.",
+        "Alpine improved to sixth place.",
+        "Verstappen, Russell, and Norris had best side quests."
       ],
       "sources": [
         {
@@ -122,12 +124,12 @@
     },
     "niners": {
       "mood": "frustrated and concerned",
-      "pulse": "Fans are discouraged after a sixth straight loss to the Chiefs. Missing key starters has impacted offensive performance.",
+      "pulse": "Fans are discouraged after a sixth straight loss to the Chiefs. Offensive struggles and key injuries fuel anxiety.",
       "storylines": [
-        "Lost 20-9 to Kansas City",
-        "Sixth consecutive loss to Chiefs",
-        "Missing Mike Evans, Deebo Samuel, Dominick Puni",
-        "One game ahead of Chicago for 1 seed"
+        "Lost 20-9 to Chiefs on 2026-12-27",
+        "Missing Mike Evans, Deebo Samuel, and Dominick Puni",
+        "One game ahead of Chicago for 1 seed",
+        "Need two wins in last three games"
       ],
       "sources": [
         {

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-28",
-  "updated_at": "2026-12-28T10:26:49Z",
+  "updated_at": "2026-12-28T12:23:52Z",
   "analysis": {
     "headline": "Stocks falter on chip worries and geopolitical tensions regarding Taiwan.",
     "summary": "Major indices face pressure from US chip export curbs and Trump's comments on Taiwan. Bitcoin gains while Asian stocks set for a cautious start. Oil prices rise as the year winds down.",
@@ -22,13 +22,9 @@
     "watch": []
   },
   "helium": {
-    "headline": "North American Helium's Stewart Valley facility is onstream.",
-    "summary": "The Stewart Valley purification plant produces approximately 73 million cubic feet of helium annually. The company raised over $5.5 million through its SWFF. A $100 million helium liquefier is planned for Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "headline": "North American Helium's Stewart Valley facility is onstream and producing helium.",
+    "summary": "The Stewart Valley purification plant yields approximately 73 million cubic feet of helium annually. The company raised over $5.5 million through SWFF and plans a $100 million liquefier in Swift Current. Global supply concerns grow as Qatar expansion faces delays and helium supply tightens.",
     "sources": [
-      {
-        "name": "Google News: North American Helium",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2ZWdDdrVHktZnZEcENsbElIR0FJMWtaZTFXclg2eWM3M0xRMWRaVUx6cnJsLWwzdXNNR3dSR0JqZTlfakpEZ2VuZjdoTkNmQlBxaS1Sd3Z0N3JnbzFxTDg0MzVEWE5hdnhCZEJIenU5Y3BNNm5idXZLZzZPdEc5MFdMZWV0THdQdzFOMHdtMElHaUhocnZN?oc=5"
-      },
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXIzSDl3clVoQldJOElfREVSQXpqMEZsZDVaREVzd3dOVE5hVFhUTzhFb3hKdnhxd0E3c1k0WjV2blhEbjc0djNQS2xaMmxoUW5ON1E1ZVJRSzhIaHE5TUZOaDAyQnVuTWthaG5mcFY2eFBhLUxXZFd0VmJtX1I4VlByMGlLTFY4cFpCWUg5VzhGdEh5LW5NUlctcW1mcEtl?oc=5"
@@ -77,8 +73,8 @@
     ]
   },
   "realestate": {
-    "headline": "Portland's housing market is balanced with steady prices and slowing sales.",
-    "summary": "Median sale price was $545,000 in October 2026, up 0.9% year-over-year. Closed sales fell 21.5% compared to October 2025. Inventory rose to 4.3 months from 3.1 months.",
+    "headline": "The Portland metro housing market is balanced with steady prices and a slower pace.",
+    "summary": "Median sale price was $545,000 in October 2026. Closed sales fell 21.5% year-over-year. Inventory rose to 4.3 months. Mortgage rates reached 7.35% on December 24, 2026.",
     "sources": [
       {
         "name": "Web search: Portland housing data",
@@ -92,9 +88,21 @@
     "by": "local model",
     "items": [
       {
+        "title": "Mortgage Rates Today: December 28, 2026 – Rates Climb For 6th Straight Day",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YRUZkSU1DcnpUQUtEcm01OHUxX2hMVXFNVGs5MmdWTzZ5V3BrelFrcnVEVlNnOFY4Q1M1SWZMOEJ1REZ1WWlRcnZaWEE0dVFILXprb2pDOXc4VmRKZmFoUEViNk00VTBuWkNnNTVVV1Z6MFk?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today's Mortgage Refinance Rates: December 28, 2026 - Conventional Mortgage Rates Rise, Jumbo Rates Fall",
         "date": "2026-12-28",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGxkWTRxT0d0dHZ2X01VRTVJbVA4X2VPZkxpOGk4Y1N1cER5TzFVcXNRU25MTDlQYTVpM0RfQXFQQW4tNV90Y1JrU0I1VWVlWHRicnJyYlF5aE5FWWdvcWpqZy1IN3ZaUGJqOFk4XzhvekJTVTRrRFZxN0Q2Ylhib1hGUXRfVEdsN29fODBR?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Mortgage and refinance rates today, Monday, December 28, 2026: Short-term purchase mortgage rates lower than refinance rates",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPanNSQl9aUnpJdjJtRFY3eUVsRXRyeXRpVXI3eHpCRUhVVXJFZXV1aER1ME5qcXVKTjRiejlhQVExOWwzOE9MMzhIOUlVdldzU2E1ODd1WWNRbzl4NTN2RXFTQkxMa1I5TXNPYzBGeE9XUkZDRFM1V3pNQVBGd0h6YXBaaW9weFhQTGNxLXNNb0FmZXZTMjFpenNLeVAwc1RFcDFtQXdQYW5LWXZ6Z1FKQy11WXNfWGw5elJXNUhVTG5UcEdkQV95X3N4MlU2dDBTSGFLQXN6SEp5MHRaMTFQNU55d05tVWtvTW5CcEtkeTdGX0VBZVNPbEdMN3U1M1FVSVNFMU1SR3o4TGh2d2RDaWp6UmlNeDF2WTRvMU1CQlpKZw?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
@@ -107,18 +115,6 @@
         "title": "Mortgage and refinance interest rates today, Sunday, December 27, 2026: Purchase and refinance rates mixed compared to last week",
         "date": "2026-12-27",
         "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPS09GYTVXZ1RJRlpLMzVQR0dWQ2VuaEFvRmt0aUpERWswUzNfTTF6SzNqeld4MHFQQ3RUcVRFZGpoaDh0aE1xUURuVlJTVTJtRmNTTDVyRHV1Tk5tYkU1X0tpVlp5bEFZRzlkSHN1ODFxOUpNOTZNOHlhX0hzV1FzWnB5ZU1YYndfMmlMM1h5TlJOOTZOREw4SlAxNVY0aGxMNU9vN0E3N1Z1T25xTFotNW00ZThMV25NUW82WEdOa2pHcWxCV0kwUXZadGRhd3luODZ0dE9BX1ZwWHA4UlpwUF8wbk42SE1pUDZURVJJNnBqQ2lhUGctRDBodWJqdWJHNGtra3NrV1dfakpmWHU3SEJ3LUlZaUtkWHhwY2l6eHkwaFpUclJj?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Would a Cuba invasion impact mortgage rates?",
-        "date": "2026-12-27",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11T3pMd3dvRVZIdFpsa2VOZUhUR1ZnSm5RdEtPZUdHNDFTdC0wYndEOXJJX3FCaDN0ZDVCYVAwSGZnY1RrTFVuQWxmWG5VN0lHaDZ5UlZjU1BWdDJoVE1RWEs2MTByNFZ6T0NUaDNncWJyUVNC?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Average US 30-year mortgage rate inches up to 7.21%",
-        "date": "2026-12-27",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNd0IwQ0ZlYjRLdldlbmo4dVd6eUp5ems1LVB3RnZnZUJfRF80dVVxaHlQRU1PMVphMG9QYUE1eVBTOVo5RkRJaHpFLXRpUjI2dnZFTGtiSFJ0VDJTczJEYl81aW9WbTlSSFZyMEk1dnotSTJQUzRHTkl6M0p4LTh0aTlGMnhwcXFqcTlaZ3ZkWkpkU3ZkY0QzdzVlQUlydHM0cnBqby1nS1BPT25nV3hodHRBS0xNaDBJRVBzaDVtT0x2ejR0NlQzVF8xLWtSYmgydUwwSlgyWC1lS0VuV2ZjakRjenJkckdhLWJ2RjBTbUVFUmlGaEc0OHpqSVYzdklRMmc?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
@@ -138,18 +134,18 @@
         "url": "https://caplanhomes.com/blog/portland-metro-housing-market-report-december-2026"
       },
       {
-        "label": "Days on market (Portland, December)",
-        "value": "81 days",
-        "change": null,
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
-      },
-      {
         "label": "Closed sales (Portland metro, October)",
         "value": "1,622",
         "change": "-21.5% vs a year ago",
         "source": "caplanhomes.com",
         "url": "https://caplanhomes.com/blog/portland-metro-housing-market-report-december-2026"
+      },
+      {
+        "label": "Days on market (Portland, December)",
+        "value": "81 days",
+        "change": null,
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-28",
-  "updated_at": "2026-12-28T12:23:52Z",
+  "updated_at": "2026-12-28T13:14:33Z",
   "analysis": {
     "headline": "Stocks falter on chip worries and geopolitical tensions regarding Taiwan.",
     "summary": "Major indices face pressure from US chip export curbs and Trump's comments on Taiwan. Bitcoin gains while Asian stocks set for a cautious start. Oil prices rise as the year winds down.",
@@ -12,6 +12,18 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
+      },
+      {
+        "name": "Federal Reserve: December 2026 calendar",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      },
+      {
+        "name": "FinanceCalendar: FOMC Minutes December 2026",
+        "url": "https://www.financecalendar.com/event/fomc-minutes-december-2026/"
+      },
+      {
+        "name": "ICE: NYSE Group 2026, 2027 and 2028 holiday calendar",
+        "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
       }
     ],
     "by": "local model",
@@ -19,7 +31,10 @@
     "drivers": [
       "US chip-export curbs and Trump's comments on Taiwan"
     ],
-    "watch": []
+    "watch": [
+      "Wednesday, Dec. 30: the Fed releases minutes of its Dec. 8-9 meeting at 2 p.m. ET (11 a.m. Pacific).",
+      "Friday, Jan. 1: NYSE and Nasdaq are closed for New Year's Day and reopen Monday, Jan. 4."
+    ]
   },
   "helium": {
     "headline": "North American Helium's Stewart Valley facility is onstream and producing helium.",

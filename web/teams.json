@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-28",
-  "updated_at": "2026-12-28T08:25:45Z",
+  "updated_at": "2026-12-28T10:23:56Z",
   "teams": {
     "blazers": {
       "mood": "disillusioned and directionless",
@@ -8,8 +8,7 @@
       "storylines": [
         "Lost to Wizards 123-113 on 2026-12-26",
         "Three-game losing streak heading into Pistons game",
-        "December record is 3-8",
-        "Ja Morant and Donovan Clingan struggling to lead wins"
+        "December record is 3-8"
       ],
       "sources": [
         {
@@ -41,7 +40,7 @@
         "Eric Miller re-signed for 2027",
         "Three players selected in SuperDraft",
         "James Pantemis signed to multi-year contract",
-        "Timbers2 lost 1-0 in Western Conference Semifinals"
+        "Timbers2 lost 1-0 to Ventura County"
       ],
       "sources": [
         {
@@ -64,12 +63,12 @@
     },
     "f1": {
       "mood": "Reflective and celebratory",
-      "pulse": "Fans are reflecting on a dramatic 2026 season through statistics and awards. The mood is lighthearted following alternative award ceremonies.",
+      "pulse": "Fans are reviewing an action-packed 2026 season with many big talking points. There is excitement regarding driver achievements and team improvements.",
       "storylines": [
-        "Kimi Antonelli achieved championship triumph.",
-        "Racing Bulls finished P5 in Teams' Championship.",
-        "Alpine improved to sixth place.",
-        "Audi narrowly missed P7 in debut season."
+        "McLaren missed third in Teams' Championship",
+        "Racing Bulls finished P5 in championship",
+        "Alpine rose to sixth place",
+        "Kimi Antonelli achieved championship triumph"
       ],
       "sources": [
         {
@@ -123,11 +122,11 @@
     },
     "niners": {
       "mood": "frustrated and concerned",
-      "pulse": "Fans are discouraged after a sixth straight loss to the Chiefs. Injuries to key starters have impacted offensive performance.",
+      "pulse": "Fans are discouraged after a sixth straight loss to the Chiefs. Missing key starters has impacted offensive performance.",
       "storylines": [
         "Lost 20-9 to Kansas City",
         "Sixth consecutive loss to Chiefs",
-        "Missing Mike Evans, Deebo Samuel, Dominick Puni, Demommodore Lenoir",
+        "Missing Mike Evans, Deebo Samuel, Dominick Puni",
         "One game ahead of Chicago for 1 seed"
       ],
       "sources": [

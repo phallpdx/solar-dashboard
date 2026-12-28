@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-28",
-  "updated_at": "2026-12-28T08:29:27Z",
+  "updated_at": "2026-12-28T10:26:49Z",
   "analysis": {
     "headline": "Stocks falter on chip worries and geopolitical tensions regarding Taiwan.",
     "summary": "Major indices face pressure from US chip export curbs and Trump's comments on Taiwan. Bitcoin gains while Asian stocks set for a cautious start. Oil prices rise as the year winds down.",
@@ -23,7 +23,7 @@
   },
   "helium": {
     "headline": "North American Helium's Stewart Valley facility is onstream.",
-    "summary": "The Stewart Valley purification plant produces approximately 73 million cubic feet of helium annually. The company raised over $5.5 million through its SWFF. A potential $100 million helium liquefier is planned for Swift Current. Global supply concerns grow due to delays in Qatar expansion.",
+    "summary": "The Stewart Valley purification plant produces approximately 73 million cubic feet of helium annually. The company raised over $5.5 million through its SWFF. A $100 million helium liquefier is planned for Swift Current. Global supply concerns grow due to Qatar expansion delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -78,7 +78,7 @@
   },
   "realestate": {
     "headline": "Portland's housing market is balanced with steady prices and slowing sales.",
-    "summary": "Median sale price was $545,000 in October 2026, up 0.9% year-over-year. Closed sales fell 21.5%. Inventory rose to 4.3 months of supply.",
+    "summary": "Median sale price was $545,000 in October 2026, up 0.9% year-over-year. Closed sales fell 21.5% compared to October 2025. Inventory rose to 4.3 months from 3.1 months.",
     "sources": [
       {
         "name": "Web search: Portland housing data",
@@ -92,6 +92,12 @@
     "by": "local model",
     "items": [
       {
+        "title": "Today's Mortgage Refinance Rates: December 28, 2026 - Conventional Mortgage Rates Rise, Jumbo Rates Fall",
+        "date": "2026-12-28",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGxkWTRxT0d0dHZ2X01VRTVJbVA4X2VPZkxpOGk4Y1N1cER5TzFVcXNRU25MTDlQYTVpM0RfQXFQQW4tNV90Y1JrU0I1VWVlWHRicnJyYlF5aE5FWWdvcWpqZy1IN3ZaUGJqOFk4XzhvekJTVTRrRFZxN0Q2Ylhib1hGUXRfVEdsN29fODBR?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-28",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
@@ -104,21 +110,15 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Would a Cuba invasion impact mortgage rates?",
+        "date": "2026-12-27",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11T3pMd3dvRVZIdFpsa2VOZUhUR1ZnSm5RdEtPZUdHNDFTdC0wYndEOXJJX3FCaDN0ZDVCYVAwSGZnY1RrTFVuQWxmWG5VN0lHaDZ5UlZjU1BWdDJoVE1RWEs2MTByNFZ6T0NUaDNncWJyUVNC?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Average US 30-year mortgage rate inches up to 7.21%",
         "date": "2026-12-27",
         "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNd0IwQ0ZlYjRLdldlbmo4dVd6eUp5ems1LVB3RnZnZUJfRF80dVVxaHlQRU1PMVphMG9QYUE1eVBTOVo5RkRJaHpFLXRpUjI2dnZFTGtiSFJ0VDJTczJEYl81aW9WbTlSSFZyMEk1dnotSTJQUzRHTkl6M0p4LTh0aTlGMnhwcXFqcTlaZ3ZkWkpkU3ZkY0QzdzVlQUlydHM0cnBqby1nS1BPT25nV3hodHRBS0xNaDBJRVBzaDVtT0x2ejR0NlQzVF8xLWtSYmgydUwwSlgyWC1lS0VuV2ZjakRjenJkckdhLWJ2RjBTbUVFUmlGaEc0OHpqSVYzdklRMmc?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s Mortgage Rates, December 27: Steady Rates Provide Relief to Buyers",
-        "date": "2026-12-27",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWE5oYmRta3dGZ2d0U3hUa1dfNWc2cTVQSGctQmxlWjlqZ3hOSTljX0ZxWkxUZnRDUVZaRkRNVVI2VGZnUjdCUzlmODhpa0wxSG9QSVc2U25KeXN2UHJoT1Z6YzFpQ1dkdXdaMS1YVnotMmlaZWpVcGswb1hjYUZlcjkzT28zOVFrbU1HYg?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Rates Today, December 27, 2026: Fixed Refinance Rates Split as the 15-Year Eases",
-        "date": "2026-12-27",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWWlPQ0cxcEozeGFNd0xVaWhRZzNRUWk3SW4tbkdGLXg2VHdNbUhLbVR3eGZGUzBYMDRwX0FRXzN5N2V1YldPWmpIUG5fWmZ0Q1dBRzJ3ajZlQ3Fya2k1UWlQOTg0VExzcF93QWxkdENQa1k2QzBpbkNYMHZsZzJWVGJKcFFQZXdEbFBmdEh6QQ?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
@@ -126,7 +126,7 @@
       {
         "label": "Median sale price (Portland metro, October)",
         "value": "$545,000",
-        "change": "+0.9% vs a year earlier",
+        "change": "+0.9% vs a year ago",
         "source": "caplanhomes.com",
         "url": "https://caplanhomes.com/blog/portland-metro-housing-market-report-december-2026"
       },
@@ -147,16 +147,9 @@
       {
         "label": "Closed sales (Portland metro, October)",
         "value": "1,622",
-        "change": "-21.5% from October 2025",
+        "change": "-21.5% vs a year ago",
         "source": "caplanhomes.com",
         "url": "https://caplanhomes.com/blog/portland-metro-housing-market-report-december-2026"
-      },
-      {
-        "label": "Total market time (Portland metro, October)",
-        "value": "67 days",
-        "change": "Down from 69 days",
-        "source": "hillshirerealtygroup.com",
-        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
       }
     ]
   }

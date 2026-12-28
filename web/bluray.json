@@ -23,6 +23,13 @@
       "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
     },
     {
+      "title": "Best Buy Year-End Sale on 4K UHD movies",
+      "store": "Best Buy",
+      "detail": "Best Buy's 4K movie pages tag discs as Year-End Deals, with the sale ending Dec. 31 (limited quantities, no rainchecks). Standouts: Dune: Part Two 4K $14.99, Dune 4K + Blu-ray $14.99, Blade 4K + Blu-ray $14.99 and Whiplash 4K $15.00.",
+      "ends": "2026-12-31",
+      "url": "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat1680807291743&id=pcat17071&qp=currentoffers_facet%3DCurrent+Deals%7EOn+Sale&st=pcmcat1680807291743_categoryid%24pcmcat345600050039"
+    },
+    {
       "title": "Severin Films sale: 50% off, 4K UHD included",
       "store": "Barnes & Noble",
       "detail": "Dealnews and Barnes & Noble's sale page list 50% off 400+ Severin titles on Blu-ray and 4K UHD, including 4K discs such as Threads, Opera and The Ugly Stepsister. B&N's page gave an end date of 1/3/27 when last read; per-disc sale prices weren't shown in what I could read.",
@@ -56,6 +63,13 @@
       "detail": "$30.49, about $4 under the $34.27 list, per Dealnews; listing runs to Jan. 7.",
       "ends": "2027-01-07",
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
+    },
+    {
+      "title": "ParaNorman (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$16.99 per Dealnews; expires Jan. 7.",
+      "ends": "2027-01-07",
+      "url": "https://www.dealnews.com/s313/Amazon/22477253.html"
     },
     {
       "title": "The Sting (4K UHD)",
@@ -170,20 +184,6 @@
       "url": "https://slickdeals.net/f/20581416-close-encounters-of-the-third-kind-40th-anniversary-edition-4k-uhd-blu-ray-15-85"
     },
     {
-      "title": "National Treasure 2-Movie Collection",
-      "store": "",
-      "detail": "$7.99 (Digital 4K UHD)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20578521-national-treasure-2-movie-collection-4k-uhd-digital-8-fandango-vudu"
-    },
-    {
-      "title": "Paramount Unwrap A Bundle Mix/Match",
-      "store": "",
-      "detail": "Chinatown UHD included in bundle",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20577630-fanflix-10-paramount-digital-movies-for-10-8"
-    },
-    {
       "title": "Who Framed Roger Rabbit",
       "store": "Amazon",
       "detail": "$19.20 (4K Ultra HD + Blu-Ray + Digital)",
@@ -198,39 +198,11 @@
       "url": "https://slickdeals.net/f/20592354-underworld-4k-blu-ray-13-24-amazon-com"
     },
     {
-      "title": "Certain UHD BDs Sale",
-      "store": "Best Buy",
-      "detail": "$14.99 sale on certain UHD BDs",
-      "ends": null,
-      "url": "https://forum.dvdtalk.com/blu-ray-bargains/633425-4k-ultra-hd-blu-ray-discounts-deals-15-printthread.html"
-    },
-    {
-      "title": "Beetlejuice (Walmart Exclusive) (Steelbook)",
+      "title": "Akira (4K UHD 2-disc set)",
       "store": "Amazon",
-      "detail": "$33.40; includes 4K Ultra HD + Blu-ray + Digital",
+      "detail": "$10.99, 63% off, in Blu-ray.com's weekly bargain list for Dec. 21 to 27 (Blu-ray.com tracks Amazon prices).",
       "ends": null,
-      "url": "https://4kfind.com/deals"
-    },
-    {
-      "title": "Dragon: The Bruce Lee Story",
-      "store": "Amazon",
-      "detail": "$18.33; includes 4K Ultra HD + Blu-ray",
-      "ends": null,
-      "url": "https://4kfind.com/deals"
-    },
-    {
-      "title": "Dr. Jekyll and the Werewolf (4K UHD)",
-      "store": "Orbit",
-      "detail": "$15.99",
-      "ends": null,
-      "url": "https://4kfind.com/deals"
-    },
-    {
-      "title": "Gretel & Hansel",
-      "store": "Amazon",
-      "detail": "$16.49; includes 4K Ultra HD + Blu-ray",
-      "ends": null,
-      "url": "https://4kfind.com/deals"
+      "url": "https://www.blu-ray.com/news/?id=39481"
     }
   ],
   "upcoming": [

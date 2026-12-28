@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -43,14 +43,6 @@
       "url": "https://thegrotto.org/christmas-festival-of-lights"
     },
     {
-      "title": "Holiday Express steam train",
-      "date": "2026-11-27",
-      "ends": "2026-12-27",
-      "where": "Oregon Rail Heritage Center (next to OMSI), Portland",
-      "detail": "45-minute round trips behind the 1912 Polson #2 steam locomotive with Santa aboard. Remaining dates listed by Travel Portland: Dec. 26 and 27. The rail foundation's page lists adults $34 and kids 3 to 13 $25, with under-3s free on a lap, but said the 2026 schedule was still coming, so confirm before",
-      "url": "https://www.travelportland.com/event/68e59add9e59c06d9820eb57/"
-    },
-    {
       "title": "Christmas on Franklin Street",
       "date": "2026-11-28",
       "ends": "2026-12-30",
@@ -91,84 +83,36 @@
       "url": "https://pdxparent.com/event-single/pop-outside-to-portland-parks/2026-12-19/"
     },
     {
-      "title": "Elephants Delicatessen Holiday Pop-Up Market",
-      "date": "2026-12-27",
+      "title": "Monday Mingle",
+      "date": "2026-12-28",
       "ends": null,
       "where": "Portland",
-      "detail": "A holiday market featuring ornaments, gifts, and seasonal foods. Free.",
-      "url": "https://pdxparent.com/event-single/elephants-delicatessen-holiday-pop-up-market/2026-12-26/"
+      "detail": "Community gathering with coffee and play equipment for littles. Free.",
+      "url": "https://pdxparent.com/series/monday-mingle/"
     },
     {
-      "title": "Cinnamon Bear Breakfast Cruise",
-      "date": "2026-12-27",
+      "title": "Southeast Indoor Playground",
+      "date": "2026-12-28",
       "ends": null,
       "where": "Portland",
-      "detail": "A magical breakfast cruise with storytelling, music and magic for kids. $72.",
-      "url": "https://pdxparent.com/event-single/cinnamon-bear-breakfast-cruise/2026-12-27/"
+      "detail": "Indoor play space for toddlers with community connection. $5.",
+      "url": "https://pdxparent.com/series/southeast-indoor-playground/"
     },
     {
-      "title": "Centennial Farmers Market",
-      "date": "2026-12-27",
+      "title": "MusikLab",
+      "date": "2026-12-28",
+      "ends": null,
+      "where": "Gresham",
+      "detail": "Unstructured music exploration with various instruments. $7.",
+      "url": "https://pdxparent.com/series/musiklab-8/"
+    },
+    {
+      "title": "Tree Time! Preschool Walks",
+      "date": "2026-12-28",
       "ends": null,
       "where": "Portland",
-      "detail": "Support local farmers at the Chop Chop Food Pod market. Price not listed.",
-      "url": "https://pdxparent.com/event-single/centennial-farmers-market/2026-12-27/"
-    },
-    {
-      "title": "Mr. Ben at Wonderwood Springs",
-      "date": "2026-12-27",
-      "ends": null,
-      "where": "Portland",
-      "detail": "An interactive singalong designed for babies, toddlers, and preschoolers. Free.",
-      "url": "https://pdxparent.com/event-single/music-singalongs-with-mr-ben-at-mike-bennetts-wonderwood-springs/2026-12-27/"
-    },
-    {
-      "title": "Little Lab Coats — Science for Preschoolers",
-      "date": "2026-12-27",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Science lessons for little ones including free museum admission. $12.",
-      "url": "https://pdxparent.com/event-single/little-lab-coats-science-for-preschoolers/2026-12-27/"
-    },
-    {
-      "title": "Visit Leach Botanical Garden",
-      "date": "2026-12-27",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Explore gardens featuring an aerial tree walk and gathering meadow. Free – $8.",
-      "url": "https://pdxparent.com/event-single/visit-leach-botanical-garden/2026-12-27/"
-    },
-    {
-      "title": "Winter Village at Orenco Station",
-      "date": "2026-12-27",
-      "ends": null,
-      "where": "Hillsboro",
-      "detail": "Outdoor ice-skating rink and seasonal activities. Not specified.",
-      "url": "https://pdxparent.com/event-single/winter-village-orenco-station/2026-12-27/"
-    },
-    {
-      "title": "Mike Bennett’s Dead Media Holiday Special",
-      "date": "2026-12-27",
-      "ends": null,
-      "where": "Portland",
-      "detail": "VHS-themed holiday event with lights and photo ops. Free.",
-      "url": "https://pdxparent.com/series/mike-bennetts-holiday-pop-up/"
-    },
-    {
-      "title": "Climb Aboard a Holiday Ship or Train",
-      "date": "2026-12-27",
-      "ends": null,
-      "where": "Portland area",
-      "detail": "Holiday train and ship experiences often featuring Santa Claus. Varies by host.",
-      "url": "https://pdxparent.com/series/board-a-holiday-ship-or-train/"
-    },
-    {
-      "title": "Finding Zen: A FREE Portland Family Scavenger Hunt!",
-      "date": "2026-12-27",
-      "ends": null,
-      "where": "Portland Metro Area",
-      "detail": "A screen-free family scavenger hunt to find a penguin mascot. Free.",
-      "url": "https://pdxparent.com/series/finding-zen-a-free-portland-family-scavenger-hunt/"
+      "detail": "Guided nature walks and stories at the arboretum. $5 – $8.",
+      "url": "https://pdxparent.com/series/tree-time-preschool-walks/"
     },
     {
       "title": "Noon Year's Eve Party at Multnomah County libraries",

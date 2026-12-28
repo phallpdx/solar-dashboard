@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -96,6 +96,14 @@
       "town": "Seaside",
       "summary": "Floating lanterns on the Necanicum River at 6:00 pm. Free.",
       "url": "https://www.seasideor.com/event/seaside-luminaria/"
+    },
+    {
+      "name": "Museum Screening",
+      "date": "2027-01-06",
+      "end": null,
+      "town": "Astoria",
+      "summary": "Museum of the Moving Image screens 'The Odyssey'.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHdaQ0piTFZ0X3lKSkt4bUFrcHN6WFV4N2M0dHhYOHB1VHRYaGhwQVM0d1FQNWxROTNOWjF4bFlRM2pXRDJ0YWJRdWN1eWY0MzlxV1cyalhzWGktS3V6NkNVUFZHVWJCSXBhazVQXzdsMVlhNDlaWmI2MmUwenZWZWRJR1ZUbFQ3ZnN2b1M0WUdCVWtwQ2JDdExjNF92MGFZd180eVdB?oc=5"
     },
     {
       "name": "Emerald Cat Club Cat Show",

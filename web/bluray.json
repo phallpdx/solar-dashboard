@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "deals": [
-    {
-      "title": "Underworld",
-      "store": "Amazon",
-      "detail": "$13.25 (4K Ultra HD + Blu-ray)",
-      "ends": "2026-12-27",
-      "url": "https://slickdeals.net/f/20592354-underworld-4k-blu-ray-13-24-amazon-com"
-    },
     {
       "title": "Imaginary (4K UHD)",
       "store": "Amazon",
@@ -163,32 +156,74 @@
       "url": "https://www.dealnews.com/s313/Amazon/22540199.html"
     },
     {
+      "title": "Uncle Buck",
+      "store": "Amazon",
+      "detail": "$17.65, 4K Ultra HD + Blu-ray",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20594424-uncle-buck-4k-uhd-blu-ray-17-65-amazon-com"
+    },
+    {
       "title": "Close Encounters of the Third Kind 40th Anniversary Edition",
       "store": "Amazon",
-      "detail": "$15.85 for 4K UHD + Blu-ray",
+      "detail": "$15.85, 4K UHD + Blu-ray",
       "ends": null,
       "url": "https://slickdeals.net/f/20581416-close-encounters-of-the-third-kind-40th-anniversary-edition-4k-uhd-blu-ray-15-85"
     },
     {
-      "title": "Who Framed Roger Rabbit (4K Ultra HD + Blu-Ray + Digital)",
+      "title": "National Treasure 2-Movie Collection",
+      "store": "",
+      "detail": "$7.99, Digital 4K UHD bundle",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20578521-national-treasure-2-movie-collection-4k-uhd-digital-8-fandango-vudu"
+    },
+    {
+      "title": "Who Framed Roger Rabbit",
       "store": "Amazon",
-      "detail": "$19.20 for 4K UHD, Blu-Ray and Digital",
+      "detail": "$19.20, 4K Ultra HD + Blu-Ray + Digital",
       "ends": null,
       "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com"
     },
     {
-      "title": "Trading Places 40th Anniversary (4K UHD + Blu-ray + Digital)",
+      "title": "Underworld",
       "store": "Amazon",
-      "detail": "$12.19 per a Dec. 18 Slickdeals post; Walmart had the same price.",
+      "detail": "$13.25 (4K Ultra HD + Blu-ray)",
       "ends": null,
-      "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
+      "url": "https://slickdeals.net/f/20592354-underworld-4k-blu-ray-13-24-amazon-com"
     },
     {
-      "title": "Cinderella (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$19.19 per a Dec. 23 Slickdeals post.",
+      "title": "Certain UHD BDs Sale",
+      "store": "Best Buy",
+      "detail": "$14.99 sale on certain UHD BDs",
       "ends": null,
-      "url": "https://slickdeals.net/f/20580219-cinderella-4k-uhd-blu-ray-digital-19-19-amazon-com"
+      "url": "https://forum.dvdtalk.com/blu-ray-bargains/633425-4k-ultra-hd-blu-ray-discounts-deals-15-printthread.html"
+    },
+    {
+      "title": "Beetlejuice (Walmart Exclusive) (Steelbook)",
+      "store": "Amazon",
+      "detail": "$33.40; includes 4K Ultra HD + Blu-ray + Digital",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Dragon: The Bruce Lee Story",
+      "store": "Amazon",
+      "detail": "$18.33; includes 4K Ultra HD + Blu-ray",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Dr. Jekyll and the Werewolf (4K UHD)",
+      "store": "Orbit",
+      "detail": "$15.99",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
+    },
+    {
+      "title": "Gretel & Hansel",
+      "store": "Amazon",
+      "detail": "$16.49; includes 4K Ultra HD + Blu-ray",
+      "ends": null,
+      "url": "https://4kfind.com/deals"
     }
   ],
   "upcoming": [

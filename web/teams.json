@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-27",
-  "updated_at": "2026-12-27T12:17:56Z",
+  "updated": "2026-12-28",
+  "updated_at": "2026-12-28T08:25:45Z",
   "teams": {
     "blazers": {
-      "mood": "directionless and frustrated",
-      "pulse": "Fans feel lost after three straight losses including a defeat to the Wizards. Recent poor play contributes to this sentiment.",
+      "mood": "disillusioned and directionless",
+      "pulse": "Fans are disillusioned after a December collapse following a strong November. The team's recent losing streak has left supporters feeling hopeless.",
       "storylines": [
-        "Lost 123-113 to Washington Wizards on 2026-12-26",
-        "Ja Morant returning from nasal fracture",
-        "Jayson Kent starting over Sidy Cissoko due to injuries"
+        "Lost to Wizards 123-113 on 2026-12-26",
+        "Three-game losing streak heading into Pistons game",
+        "December record is 3-8",
+        "Ja Morant and Donovan Clingan struggling to lead wins"
       ],
       "sources": [
         {
@@ -34,12 +35,13 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
+      "mood": "Optimistic and building",
+      "pulse": "Fans are focused on roster transitions and academy growth. The club is securing talent for 2027.",
       "storylines": [
-        "Eric Miller re-signed for 2027 season",
-        "Timbers select three players in SuperDraft",
-        "James Pantemis signed to multi-year contract"
+        "Eric Miller re-signed for 2027",
+        "Three players selected in SuperDraft",
+        "James Pantemis signed to multi-year contract",
+        "Timbers2 lost 1-0 in Western Conference Semifinals"
       ],
       "sources": [
         {
@@ -62,12 +64,12 @@
     },
     "f1": {
       "mood": "Reflective and celebratory",
-      "pulse": "Fans are reflecting on a dramatic 2026 season through awards and statistics. The mood is lighthearted as they celebrate driver achievements and funny moments.",
+      "pulse": "Fans are reflecting on a dramatic 2026 season through statistics and awards. The mood is lighthearted following alternative award ceremonies.",
       "storylines": [
-        "Kimi Antonelli achieved championship triumph",
-        "Racing Bulls finished P5 in Teams' Championship",
-        "Alpine improved to sixth place",
-        "Audi narrowly missed P7 in debut season"
+        "Kimi Antonelli achieved championship triumph.",
+        "Racing Bulls finished P5 in Teams' Championship.",
+        "Alpine improved to sixth place.",
+        "Audi narrowly missed P7 in debut season."
       ],
       "sources": [
         {
@@ -89,13 +91,12 @@
       ]
     },
     "ducks": {
-      "mood": "Looking ahead",
-      "pulse": "After an 8-4 season and no playoff spot, fans are focused on the Alamo Bowl and on 2027. The big lift is Dante Moore saying he'll return next year, though a concussion keeps him out of the bowl.",
+      "mood": "analytical",
+      "pulse": "Fans are reviewing offensive statistics following the regular season's conclusion. They are preparing for the matchup against Houston.",
       "storylines": [
-        "Next game: Alamo Bowl vs. No. 18 Houston, Tuesday Dec. 29, 6:00 PM PT on ESPN",
-        "Dylan Raiola starts at QB; Dan Lanning says Moore is out with a concussion",
-        "Dante Moore is returning to Oregon for 2027",
-        "No announced opt-outs: Jamari Johnson and Bear Alexander say they'll play"
+        "Regular season has concluded",
+        "Offensive statistical review underway",
+        "Next game is against Houston in San Antonio"
       ],
       "sources": [
         {
@@ -121,10 +122,13 @@
       ]
     },
     "niners": {
-      "mood": "Anxious but hopeful",
-      "pulse": "Fans are focused on securing the number one seed against Kansas City. Concerns exist due to four starters being ruled out.",
+      "mood": "frustrated and concerned",
+      "pulse": "Fans are discouraged after a sixth straight loss to the Chiefs. Injuries to key starters have impacted offensive performance.",
       "storylines": [
-        "Play for NFC No. 1 seed vs Chiefs"
+        "Lost 20-9 to Kansas City",
+        "Sixth consecutive loss to Chiefs",
+        "Missing Mike Evans, Deebo Samuel, Dominick Puni, Demommodore Lenoir",
+        "One game ahead of Chicago for 1 seed"
       ],
       "sources": [
         {

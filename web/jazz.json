@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "shows": [
+    {
+      "artist": "YEBBA",
+      "kind": "Touring",
+      "date": "2026-12-28",
+      "time": null,
+      "venue": "McMenamins Crystal Ballroom",
+      "price": null,
+      "what": "YEBBA concert tour date.",
+      "tickets": "https://songkick.com/metro-areas/12283-us-portland/genre/jazz?filters%5BmaxDate%5D=06%2F01%2F2026&filters%5BminDate%5D=05%2F01%2F2026",
+      "sources": [
+        {
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://songkick.com/metro-areas/12283-us-portland/genre/jazz?filters%5BmaxDate%5D=06%2F01%2F2026&filters%5BminDate%5D=05%2F01%2F2026"
+        }
+      ]
+    },
+    {
+      "artist": "Eliades Ochoa",
+      "kind": "Touring",
+      "date": "2026-12-28",
+      "time": null,
+      "venue": "Patricia Reser Center for the Arts",
+      "price": null,
+      "what": "Eliades Ochoa concert tour date.",
+      "tickets": "https://songkick.com/metro-areas/12283-us-portland/genre/jazz?filters%5BmaxDate%5D=06%2F01%2F2026&filters%5BminDate%5D=05%2F01%2F2026",
+      "sources": [
+        {
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://songkick.com/metro-areas/12283-us-portland/genre/jazz?filters%5BmaxDate%5D=06%2F01%2F2026&filters%5BminDate%5D=05%2F01%2F2026"
+        }
+      ]
+    },
     {
       "artist": "Kat Edmonson",
       "kind": "Vocal",
@@ -374,70 +406,98 @@
       ]
     },
     {
-      "artist": "2027 Biamp Portland Jazz Festival (tickets on sale)",
+      "artist": "Norman Sylvester",
       "kind": "Festival",
-      "date": "2027-03-05",
+      "date": "2027-03-04",
       "time": null,
       "venue": "Venues across Portland",
       "price": null,
-      "what": "Tickets are already on sale for 2027 festival shows from March 5 to 10, including Emmylou Harris at the Arlene Schnitzer Concert Hall on March 5 and a Wednesday night at Alberta Rose Theatre on March 10; PDX Jazz's own full schedule was not reachable for this update.",
-      "tickets": "https://www.axs.com/events/1662525/2027-biamp-portland-jazz-festival-emmylou-harris-tickets",
+      "what": "Blues legend performing at PDX Jazz Festival.",
+      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
       "sources": [
         {
-          "name": "AXS: 2027 Biamp Portland Jazz Festival, Emmylou Harris",
-          "url": "https://www.axs.com/events/1662525/2027-biamp-portland-jazz-festival-emmylou-harris-tickets"
-        },
-        {
-          "name": "AXS: 2027 Biamp Portland Jazz Festival, Wednesday (Alberta Rose)",
-          "url": "https://www.axs.com/events/1668454/2027-biamp-portland-jazz-festival-wednesday-tickets"
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://www.pdxjazz.org/pressroom?format=rss"
         }
       ]
     },
     {
-      "artist": "Lila Downs",
-      "kind": "Latin",
-      "date": "2027-03-06",
-      "time": null,
-      "venue": "Roseland Theater",
-      "price": null,
-      "what": "Billed as part of the 2027 Biamp Portland Jazz Festival; reported by a ticket aggregator, not yet confirmed on a venue or PDX Jazz page.",
-      "tickets": "https://nightout.com/events/v/2027-biamp-portland-jazz-festival-lila-downs-roseland-theater-portland-2027-03-06/tickets",
-      "sources": [
-        {
-          "name": "Nightout: 2027 Biamp Portland Jazz Festival, Lila Downs",
-          "url": "https://nightout.com/events/v/2027-biamp-portland-jazz-festival-lila-downs-roseland-theater-portland-2027-03-06/tickets"
-        }
-      ]
-    },
-    {
-      "artist": "Stumptown Sirens Jazz Orchestra",
-      "kind": "Big band",
-      "date": "2027-03-08",
-      "time": "8:00 pm",
-      "venue": "McMenamins Mission Theater",
-      "price": "$46.45 ($40.79 PDX Jazz members)",
-      "what": "A Biamp Portland Jazz Festival show presented by PDX Jazz, listed on Etix as all ages.",
-      "tickets": "https://www.etix.com/ticket/p/79530367/biamp-portland-jazz-festival-presented-by-pdx-jazz-stumptown-sirens-jazz-orchestra-portland-mcmenamins-mission-theater",
-      "sources": [
-        {
-          "name": "Etix: Stumptown Sirens Jazz Orchestra",
-          "url": "https://www.etix.com/ticket/p/79530367/biamp-portland-jazz-festival-presented-by-pdx-jazz-stumptown-sirens-jazz-orchestra-portland-mcmenamins-mission-theater"
-        }
-      ]
-    },
-    {
-      "artist": "Preservation Hall Jazz Band",
+      "artist": "Kerry Politzer",
       "kind": "Festival",
-      "date": "2027-03-09",
-      "time": "8:00 pm",
-      "venue": "Revolution Hall",
+      "date": "2027-03-04",
+      "time": null,
+      "venue": "Venues across Portland",
       "price": null,
-      "what": "Listed as a 2027 Biamp Portland Jazz Festival show; reported by a resale ticket site, not yet confirmed on the venue's page.",
-      "tickets": "https://seatgeek.com/preservation-hall-jazz-band-tickets/portland-oregon-revolution-hall-portland-2027-03-09-8-pm/music-festival/18819852",
+      "what": "Pianist and composer performing at festival.",
+      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
       "sources": [
         {
-          "name": "SeatGeek: Preservation Hall Jazz Band, Revolution Hall",
-          "url": "https://seatgeek.com/preservation-hall-jazz-band-tickets/portland-oregon-revolution-hall-portland-2027-03-09-8-pm/music-festival/18819852"
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://www.pdxjazz.org/pressroom?format=rss"
+        }
+      ]
+    },
+    {
+      "artist": "Cowboy Jazz",
+      "kind": "Festival",
+      "date": "2027-03-04",
+      "time": null,
+      "venue": "Venues across Portland",
+      "price": null,
+      "what": "Folk and country inspired quartet.",
+      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
+      "sources": [
+        {
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://www.pdxjazz.org/pressroom?format=rss"
+        }
+      ]
+    },
+    {
+      "artist": "M.A.I.N.S.",
+      "kind": "Festival",
+      "date": "2027-03-04",
+      "time": null,
+      "venue": "Venues across Portland",
+      "price": null,
+      "what": "Improvising instrumental group.",
+      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
+      "sources": [
+        {
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://www.pdxjazz.org/pressroom?format=rss"
+        }
+      ]
+    },
+    {
+      "artist": "David Friesen and John Stowell",
+      "kind": "Festival",
+      "date": "2027-03-04",
+      "time": null,
+      "venue": "Venues across Portland",
+      "price": null,
+      "what": "Reunited duo of bassist and guitarist.",
+      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
+      "sources": [
+        {
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://www.pdxjazz.org/pressroom?format=rss"
+        }
+      ]
+    },
+    {
+      "artist": "Bobby Torres",
+      "kind": "Festival",
+      "date": "2027-03-04",
+      "time": null,
+      "venue": "Venues across Portland",
+      "price": null,
+      "what": "2027 Portland Jazz Master.",
+      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
+      "sources": [
+        {
+          "name": "Web search: touring jazz in Portland",
+          "url": "https://www.pdxjazz.org/pressroom?format=rss"
         }
       ]
     }

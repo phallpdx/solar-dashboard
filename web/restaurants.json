@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "restaurants": [
+    {
+      "name": "Acropolis Steakhouse",
+      "neighborhood": "Portland",
+      "cuisine": "Steakhouse",
+      "price": "",
+      "opened": "",
+      "summary": "Iconic steakhouse changing owners after 50 years.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzNVNzNJdUdIWnZiVEdnODI1cXJ3RWRxUjBFUm05MnFzVTVkYk1ycmM4cmQ0emtCcjRhdUJmTVZiVHB3OEJ4c2tQNlJWZ3JFZ0VRcHJ4TkRkWnI1NlFsdDZkbGQ2VDFQTUZRWHpwR0N6a1VRX3RKamF3ZGwycGNtTWV3VkVQUW80YW8yWEhiX3NydVg1aDBmVTFuc2c1NlNybm1fLWE3THAzb0E?oc=5"
+        }
+      ]
+    },
     {
       "name": "Pamana East",
       "neighborhood": "",
@@ -403,23 +420,6 @@
           "verdict": "",
           "date": "2026-12-11",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3NuT0d3RkV3amcwaE1Ea2hUTjlYWU5QN2UtUnhkV3BYX0ppSjNvR1JMa0FhTWktZFhNeU4xbnV6Z1ltaHlXZ0FKR1EyejZ0alltMWNGS1BYbzNtWEsxSWNNcDlpLUhmSTl5MkhaZlhPQlNaMDBLWTF0NmJhdXR3RjB0STQ3UF9XNjR4OTdsZnJqd1VSN0xjdWFVWHJsQlE?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Deli cart brick and mortar",
-      "neighborhood": "",
-      "cuisine": "",
-      "price": "",
-      "opened": "",
-      "summary": "Popular deli cart moving to a physical location.",
-      "reviews": [
-        {
-          "outlet": "OregonLive.com",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1lUSlhwNkpKWlREWmRSbFVibUxyUkJiOXNZckhLT1dqM3VjblE4U3dVb20xSWNzV0ZiOGtJcF96WkhhdEtyVHNLMC13cEQ3UUEzdGVPYm1heHUtN0FYb0NqN0h1UktaX1R3WkQtMFlVT3llSC0taUNYYmdHSHp5Y2JqWGVleV9seDJ5SjAtTDVDYTY5RWNDZUdNeG1TT1pBQnJNMWVXMU9Hc0U1aVVR?oc=5"
         }
       ]
     }

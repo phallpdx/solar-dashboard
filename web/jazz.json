@@ -2,38 +2,6 @@
   "updated": "2026-12-28",
   "shows": [
     {
-      "artist": "YEBBA",
-      "kind": "Touring",
-      "date": "2026-12-28",
-      "time": null,
-      "venue": "McMenamins Crystal Ballroom",
-      "price": null,
-      "what": "YEBBA concert tour date.",
-      "tickets": "https://songkick.com/metro-areas/12283-us-portland/genre/jazz?filters%5BmaxDate%5D=06%2F01%2F2026&filters%5BminDate%5D=05%2F01%2F2026",
-      "sources": [
-        {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://songkick.com/metro-areas/12283-us-portland/genre/jazz?filters%5BmaxDate%5D=06%2F01%2F2026&filters%5BminDate%5D=05%2F01%2F2026"
-        }
-      ]
-    },
-    {
-      "artist": "Eliades Ochoa",
-      "kind": "Touring",
-      "date": "2026-12-28",
-      "time": null,
-      "venue": "Patricia Reser Center for the Arts",
-      "price": null,
-      "what": "Eliades Ochoa concert tour date.",
-      "tickets": "https://songkick.com/metro-areas/12283-us-portland/genre/jazz?filters%5BmaxDate%5D=06%2F01%2F2026&filters%5BminDate%5D=05%2F01%2F2026",
-      "sources": [
-        {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://songkick.com/metro-areas/12283-us-portland/genre/jazz?filters%5BmaxDate%5D=06%2F01%2F2026&filters%5BminDate%5D=05%2F01%2F2026"
-        }
-      ]
-    },
-    {
       "artist": "Kat Edmonson",
       "kind": "Vocal",
       "date": "2026-12-29",
@@ -70,22 +38,6 @@
       ]
     },
     {
-      "artist": "JERRY JOSEPH & THE JACKMORMONS",
-      "kind": "Local",
-      "date": "2026-12-30",
-      "time": "8:00 pm",
-      "venue": "Jack London Revue and Soul'd Out Present",
-      "price": null,
-      "what": "A performance by Jerry Joseph & The Jackmormons.",
-      "tickets": "https://www.jacklondonrevue.com/tm-event/jerry-joseph/",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.jacklondonrevue.com/tm-event/jerry-joseph/"
-        }
-      ]
-    },
-    {
       "artist": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
       "kind": "Local",
       "date": "2026-12-31",
@@ -105,7 +57,7 @@
       "artist": "Greg Goebel Trio",
       "kind": "Local",
       "date": "2027-01-02",
-      "time": "06:30 pm",
+      "time": "6:30 pm",
       "venue": "The 1905",
       "price": "$25",
       "what": "Pianist Greg Goebel performs straight ahead jazz, funk and pop.",
@@ -249,7 +201,7 @@
       "artist": "Black Tie/White Noise: Low with The Christopher Brown Quartet",
       "kind": "Local",
       "date": "2027-01-30",
-      "time": "7:00 pm early show;",
+      "time": "7:00 pm early show",
       "venue": "Jack London Revue",
       "price": null,
       "what": "An early show performance.",
@@ -406,98 +358,78 @@
       ]
     },
     {
-      "artist": "Norman Sylvester",
+      "artist": "Portland artists at the festival: Norman Sylvester, Kerry Politzer, Cowboy Jazz, M.A.I.N.S., David Friesen and John Stowell; Bobby Torres named 2027 Portland Jazz Master",
       "kind": "Festival",
       "date": "2027-03-04",
       "time": null,
       "venue": "Venues across Portland",
       "price": null,
-      "what": "Blues legend performing at PDX Jazz Festival.",
-      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
+      "what": "PDX Jazz announced these local acts for the March 4-13 festival; individual dates and rooms are on the PDX Jazz lineup, so the date shown is the festival opening.",
+      "tickets": "https://www.pdxjazz.org/lineup",
       "sources": [
         {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://www.pdxjazz.org/pressroom?format=rss"
+          "name": "PDX Jazz Portland artists announcement",
+          "url": "https://www.pdxjazz.org/pressroom/pdx-jazz-announces-portland-artists-and-two-new-jazz-conversations-for-the-2027-biamp-portland-jazz-festival"
         }
       ]
     },
     {
-      "artist": "Kerry Politzer",
+      "artist": "Emmylou Harris, with the Daniel Lanois Trio",
       "kind": "Festival",
-      "date": "2027-03-04",
+      "date": "2027-03-05",
       "time": null,
-      "venue": "Venues across Portland",
+      "venue": "Arlene Schnitzer Concert Hall",
       "price": null,
-      "what": "Pianist and composer performing at festival.",
-      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
+      "what": "Headliner of the 2027 Biamp Portland Jazz Festival (March 4-13), per PDX Jazz; tickets are on sale now and PDX Jazz members get presales and discounts.",
+      "tickets": "https://www.pdxjazz.org/pressroom/pdx-jazz-portland-jazz-festival-announcement-2027",
       "sources": [
         {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://www.pdxjazz.org/pressroom?format=rss"
+          "name": "PDX Jazz festival announcement",
+          "url": "https://www.pdxjazz.org/pressroom/pdx-jazz-portland-jazz-festival-announcement-2027"
+        },
+        {
+          "name": "KMHD",
+          "url": "https://www.kmhd.org/article/2026/10/30/pdx-jazz-announces-first-wave-of-2027-biamp-portland-jazz-festival/"
         }
       ]
     },
     {
-      "artist": "Cowboy Jazz",
+      "artist": "Preservation Hall Jazz Band",
       "kind": "Festival",
-      "date": "2027-03-04",
-      "time": null,
-      "venue": "Venues across Portland",
+      "date": "2027-03-09",
+      "time": "8:00 pm",
+      "venue": "Revolution Hall",
       "price": null,
-      "what": "Folk and country inspired quartet.",
-      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
+      "what": "New Orleans' flagship traditional-jazz band, part of the 2027 Biamp Portland Jazz Festival lineup.",
+      "tickets": "https://www.portland-theater.com/shows/revolution-hall-portland/preservation-hall-jazz-band",
       "sources": [
         {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://www.pdxjazz.org/pressroom?format=rss"
+          "name": "PDX Jazz festival announcement",
+          "url": "https://www.pdxjazz.org/pressroom/pdx-jazz-portland-jazz-festival-announcement-2027"
+        },
+        {
+          "name": "Portland Theater listing",
+          "url": "https://www.portland-theater.com/shows/revolution-hall-portland/preservation-hall-jazz-band"
         }
       ]
     },
     {
-      "artist": "M.A.I.N.S.",
+      "artist": "Stanley Clarke + Hiromi with PUBLIQuartet: A Celebration of the Music of Chick Corea",
       "kind": "Festival",
-      "date": "2027-03-04",
+      "date": "2027-03-12",
       "time": null,
-      "venue": "Venues across Portland",
+      "venue": "Revolution Hall",
       "price": null,
-      "what": "Improvising instrumental group.",
-      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
+      "what": "Bass great Stanley Clarke and pianist Hiromi play a Chick Corea tribute with PUBLIQuartet; PDX Jazz has issued a low-ticket alert for this show.",
+      "tickets": "https://www.pdxjazz.org/pressroom/pdx-jazz-portland-jazz-festival-announcement-2027",
       "sources": [
         {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://www.pdxjazz.org/pressroom?format=rss"
-        }
-      ]
-    },
-    {
-      "artist": "David Friesen and John Stowell",
-      "kind": "Festival",
-      "date": "2027-03-04",
-      "time": null,
-      "venue": "Venues across Portland",
-      "price": null,
-      "what": "Reunited duo of bassist and guitarist.",
-      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
-      "sources": [
+          "name": "PDX Jazz festival announcement",
+          "url": "https://www.pdxjazz.org/pressroom/pdx-jazz-portland-jazz-festival-announcement-2027"
+        },
         {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://www.pdxjazz.org/pressroom?format=rss"
-        }
-      ]
-    },
-    {
-      "artist": "Bobby Torres",
-      "kind": "Festival",
-      "date": "2027-03-04",
-      "time": null,
-      "venue": "Venues across Portland",
-      "price": null,
-      "what": "2027 Portland Jazz Master.",
-      "tickets": "https://www.pdxjazz.org/pressroom?format=rss",
-      "sources": [
-        {
-          "name": "Web search: touring jazz in Portland",
-          "url": "https://www.pdxjazz.org/pressroom?format=rss"
+          "name": "KMHD",
+          "url": "https://www.kmhd.org/article/2026/10/30/pdx-jazz-announces-first-wave-of-2027-biamp-portland-jazz-festival/"
         }
       ]
     }

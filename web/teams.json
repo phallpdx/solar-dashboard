@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-29",
-  "updated_at": "2026-12-29T08:32:58Z",
+  "updated_at": "2026-12-29T10:19:49Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and disappointed",
-      "pulse": "Fans are reeling after a poor December performance. The team's recent losing streak has caused rankings to plummet.",
+      "pulse": "Fans are reeling after a poor December performance. The team's recent struggles have caused them to sink in power rankings.",
       "storylines": [
-        "Lillard and Clingan are questionable for Tuesday's game against Nets.",
-        "Team dropped from No. 5 to No. 16 in power rankings.",
+        "Lillard and Clingan are questionable for Tuesday's game against the Nets.",
+        "Blazers fell from No. 5 to No. 16 in NBA power rankings.",
         "Speculation regarding an Anthony Davis trade is increasing.",
-        "Blazers have gone 2-8 over their last ten games."
+        "The team has lost four consecutive games following a road trip."
       ],
       "sources": [
         {
@@ -35,8 +35,8 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing talent for 2027.",
+      "mood": "Optimistic and building",
+      "pulse": "Fans are focused on roster transitions and academy growth. The club is securing talent for 2027.",
       "storylines": [
         "Eric Miller re-signed for 2027",
         "Three players selected in SuperDraft",
@@ -64,12 +64,13 @@
     },
     "f1": {
       "mood": "Reflective and celebratory",
-      "pulse": "Fans are reviewing an action-packed 2026 season with many big talking points. There is excitement regarding driver achievements and team improvements.",
+      "pulse": "Fans are reviewing an action-packed 2026 season filled with record-breaking feats. There is excitement regarding driver achievements and team improvements.",
       "storylines": [
-        "Kimi Antonelli achieved championship triumph",
-        "Racing Bulls finished P5 in Teams' Championship",
-        "McLaren missed third place in Teams' Championship",
-        "Alpine improved to sixth place"
+        "Kimi Antonelli achieved championship triumph.",
+        "Racing Bulls finished P5 in Teams' Championship.",
+        "McLaren missed third place in Teams' Championship.",
+        "Alpine improved to sixth place.",
+        "Verstappen, Russell, and Norris engaged in side quests."
       ],
       "sources": [
         {
@@ -91,12 +92,12 @@
       ]
     },
     "ducks": {
-      "mood": "Anticipatory",
-      "pulse": "Fans are reviewing offensive statistics following the regular season conclusion. Focus is on the upcoming Houston matchup.",
+      "mood": "anticipatory",
+      "pulse": "Fans are reviewing regular season offensive statistics. They are preparing for a matchup against Houston in San Antonio.",
       "storylines": [
-        "Regular season has concluded",
-        "Offensive statistical review completed",
-        "Upcoming matchup against Houston in San Antonio"
+        "Regular season concluded",
+        "Upcoming game against Houston Cougars",
+        "Offensive statistical review completed"
       ],
       "sources": [
         {
@@ -122,13 +123,14 @@
       ]
     },
     "niners": {
-      "mood": "disheartened and frustrated",
-      "pulse": "Fans are disheartened after a 20-9 loss to the Chiefs without scoring touchdowns. Concerns exist regarding coaching decisions and excessive penalties.",
+      "mood": "disheartened and cautious",
+      "pulse": "Fans are reeling from a 20-9 loss to the Chiefs. Concerns grow over offensive droughts and defensive injuries.",
       "storylines": [
-        "Lost to Chiefs 20-9 with no touchdowns",
-        "Still No. 1 seed in NFC",
-        "Romello Height expected to miss time with MCL sprain",
-        "Keenan Allen criticized team penalties"
+        "Lost to Chiefs 20-9 in Week 16",
+        "Still No. 1 seed ahead of Bears",
+        "Romello Height out with MCL sprain",
+        "Mykel Williams in concussion protocol",
+        "Next game against Philadelphia Eagles"
       ],
       "sources": [
         {

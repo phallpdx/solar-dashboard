@@ -1,17 +1,13 @@
 {
   "updated": "2026-12-29",
-  "updated_at": "2026-12-29T08:35:12Z",
+  "updated_at": "2026-12-29T10:24:01Z",
   "analysis": {
     "headline": "Wall Street ends lower as Cuba attack dampens risk appetite.",
-    "summary": "Stocks fell due to US strikes against Cuba and AI chip export curbs. Treasuries and dollar slipped while equity futures fell. Oil rose following tensions. Gold increased despite a yearly decline. Bitcoin declined significantly this year.",
+    "summary": "Stocks fell following US strikes on Cuba and new AI chip export curbs. Treasury yields rose while Bitcoin declined significantly. Oil prices climbed due to risks to exports. Gold saw a modest gain during the session.",
     "sources": [
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
       },
       {
         "name": "Google News: stock market",
@@ -24,12 +20,16 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHBzdXBOQVZRZThVYmVqZFBxY3hpS1ZaU0ZXMkx2ZDdHNGtuRU53UVlCdnBHaTduVlpIcHZVWlFSN1NhRTIwN0swamZVNzBxbFhxb2Vmdi1LR1lUaG02NmFzLXNpekRZUHNVNUZ5aHRubEFGanY1REwtNnM2OU14S3JkRTdSQkhUUkFhZjRHUkkwaDladEFjRmtYRnAtb0xmZ2c?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-28",
     "drivers": [
-      "US strikes against Cuba",
+      "US strikes on Cuba",
       "AI chip export curbs"
     ],
     "watch": []
@@ -123,6 +123,18 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Mortgage Refinance Rates Today: December 29, 2026 – Rates Increase",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM19XeUxjWVhkT2x2WWhvNVRsVTIycW5vZGUyX190c3ZNQVlUY3hkQ1kzWVhRaDVkYmJHX0Z0dVRvUW84SjA4ejJMYmY1OWltRFIwbTRMQllnbEVQQVVWWkgxZVNHNjZ4ZUNES19sN0ZwZmpvVWVDVThmV3FaQUJDcDB3Wl81c0dma1RiUFlB?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Current refi mortgage rates report for Dec. 29, 2026",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dUJqVG9Ia1dUa2JsV2hBQUhXMFdqOW5Lcjg2Sks1ZXJxUEhIeXR5STV0a3RCbGtxNDE4WThnakU3YTdqblR0bGp4VURrUUpHbWR1RThpQTBidGFaOThEVW80TGlQMlkyTm1XS3hVekhDYktudWc?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2026-12-29",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
@@ -132,18 +144,6 @@
         "title": "Today’s home equity loan and HELOC rates, Dec. 29, 2026",
         "date": "2026-12-29",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNX3ZRNmJ3dVpId0Nmc2o4LXpOUEViT3RTUUVXamJ2SEV2ZHFwSmF2aF9TZGdoZVNKYXJyUG50a2pmMHVsbU93cmtHU2U0b1VTZlllcHBOby1DM2lxNnNYMVhTMEI0MDNi?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Mortgage Rates Forecast For 2027: Experts Predict Whether Interest Rates Will Drop",
-        "date": "2026-12-28",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today's Mortgage Rates: December 28, 2026",
-        "date": "2026-12-28",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdmpsVUwtTnZNcjlIbUQ5a0oyZDlUSV9IV1ZYQy0yOHViOEttMVlsTXlfUVEwcXBibVcycFRJZTY2WEhfM2Voby0xbVpIVUtMZ05j?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
@@ -156,7 +156,7 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1djZGQwWE5xZ2I4WGRlRDlxY3JBY1NhYkZOV2Npa1RpOWZNajREY0dPemd1eWhyTHJCSVU4X2pRR2RlSHRWN0ljYWk5aVBJVFdDcjRvLUJRRm1ZZV9kR0FkWXRpWmdlZXBDa3lneXpSMGNoUWJxRFpCbzQtT05lcUI4TWo5QnpRa19INFh2YWU0MWpuMW1BQllHTDAxUjVYOVQ3ck5sYVhHQnhrUDk0?oc=5"
       },
       {
-        "label": "Mortgage Rates Today (US, December)",
+        "label": "Mortgage Rate (US, December)",
         "value": "7.35%",
         "change": null,
         "source": "news.google.com",

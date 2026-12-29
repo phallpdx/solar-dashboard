@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-29",
-  "updated_at": "2026-12-29T10:24:01Z",
+  "updated_at": "2026-12-29T12:18:25Z",
   "analysis": {
     "headline": "Wall Street ends lower as Cuba attack dampens risk appetite.",
-    "summary": "Stocks fell following US strikes on Cuba and new AI chip export curbs. Treasury yields rose while Bitcoin declined significantly. Oil prices climbed due to risks to exports. Gold saw a modest gain during the session.",
+    "summary": "Stocks slipped due to tensions with Cuba and AI chip export curbs. Treasuries and the dollar moved amid geopolitical strikes. Gold fell as the US dollar strengthened. Bitcoin experienced significant losses.",
     "sources": [
       {
         "name": "Google News: stock market",
@@ -16,20 +16,12 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNVM2bzJ6azgwN3plck42MDBBV19ienBRdHJJblBjM29LdlpDdkFFWUxGbWRSSzgxdWdKWXVaUUVNVWItcGVMTkVUaXF3WVNMcTQyT2pwb2NLcU1EY3N0eEpLd090SzQ3NllFb1BiaG9LMjVWSFZUTVhCNGtBbjJDSnBBTjlFTlAzcm1NSTZjUDhTU0V3Q0JtVzRoQWZKcWdRTVNqbDBvN1FURUJTZS16MDJIbng3c3hpQjlfWHlkN0ZCc0pMaDJYOWNTd0FVUmFEdFZmZUYybFVRWTJYaUEtbFlnb3VpTEEzTEttSFR0ckxsd1BjZWc?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHBzdXBOQVZRZThVYmVqZFBxY3hpS1ZaU0ZXMkx2ZDdHNGtuRU53UVlCdnBHaTduVlpIcHZVWlFSN1NhRTIwN0swamZVNzBxbFhxb2Vmdi1LR1lUaG02NmFzLXNpekRZUHNVNUZ5aHRubEFGanY1REwtNnM2OU14S3JkRTdSQkhUUkFhZjRHUkkwaDladEFjRmtYRnAtb0xmZ2c?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-28",
     "drivers": [
-      "US strikes on Cuba",
+      "US attacks on Cuba",
       "AI chip export curbs"
     ],
     "watch": []
@@ -95,7 +87,7 @@
   },
   "realestate": {
     "headline": "Portland home prices could stall in 2027.",
-    "summary": "Home prices may slip as sales fall to their lowest level in over a decade. Average U.S. 30-year mortgage rates are between 7.21% and 7.35%.",
+    "summary": "Home prices may slip as sales fall to lowest levels in over a decade. Average U.S. 30-year mortgage rates reached 7.21% to 7.35%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -104,10 +96,6 @@
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1ZDQjgwSnppOE1LUzBtYWgxb2RYZEhPcEs3NWExeHRXQjFXblQ1UUtvYUt3Vl9UcUlwQ2x0UFdXMjltMDR1ZFdVNkpoWnp0Zzc5NjZpX3hqNDQ1UWJaemRXNzdTaVFTN0g2MkdtY0tmRGtFLUtLd185OFdkaXZPZ1RkN2hJVkh2Q21uSEo3MlAwcTdzQnE5UTdWTm1TeGhiNk9PNmtmUzJFLVp1R3FjWHk2OVNKODNzdEJtTS1TU0d5Zw?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDdXT0RQSnMxUjhtLUR2eUJFQU5iQ3pHOENvSUIyWjh6Ym1jUzJpd3VZblpfTU80Q1IyS0did04xSVJUUzV6WDZkbU1aWDFINWpGV2ZxTjVMTXZtLTNZcjNqdkFYWnF2aWJ5ZlRhVTlTdVhzb3FkNW5oaWpiU0NSV3BGOEZIblFneWphNFZGMWM?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
@@ -123,27 +111,27 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Mortgage Rates Today: December 29, 2026 – 15-Year And Jumbo Rates Increase",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14RGZBd215WGFJTU5ENkJXY0VKSnBVdnc2a1BhLWt0X0lDTEtoVWJReXJMUUhiTDB0QXJCSFRhYzRVTmJRVXZyTHczOHlnVENMbnQybFlNekctMHdnek1TaFdsWkRzdkE1OUZ3WEFveUpoa0U?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Mortgage Refinance Rates Today: December 29, 2026 – Rates Increase",
         "date": "2026-12-29",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM19XeUxjWVhkT2x2WWhvNVRsVTIycW5vZGUyX190c3ZNQVlUY3hkQ1kzWVhRaDVkYmJHX0Z0dVRvUW84SjA4ejJMYmY1OWltRFIwbTRMQllnbEVQQVVWWkgxZVNHNjZ4ZUNES19sN0ZwZmpvVWVDVThmV3FaQUJDcDB3Wl81c0dma1RiUFlB?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Current Rhode Island Mortgage And Refinance Rates",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01R1dpdERIbHM3TkZQaTFMRlV4cVhLTXBCajJoa2FCNnROMDBHNXprWWRvWkF5eXQ3V2M4TEViYVp6ZjhCTkFuNm1hc3pILUgtVEYwa3NBZjhZbVItaFhoYXBTY1lsUmFkck1jdWpkYkRwaTRVM25B?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Current refi mortgage rates report for Dec. 29, 2026",
         "date": "2026-12-29",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dUJqVG9Ia1dUa2JsV2hBQUhXMFdqOW5Lcjg2Sks1ZXJxUEhIeXR5STV0a3RCbGtxNDE4WThnakU3YTdqblR0bGp4VURrUUpHbWR1RThpQTBidGFaOThEVW80TGlQMlkyTm1XS3hVekhDYktudWc?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s home equity loan and HELOC rates, Dec. 29, 2026",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNX3ZRNmJ3dVpId0Nmc2o4LXpOUEViT3RTUUVXamJ2SEV2ZHFwSmF2aF9TZGdoZVNKYXJyUG50a2pmMHVsbU93cmtHU2U0b1VTZlllcHBOby1DM2lxNnNYMVhTMEI0MDNi?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
@@ -156,7 +144,14 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1djZGQwWE5xZ2I4WGRlRDlxY3JBY1NhYkZOV2Npa1RpOWZNajREY0dPemd1eWhyTHJCSVU4X2pRR2RlSHRWN0ljYWk5aVBJVFdDcjRvLUJRRm1ZZV9kR0FkWXRpWmdlZXBDa3lneXpSMGNoUWJxRFpCbzQtT05lcUI4TWo5QnpRa19INFh2YWU0MWpuMW1BQllHTDAxUjVYOVQ3ck5sYVhHQnhrUDk0?oc=5"
       },
       {
-        "label": "Mortgage Rate (US, December)",
+        "label": "Mortgage Rates Rise to 7.21% (US, December)",
+        "value": "7.21%",
+        "change": null,
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDdXT0RQSnMxUjhtLUR2eUJFQU5iQ3pHOENvSUIyWjh6Ym1jUzJpd3VZblpfTU80Q1IyS0did04xSVJUUzV6WDZkbU1aWDFINWpGV2ZxTjVMTXZtLTNZcjNqdkFYWnF2aWJ5ZlRhVTlTdVhzb3FkNW5oaWpiU0NSV3BGOEZIblFneWphNFZGMWM?oc=5"
+      },
+      {
+        "label": "30-Year Rates Rise to 7.35% (US, December)",
         "value": "7.35%",
         "change": null,
         "source": "news.google.com",

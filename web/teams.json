@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-29",
-  "updated_at": "2026-12-29T10:19:49Z",
+  "updated_at": "2026-12-29T12:15:54Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and disappointed",
       "pulse": "Fans are reeling after a poor December performance. The team's recent struggles have caused them to sink in power rankings.",
       "storylines": [
-        "Lillard and Clingan are questionable for Tuesday's game against the Nets.",
-        "Blazers fell from No. 5 to No. 16 in NBA power rankings.",
-        "Speculation regarding an Anthony Davis trade is increasing.",
-        "The team has lost four consecutive games following a road trip."
+        "Lillard and Clingan are questionable for the next game.",
+        "Blazers fell from No. 5 to No. 16 in power rankings.",
+        "Speculation links Anthony Davis to Portland via Washington.",
+        "Team seeks revenge against the Brooklyn Nets."
       ],
       "sources": [
         {
@@ -35,13 +35,12 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic and building",
-      "pulse": "Fans are focused on roster transitions and academy growth. The club is securing talent for 2027.",
+      "mood": "Building and developing",
+      "pulse": "Fans are focused on roster stability and youth development. The club is securing veterans and integrating academy talent.",
       "storylines": [
-        "Eric Miller re-signed for 2027",
-        "Three players selected in SuperDraft",
-        "James Pantemis signed to multi-year contract",
-        "Timbers2 lost in playoffs"
+        "Eric Miller re-signed for 2027 season",
+        "Timbers select three players in 2027 MLS SuperDraft",
+        "James Pantemis signed to multi-year contract"
       ],
       "sources": [
         {
@@ -64,13 +63,12 @@
     },
     "f1": {
       "mood": "Reflective and celebratory",
-      "pulse": "Fans are reviewing an action-packed 2026 season filled with record-breaking feats. There is excitement regarding driver achievements and team improvements.",
+      "pulse": "Fans are reviewing an unforgettable season of record-breaking feats. There is excitement regarding driver performances and team shifts.",
       "storylines": [
-        "Kimi Antonelli achieved championship triumph.",
+        "Red Bull ended 2026 as the form team.",
         "Racing Bulls finished P5 in Teams' Championship.",
-        "McLaren missed third place in Teams' Championship.",
         "Alpine improved to sixth place.",
-        "Verstappen, Russell, and Norris engaged in side quests."
+        "Kimi Antonelli achieved a championship triumph."
       ],
       "sources": [
         {
@@ -95,9 +93,8 @@
       "mood": "anticipatory",
       "pulse": "Fans are reviewing regular season offensive statistics. They are preparing for a matchup against Houston in San Antonio.",
       "storylines": [
-        "Regular season concluded",
-        "Upcoming game against Houston Cougars",
-        "Offensive statistical review completed"
+        "Regular season has concluded",
+        "Upcoming game against Houston Cougars"
       ],
       "sources": [
         {
@@ -124,13 +121,12 @@
     },
     "niners": {
       "mood": "disheartened and cautious",
-      "pulse": "Fans are reeling from a 20-9 loss to the Chiefs. Concerns grow over offensive droughts and defensive injuries.",
+      "pulse": "Fans are disheartened after a 20-9 loss to the Chiefs. Concerns grow over offensive droughts and defensive injuries.",
       "storylines": [
-        "Lost to Chiefs 20-9 in Week 16",
-        "Still No. 1 seed ahead of Bears",
+        "Lost to Chiefs 20-9",
+        "Still No. 1 in NFC",
         "Romello Height out with MCL sprain",
-        "Mykel Williams in concussion protocol",
-        "Next game against Philadelphia Eagles"
+        "Mykel Williams in concussion protocol"
       ],
       "sources": [
         {

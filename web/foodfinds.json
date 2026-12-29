@@ -2,6 +2,29 @@
   "updated": "2026-12-29",
   "items": [
     {
+      "name": "Peanut Butter Cookie Dough and Dark Chocolate Mint Chip ice creams",
+      "maker": "Tillamook County Creamery Association (Tillamook)",
+      "kind": "New product",
+      "what": "Two new Tillamook flavors land in stores on January 1, 2027 in 1.5-quart Family Size tubs: a limited-time peanut butter ice cream with cookie dough chunks, and Dark Chocolate Mint Chip, a dark chocolate base with fudge ribbons and white mint chips that joins the permanent Chocolate Collection.",
+      "where_to_buy": [
+        {
+          "store": "Major grocery retailers nationwide (from Jan. 1, 2027)",
+          "url": null
+        }
+      ],
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "Allrecipes via AOL: Tillamook is releasing 2 new ice cream flavors, and we tried them early",
+          "url": "https://www.aol.com/articles/tillamook-releasing-2-ice-cream-100000000.html"
+        },
+        {
+          "name": "Sporked: Tillamook's new ice cream flavors feel like instant classics",
+          "url": "https://sporked.com/article/tillamook-ice-cream-new-flavors/"
+        }
+      ]
+    },
+    {
       "name": "Imperial Darkness, 15th anniversary release",
       "maker": "Ground Breaker Brewing (Southeast Portland)",
       "kind": "Seasonal",
@@ -67,29 +90,6 @@
         {
           "name": "The Whisky Shop: Freeland Coffee Liqueur",
           "url": "https://www.whiskyshopusa.com/freeland-coffee-liqueur/"
-        }
-      ]
-    },
-    {
-      "name": "Peanut Butter Cookie Dough and Dark Chocolate Mint Chip ice creams",
-      "maker": "Tillamook County Creamery Association (Tillamook)",
-      "kind": "New product",
-      "what": "Two new Tillamook flavors land in stores on January 1, 2027 in 1.5-quart Family Size tubs: a limited-time peanut butter ice cream with cookie dough chunks, and Dark Chocolate Mint Chip, a dark chocolate base with fudge ribbons and white mint chips that joins the permanent Chocolate Collection.",
-      "where_to_buy": [
-        {
-          "store": "Major grocery retailers nationwide (from Jan. 1, 2027)",
-          "url": null
-        }
-      ],
-      "date": "2027-01-01",
-      "sources": [
-        {
-          "name": "Allrecipes via AOL: Tillamook is releasing 2 new ice cream flavors, and we tried them early",
-          "url": "https://www.aol.com/articles/tillamook-releasing-2-ice-cream-100000000.html"
-        },
-        {
-          "name": "Sporked: Tillamook's new ice cream flavors feel like instant classics",
-          "url": "https://sporked.com/article/tillamook-ice-cream-new-flavors/"
         }
       ]
     },
@@ -340,56 +340,6 @@
         {
           "name": "KOIN: 'Whiskey and weirdness': The Unipiper unveils limited edition whiskey",
           "url": "https://www.koin.com/news/portland/whiskey-and-weirdness-the-unipiper-unveils-limited-edition-whiskey/"
-        }
-      ]
-    },
-    {
-      "name": "Pastime Coffee",
-      "maker": "Pastime Coffee",
-      "kind": "New brand",
-      "what": "Founded in 2024, this young Portland roaster just opened its own production roastery in Northeast Portland, built around a 15-kilo Sivetz roaster. Its Sure Thing blend is a light-medium roast with caramel, citrus and nut notes.",
-      "where_to_buy": [
-        {
-          "store": "Trade Coffee (Sure Thing blend)",
-          "url": "https://www.drinktrade.com/products/sure-thing"
-        }
-      ],
-      "date": "2026-10-15",
-      "sources": [
-        {
-          "name": "Daily Coffee News: Pastime Coffee goes all in at new Portland production roastery",
-          "url": "https://dailycoffeenews.com/2026/10/15/pastime-coffee-goes-all-in-at-new-portland-production-roastery/"
-        },
-        {
-          "name": "Trade Coffee: Get to know Pastime Coffee",
-          "url": "https://www.drinktrade.com/blogs/roasters/get-to-know-pastime-coffee"
-        }
-      ]
-    },
-    {
-      "name": "Pelican Lite IPA",
-      "maker": "Pelican Brewing Company",
-      "kind": "New product",
-      "what": "Pelican's first low-calorie, low-carb beer is a 5.4% ABV IPA with 122 calories and 3 grams of carbs per 12 ounces, brewed in Tillamook with citrus and pine hop notes and a dry finish. Light versions of other Pelican favorites are planned for 2027.",
-      "where_to_buy": [
-        {
-          "store": "Pelican Brewing locations and select retailers in Oregon, Washington, Idaho and Northern California",
-          "url": null
-        }
-      ],
-      "date": "2026-10-15",
-      "sources": [
-        {
-          "name": "New School Beer + Cider: Pelican Brewing introduces Pelican Lite IPA",
-          "url": "https://newschoolbeer.com/home/2026/10/pelican-brewing-introduces-pelican-lite-ipa"
-        },
-        {
-          "name": "Washington Beer Blog: Pelican Lite IPA, Pelican Brewing's first light beer",
-          "url": "https://washingtonbeerblog.com/pelican-lite-ipa-pelican-brewings-first-light-beer-has-122-calories-and-3g-carbs/"
-        },
-        {
-          "name": "ProBrewer: Pelican Brewing releases Lite IPA",
-          "url": "https://probrewer.com/beverage-industry-news/commentary/the-return-on-lite-beer-pelican-brewing-release-lite-ipa/"
         }
       ]
     }

@@ -1,6 +1,75 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "name": "Imperial Darkness, 15th anniversary release",
+      "maker": "Ground Breaker Brewing (Southeast Portland)",
+      "kind": "Seasonal",
+      "what": "Portland's dedicated gluten-free brewery marked 15 years on December 27 with the annual release of Imperial Darkness, its gluten-free imperial chocolate and vanilla stout.",
+      "where_to_buy": [
+        {
+          "store": "Ground Breaker Brewing",
+          "url": null
+        }
+      ],
+      "date": "2026-12-27",
+      "sources": [
+        {
+          "name": "Brewpublic: Ground Breaker Brewing celebrates 15 years of gluten-free beers",
+          "url": "https://brewpublic.com/beer-events/ground-breaker-brewing-celebrates-15-years-of-gluten-free-beers/"
+        }
+      ]
+    },
+    {
+      "name": "MASSIVE! Barleywine and Most Most Premium Imperial Stout barrel-aged variants (2026)",
+      "maker": "Gigantic Brewing (Southeast Portland)",
+      "kind": "Seasonal",
+      "what": "Gigantic's year-end big-beer drop: five barrel-aged variants this year, two MASSIVE! barleywines aged in Highland and Islay Scotch whisky barrels and three Most Most Premium imperial stouts showing off Scotch, mezcal and rye whiskey barrels.",
+      "where_to_buy": [
+        {
+          "store": "Gigantic Brewing (barrel-aged and barleywine page)",
+          "url": "https://www.giganticbrewing.com/pages/barrel-aged-barleywine"
+        }
+      ],
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "name": "Brewpublic: Celebrate a Most Most MASSIVE end of 2026 with Gigantic Brewing",
+          "url": "https://brewpublic.com/beer-releases/celebrate-a-most-most-massive-end-of-2026-with-gigantic-brewing/"
+        }
+      ]
+    },
+    {
+      "name": "Freeland Coffee Liqueur",
+      "maker": "Freeland Spirits with Nossa Familia Coffee (both Portland)",
+      "kind": "New product",
+      "what": "Two Portland favorites in one raindrop-shaped bottle: the women-founded distillery's new 26% ABV coffee liqueur blends two Nossa Familia roasts, and is sold nationally and online at $39.95.",
+      "where_to_buy": [
+        {
+          "store": "Freeland Spirits (online shop and tasting room)",
+          "url": "https://freelandspirits.com/"
+        },
+        {
+          "store": "The Whisky Shop (San Francisco)",
+          "url": "https://www.whiskyshopusa.com/freeland-coffee-liqueur/"
+        }
+      ],
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Wine Industry Advisor: Freeland Spirits unveils new coffee liqueur",
+          "url": "https://wineindustryadvisor.com/2026/12/17/freeland-spirits-unveils-new-coffee-liqueur/"
+        },
+        {
+          "name": "Sip Magazine: Freeland Spirits unveils new coffee liqueur",
+          "url": "https://sipmagazine.com/freeland-spirits-unveils-new-coffee-liqueur/"
+        },
+        {
+          "name": "The Whisky Shop: Freeland Coffee Liqueur",
+          "url": "https://www.whiskyshopusa.com/freeland-coffee-liqueur/"
+        }
+      ]
+    },
     {
       "name": "Peanut Butter Cookie Dough and Dark Chocolate Mint Chip ice creams",
       "maker": "Tillamook County Creamery Association (Tillamook)",

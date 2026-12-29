@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-29",
-  "updated_at": "2026-12-29T12:15:54Z",
+  "updated_at": "2026-12-29T13:10:09Z",
   "teams": {
     "blazers": {
       "mood": "frustrated and disappointed",
@@ -94,7 +94,8 @@
       "pulse": "Fans are reviewing regular season offensive statistics. They are preparing for a matchup against Houston in San Antonio.",
       "storylines": [
         "Regular season has concluded",
-        "Upcoming game against Houston Cougars"
+        "Upcoming game against Houston Cougars",
+        "Next game: Alamo Bowl vs. No. 18 Houston is tonight, Tuesday Dec. 29, 6 p.m. PT on ESPN, in San Antonio."
       ],
       "sources": [
         {
@@ -116,6 +117,10 @@
         {
           "name": "FishDuck",
           "url": "https://fishduck.com/2026/12/jamari-johnson-and-bear-alexander-will-play-in-the-alamo-bowl-leaving-oregon-without-star-opt-outs/"
+        },
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/college/oregon/football/oregon-ducks-houston-cougars-how-watch-alamo-bowl-preview-tv-channel-betting-odds"
         }
       ]
     },
@@ -126,7 +131,8 @@
         "Lost to Chiefs 20-9",
         "Still No. 1 in NFC",
         "Romello Height out with MCL sprain",
-        "Mykel Williams in concussion protocol"
+        "Mykel Williams in concussion protocol",
+        "Next game: Eagles at 49ers, Sunday Jan. 3, 1:25 p.m. PT on FOX (flexed out of NBC primetime)."
       ],
       "sources": [
         {
@@ -148,6 +154,10 @@
         {
           "name": "Paramount+",
           "url": "https://www.paramountplus.com/sneak-peak/nfl-49ers-vs-chiefs-week-16-2026-how-to-watch/"
+        },
+        {
+          "name": "SFGate",
+          "url": "https://www.sfgate.com/49ers/article/49ers-flexed-out-week-17-22593488.php"
         }
       ]
     }

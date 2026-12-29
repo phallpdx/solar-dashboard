@@ -284,20 +284,6 @@
       ]
     },
     {
-      "title": "Holy Fawn Portland tickets",
-      "kind": "Tickets",
-      "action": "Buy tickets for Mississippi Studios show",
-      "starts": "2027-01-08",
-      "by": null,
-      "why": "go on sale",
-      "sources": [
-        {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcU55RmlnWkNpa1ZHQUNoSm5WNzJCcUU1dVFWUm5wZEl6REltV2NCNXJjMFNaX2drQUp0Z0lpQ0NXcjRVTTJDMnQtMlp5SXhibFFHQW40XzhMWEJlZGtNcS1GUm5pbGlKcVpwSkFFNHgxaUMwdmRkYUhxM0FKV0J6eWRrcnRDUWxWQTlGMmdGYnREakNpUmVMVjBOTTU?oc=5"
-        }
-      ]
-    },
-    {
       "title": "Trail Blazers vs. Lakers, Moda Center (Jan 13, 2027)",
       "kind": "Tickets",
       "action": "Buy through Ticketmaster or the Blazers' official game page; Ticketmaster lists seats from about $41 to $277 for the 7 p.m. tip.",
@@ -462,6 +448,28 @@
         {
           "name": "SeatGeek presale guide",
           "url": "https://seatgeek.com/blog/queens-of-the-stone-age-announce-2027-perfecth-world-tour-dates-presales-tickets-openers-and-more"
+        }
+      ]
+    },
+    {
+      "title": "Lizzy McAlpine, Over Country Tour, Moda Center (Jul 15, 2027)",
+      "kind": "Tickets",
+      "action": "On sale now; buy face value through Live Nation or Ticketmaster for the Portland date rather than resale.",
+      "starts": "2026-10-02",
+      "by": "2027-07-15",
+      "why": "Live Nation's Moda Center listings show the Thursday, Jul 15 show at 7 p.m.; North American presales ran Sep 30 and general sale opened Oct 2, and arena demand for her last tour suggests buying before summer.",
+      "sources": [
+        {
+          "name": "Live Nation: Moda Center events",
+          "url": "https://www.livenation.com/venue/KovZpa6MXe/moda-center-events"
+        },
+        {
+          "name": "SeatGeek: Lizzy McAlpine Over Country Tour dates and presales",
+          "url": "https://seatgeek.com/blog/lizzy-mcalpine-announces-the-over-country-tour-dates-presales-tickets-and-openers"
+        },
+        {
+          "name": "RateYourSeats: Lizzy McAlpine 2027 tour schedule",
+          "url": "https://www.rateyourseats.com/tickets/lizzy-mcalpine"
         }
       ]
     },

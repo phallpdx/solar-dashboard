@@ -4,7 +4,7 @@
     {
       "title": "Vinegar Syndrome Partners Only Month (4K UHD and Blu-ray)",
       "store": "Vinegar Syndrome",
-      "detail": "Live now: only partner-label releases are on the site, with 37 new disc releases plus catalog discounts. Runs Dec. 3 to Dec. 29 at 10 AM ET per Vinegar Syndrome's FAQ. Per-title 4K prices weren't listed in what I could read.",
+      "detail": "Last day: only partner-label releases are on the site, with 37 new disc releases plus catalog discounts. Ends today, Dec. 29, at 10 AM ET (7 AM Pacific) per Vinegar Syndrome's FAQ. Per-title 4K prices weren't listed in what I could read.",
       "ends": "2026-12-29",
       "url": "https://support.vinegarsyndrome.com/en-US/partners-only-month---december-2026---faq-9460824"
     },
@@ -23,9 +23,16 @@
       "url": "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat1680807291743&id=pcat17071&qp=currentoffers_facet%3DCurrent+Deals%7EOn+Sale&st=pcmcat1680807291743_categoryid%24pcmcat345600050039"
     },
     {
+      "title": "Via Vision / Imprint Boxing Day Sale: 25% off 4K UHD",
+      "store": "Via Vision (Australia)",
+      "detail": "25% off 4K UHD, Blu-ray and DVD releases from Imprint and Via Vision; excludes new releases since Oct. 1, 2026 and pre-orders. Ends Friday, Jan. 1, 2027 at 11 AM (Australian time). Free international shipping only over $400. Per-disc prices weren't in what I could read.",
+      "ends": "2027-01-01",
+      "url": "https://viavision.com.au/collections/boxing-day-sale"
+    },
+    {
       "title": "Severin Films sale: 50% off, 4K UHD included",
       "store": "Barnes & Noble",
-      "detail": "Dealnews and Barnes & Noble's sale page list 50% off 400+ Severin titles on Blu-ray and 4K UHD, including 4K discs such as Threads, Opera and The Ugly Stepsister. B&N's page gave an end date of 1/3/27 when last read; per-disc sale prices weren't shown in what I could read.",
+      "detail": "50% off 400+ Severin titles on Blu-ray and 4K UHD, including 4K discs such as Threads, Opera and The Ugly Stepsister. B&N's sale page says it ends 1/3/27 and doesn't combine with the Premium Member discount.",
       "ends": "2027-01-03",
       "url": "https://www.barnesandnoble.com/shop/50-off-severin-films-10920"
     },
@@ -56,6 +63,20 @@
       "detail": "$30.49, about $4 under the $34.27 list, per Dealnews; listing runs to Jan. 7.",
       "ends": "2027-01-07",
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
+    },
+    {
+      "title": "WarGames (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$14.99 per Dealnews; includes 4K UHD and Blu-ray discs; expires Jan. 7.",
+      "ends": "2027-01-07",
+      "url": "https://www.dealnews.com/s313/Amazon/22477715.html"
+    },
+    {
+      "title": "ParaNorman (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$16.99 per Dealnews; includes 4K, Blu-ray and digital code; expires Jan. 7.",
+      "ends": "2027-01-07",
+      "url": "https://www.dealnews.com/s313/Amazon/22477253.html"
     },
     {
       "title": "The Sting (4K UHD)",
@@ -93,11 +114,18 @@
       "url": "https://www.dealnews.com/s313/Amazon/22500478.html"
     },
     {
+      "title": "The King's Man (4K UHD)",
+      "store": "Amazon",
+      "detail": "$33.12 per Dealnews, with Dolby Atmos and a digital code; expires Jan. 15.",
+      "ends": "2027-01-15",
+      "url": "https://www.dealnews.com/s313/Amazon/22508728.html"
+    },
+    {
       "title": "OCN Distribution sale: 50% off, 4K UHD included",
       "store": "Barnes & Noble",
-      "detail": "Dealnews lists 50% off 600+ OCN Distribution films on Blu-ray and 4K UHD at Barnes & Noble, with 4K discs such as Showgirls and From Beyond at $22. Free shipping on $60+. Expires Jan. 17.",
+      "detail": "50% off 600+ OCN Distribution films on Blu-ray and 4K UHD; Barnes & Noble's sale page says it ends 1/17/27 and doesn't combine with the Premium Member discount. Dealnews lists 4K discs such as Showgirls and From Beyond at $22.",
       "ends": "2027-01-17",
-      "url": "https://www.dealnews.com/Barnes-Noble-OCN-Distribution-Blu-ray-4-K-Ultra-HD-Deals-50-off-free-shipping-w-60/22458465.html"
+      "url": "https://www.barnesandnoble.com/shop/50-off-ocn-films-10933"
     },
     {
       "title": "A Quiet Place: Day One (4K UHD)",
@@ -156,32 +184,60 @@
       "url": "https://www.dealnews.com/s313/Amazon/22540199.html"
     },
     {
-      "title": "Uncle Buck",
+      "title": "Uncle Buck (4K UHD + Blu-ray)",
       "store": "Amazon",
-      "detail": "$17.65 (4K Ultra HD + Blu-ray)",
+      "detail": "$17.65 at Amazon per a Slickdeals post; prices on Amazon move often.",
       "ends": null,
       "url": "https://slickdeals.net/f/20594424-uncle-buck-4k-uhd-blu-ray-17-65-amazon-com"
     },
     {
-      "title": "Underworld",
+      "title": "Underworld (4K UHD + Blu-ray)",
       "store": "Amazon",
-      "detail": "$13.24 (4K Ultra HD + Blu-ray)",
+      "detail": "$13.24 at Amazon, down from $26.99, per a Slickdeals post; prices on Amazon move often.",
       "ends": null,
       "url": "https://slickdeals.net/f/20592354-underworld-4k-blu-ray-13-24-amazon-com"
     },
     {
-      "title": "Close Encounters of the Third Kind 40th Anniversary Edition",
+      "title": "Close Encounters of the Third Kind 40th Anniversary (4K UHD + Blu-ray)",
       "store": "Amazon",
-      "detail": "$15.83 (4K Ultra HD + Blu-ray)",
+      "detail": "$15.83 at Amazon, down from $30.99, per Slickdeals.",
       "ends": null,
       "url": "https://slickdeals.net/f/20581416-close-encounters-of-the-third-kind-40th-anniversary-edition-4k-uhd-blu-ray-15-85"
     },
     {
-      "title": "D.A.R.Y.L. 4K UHD + Blu-ray Limited Deluxe Edition",
-      "store": "PicClick DE",
-      "detail": "EUR 69,90",
+      "title": "The Da Vinci Code 20th Anniversary 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$29.59, about $8 under the $37.99 list, per Dealnews.",
       "ends": null,
-      "url": "https://picclick.de/Vinegar-Syndrome-Ultra-DARYL-4K-UHD-Blu-ray-357315791028.html"
+      "url": "https://www.dealnews.com/s313/Amazon/22493812.html"
+    },
+    {
+      "title": "Umbrella Entertainment Boxing Day: Buy 1, Get 1 Free (4K and Blu-ray)",
+      "store": "Umbrella Entertainment (Australia)",
+      "detail": "Buy one, get one free on 225 in-stock Blu-ray and 4K titles, plus 60% off the Terrifier box set, per an OzBargain post for Boxing Day 2026. New releases, collector's editions and pre-orders are excluded; no end date given.",
+      "ends": null,
+      "url": "https://www.ozbargain.com.au/node/990503"
+    },
+    {
+      "title": "Cinderella (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$19.19 per a Slickdeals post from Dec. 23.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20580219-cinderella-4k-uhd-blu-ray-digital-19-19-amazon-com"
+    },
+    {
+      "title": "Who Framed Roger Rabbit (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$19.19 per a Slickdeals post from Dec. 22.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com"
+    },
+    {
+      "title": "Trading Places 40th Anniversary (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$12.19 at Amazon (also Walmart) per a Slickdeals post from Dec. 18; the film's first 4K release. Older post, so check the price.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
     }
   ],
   "upcoming": [

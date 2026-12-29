@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-29",
-  "updated_at": "2026-12-29T12:18:25Z",
+  "updated_at": "2026-12-29T13:15:07Z",
   "analysis": {
     "headline": "Wall Street ends lower as Cuba attack dampens risk appetite.",
     "summary": "Stocks slipped due to tensions with Cuba and AI chip export curbs. Treasuries and the dollar moved amid geopolitical strikes. Gold fell as the US dollar strengthened. Bitcoin experienced significant losses.",
@@ -16,6 +16,14 @@
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNVM2bzJ6azgwN3plck42MDBBV19ienBRdHJJblBjM29LdlpDdkFFWUxGbWRSSzgxdWdKWXVaUUVNVWItcGVMTkVUaXF3WVNMcTQyT2pwb2NLcU1EY3N0eEpLd090SzQ3NllFb1BiaG9LMjVWSFZUTVhCNGtBbjJDSnBBTjlFTlAzcm1NSTZjUDhTU0V3Q0JtVzRoQWZKcWdRTVNqbDBvN1FURUJTZS16MDJIbng3c3hpQjlfWHlkN0ZCc0pMaDJYOWNTd0FVUmFEdFZmZUYybFVRWTJYaUEtbFlnb3VpTEEzTEttSFR0ckxsd1BjZWc?oc=5"
+      },
+      {
+        "name": "Kitco: Gold looks to Fed minutes, jobless claims in holiday-shortened week",
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
+      },
+      {
+        "name": "FXEmpire: The Week Ahead, Fed minutes in holiday-shortened week",
+        "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
       }
     ],
     "by": "local model",
@@ -24,7 +32,12 @@
       "US attacks on Cuba",
       "AI chip export curbs"
     ],
-    "watch": []
+    "watch": [
+      "Wednesday, Dec 30: Fed minutes from the December meeting, the week's main event",
+      "Wednesday, Dec 30: Chicago PMI",
+      "Thursday, Dec 31: weekly jobless claims (consensus about 190K vs 181K prior)",
+      "Friday, Jan 1: U.S. markets closed for New Year's Day"
+    ]
   },
   "helium": {
     "headline": "North American Helium opens Canada's largest purification facility and raises over $5.5 million via SWFF.",
@@ -100,6 +113,18 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
+      },
+      {
+        "name": "Lovejoy Real Estate: November 2026 RMLS recap",
+        "url": "https://lovejoyrealestate.com/blog/"
+      },
+      {
+        "name": "Carver Home Team: Portland Metro Housing Market Update, November 2026",
+        "url": "https://www.carverhometeam.com/post/portland-metro-housing-market-november-2026"
+      },
+      {
+        "name": "Redfin: Portland housing market",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
       }
     ],
     "by": "local model",
@@ -137,25 +162,32 @@
     ],
     "stats": [
       {
-        "label": "Average U.S. 30-year mortgage rate (US, December)",
-        "value": "7.21%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1djZGQwWE5xZ2I4WGRlRDlxY3JBY1NhYkZOV2Npa1RpOWZNajREY0dPemd1eWhyTHJCSVU4X2pRR2RlSHRWN0ljYWk5aVBJVFdDcjRvLUJRRm1ZZV9kR0FkWXRpWmdlZXBDa3lneXpSMGNoUWJxRFpCbzQtT05lcUI4TWo5QnpRa19INFh2YWU0MWpuMW1BQllHTDAxUjVYOVQ3ck5sYVhHQnhrUDk0?oc=5"
+        "label": "Median sale price (Portland metro, November, RMLS)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago",
+        "source": "Lovejoy Real Estate (RMLS Market Action)",
+        "url": "https://lovejoyrealestate.com/blog/"
       },
       {
-        "label": "Mortgage Rates Rise to 7.21% (US, December)",
-        "value": "7.21%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDdXT0RQSnMxUjhtLUR2eUJFQU5iQ3pHOENvSUIyWjh6Ym1jUzJpd3VZblpfTU80Q1IyS0did04xSVJUUzV6WDZkbU1aWDFINWpGV2ZxTjVMTXZtLTNZcjNqdkFYWnF2aWJ5ZlRhVTlTdVhzb3FkNW5oaWpiU0NSV3BGOEZIblFneWphNFZGMWM?oc=5"
+        "label": "Inventory (Portland metro, November, RMLS)",
+        "value": "5.3 months",
+        "change": "up from 3.8 months a year ago",
+        "source": "Lovejoy Real Estate (RMLS Market Action)",
+        "url": "https://lovejoyrealestate.com/blog/"
       },
       {
-        "label": "30-Year Rates Rise to 7.35% (US, December)",
-        "value": "7.35%",
+        "label": "Total market time (Portland metro, November, RMLS)",
+        "value": "76 days",
         "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
+        "source": "Carver Home Team (RMLS Market Action)",
+        "url": "https://www.carverhometeam.com/post/portland-metro-housing-market-november-2026"
+      },
+      {
+        "label": "Median sale price (Portland city, November, Redfin)",
+        "value": "$509,630",
+        "change": "-1.0% vs a year ago",
+        "source": "Redfin",
+        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
       }
     ]
   }

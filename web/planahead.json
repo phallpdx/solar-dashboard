@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
-    {
-      "title": "New Year's Eve prix fixe dinners (Dec 30 and 31)",
-      "kind": "Book",
-      "action": "Book now if you want a NYE dinner out; most special menus are prepaid reservations on Tock, OpenTable or Resy.",
-      "starts": null,
-      "by": "2026-12-31",
-      "why": "Portland roundups list prepaid prix fixe menus such as Mucca Osteria at $185 per person and Arden's four courses at $125 on both Dec 30 and 31; seatings are limited, so check each booking page for what's left.",
-      "sources": [
-        {
-          "name": "Bridgetown Bites: New Year's Eve 2026 in Portland",
-          "url": "https://bridgetownbites.com/2026/12/03/new-years-eve-2026-in-portland-eating-drinking-portland-oregon/"
-        },
-        {
-          "name": "Tock: Mucca Osteria New Year's Eve 2026",
-          "url": "https://www.exploretock.com/mucca-osteria-portland/experience/633894/new-years-eve-2026"
-        },
-        {
-          "name": "Portland Mercury: Where to go out for New Year's Eve dinner",
-          "url": "https://www.portlandmercury.com/food-and-drink/where-to-go-out-for-new-years-eve-dinner-in-portland/"
-        },
-        {
-          "name": "OpenTable: New Year's Eve in Greater Portland",
-          "url": "https://www.opentable.com/events/new-years-eve/region/greater-portland"
-        }
-      ]
-    },
     {
       "title": "Gracie Abrams with Del Water Gap, Moda Center (Jan 31 and Feb 1, 2027)",
       "kind": "Tickets",
@@ -262,6 +236,32 @@
       ]
     },
     {
+      "title": "New Year's Eve prix fixe dinners (Dec 30 and 31)",
+      "kind": "Book",
+      "action": "Book now if you want a NYE dinner out; most special menus are prepaid reservations on Tock, OpenTable or Resy.",
+      "starts": null,
+      "by": "2026-12-31",
+      "why": "Portland roundups list prepaid prix fixe menus such as Mucca Osteria at $185 per person and Arden's four courses at $125 on both Dec 30 and 31; seatings are limited, so check each booking page for what's left.",
+      "sources": [
+        {
+          "name": "Bridgetown Bites: New Year's Eve 2026 in Portland",
+          "url": "https://bridgetownbites.com/2026/12/03/new-years-eve-2026-in-portland-eating-drinking-portland-oregon/"
+        },
+        {
+          "name": "Tock: Mucca Osteria New Year's Eve 2026",
+          "url": "https://www.exploretock.com/mucca-osteria-portland/experience/633894/new-years-eve-2026"
+        },
+        {
+          "name": "Portland Mercury: Where to go out for New Year's Eve dinner",
+          "url": "https://www.portlandmercury.com/food-and-drink/where-to-go-out-for-new-years-eve-dinner-in-portland/"
+        },
+        {
+          "name": "OpenTable: New Year's Eve in Greater Portland",
+          "url": "https://www.opentable.com/events/new-years-eve/region/greater-portland"
+        }
+      ]
+    },
+    {
       "title": "Summer 2027 Oregon coast campsites (Fort Stevens, Cape Lookout)",
       "kind": "Book",
       "action": "Book on the Oregon State Parks reservation site at 6 a.m. exactly six months before your arrival date; July arrivals start opening in early January.",
@@ -280,6 +280,20 @@
         {
           "name": "Portland Monthly: Oregon summer campsite reservations",
           "url": "https://www.pdxmonthly.com/articles/oregon-summer-campsite-reservations"
+        }
+      ]
+    },
+    {
+      "title": "Holy Fawn Portland tickets",
+      "kind": "Tickets",
+      "action": "Buy tickets for Mississippi Studios show",
+      "starts": "2027-01-08",
+      "by": null,
+      "why": "go on sale",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcU55RmlnWkNpa1ZHQUNoSm5WNzJCcUU1dVFWUm5wZEl6REltV2NCNXJjMFNaX2drQUp0Z0lpQ0NXcjRVTTJDMnQtMlp5SXhibFFHQW40XzhMWEJlZGtNcS1GUm5pbGlKcVpwSkFFNHgxaUMwdmRkYUhxM0FKV0J6eWRrcnRDUWxWQTlGMmdGYnREakNpUmVMVjBOTTU?oc=5"
         }
       ]
     },

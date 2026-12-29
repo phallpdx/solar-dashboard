@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "deals": [
-    {
-      "title": "Imaginary (4K UHD)",
-      "store": "Amazon",
-      "detail": "$9.61, $3 under list, per Dealnews; expires Dec. 28.",
-      "ends": "2026-12-28",
-      "url": "https://www.dealnews.com/s313/Amazon/22443537.html"
-    },
     {
       "title": "Vinegar Syndrome Partners Only Month (4K UHD and Blu-ray)",
       "store": "Vinegar Syndrome",
@@ -63,13 +56,6 @@
       "detail": "$30.49, about $4 under the $34.27 list, per Dealnews; listing runs to Jan. 7.",
       "ends": "2027-01-07",
       "url": "https://www.dealnews.com/s313/Amazon/22477125.html"
-    },
-    {
-      "title": "ParaNorman (4K UHD + Blu-ray)",
-      "store": "Amazon",
-      "detail": "$16.99 per Dealnews; expires Jan. 7.",
-      "ends": "2027-01-07",
-      "url": "https://www.dealnews.com/s313/Amazon/22477253.html"
     },
     {
       "title": "The Sting (4K UHD)",
@@ -177,6 +163,13 @@
       "url": "https://slickdeals.net/f/20594424-uncle-buck-4k-uhd-blu-ray-17-65-amazon-com"
     },
     {
+      "title": "Underworld",
+      "store": "Amazon",
+      "detail": "$13.25 (4K Ultra HD + Blu-ray)",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20592354-underworld-4k-blu-ray-13-24-amazon-com"
+    },
+    {
       "title": "Close Encounters of the Third Kind 40th Anniversary Edition",
       "store": "Amazon",
       "detail": "$15.85 (4K UHD + Blu-ray)",
@@ -184,25 +177,11 @@
       "url": "https://slickdeals.net/f/20581416-close-encounters-of-the-third-kind-40th-anniversary-edition-4k-uhd-blu-ray-15-85"
     },
     {
-      "title": "Who Framed Roger Rabbit",
-      "store": "Amazon",
-      "detail": "$19.20 (4K Ultra HD + Blu-Ray + Digital)",
+      "title": "D.A.R.Y.L. 4K UHD + Blu-ray Limited Deluxe Edition",
+      "store": "PicClick DE",
+      "detail": "EUR 69,90",
       "ends": null,
-      "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com"
-    },
-    {
-      "title": "Underworld",
-      "store": "Amazon",
-      "detail": "$13.24 (4K Ultra HD + Blu-ray)",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20592354-underworld-4k-blu-ray-13-24-amazon-com"
-    },
-    {
-      "title": "Akira (4K UHD 2-disc set)",
-      "store": "Amazon",
-      "detail": "$10.99, 63% off, in Blu-ray.com's weekly bargain list for Dec. 21 to 27 (Blu-ray.com tracks Amazon prices).",
-      "ends": null,
-      "url": "https://www.blu-ray.com/news/?id=39481"
+      "url": "https://picclick.de/Vinegar-Syndrome-Ultra-DARYL-4K-UHD-Blu-ray-357315791028.html"
     }
   ],
   "upcoming": [

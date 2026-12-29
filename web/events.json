@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -320,6 +320,20 @@
         {
           "name": "Portland Expo Center",
           "url": "https://www.expocenter.org/events/pacific-northwest-sportsmens-show-0"
+        }
+      ]
+    },
+    {
+      "title": "Elevation Worship & Steven Furtick Elevation Nights Tour 2027",
+      "date": "2027-02-27",
+      "ends": null,
+      "venue": "Moda Center",
+      "kind": "Concert",
+      "why": "Religious event crowds expected.",
+      "sources": [
+        {
+          "name": "Rose Quarter",
+          "url": "https://www.rosequarter.com/calendar-events/elevation-worship-steven-furtick-feb-27-2027"
         }
       ]
     }

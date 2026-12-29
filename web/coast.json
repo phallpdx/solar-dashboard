@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -72,6 +72,14 @@
       "town": "Seaside",
       "summary": "Various parties to ring in 2027.",
       "url": "https://www.seasideor.com/event/new-years-eve-parties/"
+    },
+    {
+      "name": "Spend New Year's Eve with IT",
+      "date": "2026-12-31",
+      "end": null,
+      "town": "Astoria",
+      "summary": "New Year's Eve event with cast members from the original mini-series.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjc3SDdJaHAtd085ZnR5U0xSbXF5OHVWaFNRRnYtaGJHZFV4Y1FKZV9UTDJFanRDTXZZQXRJdERGN3VlMm5BUjNfMVl1WXVUTlF3cXZGa3VXQjJyTE9xM0szYkJQMEsyNzJYYmFXbmNwUG5DU2NiNmFIbFlzMXp1TGhLYjlWQkM4Mm02bFhJcG5qOTliaHR2Y3Q4RVBMOHJX?oc=5"
     },
     {
       "name": "First Day Hike 2027 at Fort Stevens State Park",

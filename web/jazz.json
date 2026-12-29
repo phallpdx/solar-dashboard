@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "shows": [
     {
       "artist": "Kat Edmonson",
@@ -61,6 +61,22 @@
       "venue": "The 1905",
       "price": "$25",
       "what": "Pianist Greg Goebel performs straight ahead jazz, funk and pop.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
+        }
+      ]
+    },
+    {
+      "artist": "Christopher Brown Quartet",
+      "kind": "Local",
+      "date": "2027-01-03",
+      "time": "1:00 pm",
+      "venue": "The 1905",
+      "price": null,
+      "what": "An educational event featuring live performance and mentorship.",
       "tickets": "https://the1905.turntabletickets.com/",
       "sources": [
         {

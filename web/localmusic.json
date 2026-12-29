@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "releases": [
+    {
+      "artist": "Smirk",
+      "title": "Abide",
+      "type": "Single",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "Smirk releases new single Abide.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52dDdnX3N1S0FwZm5yaG1Ma0p5dzkweXE4OGNmckdOa25yNW1ndGcwakNzdXJBUHFxeE1ZS0d2MmNidk81SmVpc2RYLXdQaWF3S1Z6QV91R0lhNHkwUTFQX0lGc2xHeTF3?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Eric John Kaiser Band",
       "title": "20 years later",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBodGR5dktXVVc2eTZ0YVVHZGxtd1FhZ0pSV2lrS3ZaNXR2Y3NyWVRXamdrMWg5eEM2aFpOa1ZCd1dxZmxid0N1cjExaVk3Q0wzd0RZc2JDMnhnZWNKRElndVhmcw?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Sallie Ford & the Sound Outside",
-      "title": "Untitled",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Reunion of Sallie Ford and the Sound Outside.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc0Y3QkJ2WnVkbUx2QWhZdU80VGFDS2xKdGM1M2JfVV8wS18wM3VFYXdJMGpXMmc1X3oxdkluNmVJRFVrZldrMWNxTE93cnpHT0xSX21aSmMyeHNuMEhoQ1BoenZ5bGVCLU1rekRZeGtUN2I0b0w4MjVFLTVwQ2plQUJhaG5hdDZ1djBEdDB6Tl9kUHBhMmxaLUo1X3IwdzN4d0FKVkpwQjE3bzJNMHZyTlkxa3VtV1d6aUhaMldiU0dVWHp6UWE2UXA1UnU3N0h6OGg2SkJJNG1UXzN6SWZKbjBhZ3ZZelN5Q2kyLVFlSTVpNHd2dTU3ZTJB?oc=5"
         }
       ]
     }

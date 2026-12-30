@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -152,24 +152,6 @@
       ]
     },
     {
-      "title": "The Portland Wedding Show",
-      "date": "2027-01-23",
-      "ends": "2027-01-24",
-      "venue": "Hall D, Oregon Convention Center",
-      "kind": "Expo",
-      "why": "Ticketed weekend bridal show in Hall D, overlapping the PDX Invitational gymnastics meet in Hall C, so the convention center will be busy all weekend.",
-      "sources": [
-        {
-          "name": "Oregon Convention Center",
-          "url": "https://www.oregoncc.org/attend/events/2027/01/portland-wedding-show"
-        },
-        {
-          "name": "Oregon Convention Center (PDX Invitational)",
-          "url": "https://www.oregoncc.org/attend/events/2027/01/pdx-invitational"
-        }
-      ]
-    },
-    {
       "title": "FAN EXPO Portland 2027",
       "date": "2027-01-29",
       "ends": "2027-01-31",
@@ -236,8 +218,8 @@
       "date": "2027-01-31",
       "ends": null,
       "venue": "Veterans Memorial Coliseum",
-      "kind": "Festival",
-      "why": "Family crowds will increase local traffic.",
+      "kind": "Sports",
+      "why": "The Globetrotters' family-friendly Rivalry Tour show at 3 p.m. Sunday, the same day as Gracie Abrams' 8 p.m. show next door at the Moda Center, so the Rose Quarter is busy from afternoon into the night.",
       "sources": [
         {
           "name": "Rose Quarter",
@@ -268,8 +250,8 @@
       "date": "2027-02-06",
       "ends": null,
       "venue": "Moda Center",
-      "kind": "Festival",
-      "why": "Large festival crowds expected.",
+      "kind": "Concert",
+      "why": "Rescheduled hip-hop show at 8 p.m. (doors 7 p.m.) with DaBaby headlining and Kodak Black and Kevin Gates as special guests, so expect a big Saturday-night Rose Quarter crowd; the Winter Light Festival is also running that weekend.",
       "sources": [
         {
           "name": "Rose Quarter",
@@ -324,12 +306,30 @@
       ]
     },
     {
+      "title": "OSAA State Wrestling Championships",
+      "date": "2027-02-25",
+      "ends": "2027-02-27",
+      "venue": "Veterans Memorial Coliseum, Rose Quarter",
+      "kind": "High school sports",
+      "why": "Every classification of Oregon's boys and girls state wrestling tournaments fills the Coliseum for three days with teams and families from around the state; OSAA documents list Feb. 25 to 27 overall but differ on which day each class wrestles.",
+      "sources": [
+        {
+          "name": "OSAA girls wrestling",
+          "url": "https://www.osaa.org/activities/gwr/information"
+        },
+        {
+          "name": "OSAA 2026-27 championships calendar",
+          "url": "https://www.osaa.org/docs/calendar/26-27ActivityCalendar.pdf"
+        }
+      ]
+    },
+    {
       "title": "Elevation Worship & Steven Furtick Elevation Nights Tour 2027",
       "date": "2027-02-27",
       "ends": null,
       "venue": "Moda Center",
       "kind": "Concert",
-      "why": "Religious event crowds expected.",
+      "why": "Saturday 7 p.m. arena worship night from Elevation Worship and pastor Steven Furtick on their 2027 tour, the same weekend as the state wrestling finals across the plaza at the Coliseum, so expect a busy Rose Quarter.",
       "sources": [
         {
           "name": "Rose Quarter",

@@ -2,16 +2,9 @@
   "updated": "2026-12-30",
   "deals": [
     {
-      "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
-      "store": "Amazon",
-      "detail": "$18.49 per Dealnews; expires Dec. 30.",
-      "ends": "2026-12-30",
-      "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
-    },
-    {
       "title": "Best Buy Year-End Sale on 4K UHD movies",
       "store": "Best Buy",
-      "detail": "Best Buy's 4K movie pages tag discs as Year-End Deals, with the sale ending Dec. 31 (limited quantities, no rainchecks). Standouts: Dune: Part Two 4K $14.99, Dune 4K + Blu-ray $14.99, Blade 4K + Blu-ray $14.99 and Whiplash 4K $15.00.",
+      "detail": "Best Buy's On Sale filter for 4K movies shows its Year-End Sale, which the page says ends Dec. 31; Dune: Part Two 4K is among the discs listed. Per-disc sale prices didn't load when checked this morning, so look at the page for current prices.",
       "ends": "2026-12-31",
       "url": "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat1680807291743&id=pcat17071&qp=currentoffers_facet%3DCurrent+Deals%7EOn+Sale&st=pcmcat1680807291743_categoryid%24pcmcat345600050039"
     },
@@ -28,6 +21,48 @@
       "detail": "50% off 400+ Severin titles on Blu-ray and 4K UHD, including 4K discs such as Threads, Opera and The Ugly Stepsister. B&N's sale page says it ends 1/3/27 and doesn't combine with the Premium Member discount.",
       "ends": "2027-01-03",
       "url": "https://www.barnesandnoble.com/shop/50-off-severin-films-10920"
+    },
+    {
+      "title": "OCN Distribution sale: 50% off, 4K UHD included",
+      "store": "Barnes & Noble",
+      "detail": "50% off 600+ OCN Distribution films on Blu-ray and 4K UHD; Barnes & Noble's sale page says it ends 1/17/27 and doesn't combine with the Premium Member discount. Dealnews lists 4K discs such as Showgirls and From Beyond at $22.",
+      "ends": "2027-01-17",
+      "url": "https://www.barnesandnoble.com/shop/50-off-ocn-films-10933"
+    },
+    {
+      "title": "Umbrella Entertainment Boxing Day: Buy 1, Get 1 Free (4K and Blu-ray)",
+      "store": "Umbrella Entertainment (Australia)",
+      "detail": "Buy one, get one free on 225 in-stock Blu-ray and 4K titles, plus 60% off the Terrifier box set, per an OzBargain post for Boxing Day 2026. New releases, collector's editions and pre-orders are excluded; no end date given.",
+      "ends": null,
+      "url": "https://www.ozbargain.com.au/node/990503"
+    },
+    {
+      "title": "Deep Discount Criterion Collection sale (4K UHD editions)",
+      "store": "Deep Discount",
+      "detail": "Criterion 4K UHD editions marked down from $49.95 list: Eyes Wide Shut $30.99, Monty Python's Life of Brian $30.99, Sorcerer $32.29, No Country for Old Men $32.29 and Seven Samurai $38.77 (list $59.95). The site also shows an after-Christmas code, GIFT15, for an extra 15% off in-stock items. No end date given.",
+      "ends": null,
+      "url": "https://www.deepdiscount.com/collections/the-criterion-collection-sale"
+    },
+    {
+      "title": "Deep Discount '4K For Less' sale",
+      "store": "Deep Discount",
+      "detail": "About 160 4K UHD discs at $15.99 or less: Teenage Mutant Ninja Turtles 4K $7.99, Casino Royale 4K $11.49, Skyfall and No Time to Die 4K $11.66 each, Train to Busan 4K $14.85 and The Big Lebowski 4K $14.99. Code GIFT15 (extra 15% off in-stock items) is advertised site-wide. No end date given.",
+      "ends": null,
+      "url": "https://www.deepdiscount.com/collections/4k-deals"
+    },
+    {
+      "title": "Arrow Video UK: 2 for £40 on selected 4K UHDs",
+      "store": "Arrow Films (UK)",
+      "detail": "Multibuy offer on Arrow's UK store covering 4K discs such as Misery, The Monster Squad, Forbidden Planet, To Live and Die in L.A. and The Last Boy Scout Limited Editions. Prices in pounds; UK store. No end date given.",
+      "ends": null,
+      "url": "https://www.arrowfilms.com/c/offers/multibuy/uhds/"
+    },
+    {
+      "title": "The Wild Robot Limited Edition 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$18.49 per Dealnews; expires Dec. 30.",
+      "ends": "2026-12-30",
+      "url": "https://www.dealnews.com/s313/Amazon/22450659.html"
     },
     {
       "title": "Fight Club (4K UHD)",
@@ -60,9 +95,16 @@
     {
       "title": "The Sting (4K UHD)",
       "store": "Amazon",
-      "detail": "$33.93 per Dealnews for the 4K restoration of the 1973 film; expires Jan. 11.",
+      "detail": "$32.31 per Dealnews (dropped from $33.93) for the 4K restoration of the 1973 film; expires Jan. 11.",
       "ends": "2027-01-11",
       "url": "https://www.dealnews.com/s313/Amazon/22493026.html"
+    },
+    {
+      "title": "The Da Vinci Code 20th Anniversary 4K UHD SteelBook",
+      "store": "Amazon",
+      "detail": "$29.59, about $8 under the $37.99 list, per Dealnews; expires Jan. 11.",
+      "ends": "2027-01-11",
+      "url": "https://www.dealnews.com/s313/Amazon/22493812.html"
     },
     {
       "title": "Breakdown (4K UHD)",
@@ -98,13 +140,6 @@
       "detail": "$33.12 per Dealnews, with Dolby Atmos and a digital code; expires Jan. 15.",
       "ends": "2027-01-15",
       "url": "https://www.dealnews.com/s313/Amazon/22508728.html"
-    },
-    {
-      "title": "OCN Distribution sale: 50% off, 4K UHD included",
-      "store": "Barnes & Noble",
-      "detail": "50% off 600+ OCN Distribution films on Blu-ray and 4K UHD; Barnes & Noble's sale page says it ends 1/17/27 and doesn't combine with the Premium Member discount. Dealnews lists 4K discs such as Showgirls and From Beyond at $22.",
-      "ends": "2027-01-17",
-      "url": "https://www.barnesandnoble.com/shop/50-off-ocn-films-10933"
     },
     {
       "title": "A Quiet Place: Day One (4K UHD)",
@@ -158,7 +193,7 @@
     {
       "title": "MaXXXine (4K UHD + Digital)",
       "store": "Amazon",
-      "detail": "$17.94 per Dealnews; expires Jan. 25.",
+      "detail": "$17.44 per Dealnews (dropped from $17.94); expires Jan. 25.",
       "ends": "2027-01-25",
       "url": "https://www.dealnews.com/s313/Amazon/22540199.html"
     },
@@ -184,27 +219,6 @@
       "url": "https://slickdeals.net/f/20581416-close-encounters-of-the-third-kind-40th-anniversary-edition-4k-uhd-blu-ray-15-85"
     },
     {
-      "title": "The Da Vinci Code 20th Anniversary 4K UHD SteelBook",
-      "store": "Amazon",
-      "detail": "$29.59, about $8 under the $37.99 list, per Dealnews.",
-      "ends": null,
-      "url": "https://www.dealnews.com/s313/Amazon/22493812.html"
-    },
-    {
-      "title": "Umbrella Entertainment Boxing Day: Buy 1, Get 1 Free (4K and Blu-ray)",
-      "store": "Umbrella Entertainment (Australia)",
-      "detail": "Buy one, get one free on 225 in-stock Blu-ray and 4K titles, plus 60% off the Terrifier box set, per an OzBargain post for Boxing Day 2026. New releases, collector's editions and pre-orders are excluded; no end date given.",
-      "ends": null,
-      "url": "https://www.ozbargain.com.au/node/990503"
-    },
-    {
-      "title": "Cinderella (4K UHD + Blu-ray + Digital)",
-      "store": "Amazon",
-      "detail": "$19.19 per a Slickdeals post from Dec. 23.",
-      "ends": null,
-      "url": "https://slickdeals.net/f/20580219-cinderella-4k-uhd-blu-ray-digital-19-19-amazon-com"
-    },
-    {
       "title": "Who Framed Roger Rabbit (4K UHD + Blu-ray + Digital)",
       "store": "Amazon",
       "detail": "$19.19 per a Slickdeals post from Dec. 22.",
@@ -212,17 +226,255 @@
       "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com"
     },
     {
-      "title": "Trading Places 40th Anniversary (4K UHD + Blu-ray + Digital)",
+      "title": "Cinderella (4K UHD + Blu-ray + Digital)",
       "store": "Amazon",
-      "detail": "$12.19 at Amazon (also Walmart) per a Slickdeals post from Dec. 18; the film's first 4K release. Older post, so check the price.",
+      "detail": "$13.86 at Amazon per a Slickdeals post from Dec. 22.",
       "ends": null,
-      "url": "https://slickdeals.net/f/20553318-trading-places-40th-anniversary-4k-uhd-blu-ray-digital-12-20"
+      "url": "https://slickdeals.net/f/20575176-cinderella-4k-blu-ray-digital-13-86-amazon-com"
+    },
+    {
+      "title": "Pan's Labyrinth Collector's Edition (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$27.78 at Amazon per a Slickdeals post from Dec. 29.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20605446-pan-s-labyrinth-collector-s-edition-4k-uhd-blu-ray-27-78-free-shipping-w-prime-or-on-35"
+    },
+    {
+      "title": "Akira (1988) (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$10.99 at Amazon per a Slickdeals post from Dec. 25.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20587689-10-99-akira-1988-4k-uhd-blu-ray-at-amazon"
+    },
+    {
+      "title": "Whiplash (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$15 at Amazon per a Slickdeals post from Dec. 26.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20591070-whiplash-4k-blu-ray-digital-15-amazon-com"
+    },
+    {
+      "title": "Bumblebee (4K UHD)",
+      "store": "Amazon",
+      "detail": "$9.99 at Amazon per a Slickdeals post from Dec. 24 (Deep Discount has it at $15.41).",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20583492-9-99-bumblebee-4k-uhd"
+    },
+    {
+      "title": "Jack Ryan: Shadow Recruit (4K UHD)",
+      "store": "Amazon",
+      "detail": "$9.99 at Amazon per a Slickdeals post from Dec. 28 (Deep Discount has it at $15.41).",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20602308-9-99-jack-ryan-shadow-recruit-4k-uhd"
+    },
+    {
+      "title": "Rocketman (4K UHD)",
+      "store": "Amazon",
+      "detail": "$9.99 at Amazon per a Slickdeals post from Dec. 28 (Deep Discount has it at $12.55).",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20600655-rocketman-4k-uhd-9-99-free-shipping-w-prime-or-on-35"
+    },
+    {
+      "title": "The Hunger Games: The Ballad of Songbirds and Snakes (4K UHD + Digital)",
+      "store": "Amazon",
+      "detail": "$16.80 at Amazon per a Slickdeals post from Dec. 28.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20598651-16-80-the-hunger-games-the-ballad-of-songbirds-and-snakes-4k-uhd-blu-ray-digital"
+    },
+    {
+      "title": "The Running Man 4K SteelBook",
+      "store": "Amazon",
+      "detail": "$19.60 at Amazon per a Slickdeals post from Dec. 28.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20598045"
+    },
+    {
+      "title": "End of Watch Limited Edition 4K SteelBook (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$19.80 at Amazon per a Slickdeals post from Dec. 28.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20598039"
+    },
+    {
+      "title": "Brightburn (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$13.24 at Amazon per a Slickdeals post from Dec. 27.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20596188"
+    },
+    {
+      "title": "No Way Out (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$17.65 at Amazon per a Slickdeals post from Dec. 27.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20594436"
+    },
+    {
+      "title": "Crimson Peak Arrow Special Edition (4K UHD)",
+      "store": "Amazon",
+      "detail": "$25.48 at Amazon per a Slickdeals post from Dec. 26.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20591073"
+    },
+    {
+      "title": "Excalibur Arrow Standard Edition (4K UHD)",
+      "store": "Amazon",
+      "detail": "$35.87 at Amazon per a Slickdeals post from Dec. 23.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20580906-excalibur-arrow-standard-edition-4k-ultra-hd-35-87-amazon-com"
+    },
+    {
+      "title": "Logan (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$17.59 at Amazon per a Slickdeals post from Dec. 24.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20583297"
+    },
+    {
+      "title": "Bullet Train (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$19.19 at Amazon per a Slickdeals post from Dec. 23.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20577981"
+    },
+    {
+      "title": "Dracula 4K SteelBook",
+      "store": "Amazon",
+      "detail": "$29.96 at Amazon per a Slickdeals post from Dec. 23.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20577996"
+    },
+    {
+      "title": "The Smurfs 2 (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$15.09 at Amazon per a Slickdeals post from Dec. 23.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20582310"
+    },
+    {
+      "title": "Groove (4K UHD + Digital)",
+      "store": "Amazon",
+      "detail": "$20.57 with an on-page coupon at Amazon per a Slickdeals post from Dec. 24.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20584005"
+    },
+    {
+      "title": "Love and Monsters (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$10.27 at Amazon per a Slickdeals post from Dec. 22.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20575578-10-27-love-and-monsters-4k-uhd-blu-ray-digital"
+    },
+    {
+      "title": "The Untouchables Limited Edition 4K SteelBook",
+      "store": "Amazon",
+      "detail": "$25.32 with a coupon at Amazon per a Slickdeals post from Dec. 22; the poster says the coupon may vary by account (YMMV).",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20575227"
+    },
+    {
+      "title": "Fury (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$17.59 at Amazon per a Slickdeals post from Dec. 21.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20570871"
+    },
+    {
+      "title": "Trancers 2-Disc Collector's Edition (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$23.97 at Amazon per a Slickdeals post from Dec. 20.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20565972-trancers-2-disc-collector-s-edition-4k-uhd-blu-ray-23-97-free-shipping-w-prime-or-on-35"
+    },
+    {
+      "title": "The Fifth Element (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$15.83 at Amazon per a Slickdeals post from Dec. 20 (Walmart had it at $16.49).",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20563494-the-fifth-element-4k-blu-ray-digital-15-83-amazon-com"
+    },
+    {
+      "title": "Arrival (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$15.52 at Amazon per a Slickdeals post from Dec. 20.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20562993"
+    },
+    {
+      "title": "Star Trek II: The Wrath of Khan (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$16.10 at Amazon per a Slickdeals post from Dec. 19.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20559681"
+    },
+    {
+      "title": "Beverly Hills Cop (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$13.46 at Amazon per a Slickdeals post from Dec. 18.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553765"
+    },
+    {
+      "title": "Once Upon a Time in the West (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$16.96 at Amazon per a Slickdeals post from Dec. 18.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553948-once-upon-a-time-in-the-west-4k-uhd-blu-ray-digital-16-96-amazon-com"
+    },
+    {
+      "title": "Shutter Island 10th Anniversary (4K UHD + Blu-ray)",
+      "store": "Amazon",
+      "detail": "$13.99 at Amazon per a Slickdeals post from Dec. 18.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553642-13-99-shutter-island-10th-anniversary-edition-4k-ultra-hd-blu-ray-at-amazon"
+    },
+    {
+      "title": "Mission: Impossible - Fallout (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$11.01 at Amazon per a Slickdeals post from Dec. 18.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20554122-11-01-mission-impossible-fallout-4k-ultra-hd-blu-ray-digital-hd-at-amazon"
+    },
+    {
+      "title": "Team America: World Police (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$12.32 at Amazon per a Slickdeals post from Dec. 18.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20554455-12-32-team-america-world-police-4k-uhd-blu-ray-digital-copy-at-amazon"
+    },
+    {
+      "title": "Top Secret! (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$13.99 at Amazon per a Slickdeals post from Dec. 18.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553264-top-secret-4k-uhd-blu-ray-digital-13-99-amazon-com"
+    },
+    {
+      "title": "Event Horizon (4K UHD + Blu-ray + Digital)",
+      "store": "Amazon",
+      "detail": "$16.99 at Amazon per a Slickdeals post from Dec. 18.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20553729-event-horizon-4k-uhd-blu-ray-digital-16-99"
+    },
+    {
+      "title": "Bumblebee / Transformers 2-Movie Collection (4K UHD)",
+      "store": "Amazon",
+      "detail": "$15.99 at Amazon per a Slickdeals post from Dec. 18.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20554680-bumblebee-transformers-2-movie-collection-4k-uhd-15-99-free-s-h-w-prime-or-35"
+    },
+    {
+      "title": "Game of Thrones: The Complete Collection (4K UHD)",
+      "store": "Amazon",
+      "detail": "$102.99 at Amazon per a Slickdeals post from Dec. 16.",
+      "ends": null,
+      "url": "https://slickdeals.net/f/20542098-103-amazon-games-of-thrones-the-complete-collection-4k-ultra-hd"
     }
   ],
   "upcoming": [
     {
       "title": "Vinegar Syndrome Subscriber Week",
-      "detail": "Vinegar Syndrome's subscriber FAQ describes a 2027 Subscriber Week with daily deals and the yearly subscription on sale (new for 2027: also sold in its retail stores). Dates weren't given in what I could read; the 2026 edition ran Jan. 1 to 7.",
+      "detail": "Vinegar Syndrome's subscriber FAQ says Subscriber Week runs January 1 to 7, when the annual subscription is on sale; new for 2027, it can also be bought in VS retail stores that week. The FAQ doesn't list the 2027 daily deals.",
       "url": "https://support.vinegarsyndrome.com/en-US/subscriber-faq-552981"
     }
   ],

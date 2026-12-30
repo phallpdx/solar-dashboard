@@ -1,48 +1,28 @@
 {
   "updated": "2026-12-30",
-  "updated_at": "2026-12-30T10:23:54Z",
+  "updated_at": "2026-12-30T12:20:02Z",
   "analysis": {
-    "headline": "Major indices declined today as rising Treasury yields and AI concerns weighed on equities.",
-    "summary": "Stocks fell due to rising Treasury yields and AI worries. Oil prices dropped significantly while gold saw a slight decline. Bitcoin rose despite its overall yearly loss. Markets are awaiting Fed minutes.",
+    "headline": "Major indices declined as rising yields and AI concerns weighed on tech stocks.",
+    "summary": "Stocks fell due to rising Treasury yields and AI worries. Bonds saw yields edge higher ahead of Fed minutes. Oil prices dropped while gold moved lower. Bitcoin rose despite a negative yearly trend.",
     "sources": [
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5"
-      },
-      {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUxYeDE2ZTdScTVYWGRKQ0gtNUlvY1JhZ0xjWHZPN2p1TFVzQXdBOWMweGtRTEhCbmdibk56Mm9fTlg2b05DR0hFdkNPOTJ4WXNIcm9HSHdZSExLbWZ4Q0JEc0M4eVpFY20ybFFtaFZ4MjZUME51b2RXdnl4ZTVPRkF3cHg3NkE4Tk50N2FfUWJGeG9NUzFvcWM4QnhYZw?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-29",
     "drivers": [
-      "Rising 10-year Treasury yields",
-      "AI industry concerns"
+      "Rising Treasury yields",
+      "AI regulation and safety concerns"
     ],
     "watch": [
-      "Fed December Minutes"
+      "February 9 hearing with AI CEOs"
     ]
   },
   "helium": {
-    "headline": "North American Helium opens a purification facility and raises over $5.5 million via SWFF.",
-    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million through its SWFF. A $100 million liquefier may be built in Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "headline": "North American Helium opens a purification facility and raises funds via SWFF.",
+    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million via SWFF. A $100 million liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -68,6 +48,12 @@
     "by": "local model",
     "items": [
       {
+        "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
         "title": "CHARBONE Enters Exclusive Discussions on Green Helium Partnership, Saskatchewan",
         "date": "2026-12-29",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaTdCeHFrX2F5d0dzMVBmQm9HMUZWc0JMOU9oOWNkRFNFX1dMX1JhNERhUU1NSE96SWtYT25fY3ViUk5QMllhTndYUDdSZ2k2TFdnWFc2VUJLLWU0Mk52elpGWjdoUlBxQ1EtU1E2OVl0WUxxOXdkWl9iejJrX1pnTm04T1lleHg2Tlk2NWZiRHoxc0gwWFpIejhIdDJFYVpFOVE?oc=5",
@@ -90,18 +76,12 @@
         "date": "2026-12-29",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0RJeHRDMEJBVkM1TXBXeE83bkt6S3pPSkVFMkw5Q0ZYN3VCZGl3aTBvZmN5eDM0aDhMa3VaQWQtb0NxT3k4NGRiZkowLUJxY0s4TkpXdE1zUDNpd3J4S2QwcTV5ZW9tRlhFV01WZmdWdGpqVTFPTVNPZkxib2ZrTktjQ0ZGVExpRVE?oc=5",
         "source": "Google News: helium market"
-      },
-      {
-        "title": "Charbone Corporation Enters Exclusive MOU Talks With Green Helium for Saskatchewan Helium Supply Partnership",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNlQycWNTRkNxOU5NWDJHbW9RV3ZPV0EtWFkyOUFRaGRKeFBXc2tTV1lsNkE3ZFNKZnVxSV9pVmNHY1ZMSllTWW5GcFRXdkx2a3V6cFBXaDZRZEhwQXU2LV81V1c2QW9kaG5rZ19hU0lnNWFBbDlWMzhhWGtWQ1R6ZHo1OG5icVVPZ2pva08yVHFCdmVfdEtSaTQyc21SeWdQOXpySG1uR3dwWllrdFlpdXQ2Z29iUWNnRXlQdW9Qcks2LXJteFcwa2w1V3ZzRmlCUHd1ZzBRekFTNGxhQWs0?oc=5",
-        "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "Portland home prices could stall and sales expected to slow in 2027.",
-    "summary": "Home prices may stall or rise depending on forecasts. Sales are expected to slow, potentially falling faster than most US markets. Mortgage rates rose to 7.35% recently.",
+    "headline": "Portland home prices could stall in 2027 while sales are expected to slow.",
+    "summary": "Home sales in the Portland area are expected to fall faster than almost anywhere in the US next year. Prices may rise or stall. Mortgage rates recently rose to 7.21% and 7.35%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -117,7 +97,15 @@
       },
       {
         "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDdXT0RQSnMxUjhtLUR2eUJFQU5iQ3pHOENvSUIyWjh6Ym1jUzJpd3VZblpfTU80Q1IyS0did04xSVJUUzV6WDZkbU1aWDFINWpGV2ZxTjVMTXZtLTNZcjNqdkFYWnF2aWJ5ZlRhVTlTdVhzb3FkNW5oaWpiU0NSV3BGOEZIblFneWphNFZGMWM?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMEdCY2kyUXlVaEVibWEzX2dncV9EdVBWTkl6UlA3LWFQdHJvdU91YTZvczNSTkFpN0pCaG1hb3FBS0U3TTFoaFFkdko5TFp4SUc2WFA4Yl9MeWY4d3ktY1hYLW10RFNILTNab0hVMDlEQkRXZmpUOXVCZk50MWJ2RFYza0tkS3dwZUVGZzFTSGFNeDZUTl9xX1BzbDE?oc=5"
       }
     ],
     "by": "local model",
@@ -135,38 +123,38 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current refi mortgage rates report for Dec. 30, 2026",
+        "title": "Mortgage Rates Today: December 30, 2026 – Rates Move Up",
         "date": "2026-12-30",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XeWZveE5lajJDUlNycURXX0RfakF0UG9ITTNkYi1xUDBCZWRvTTJrcDRHeGs3V1JONERELUZMbjh0eXd4WkZDZEVMNXZhRnZWYklVanJBT21TQ0d6QnhwcGFDZmlQTGVwd3lrc1JDSURUUy1icFE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nUDV0N1pmOWtNT3JWTDYzR2dCSmVRN2MydUJ1LVpERVA4UTNvbUZSTmlLbTZ0ckxUSzZHR2h1clAzdlBNSUNKcG1JdER0RmJpSnFLX0tRYzlWcmlYWFdtWE9Jc09xN1NLdlptd3AxdTFXWEk?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current ARM mortgage rates report for Dec. 30, 2026",
+        "title": "Current Massachusetts Mortgage And Refinance Rates",
         "date": "2026-12-30",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1NkxMUHJPdWtqbno3LWFOaFRoVVk3ZEExTy16al8taEIxazFaV21vZXVNZ0NraFRraldFbnN3X3lKRDRJTV9nN3ZmNU9oTnFELUVqSm4yZEpBeV9WQkN6c1I1cmJQNVVwSE1YVnU3eDJYTGM?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56U2lXOUY3RWVwOE9RRkFUaUxNTndNbjZMVFhEVWZHLUhuRGtYZ2RMMjNyRlJGanFILVQwMUctVjg3NkRrYXN0RUNXcE96RC02VWRzVnJPSlhNaEtMVC1VX0VkeWl3N0U3ZnBSU25MT3RZSGFzQ2N4bg?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "Mortgage Refinance Rates Today: December 30, 2026 – Rates Increase",
         "date": "2026-12-30",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPclFHX1c3QUt4Ym5fRWxXV3BHNFZaU2hrZms3a2t4cjZSeGpqTlN6YzFSRWE1M2owby1VazZxZjFlVGNrelpZcjFWMFFmRGl1RE1NNmdHcElTMldMQnpnbjZPc3A4NkhOT3NLUkRaNXA4WkFnVFBHV3gyMEdPZG1LMVhTblRhUlNTdmt0UC1R?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Mortgage rate (US, December)",
-        "value": "7.35%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
-      },
-      {
-        "label": "Mortgage rate (US, December)",
+        "label": "Mortgage rate (US, December 2026)",
         "value": "7.21%",
         "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDdXT0RQSnMxUjhtLUR2eUJFQU5iQ3pHOENvSUIyWjh6Ym1jUzJpd3VZblpfTU80Q1IyS0did04xSVJUUzV6WDZkbU1aWDFINWpGV2ZxTjVMTXZtLTNZcjNqdkFYWnF2aWJ5ZlRhVTlTdVhzb3FkNW5oaWpiU0NSV3BGOEZIblFneWphNFZGMWM?oc=5"
+      },
+      {
+        "label": "Mortgage rate (US, December 2026)",
+        "value": "7.35%",
+        "change": null,
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
       }
     ]
   }

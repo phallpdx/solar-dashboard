@@ -1,15 +1,15 @@
 {
   "updated": "2026-12-30",
-  "updated_at": "2026-12-30T10:19:49Z",
+  "updated_at": "2026-12-30T12:17:47Z",
   "teams": {
     "blazers": {
       "mood": "Relieved and energized",
-      "pulse": "Fans are celebrating a victory over Brooklyn after a four-game losing streak. The return of Damian Lillard has restored confidence.",
+      "pulse": "Fans are celebrating a victory over Brooklyn after a four-game losing streak. The return of Damian Lillard restored confidence.",
       "storylines": [
         "Damian Lillard returned with 24 points against Nets",
         "Blazers defeated Brooklyn 132-118 to snap losing streak",
         "Deni Avdija had a standout performance",
-        "Donovan Clingan is questionable with right ankle sprain"
+        "Donovan Clingan dealt with a right ankle sprain"
       ],
       "sources": [
         {
@@ -39,7 +39,7 @@
       "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
       "storylines": [
         "Eric Miller re-signed for 2027 season",
-        "Timbers select three players in 2027 MLS SuperDraft",
+        "Timbers select three players in SuperDraft",
         "James Pantemis signed to multi-year contract"
       ],
       "sources": [
@@ -124,7 +124,7 @@
     },
     "niners": {
       "mood": "frustrated and anxious",
-      "pulse": "Fans are reeling from a sloppy loss to the Chiefs that ended their win streak. There is concern over offensive stagnation and defensive injuries.",
+      "pulse": "Fans are reeling from a sloppy 20-9 loss to the Chiefs that ended their win streak. There is concern over offensive stagnation and defensive injuries.",
       "storylines": [
         "Lost 20-9 to Kansas City",
         "Offense failed to score touchdowns in 17 drives",

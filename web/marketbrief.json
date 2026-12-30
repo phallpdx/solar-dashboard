@@ -143,18 +143,46 @@
     ],
     "stats": [
       {
-        "label": "Mortgage rate (US, December 2026)",
-        "value": "7.21%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDdXT0RQSnMxUjhtLUR2eUJFQU5iQ3pHOENvSUIyWjh6Ym1jUzJpd3VZblpfTU80Q1IyS0did04xSVJUUzV6WDZkbU1aWDFINWpGV2ZxTjVMTXZtLTNZcjNqdkFYWnF2aWJ5ZlRhVTlTdVhzb3FkNW5oaWpiU0NSV3BGOEZIblFneWphNFZGMWM?oc=5"
+        "label": "Median sale price (Portland metro, November)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "Mortgage rate (US, December 2026)",
-        "value": "7.35%",
+        "label": "Average sale price (Portland metro, November)",
+        "value": "$590,800",
+        "change": "-1.5% vs a year ago",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Closed sales (Portland metro, November)",
+        "value": "1,228",
+        "change": "-19.2% vs a year ago (1,520)",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Months of inventory (Portland metro, November)",
+        "value": "5.3 months",
         "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Average days on market (Portland metro, November)",
+        "value": "76 days",
+        "change": null,
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "30-year fixed mortgage rate (US, week of Dec 24)",
+        "value": "7.21%",
+        "change": "up from 6.18% a year ago",
+        "source": "Freddie Mac PMMS",
+        "url": "https://www.freddiemac.com/pmms"
       }
     ]
   }

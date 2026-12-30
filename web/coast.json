@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "events": [
     {
       "name": "Haystack Holidays",
@@ -136,6 +136,14 @@
       "town": "Seaside",
       "summary": "Monthly volunteer beach cleanup from 9:00 am to 11:00 am.",
       "url": "https://www.seasideor.com/event/treasure-the-beach-community-beach-cleanup/2027-02-06/"
+    },
+    {
+      "name": "Show Me Reptile Show",
+      "date": "2027-02-06",
+      "end": null,
+      "town": "Seaside",
+      "summary": "Up-close look at reptiles and exotic animals from 10:00 am to 3:30 pm.",
+      "url": "https://www.seasideor.com/event/show-me-reptile-show/"
     }
   ]
 }

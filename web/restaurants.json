@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "restaurants": [
+    {
+      "name": "Wuron",
+      "neighborhood": "NE Alberta Street",
+      "cuisine": "Japanese Noodle",
+      "price": "",
+      "opened": "",
+      "summary": "A new Japanese noodle restaurant.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjh3WmtUaXFma01BNzd5b1lfQnFOenlBOWRFNXJwbDItSjBFZDZrdUVsc0owOGJEVEU4ZDdpS2tOU3NXb0RJdzBxRlIzUkQzU1FuTmVfQmhUeFRadFg4WHNnbGpJSFB2UUN1c25DVkcyc3lBT0lKM2hNTWgxOVBaN1h0d1RZbmR2dktRb2FWQjFnX280TWpmT0MzZ1czd3Jf?oc=5"
+        }
+      ]
+    },
     {
       "name": "Acropolis Steakhouse",
       "neighborhood": "Portland",
@@ -410,23 +427,6 @@
           "verdict": "",
           "date": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMl9RWVdqanRUN0JWZ0pydm9ublV4dzVNSnFRVGtnd2hQMUZBcWt0ZTBnbnFyWjRRTThrY2l5TnJwYVZUT2hhS3hfd3hwMlVWWWhvY2tzeUV2RHVKMldxOElRc2ZYVVE2UnZhVGp1a0ZXeDlRdmM4RF81MXR0OElzVGxmZWJISGpxY3c?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Mesob Ethiopian Restaurant and Bar",
-      "neighborhood": "",
-      "cuisine": "Ethiopian",
-      "price": "",
-      "opened": "2027-01-01",
-      "summary": "Plans January opening.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-11",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3NuT0d3RkV3amcwaE1Ea2hUTjlYWU5QN2UtUnhkV3BYX0ppSjNvR1JMa0FhTWktZFhNeU4xbnV6Z1ltaHlXZ0FKR1EyejZ0alltMWNGS1BYbzNtWEsxSWNNcDlpLUhmSTl5MkhaZlhPQlNaMDBLWTF0NmJhdXR3RjB0STQ3UF9XNjR4OTdsZnJqd1VSN0xjdWFVWHJsQlE?oc=5"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -75,84 +75,60 @@
       "url": "https://pdxparent.com/event-single/pop-outside-to-portland-parks/2026-12-19/"
     },
     {
-      "title": "Sing, Sign & Play @ SWPMA PLAY!",
-      "date": "2026-12-29",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Playtime with singing and basic American Sign Language. Price $5-$25.",
-      "url": "https://pdxparent.com/series/sing-sign-play-swpma-play-at-the-multnomah-arts-ctr/"
-    },
-    {
-      "title": "Family Ninjas (Martial Arts) For Ages 2/3 @ SWPMA PLAY!",
-      "date": "2026-12-29",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Martial arts experience for toddlers accompanied by an adult. Price $15-$25.",
-      "url": "https://pdxparent.com/series/family-ninjas-martial-arts-for-ages-2-3-swpma-play/"
-    },
-    {
-      "title": "Magic + Balloons Show with Juggles",
-      "date": "2026-12-29",
-      "ends": null,
-      "where": "Portland",
-      "detail": "A morning of magic, balloon animals, and juggling. Free.",
-      "url": "https://pdxparent.com/series/magic-balloons-show-with-juggles/"
-    },
-    {
-      "title": "Tea Time At The Literacy Kid Lounge",
-      "date": "2026-12-29",
-      "ends": null,
-      "where": "Oak Grove",
-      "detail": "Tea time with snacks, crafts, and play. Price $25.",
-      "url": "https://pdxparent.com/event-single/tea-time-at-the-literacy-kid-lounge/"
-    },
-    {
-      "title": "Cinderella",
-      "date": "2026-12-29",
-      "ends": null,
-      "where": "Portland",
-      "detail": "A tap dance musical based on the fairytale. Price $30-$40.",
-      "url": "https://pdxparent.com/series/cinderella/"
-    },
-    {
-      "title": "ZooLights at the Oregon Zoo",
-      "date": "2026-12-29",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Wildlife-inspired holiday light displays. Price $13-$35.",
-      "url": "https://pdxparent.com/series/zoolights-at-the-oregon-zoo-2/"
-    },
-    {
-      "title": "Mr. Ben Family Singalong at Hostel Cafe",
-      "date": "2026-12-29",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Interactive singalong with music and movement for little kids. Free.",
-      "url": "https://pdxparent.com/series/live-music-with-mr-ben-tuesdays-at-the-hostel-cafe/"
-    },
-    {
       "title": "Winter Village at Orenco Station",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "ends": null,
       "where": "Hillsboro",
-      "detail": "An outdoor ice-skating rink with seasonal cheer and lessons.",
+      "detail": "Outdoor ice-skating rink with seasonal cheer. No price given.",
       "url": "https://pdxparent.com/series/winter-village-orenco-station/"
     },
     {
-      "title": "Elephants Delicatessen Holiday Pop-Up Market",
-      "date": "2026-12-29",
+      "title": "Mike Bennett’s Dead Media Holiday Special",
+      "date": "2026-12-30",
       "ends": null,
       "where": "Portland",
-      "detail": "A holiday market featuring ornaments, gifts, and seasonal foods for free.",
-      "url": "https://pdxparent.com/event-single/elephants-delicatessen-holiday-pop-up-market/2026-12-29/"
+      "detail": "VHS-themed holiday event with lights and cartoon characters. Free.",
+      "url": "https://pdxparent.com/series/mike-bennetts-holiday-pop-up/"
+    },
+    {
+      "title": "Elephants Delicatessen Holiday Pop-Up Market",
+      "date": "2026-12-30",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Holiday pop up market featuring ornaments and gifts. Free.",
+      "url": "https://pdxparent.com/series/elephants-delicatessen-holiday-pop-up-market/"
     },
     {
       "title": "Finding Zen: A Free Portland Family Scavenger Hunt!",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "ends": null,
-      "where": "Portland Metro Area",
-      "detail": "A screen-free family adventure exploring 12 local businesses for free.",
-      "url": "https://pdxparent.com/event-single/finding-zen-a-free-portland-family-scavenger-hunt/2026-12-29/"
+      "where": "Portland",
+      "detail": "A fun, screen-free family scavenger hunt to find a mascot. Free.",
+      "url": "https://pdxparent.com/series/finding-zen-a-free-portland-family-scavenger-hunt/"
+    },
+    {
+      "title": "Blue Block Play @ SWPMA PLAY!",
+      "date": "2026-12-30",
+      "ends": "2026-12-30",
+      "where": "Portland",
+      "detail": "Active indoor playtime on soft mats for children ages 0-5. $1 – $10.",
+      "url": "https://pdxparent.com/series/blue-block-play-swpma-play-inside-the-multnomah-arts-ctr/"
+    },
+    {
+      "title": "Tummy Time Connection Circles",
+      "date": "2026-12-30",
+      "ends": "2026-12-30",
+      "where": "Portland",
+      "detail": "Postpartum connection and skill learning for new parents. No price given.",
+      "url": "https://pdxparent.com/series/tummy-time-connection-circles-sellwood-community-house/"
+    },
+    {
+      "title": "Bonjour Bebes",
+      "date": "2026-12-30",
+      "ends": "2026-12-30",
+      "where": "Portland",
+      "detail": "French for young children ages 0-36 months. $10 – $20.",
+      "url": "https://pdxparent.com/series/bonjour-bebes/"
     },
     {
       "title": "Noon Year's Eve Party at Multnomah County libraries",

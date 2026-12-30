@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
     {
       "title": "Gracie Abrams with Del Water Gap, Moda Center (Jan 31 and Feb 1, 2027)",
@@ -20,6 +20,28 @@
         {
           "name": "EventWorld: Gracie Abrams, Jan 31, 2027",
           "url": "https://www.eventworld.com/gracie-abrams-portland-tickets-01-31-2027/event/429198"
+        }
+      ]
+    },
+    {
+      "title": "Lizzy McAlpine, Over Country Tour, Moda Center (Jul 15, 2027)",
+      "kind": "Tickets",
+      "action": "On sale now; buy face value through Live Nation or Ticketmaster for the Portland date rather than resale.",
+      "starts": "2026-10-02",
+      "by": "2027-07-15",
+      "why": "Live Nation's Moda Center listings show the Thursday, Jul 15 show at 7 p.m.; North American presales ran Sep 30 and general sale opened Oct 2, and arena demand for her last tour suggests buying before summer.",
+      "sources": [
+        {
+          "name": "Live Nation: Moda Center events",
+          "url": "https://www.livenation.com/venue/KovZpa6MXe/moda-center-events"
+        },
+        {
+          "name": "SeatGeek: Lizzy McAlpine Over Country Tour dates and presales",
+          "url": "https://seatgeek.com/blog/lizzy-mcalpine-announces-the-over-country-tour-dates-presales-tickets-and-openers"
+        },
+        {
+          "name": "RateYourSeats: Lizzy McAlpine 2027 tour schedule",
+          "url": "https://www.rateyourseats.com/tickets/lizzy-mcalpine"
         }
       ]
     },
@@ -284,6 +306,20 @@
       ]
     },
     {
+      "title": "Holy Fawn Portland tickets",
+      "kind": "Tickets",
+      "action": "go on sale Jan. 8 for Mississippi Studios show",
+      "starts": "2027-01-08",
+      "by": null,
+      "why": "Mississippi Studios show",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcU55RmlnWkNpa1ZHQUNoSm5WNzJCcUU1dVFWUm5wZEl6REltV2NCNXJjMFNaX2drQUp0Z0lpQ0NXcjRVTTJDMnQtMlp5SXhibFFHQW40XzhMWEJlZGtNcS1GUm5pbGlKcVpwSkFFNHgxaUMwdmRkYUhxM0FKV0J6eWRrcnRDUWxWQTlGMmdGYnREakNpUmVMVjBOTTU?oc=5"
+        }
+      ]
+    },
+    {
       "title": "Trail Blazers vs. Lakers, Moda Center (Jan 13, 2027)",
       "kind": "Tickets",
       "action": "Buy through Ticketmaster or the Blazers' official game page; Ticketmaster lists seats from about $41 to $277 for the 7 p.m. tip.",
@@ -452,28 +488,6 @@
       ]
     },
     {
-      "title": "Lizzy McAlpine, Over Country Tour, Moda Center (Jul 15, 2027)",
-      "kind": "Tickets",
-      "action": "On sale now; buy face value through Live Nation or Ticketmaster for the Portland date rather than resale.",
-      "starts": "2026-10-02",
-      "by": "2027-07-15",
-      "why": "Live Nation's Moda Center listings show the Thursday, Jul 15 show at 7 p.m.; North American presales ran Sep 30 and general sale opened Oct 2, and arena demand for her last tour suggests buying before summer.",
-      "sources": [
-        {
-          "name": "Live Nation: Moda Center events",
-          "url": "https://www.livenation.com/venue/KovZpa6MXe/moda-center-events"
-        },
-        {
-          "name": "SeatGeek: Lizzy McAlpine Over Country Tour dates and presales",
-          "url": "https://seatgeek.com/blog/lizzy-mcalpine-announces-the-over-country-tour-dates-presales-tickets-and-openers"
-        },
-        {
-          "name": "RateYourSeats: Lizzy McAlpine 2027 tour schedule",
-          "url": "https://www.rateyourseats.com/tickets/lizzy-mcalpine"
-        }
-      ]
-    },
-    {
       "title": "Pickathon 2027 presale (Aug 4 to 8, Pendarvis Farm)",
       "kind": "Buy",
       "action": "Check pickathon.com for the presale tier, which the festival calls its lowest prices of the year, before general sale opens in early 2027.",
@@ -506,24 +520,6 @@
         {
           "name": "Travel Portland: Portland Dining Month",
           "url": "https://www.travelportland.com/dining-month"
-        }
-      ]
-    },
-    {
-      "title": "Mt. Hood Meadows day tickets: buy ahead for busy dates",
-      "kind": "Buy",
-      "action": "Buy dated lift tickets online as soon as you pick your ski days, especially weekends; prices rise as a date sells.",
-      "starts": null,
-      "by": null,
-      "why": "Meadows says daily tickets are dynamically priced with a limited number per date, and that buying in advance gets the lowest price; the FAQ found is on the resort's archive site, so confirm current terms on the live ticket page.",
-      "sources": [
-        {
-          "name": "Mt. Hood Meadows: Daily lift tickets",
-          "url": "https://www.skihood.com/product/daily-lift-tickets"
-        },
-        {
-          "name": "Mt. Hood Meadows FAQ (archive)",
-          "url": "https://archive.skihood.com/en/about-us/faq"
         }
       ]
     }

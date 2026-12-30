@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "shows": [
-    {
-      "artist": "Kat Edmonson",
-      "kind": "Vocal",
-      "date": "2026-12-29",
-      "time": "7:00 pm",
-      "venue": "Alberta Rose Theatre",
-      "price": null,
-      "what": "Jazz-pop singer-songwriter Kat Edmonson returns to the Alberta Rose, where she last played Portland in February 2025; found on ticket listings, not on the venue's own page.",
-      "tickets": "https://www.tickpick.com/buy-kat-edmonson-tickets-alberta-rose-theatre-12-29-26-7pm/8132169/",
-      "sources": [
-        {
-          "name": "TickPick listing",
-          "url": "https://www.tickpick.com/buy-kat-edmonson-tickets-alberta-rose-theatre-12-29-26-7pm/8132169/"
-        },
-        {
-          "name": "Eventworld listing",
-          "url": "https://www.eventworld.com/kat-edmonson-portland-tickets-12-29-2026/event/488842"
-        }
-      ]
-    },
-    {
-      "artist": "The Sean Holmes Band",
-      "kind": "Local",
-      "date": "2026-12-29",
-      "time": "8:00 pm",
-      "venue": "Jack London Revue",
-      "price": null,
-      "what": "A performance by The Sean Holmes Band.",
-      "tickets": "https://www.ticketweb.com/event/the-sean-holmes-band-jack-london-revue-tickets/14374424?pl=jacklondon&REFID=clientsitewp",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.ticketweb.com/event/the-sean-holmes-band-jack-london-revue-tickets/14374424?pl=jacklondon&REFID=clientsitewp"
-        }
-      ]
-    },
     {
       "artist": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
       "kind": "Local",
@@ -77,6 +41,22 @@
       "venue": "The 1905",
       "price": null,
       "what": "An educational event featuring live performance and mentorship.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
+        }
+      ]
+    },
+    {
+      "artist": "Camille Tredoux",
+      "kind": "Vocal",
+      "date": "2027-01-03",
+      "time": "05:30 pm",
+      "venue": "The 1905",
+      "price": "$25",
+      "what": "A singer-songwriter weaving soul, blues, and jazz influences.",
       "tickets": "https://the1905.turntabletickets.com/",
       "sources": [
         {

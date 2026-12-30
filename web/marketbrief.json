@@ -1,47 +1,40 @@
 {
-  "updated": "2026-12-29",
-  "updated_at": "2026-12-29T13:15:07Z",
+  "updated": "2026-12-30",
+  "updated_at": "2026-12-30T08:33:57Z",
   "analysis": {
-    "headline": "Wall Street ends lower as Cuba attack dampens risk appetite.",
-    "summary": "Stocks slipped due to tensions with Cuba and AI chip export curbs. Treasuries and the dollar moved amid geopolitical strikes. Gold fell as the US dollar strengthened. Bitcoin experienced significant losses.",
+    "headline": "Major indices declined as rising yields and AI scrutiny weighed on markets.",
+    "summary": "Stocks fell due to rising Treasury yields and AI regulatory concerns. Bonds saw yields rise, impacting equity sentiment. Oil prices dropped significantly despite a strong yearly trend. Gold rose slightly while Bitcoin gained amid mixed market movement.",
     "sources": [
       {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5"
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVhfLUNHTUJPNFBma3RTSjZvWlpyckl4M3RDZnlibkRCUWVOWWRnX3ZRRTBSVWdEMGxTblF4UWJTeTIxaURJT1pIcXlTeWF6dWloN3pJanJYWW1JVGM4R1N3Ui15d1R3Qk03aHZ0bkpScGJSTVJqVktjQTdNaDJmZy1NS0ZZVm95ZkxMN3FSc2F5R09FMVBEb2JnTlBCdnpjVEE?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUxYeDE2ZTdScTVYWGRKQ0gtNUlvY1JhZ0xjWHZPN2p1TFVzQXdBOWMweGtRTEhCbmdibk56Mm9fTlg2b05DR0hFdkNPOTJ4WXNIcm9HSHdZSExLbWZ4Q0JEc0M4eVpFY20ybFFtaFZ4MjZUME51b2RXdnl4ZTVPRkF3cHg3NkE4Tk50N2FfUWJGeG9NUzFvcWM4QnhYZw?oc=5"
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNVM2bzJ6azgwN3plck42MDBBV19ienBRdHJJblBjM29LdlpDdkFFWUxGbWRSSzgxdWdKWXVaUUVNVWItcGVMTkVUaXF3WVNMcTQyT2pwb2NLcU1EY3N0eEpLd090SzQ3NllFb1BiaG9LMjVWSFZUTVhCNGtBbjJDSnBBTjlFTlAzcm1NSTZjUDhTU0V3Q0JtVzRoQWZKcWdRTVNqbDBvN1FURUJTZS16MDJIbng3c3hpQjlfWHlkN0ZCc0pMaDJYOWNTd0FVUmFEdFZmZUYybFVRWTJYaUEtbFlnb3VpTEEzTEttSFR0ckxsd1BjZWc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5"
       },
       {
-        "name": "Kitco: Gold looks to Fed minutes, jobless claims in holiday-shortened week",
-        "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
-      },
-      {
-        "name": "FXEmpire: The Week Ahead, Fed minutes in holiday-shortened week",
-        "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
       }
     ],
     "by": "local model",
-    "session": "2026-12-28",
+    "session": "2026-12-29",
     "drivers": [
-      "US attacks on Cuba",
-      "AI chip export curbs"
+      "Rising 10-year Treasury yields",
+      "Increased AI regulatory scrutiny"
     ],
     "watch": [
-      "Wednesday, Dec 30: Fed minutes from the December meeting, the week's main event",
-      "Wednesday, Dec 30: Chicago PMI",
-      "Thursday, Dec 31: weekly jobless claims (consensus about 190K vs 181K prior)",
-      "Friday, Jan 1: U.S. markets closed for New Year's Day"
+      "February 9 hearing with AI CEOs"
     ]
   },
   "helium": {
-    "headline": "North American Helium opens Canada's largest purification facility and raises over $5.5 million via SWFF.",
-    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million through SWFF. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "headline": "North American Helium is expanding through new facilities and successful fundraising.",
+    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million via SWFF. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -67,127 +60,113 @@
     "by": "local model",
     "items": [
       {
-        "title": "FEATURE: Saskatchewan’s New Subsurface Economy: Helium, Lithium and Natural Hydrogen",
-        "date": "2026-12-28",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUh3Wm02RExHSXlIblA3bXd0Y1lBVnBBaDNHc19WNERxX0pfXzJEaEM2VkppMGZLZEJ6YmtfT1dkUlh2Yk8xbV9tVThWYVYwWnRsNkYtLUxneHU2aUtPSmo1cTllYmkwY19valZMbklHSGZVUHBRTU85cmlmc0hBMlRHbUkxc0RyQXVRR3VMOGc0cHo0TWRsU1lydDlkbVMwMnNHRHFvcWJYMlRWRm93?oc=5",
+        "title": "CHARBONE Enters Exclusive Discussions on Green Helium Partnership, Saskatchewan",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaTdCeHFrX2F5d0dzMVBmQm9HMUZWc0JMOU9oOWNkRFNFX1dMX1JhNERhUU1NSE96SWtYT25fY3ViUk5QMllhTndYUDdSZ2k2TFdnWFc2VUJLLWU0Mk52elpGWjdoUlBxQ1EtU1E2OVl0WUxxOXdkWl9iejJrX1pnTm04T1lleHg2Tlk2NWZiRHoxc0gwWFpIejhIdDJFYVpFOVE?oc=5",
         "source": "Google News: helium market"
       },
       {
-        "title": "Why Mendell Helium Plc (LSE:MDH) Prioritised North American Helium Appraisal Milestones",
-        "date": "2026-12-24",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYjhPWDBldkZKSEpqemEzMXRkcE5meVBmWWdFT2o2ZllvS05Mam5ROU9ZUmJ5aGVpZWxyYkdYdG1mbXY3amxCVFJEODlqNTZCSGVFOVN4NTVnRVZ4a2dPcFh2enJMczBHRE13bDMwazM3MGN6eW5DTE5hbGtoSjZXS0RDYWtmT2RFNnNEaHdLUmxEZkI5dW1fdV9mVm5OaDBBemQ5VHo1OFRVbmZTRmRBTnlSSnJMRlBpOWc?oc=5",
-        "source": "Google News: North American Helium"
-      },
-      {
-        "title": "Top 5 Canadian Mining Stocks This Week: Tartisan Nickel Jumps 100 Percent",
-        "date": "2026-12-18",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lOXdSczkwZ19VLWVZY0o3alpYS2t3Q2lxelZOUGVrQWdWNmc4cHZFSXd3d095cngtRFQ0OW5tOG1zc3pfRmhPZmVTRzVBMFlySllpb19R?oc=5",
+        "title": "Charbone Enters Exclusive Discussions for Saskatchewan Green Helium Partnership",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzlCZExOdXZacnVFSTgzUkRfVVJIcnhIeDRJNW1xb1NQRzF5SU1aa1FfZTVoUnVYd2RPYjRVY1RQMGxFbXZ1N01malJ0TnRUSDE4RllEbTZkRjFpTjZKSmFiQTFhZWdEandsV25wemRvRjJXSjJxYW9PRjJnVlU1NUVraXcweVJLak1ZTVI0S1RHak9UdUJYRmJjSFhFM053N3kwQmY0dE83QUtjaHQ5VmdvdjFSelZJNXdSRXFMRmZSbXVXNVozalU2VQ?oc=5",
         "source": "Google News: helium market"
       },
       {
-        "title": "Paramount Helium eyes new merger with Nasdaq-listed tech firm",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalQzUTZzc0JrSlB2V0g2d1JiX2FhSHdSaXVWa2hzMU43UkpCWDBla19aaTU5YXcyVjl4QWFTZnpkdURLT3Nsd3hzU00xSDlyXzNkcl95bTFBdUl2Rjk5Q1ZHYy1YNk54cVctNlpIbFVRWXZVUjRBN3Ryb3NIbmdkdU9aR1pXYWoxWHQyMkpuOXZpcFdSakZ0VXNfSC1ac1htTGlrRl9GWTZHazRERVE?oc=5",
+        "title": "Charbone Corporation Signs Exclusive MOU With Green Helium for Saskatchewan Helium Supply Partnership",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaC1jaGg1aW9rRjR3SklRaEhEazBOQlQxc3Q2SXpMS1daTHhCRkFzd3VWcUNOU3NoQmxTZUFkbTBmU0E0aEZ3blpCNTdxZldZUzlrMUVvSUlQMXpsNmtTQU1Fd0YzVWNPVkh4aXJIMVJCbjZqR1phWnhRbF9iSnlQa2s3QUhCekN1WnZ4V2YxSVFwcVlkTThmM0txQkkzT3BaNjZQQTNBODVoVnZRbXRCd1N0M2UtSENsMDY5SEg2ZGlnaktBb0JHSTRCSTRkM1FmQU5Mdk5R?oc=5",
         "source": "Google News: helium market"
       },
       {
-        "title": "How Far Has the Topaz Project of Pulsar Helium (TSXV:PLSR) Moved Toward First Production in 2026?",
-        "date": "2026-12-17",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2VPb2tyQW05OGd3SldQcTlGbmhBVFJDWmFHWHdzeU8zMXkxUWZTblg0XzlsOGNwcVZsT3lOZFVISVJjaGdCdEZXLU1RanhNejZtNDRrdktWS1J5T011dUQxbl9sV0RmbTdmcTJnRGNqc0ppOVR1M0VkUmIzZlRlVUh4UElTR0R5cmZCX0laU3JaZUoyZl9XLXhmb0ozdmFGSEZyREZEdXZRTl91WHBUZU9mRmRiZzZ5R25rN01DdXZlUQ?oc=5",
+        "title": "CHARBONE enters exclusive talks on a potential ...",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0RJeHRDMEJBVkM1TXBXeE83bkt6S3pPSkVFMkw5Q0ZYN3VCZGl3aTBvZmN5eDM0aDhMa3VaQWQtb0NxT3k4NGRiZkowLUJxY0s4TkpXdE1zUDNpd3J4S2QwcTV5ZW9tRlhFV01WZmdWdGpqVTFPTVNPZkxib2ZrTktjQ0ZGVExpRVE?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
+        "title": "Charbone Corporation Enters Exclusive MOU Talks With Green Helium for Saskatchewan Helium Supply Partnership",
+        "date": "2026-12-29",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNlQycWNTRkNxOU5NWDJHbW9RV3ZPV0EtWFkyOUFRaGRKeFBXc2tTV1lsNkE3ZFNKZnVxSV9pVmNHY1ZMSllTWW5GcFRXdkx2a3V6cFBXaDZRZEhwQXU2LV81V1c2QW9kaG5rZ19hU0lnNWFBbDlWMzhhWGtWQ1R6ZHo1OG5icVVPZ2pva08yVHFCdmVfdEtSaTQyc21SeWdQOXpySG1uR3dwWllrdFlpdXQ2Z29iUWNnRXlQdW9Qcks2LXJteFcwa2w1V3ZzRmlCUHd1ZzBRekFTNGxhQWs0?oc=5",
         "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "Portland home prices could stall in 2027.",
-    "summary": "Home prices may slip as sales fall to lowest levels in over a decade. Average U.S. 30-year mortgage rates reached 7.21% to 7.35%.",
+    "headline": "Portland home sales and prices face significant declines.",
+    "summary": "Home sales in the Portland area are expected to fall rapidly next year. Prices may stall or decline in 2027. Mortgage rates have risen, with some reports showing 30-year rates at 7.35%.",
     "sources": [
+      {
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3NPYjBMYW83dUFLX1ZDbGE5Q1dST0pITVJmY0VKaVdfeXQ3MFA4bTB6UmdsRWZhYlZ3TlJWaWtHd3d1MVZjc3pCOGs0VTFsR2tJa2dvU0ZSU05PV05KOTVEUFkwemVTd1F6dEZING1zbFJLWnNkeEdfQ2lKZWJzaExlaGRwZFpaQVpDU3hwUjM5ZDdCUF9Bc2hhblltNTJ3b0FIUzdJUncyTVFEcEc5ZVZqUTB5Zw?oc=5"
+      },
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzhXV1JYdkdDZk9zblphSWF2cnhPckhfME11VmhhVk1mLTkwRWZCSzNfUmZleDFXQWRXOHNld3d6SWI2Q2lBRXFpTkdMcDV2VWk2VEptR2JKaU9qNF9IMXlIcG1WVFpfRkRYMmhzazA4S3JlcEJSQThQZTdTVVJTa256VHBHVmJpLWhGYm81ZDRsUQ?oc=5"
       },
       {
         "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1ZDQjgwSnppOE1LUzBtYWgxb2RYZEhPcEs3NWExeHRXQjFXblQ1UUtvYUt3Vl9UcUlwQ2x0UFdXMjltMDR1ZFdVNkpoWnp0Zzc5NjZpX3hqNDQ1UWJaemRXNzdTaVFTN0g2MkdtY0tmRGtFLUtLd185OFdkaXZPZ1RkN2hJVkh2Q21uSEo3MlAwcTdzQnE5UTdWTm1TeGhiNk9PNmtmUzJFLVp1R3FjWHk2OVNKODNzdEJtTS1TU0d5Zw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93UThvRVJPdUV3TldPQmZtaE0yQk8wT1BJWTlrWTdhRTNGRHYwR0hOLW1uTXgwVnB0S3U1eTF2ME53R3NsYXdWTHo1akp2dkdibGpRM0pnMjJvMFN4NXBqVXB3Tk0tT1VQVVNjRi1YTDU0Z3pMTlNadw?oc=5"
       },
       {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU3I1dzdyU25FTHJYWEVJSnRWTm1mZWtYVUlPVmJxTjBab0loUUFXdEZUWlVEWDlLQWFMR2RDeGlIRFl1T1BFWmJ5SlY0dUVkbkNUbTlwbW5ZZDVmLTNVQjNfRFNheGpnaU14R3BOOFI1eldoel9sLTFxN0UtZnVjcWIxRGV0RVc1N1lIYmFJbTgxQdIBlwFBVV95cUxQSjZ6cmsyVGlFSl9RRnEtejRWT1Y1UnF4bXZ2aGlpbjRXNVVBbEd6enBzSnB3Qm9rYTJidVlyRG9TWmhmemJQTWtLNXUxUGREc0JEcGhnbkRwLUJhMy1fTlpXQW9qR1Vha2FScXo3dmM5b3duSnRIM0lYOUtOQ3ZIdWdjU3ZydkRwcEc3by1kODAyYTlLY3B3?oc=5"
       },
       {
-        "name": "Lovejoy Real Estate: November 2026 RMLS recap",
-        "url": "https://lovejoyrealestate.com/blog/"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1VDVU00OWlGVWRkNXdraXJGaV9oOGg4ZU1mWVZwVWoyOTRaWWY2a0VpUl9Qd1gtUXU4RUVFVnJqTGxyRE53T0U1dHFWbEJOVUhxWkdodk9Sb2pqMkhJZHQ3X3U3SEFqb1lwWUhCWm1CdGJndkNNbE1FSFZoa3lRLXRrNjByaUxNUVhfVTV5SQ?oc=5"
       },
       {
-        "name": "Carver Home Team: Portland Metro Housing Market Update, November 2026",
-        "url": "https://www.carverhometeam.com/post/portland-metro-housing-market-november-2026"
-      },
-      {
-        "name": "Redfin: Portland housing market",
-        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUW9zWE01Q2VaOExCY2VrQ2l5SmYzOUo4R0M0V1g3bG95TnRScGFOZ3NPeVBRWUFOc19yRFFCLVZwamhXMnpFZjg3cVk1WV9kQ3NLT0tLV0c0QnBTdC1vaHF1T3lEd29JWS01dFcyMXNuaFJhNDhzeTYtajJnUmtPV056SUg1dVJ6Mnh2N2t2d2Y?oc=5"
       }
     ],
     "by": "local model",
     "items": [
       {
-        "title": "Mortgage rates today, Dec. 29, 2026",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nVEZqNGpoMUlMWno0Y3BMa2h2ZlMzbFFKVHJxMnR4aEZoOUtGMVRaSWRpa3BqdjF0NllMR2MxU3ZhNG81TGJXVXZlRF9EbzZvZFJ0eFhkcW12bk5aaGtnNDRWcF9VemFYYzdWRUdlWQ?oc=5",
+        "title": "Compare Today's Mortgage Interest Rates",
+        "date": "2026-12-30",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYUhVU09pZkpOYUR0TEl5M0xtRHZMS082M0Z3LVZrWWJ1NWdTZUlYc25kY1l6N3JtSmliYm52OEdDSy1yUWh0MUtIcWo4Vk1aZWphWmZyTHNMc2pKTnN3TA?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Mortgage Rates Today: December 29, 2026 – 15-Year And Jumbo Rates Increase",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14RGZBd215WGFJTU5ENkJXY0VKSnBVdnc2a1BhLWt0X0lDTEtoVWJReXJMUUhiTDB0QXJCSFRhYzRVTmJRVXZyTHczOHlnVENMbnQybFlNekctMHdnek1TaFdsWkRzdkE1OUZ3WEFveUpoa0U?oc=5",
+        "title": "Mortgage rates today, Dec. 30, 2026",
+        "date": "2026-12-30",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90bFVobTJrNXN4eDVGNkpHRVpRMG55cjdQUVNPSFlfckdWVHJlODBfRHFGRl96Q0doV0VZM3Y3VEFsb3JUeWtiWmR6TW9uZF9oNmZqcmkzNDRCT1VJUjBCNVA3U1BScVZYbmxRbjJSdw?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Mortgage Refinance Rates Today: December 29, 2026 – Rates Increase",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM19XeUxjWVhkT2x2WWhvNVRsVTIycW5vZGUyX190c3ZNQVlUY3hkQ1kzWVhRaDVkYmJHX0Z0dVRvUW84SjA4ejJMYmY1OWltRFIwbTRMQllnbEVQQVVWWkgxZVNHNjZ4ZUNES19sN0ZwZmpvVWVDVThmV3FaQUJDcDB3Wl81c0dma1RiUFlB?oc=5",
+        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "date": "2026-12-30",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current Rhode Island Mortgage And Refinance Rates",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01R1dpdERIbHM3TkZQaTFMRlV4cVhLTXBCajJoa2FCNnROMDBHNXprWWRvWkF5eXQ3V2M4TEViYVp6ZjhCTkFuNm1hc3pILUgtVEYwa3NBZjhZbVItaFhoYXBTY1lsUmFkck1jdWpkYkRwaTRVM25B?oc=5",
+        "title": "Today’s home equity loan and HELOC rates, Dec. 30, 2026",
+        "date": "2026-12-30",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vTVhyMTNWcXRSeFYweHd2a1JNZTdwLWRvWTR3clJBR3RKV1FUeEJxWDFjUkFfM1IyOFZtLWdscnkyTUpzOF9uWGRFdTktRGJ1ZDNYYW1QUFlCd1QzV3FqbUJNaXZweHQ4?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current refi mortgage rates report for Dec. 29, 2026",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01dUJqVG9Ia1dUa2JsV2hBQUhXMFdqOW5Lcjg2Sks1ZXJxUEhIeXR5STV0a3RCbGtxNDE4WThnakU3YTdqblR0bGp4VURrUUpHbWR1RThpQTBidGFaOThEVW80TGlQMlkyTm1XS3hVekhDYktudWc?oc=5",
+        "title": "15-year mortgage rate hits one-month high at 6.45%",
+        "date": "2026-12-30",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPalduVXA1SjZtUUdZcHNYOFB6cDRYQ1hFYWFfNEFqZUY2a1YwSjREeThnR1phRE00eE5qeFVrLTdpU09FS2FLQ2FwUjVyeVJjUUN4dU1sanlzLXVsaWZnM2hKQnk3SDdOQUIwbzljVXdYMkJsdHVwODNCTkdfQml1amp4WU1GLS1vdnA3MC12dFNXV3BpaW9waDFNbC1VV2lqUi1IZ3c5MlVIeGxaSldjRTdn?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Median sale price (Portland metro, November, RMLS)",
-        "value": "$525,000",
-        "change": "-1.9% vs a year ago",
-        "source": "Lovejoy Real Estate (RMLS Market Action)",
-        "url": "https://lovejoyrealestate.com/blog/"
-      },
-      {
-        "label": "Inventory (Portland metro, November, RMLS)",
-        "value": "5.3 months",
-        "change": "up from 3.8 months a year ago",
-        "source": "Lovejoy Real Estate (RMLS Market Action)",
-        "url": "https://lovejoyrealestate.com/blog/"
-      },
-      {
-        "label": "Total market time (Portland metro, November, RMLS)",
-        "value": "76 days",
+        "label": "Mortgage rate (US, December)",
+        "value": "7.35%",
         "change": null,
-        "source": "Carver Home Team (RMLS Market Action)",
-        "url": "https://www.carverhometeam.com/post/portland-metro-housing-market-november-2026"
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
       },
       {
-        "label": "Median sale price (Portland city, November, Redfin)",
-        "value": "$509,630",
-        "change": "-1.0% vs a year ago",
-        "source": "Redfin",
-        "url": "https://www.redfin.com/city/30772/OR/Portland/housing-market"
+        "label": "Mortgage rate (US, December)",
+        "value": "7.21%",
+        "change": null,
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDdXT0RQSnMxUjhtLUR2eUJFQU5iQ3pHOENvSUIyWjh6Ym1jUzJpd3VZblpfTU80Q1IyS0did04xSVJUUzV6WDZkbU1aWDFINWpGV2ZxTjVMTXZtLTNZcjNqdkFYWnF2aWJ5ZlRhVTlTdVhzb3FkNW5oaWpiU0NSV3BGOEZIblFneWphNFZGMWM?oc=5"
       }
     ]
   }

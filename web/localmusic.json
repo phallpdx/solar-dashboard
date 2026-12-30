@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "releases": [
+    {
+      "artist": "Dead Pioneers and Jeff Ament's Hardcore Punk Band P.E.S.T.",
+      "title": "Charity Split EP",
+      "type": "EP",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "They are teaming up for a charity split EP.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMnpNRElKdW9xY3JhYmJfSjZ4R0g2cDdFT0pDbTdxcFJiOFd3QXE1aHFaaDhBOXJ4OVQ4VENvOWh1WGdkRHd6MHZhYlBuOWZLVnE4OU9ITVZXT203WFNIS0lMSnllbW9YbWhqOTJBaXV5Zm9TM0lTazhkVW1SNjFzZ1JaNnhJZExGTW5iXzRLSXlQbGdjQS1zVGo3bGdHazU5c19lQmJVUWg3WWMtbU5TWjZFNFVTV2YxSXpPVg?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Smirk",
       "title": "Abide",
@@ -366,22 +382,6 @@
         {
           "name": "Willamette Week music",
           "url": "https://www.wweek.com/music/2026/11/25/nasalrod-has-a-lotta-friends/"
-        }
-      ]
-    },
-    {
-      "artist": "Psyclops",
-      "title": "Bound To Burn: Melody of the Martyr",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Album review.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBodGR5dktXVVc2eTZ0YVVHZGxtd1FhZ0pSV2lrS3ZaNXR2Y3NyWVRXamdrMWg5eEM2aFpOa1ZCd1dxZmxid0N1cjExaVk3Q0wzd0RZc2JDMnhnZWNKRElndVhmcw?oc=5"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "note": "Artists playing the Portland area who are touring a well-reviewed new album. Scores are Metacritic where one exists; otherwise the strongest critic reviews found. Check the venue before buying.",
   "shows": [
     {
@@ -71,6 +71,16 @@
       "date": "2027-04-27",
       "venue": "Stumptown Music Hall (also Apr 28)",
       "tickets": "https://monqui.com/event/jack-white/stumptown-music-hall/portland-oregon/"
+    },
+    {
+      "artist": "DIIV",
+      "album": "ZIRP!",
+      "score": 75,
+      "score_source": "Metacritic",
+      "score_url": "https://www.metacritic.com/music/zirp!/diiv/",
+      "date": "2027-05-12",
+      "venue": "Revolution Hall",
+      "tickets": "https://diiv.net/tour/"
     },
     {
       "artist": "Slayyyter",

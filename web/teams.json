@@ -1,14 +1,15 @@
 {
   "updated": "2026-12-31",
-  "updated_at": "2026-12-31T08:29:54Z",
+  "updated_at": "2026-12-31T10:18:43Z",
   "teams": {
     "blazers": {
       "mood": "Growing optimism",
       "pulse": "Fans feel revitalized after a win against the Nets. Damian Lillard's return has restored confidence in Rip City.",
       "storylines": [
-        "Blazers beat Brooklyn 132-118",
-        "Damian Lillard returned from injury layoff",
-        "Warriors traded for Anthony Davis"
+        "Blazers beat Brooklyn 132-118 (#5)",
+        "Damian Lillard returned from injury (#4)",
+        "Deni Avdija performed well in victory (#5)",
+        "Warriors traded for Anthony Davis (#7)"
       ],
       "sources": [
         {
@@ -35,12 +36,11 @@
     },
     "timbers": {
       "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing talent for 2027.",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
       "storylines": [
-        "Eric Miller re-signed for 2027",
-        "Three players selected in SuperDraft",
-        "James Pantemis signed to multi-year contract",
-        "Timbers2 lost in Western Conference Semifinals"
+        "Eric Miller re-signed for 2027 season",
+        "Timbers select three players in 2027 MLS SuperDraft",
+        "James Pantemis signed to multi-year contract"
       ],
       "sources": [
         {
@@ -62,13 +62,13 @@
       ]
     },
     "f1": {
-      "mood": "Reflective and celebratory",
-      "pulse": "Fans are reviewing a record-breaking year with shock leadership changes. There is excitement regarding driver side quests.",
+      "mood": "reflective and anticipatory",
+      "pulse": "Fans are reviewing the unforgettable 2026 season during the winter break. Interest is shifting toward betting and driver rankings for next year.",
       "storylines": [
-        "Red Bull ended 2026 as the form team.",
-        "Racing Bulls finished P5 in Teams' Championship.",
-        "Alpine improved to sixth place.",
-        "Kimi Antonelli achieved championship triumph."
+        "Red Bull ended 2026 as a form team.",
+        "McLaren narrowly missed third in Teams' Championship.",
+        "Racing Bulls finished fifth in Teams' Championship.",
+        "Alpine improved to sixth place in 2026."
       ],
       "sources": [
         {
@@ -94,7 +94,7 @@
       "pulse": "Fans are celebrating a dominant Alamo Bowl victory over Houston. The team's late-season surge validated their playoff aspirations.",
       "storylines": [
         "Defeated Houston 38-16 in the Alamo Bowl",
-        "Will honor Haloti Ngata with helmet decal",
+        "Honoring Haloti Ngata with helmet decal",
         "Iverson Hooks entered the transfer portal"
       ],
       "sources": [
@@ -125,11 +125,10 @@
       ]
     },
     "niners": {
-      "mood": "Anxious but hopeful",
-      "pulse": "Fans are frustrated after a dispiriting loss to the Chiefs where the offense struggled. They aim to clinch the No. 1 seed against Philadelphia.",
+      "mood": "Anxious yet hopeful",
+      "pulse": "Fans are frustrated by offensive struggles following a 20-9 loss to Kansas City. However, Pro Bowl recognition and seeding control provide optimism.",
       "storylines": [
-        "Offense failed to score touchdowns in last 17 drives",
-        "Seeking to seal NFC No. 1 seed"
+        "10 players named to Pro Bowl roster"
       ],
       "sources": [
         {

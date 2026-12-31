@@ -1,28 +1,37 @@
 {
   "updated": "2026-12-31",
-  "updated_at": "2026-12-31T08:32:53Z",
+  "updated_at": "2026-12-31T10:23:37Z",
   "analysis": {
-    "headline": "Major indices declined as Fed minutes suggested potential rate hikes.",
-    "summary": "Stocks fell across the board including S&P 500 and Nasdaq. Treasury yields saw a slight decline while Oil prices surged significantly. Gold rose slightly despite a yearly loss, and Bitcoin climbed amid broader market weakness.",
+    "headline": "Stocks fell as hawkish Fed minutes and rising oil prices pushed yields higher.",
+    "summary": "Stocks declined due to AI uncertainty and rate-hike fears from Fed minutes. Treasury yields rose alongside climbing oil prices. Oil jumped on Iran reports while copper surged on tariffs. Gold and Bitcoin saw mixed year-to-date performance.",
     "sources": [
+      {
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5"
+      },
       {
         "name": "Google News: Business",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5"
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5"
+      },
+      {
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-30",
     "drivers": [
-      "Fed meeting minutes pointing to more rate hikes"
+      "Fed minutes suggesting more rate hikes",
+      "Rising oil prices and Iran report"
     ],
     "watch": []
   },
   "helium": {
-    "headline": "North American Helium opens a purification facility and raises over $5.5 million via SWFF.",
+    "headline": "North American Helium opens Canada's largest purification facility and raises over $5.5 million via SWFF.",
     "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million through its SWFF. A potential $100 million liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
       {
@@ -73,17 +82,21 @@
         "source": "Google News: helium market"
       },
       {
-        "title": "Charbone Corporation Signs Exclusive MOU With Green Helium for Saskatchewan Helium Supply Partnership",
+        "title": "Charbone Corporation Enters Exclusive MOU Talks With Green Helium for Saskatchewan Helium Supply Partnership",
         "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaC1jaGg1aW9rRjR3SklRaEhEazBOQlQxc3Q2SXpMS1daTHhCRkFzd3VWcUNOU3NoQmxTZUFkbTBmU0E0aEZ3blpCNTdxZldZUzlrMUVvSUlQMXpsNmtTQU1Fd0YzVWNPVkh4aXJIMVJCbjZqR1phWnhRbF9iSnlQa2s3QUhCekN1WnZ4V2YxSVFwcVlkTThmM0txQkkzT3BaNjZQQTNBODVoVnZRbXRCd1N0M2UtSENsMDY5SEg2ZGlnaktBb0JHSTRCSTRkM1FmQU5Mdk5R?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNlQycWNTRkNxOU5NWDJHbW9RV3ZPV0EtWFkyOUFRaGRKeFBXc2tTV1lsNkE3ZFNKZnVxSV9pVmNHY1ZMSllTWW5GcFRXdkx2a3V6cFBXaDZRZEhwQXU2LV81V1c2QW9kaG5rZ19hU0lnNWFBbDlWMzhhWGtWQ1R6ZHo1OG5icVVPZ2pva08yVHFCdmVfdEtSaTQyc21SeWdQOXpySG1uR3dwWllrdFlpdXQ2Z29iUWNnRXlQdW9Qcks2LXJteFcwa2w1V3ZzRmlCUHd1ZzBRekFTNGxhQWs0?oc=5",
         "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "Portland's housing market is transitioning with slowing sales and steady prices.",
-    "summary": "Median sale prices are $545,000. Closed sales fell 21.5% in October. Inventory rose to 4.3 months. Mortgage rates climbed to about 7.3%.",
+    "headline": "Portland housing market shows slowing sales and steady prices.",
+    "summary": "Median sale price is $535,000 to $545,000 with inventory between 2.9 and 4.3 months. Sales have declined significantly while mortgage rates rose toward 7.3%. Prices are expected to potentially stall or rise in 2027.",
     "sources": [
+      {
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3NPYjBMYW83dUFLX1ZDbGE5Q1dST0pITVJmY0VKaVdfeXQ3MFA4bTB6UmdsRWZhYlZ3TlJWaWtHd3d1MVZjc3pCOGs0VTFsR2tJa2dvU0ZSU05PV05KOTVEUFkwemVTd1F6dEZING1zbFJLWnNkeEdfQ2lKZWJzaExlaGRwZFpaQVpDU3hwUjM5ZDdCUF9Bc2hhblltNTJ3b0FIUzdJUncyTVFEcEc5ZVZqUTB5Zw?oc=5"
+      },
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzhXV1JYdkdDZk9zblphSWF2cnhPckhfME11VmhhVk1mLTkwRWZCSzNfUmZleDFXQWRXOHNld3d6SWI2Q2lBRXFpTkdMcDV2VWk2VEptR2JKaU9qNF9IMXlIcG1WVFpfRkRYMmhzazA4S3JlcEJSQThQZTdTVVJTa256VHBHVmJpLWhGYm81ZDRsUQ?oc=5"
@@ -91,6 +104,10 @@
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU1wWVZYZTlzRHV4MDVOUmk0ZEJ3bmZpajJnOFQwcmZNMEFuSXVSTXk4UlJ3UUNaOWlxTDkwcGYxd3B5aXJaYjh5TWp5UVB5Q2g2SXNGaEdNN1B2dnJ3aWdCcXV1Z2QwQkZkNUVUMVhTUVl6NEF1U2p4Zy0wRWt2aVQ3ckxrcS05QUw5VjVxcU50aWc1ZTZCXzJHSzhaUUhIUzdTYVlzTVhaRVIzenY5Y1JpZV9YX0JHbTJfaVJOQlJxVFNCRUlNR05B?oc=5"
+      },
+      {
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1VDVU00OWlGVWRkNXdraXJGaV9oOGg4ZU1mWVZwVWoyOTRaWWY2a0VpUl9Qd1gtUXU4RUVFVnJqTGxyRE53T0U1dHFWbEJOVUhxWkdodk9Sb2pqMkhJZHQ3X3U3SEFqb1lwWUhCWm1CdGJndkNNbE1FSFZoa3lRLXRrNjByaUxNUVhfVTV5SQ?oc=5"
       },
       {
         "name": "Web search: Portland housing data",
@@ -136,6 +153,20 @@
     ],
     "stats": [
       {
+        "label": "Median sale price (Portland metro, December)",
+        "value": "$535,000",
+        "change": "flat from last month; up nearly 2% year-over-year",
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
+      },
+      {
+        "label": "Days on market (Portland metro, December)",
+        "value": "81 days",
+        "change": null,
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
+      },
+      {
         "label": "Median sale price (Portland metro, October)",
         "value": "$545,000",
         "change": "Up 0.9% vs a year ago",
@@ -148,20 +179,6 @@
         "change": "Down 21.5%",
         "source": "hillshirerealtygroup.com",
         "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
-      },
-      {
-        "label": "Median sale price (Portland metro, December)",
-        "value": "$535,000",
-        "change": "flat from last month",
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
-      },
-      {
-        "label": "Days on market (Portland metro, December)",
-        "value": "81 days",
-        "change": null,
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
       }
     ]
   }

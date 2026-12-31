@@ -3,27 +3,35 @@
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
-      "title": "OMSI On Ice",
-      "date": "2026-11-14",
-      "ends": "2027-01-03",
-      "where": "Portland",
-      "detail": "Indoor synthetic ice rink at OMSI, Nov. 14 to Jan. 3. Days and times vary; tickets start at $10.",
-      "url": "https://www.travelportland.com/event/69238b2a31a6ca40a2d37502/"
+      "title": "Seaside Aquarium holiday food drive admission",
+      "date": null,
+      "ends": "2027-01-01",
+      "where": "Seaside Aquarium, Seaside",
+      "detail": "Through New Year's Day, admission is two cans of non-expired food per person, donated to the South County Food Bank. Touch pools and seals are a hit with little kids.",
+      "url": "https://seasideaquarium.com/events"
+    },
+    {
+      "title": "Chipper's Preschool Skate at Oaks Park",
+      "date": null,
+      "ends": null,
+      "where": "Oaks Park Roller Rink, Sellwood, Portland",
+      "detail": "Tuesdays and Wednesdays, 10 to 11:30 a.m., the rink is reserved for kids 6 and under and their families; $13 per child, one adult skates free. Wednesday sessions add a sensory-friendly quiet space.",
+      "url": "https://www.oakspark.com/specials-roller-rink"
     },
     {
       "title": "Pittock Mansion: Home for the Holidays",
       "date": "2026-11-16",
       "ends": "2027-01-10",
       "where": "Pittock Mansion, Portland",
-      "detail": "The mansion and Gate Lodge decorated for 'Holidays from Around the World'; days and times vary, and advance tickets are recommended.",
-      "url": "https://www.travelportland.com/event/68f14265d6b9f4033114e411/"
+      "detail": "The mansion and Gate Lodge decorated for 'Holidays From Around the World', through Jan. 10. Open 9 a.m. to 4 p.m. (noon on Tuesdays; closed Jan. 1); adults $18, kids under 6 free. Advance tickets recommended.",
+      "url": "https://pittockmansion.org/"
     },
     {
       "title": "ZooLights",
       "date": "2026-11-20",
-      "ends": "2026-12-31",
+      "ends": "2027-01-03",
       "where": "Oregon Zoo, Portland",
-      "detail": "Wildlife-themed holiday lights, opening nightly at 4:30 p.m. The zoo's page sells Any Night tickets for Nov. 20 to Dec. 31 (closed Dec. 25) and lists Jan. 1 and 2 as 21+ only nights. Buy online in advance; go early in the evening with little ones.",
+      "detail": "Wildlife-themed holiday lights. Per the zoo's page, Dec. 31 runs 4:30 to 9 p.m. and the last all-ages night is Sunday, Jan. 3 (Value Night, $13, 4:30 to 8:30 p.m.); Jan. 1 and 2 are 21+ only. Go early in the evening with little ones.",
       "url": "https://oregonzoo.org/lights"
     },
     {
@@ -51,28 +59,12 @@
       "url": "https://pdxparent.com/portland-area-holiday-light-displays/"
     },
     {
-      "title": "ZooLights Snow Globes",
-      "date": "2026-12-30",
-      "ends": "2027-01-03",
-      "where": "Portland, OR",
-      "detail": "Add winter whimsy with a cozy private Snow Globe during ZooLights.",
-      "url": "https://www.oregonzoo.org/snow-globe"
-    },
-    {
       "title": "Noon Year's Eve Party at Multnomah County libraries",
       "date": "2026-12-31",
       "ends": null,
       "where": "Several Multnomah County library branches",
-      "detail": "Free, family-friendly late-morning party for families with little ones 0 to 6, with balloons, music, activities and crafts and a countdown at noon. Event guides list branches including Capitol Hill (11 a.m.) and Kenton in North Portland (10:30 a.m., per a guide, not confirmed by the library), so che",
-      "url": "https://multcolib.org/events-classes/noon-years-eve-party"
-    },
-    {
-      "title": "Santa Clones",
-      "date": "2026-12-31",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Find hundreds of glowing vintage Santa Claus statues hidden at secret locations. Free.",
-      "url": "https://pdxparent.com/event-single/santa-clones/2026-12-24/"
+      "detail": "Free late-morning parties for families with little ones 0 to 6, with music, crafts and a countdown at noon. In North Portland, Kenton Library's runs 10:30 a.m. to 12:30 p.m. per the library; Capitol Hill, Belmont, Hollywood and other branches also host one.",
+      "url": "https://multcolib.org/events-classes/noon-years-eve-party-2"
     },
     {
       "title": "Makin’ and Droppin’ Stuff – Noon Year’s Eve at FLIP Hillsboro",
@@ -100,7 +92,7 @@
     },
     {
       "title": "O-Shogatsu Family Studio at the Portland Japanese Garden",
-      "date": "2027-01-02",
+      "date": "2027-01-01",
       "ends": "2027-01-09",
       "where": "Portland Japanese Garden, Washington Park",
       "detail": "Japanese New Year family activities: a New Year's decoration scavenger hunt and daruma origami, Jan. 1 to 9 (Jan. 1 is members-only). Included with garden admission.",
@@ -113,6 +105,30 @@
       "where": "Portland, OR",
       "detail": "A sensory-friendly museum experience from 6 to 8:30 pm.",
       "url": "https://tickets.omsi.edu/events/01981457-0091-ef17-e49d-f0d55d195d0c"
+    },
+    {
+      "title": "Tula-Tu's second birthday party",
+      "date": "2027-01-31",
+      "ends": null,
+      "where": "Oregon Zoo, Portland",
+      "detail": "Birthday celebration for the zoo's young elephant, 9:30 a.m. to 4 p.m., with keeper talks and a birthday card to sign. The zoo says more details and pricing are coming soon.",
+      "url": "https://www.oregonzoo.org/events/tula-tus-second-birthday-party"
+    },
+    {
+      "title": "Portland Winter Light Festival",
+      "date": "2027-02-05",
+      "ends": "2027-02-13",
+      "where": "Citywide, Portland",
+      "detail": "Free light art around Portland, 6 to 10 p.m. nightly, per the festival's ticketing listing (the official site didn't load to confirm). Anchor sites open Fridays and Saturdays; visit right at 6 p.m. with a toddler.",
+      "url": "https://events.humanitix.com/pdxwlf"
+    },
+    {
+      "title": "Lunar New Year at Lan Su Chinese Garden",
+      "date": "2027-02-06",
+      "ends": "2027-02-28",
+      "where": "Lan Su Chinese Garden, Old Town Portland",
+      "detail": "Opening day Feb. 6 brings a zodiac animals ceremony with a mini horse; through the month there are lion dances, dwarf goat meet-and-greets, a New Year storytime and family crafts, free with admission. Evening lantern nights need separate tickets.",
+      "url": "https://lansugarden.org/whats-on/cultural-programs/lunar-new-year-2027/"
     }
   ]
 }

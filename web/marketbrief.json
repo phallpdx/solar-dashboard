@@ -1,38 +1,33 @@
 {
   "updated": "2026-12-31",
-  "updated_at": "2026-12-31T10:23:37Z",
+  "updated_at": "2026-12-31T12:20:50Z",
   "analysis": {
-    "headline": "Stocks fell as hawkish Fed minutes and rising oil prices pushed yields higher.",
-    "summary": "Stocks declined due to AI uncertainty and rate-hike fears from Fed minutes. Treasury yields rose alongside climbing oil prices. Oil jumped on Iran reports while copper surged on tariffs. Gold and Bitcoin saw mixed year-to-date performance.",
+    "headline": "Stocks fell as Fed minutes reinforced fears of further rate hikes.",
+    "summary": "Major indices declined following news that the Fed may implement more rate hikes. Oil prices jumped on reports regarding Iran. Gold and Bitcoin saw mixed performance amid broader market volatility. Yields moved lower despite higher levels than early year.",
     "sources": [
       {
         "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlduajJVcFA0cGlSbUM0UzlKNFhuMDFhQTNsRWk1OVVKU25mdl80U1Z3RFlXOEVWVmdlczh1N0pwT2VxYXAycUd2NFBfOENCb1pfc3BlMUlkVld5UnB4UzdRX3JQdjZXY0s4TzVOeXlGMzNlMWNlVThyT19GandaU000bDNEbnN3aHV2OFNhOVhxWlQyLWNtcWdn?oc=5"
       },
       {
         "name": "Google News: Business",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5"
       },
       {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5"
-      },
-      {
-        "name": "Google News: stock market",
+        "name": "Google News: Business",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-30",
     "drivers": [
-      "Fed minutes suggesting more rate hikes",
-      "Rising oil prices and Iran report"
+      "Fed minutes suggesting potential 2027 rate hikes"
     ],
     "watch": []
   },
   "helium": {
-    "headline": "North American Helium opens Canada's largest purification facility and raises over $5.5 million via SWFF.",
-    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million through its SWFF. A potential $100 million liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
+    "headline": "North American Helium is expanding through new facilities and successful fundraising.",
+    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million via SWFF. A potential $100 million liquefier may be built in Swift Current. Global supply concerns grow due to Qatar expansion delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -90,25 +85,9 @@
     ]
   },
   "realestate": {
-    "headline": "Portland housing market shows slowing sales and steady prices.",
-    "summary": "Median sale price is $535,000 to $545,000 with inventory between 2.9 and 4.3 months. Sales have declined significantly while mortgage rates rose toward 7.3%. Prices are expected to potentially stall or rise in 2027.",
+    "headline": "Portland's housing market is transitioning with slowing sales and steady prices.",
+    "summary": "Median sale price was $545,000 in October 2026. Closed sales fell 21.5% while inventory rose to 4.3 months. Mortgage rates climbed to about 7.3%.",
     "sources": [
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3NPYjBMYW83dUFLX1ZDbGE5Q1dST0pITVJmY0VKaVdfeXQ3MFA4bTB6UmdsRWZhYlZ3TlJWaWtHd3d1MVZjc3pCOGs0VTFsR2tJa2dvU0ZSU05PV05KOTVEUFkwemVTd1F6dEZING1zbFJLWnNkeEdfQ2lKZWJzaExlaGRwZFpaQVpDU3hwUjM5ZDdCUF9Bc2hhblltNTJ3b0FIUzdJUncyTVFEcEc5ZVZqUTB5Zw?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzhXV1JYdkdDZk9zblphSWF2cnhPckhfME11VmhhVk1mLTkwRWZCSzNfUmZleDFXQWRXOHNld3d6SWI2Q2lBRXFpTkdMcDV2VWk2VEptR2JKaU9qNF9IMXlIcG1WVFpfRkRYMmhzazA4S3JlcEJSQThQZTdTVVJTa256VHBHVmJpLWhGYm81ZDRsUQ?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWU1wWVZYZTlzRHV4MDVOUmk0ZEJ3bmZpajJnOFQwcmZNMEFuSXVSTXk4UlJ3UUNaOWlxTDkwcGYxd3B5aXJaYjh5TWp5UVB5Q2g2SXNGaEdNN1B2dnJ3aWdCcXV1Z2QwQkZkNUVUMVhTUVl6NEF1U2p4Zy0wRWt2aVQ3ckxrcS05QUw5VjVxcU50aWc1ZTZCXzJHSzhaUUhIUzdTYVlzTVhaRVIzenY5Y1JpZV9YX0JHbTJfaVJOQlJxVFNCRUlNR05B?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1VDVU00OWlGVWRkNXdraXJGaV9oOGg4ZU1mWVZwVWoyOTRaWWY2a0VpUl9Qd1gtUXU4RUVFVnJqTGxyRE53T0U1dHFWbEJOVUhxWkdodk9Sb2pqMkhJZHQ3X3U3SEFqb1lwWUhCWm1CdGJndkNNbE1FSFZoa3lRLXRrNjByaUxNUVhfVTV5SQ?oc=5"
-      },
       {
         "name": "Web search: Portland housing data",
         "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
@@ -120,6 +99,12 @@
     ],
     "by": "local model",
     "items": [
+      {
+        "title": "The 2027 Housing Market Is Headed for a Slowdown. But 2 Major Forecasts Disagree on What Happens Next",
+        "date": "2026-12-31",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN281dEpqeUV6RXRKOU41bnRjbTE0bzVjbFVRSngzd2U2UkY0RnlxX3NiX3M4ZXJFWnhSNlZMXzhIa3FDOTQ5cTUtLWt6QXhTZ1ZDYjZCZnNob1RudUxidGdmelFCbHZpc1lZOHFfOFNWYmZCRFNCTFY1UFowRTNHQ2wyRGlySUJ3WXlXV2VTR252TGxUVW85a0VvaU5teTh2ckJrZ2ZvdHJ2ZXFvN25IN3k5SVI?oc=5",
+        "source": "Google News: Portland housing"
+      },
       {
         "title": "Portland’s tallest building sells to Las Vegas buyer for half its 2017 value",
         "date": "2026-12-31",
@@ -133,43 +118,23 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "title": "Mortgage Rates Today: December 31, 2026 – Rates Increase",
         "date": "2026-12-31",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fU1ZQWUJtT0dzSWRyN2FKelpxZmhoejRnclFOdU9iOW9BNE94Z2ZRTFhIUm5BRHp4YzBkOFhxQzNZQ0k0S19CWlM5d2tvZVBidmRpT3RXci1yV1RvMUFEWDM5ZWdTVjZqMEJjcjNnUjFOdHc?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "The average US 30-year mortgage rate eased to 7.15%, the lowest level since mid-November",
+        "title": "Current Virginia Mortgage And Refinance Rates",
         "date": "2026-12-31",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeGswUzN4N1RuY2Q5QjlHdnJKU09NQnp6YXhiSTUtUV9tY0RmM2ROTVRkY3VNWmxUTnRZM1l2SnZ3UUJENTlQc0pUcWtGSW1XMWMzd1I3ZUxsaDg1LUNPUlZ4MFBnRjNJQkd0VmNHMzJDWkRrVUJkc0J2X0pnMmRFTUZIN2FoMGhrRTRMV2RZUllDek9rVTkxQjJlQWs3ZkgwQnl2aHlQbWdKRVY3QXBZcHlZazk?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Existing-home sales fall 6.2% as mortgage rates remain above 7%",
-        "date": "2026-12-31",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa044Z2dCdGM2XzB0eE9qbXNwd3F4OERlTUt4SnJ6SGZQckx4ek5YaERHX3NIVTJsRUY5U2c0RFVvcmpmQnZuNXNGaGxscXlIMnh6emJpSG1VaS1rOVB6aXJVOHJkcVE4cU5ZRXZUa0JpbHcxajE3TW5ZdXI2WDdrYXAzSFZmdnVydDd0b0FlNS0?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMndlMWxjMUt1ZXFaVms0dndmR1c2b0dNTEZxRGpXMVh6YjhpVGFXSFhsYmFMZWJGVmNPQUN1Q2lZMmp4S2J4UkdkTkFuNWpDODNKYWxERWVwSlJsRDB3Xy1HLWpUVEc2bkpNcWo0QjRBUQ?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Median sale price (Portland metro, December)",
-        "value": "$535,000",
-        "change": "flat from last month; up nearly 2% year-over-year",
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
-      },
-      {
-        "label": "Days on market (Portland metro, December)",
-        "value": "81 days",
-        "change": null,
-        "source": "www.facebook.com",
-        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
-      },
-      {
         "label": "Median sale price (Portland metro, October)",
         "value": "$545,000",
-        "change": "Up 0.9% vs a year ago",
+        "change": "up 0.9% vs a year ago",
         "source": "hillshirerealtygroup.com",
         "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
       },
@@ -179,6 +144,27 @@
         "change": "Down 21.5%",
         "source": "hillshirerealtygroup.com",
         "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
+      },
+      {
+        "label": "Median sale price (Portland, December)",
+        "value": "$535,000",
+        "change": "up nearly 2% year-over-year",
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
+      },
+      {
+        "label": "Days on market (Portland, December)",
+        "value": "81 days",
+        "change": null,
+        "source": "www.facebook.com",
+        "url": "https://www.facebook.com/CarolynHotyTeam/videos/is-the-portland-market-finally-stabilizing-the-latest-rmls-report-is-out-and-the/1390237412846314"
+      },
+      {
+        "label": "Mortgage rate (US, December)",
+        "value": "7.35%",
+        "change": null,
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2pkWnFnNHVCN1N2SlFkQlZ6SDhJc21NMTFaOWtJalRJM3I1bEhWN280bDlQVU02QVNwQ19RRTdjMElpbF9QQkxfNlp0YXVSc0VnWWdGVDU1ZVpTaVZKVzhhYUpyX21teHdrX3p2RnQ0Sl9xeVJobWZOaGZrVHkydU9hcy1fRE94STdxY0Nn?oc=5"
       }
     ]
   }

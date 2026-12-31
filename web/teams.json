@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-31",
-  "updated_at": "2026-12-31T12:18:00Z",
+  "updated_at": "2026-12-31T13:12:00Z",
   "teams": {
     "blazers": {
       "mood": "Growing optimism",
@@ -92,7 +92,8 @@
       "mood": "Optimistic and celebratory",
       "pulse": "Fans are celebrating a dominant Alamo Bowl victory over Houston. The team's late-season surge validated their playoff aspirations.",
       "storylines": [
-        "Defeated Houston 38-16 in the Alamo Bowl"
+        "Defeated Houston 38-16 in the Alamo Bowl",
+        "Season's over after the bowl win, so no Ducks games to plan around until next fall"
       ],
       "sources": [
         {
@@ -118,6 +119,10 @@
         {
           "name": "Sports Illustrated",
           "url": "https://www.si.com/college/oregon/football/oregon-ducks-houston-cougars-how-watch-alamo-bowl-preview-tv-channel-betting-odds"
+        },
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/gametracker/NCAAF_20261229_HOU@OREG/"
         }
       ]
     },
@@ -128,7 +133,7 @@
         "Seeking NFC No. 1 seed against Eagles",
         "Multiple key injuries including Puni, Evans, and Samuel",
         "Ten players named to Pro Bowl roster",
-        "Week 17 matchup vs Philadelphia Eagles"
+        "Next game: Sunday, Jan 3 vs Eagles at Levi's, 1:25 PM PT on FOX (flexed out of Sunday night)"
       ],
       "sources": [
         {
@@ -154,6 +159,10 @@
         {
           "name": "SFGate",
           "url": "https://www.sfgate.com/49ers/article/49ers-flexed-out-week-17-22593488.php"
+        },
+        {
+          "name": "Eagles.com",
+          "url": "https://www.philadelphiaeagles.com/news/nfl-moves-eagles-at-49ers-kickoff-to-425pm-2026-week-17"
         }
       ]
     }

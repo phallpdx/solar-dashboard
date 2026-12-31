@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "restaurants": [
     {
       "name": "Wuron",
@@ -9,6 +9,13 @@
       "opened": "",
       "summary": "A new Japanese noodle restaurant.",
       "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWtfZUxoMWgzcXhIOW84TkIzV1JIajFuY3NmWFpBNkUtYkNlc25wWldaNE5zNW1NTlB5d2xlZENTQ3p3OFhVbFNSQ1RKOWpzajlJU21ESmpUaEM0RXdXXzFDZWswRXpobnlOXzRYRzVqLU1ZNV9HRWZNMWVLM2N4a01LTVBVSGYzOTBpSkhlUzQ5VGc5QWFhM1BYOVF0aFFxXzEw?oc=5"
+        },
         {
           "outlet": "Whatnow",
           "critic": "",
@@ -187,6 +194,13 @@
       "summary": "A new taproom featuring five food carts.",
       "reviews": [
         {
+          "outlet": "Yahoo",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFozOXp6VlYxbjZ6d25fSzZ3c2UzQU1XQWhfSHBHcE5EaHNzdTBVNXB6SVMwN05OYXl2RFlZbXpxR1p4T1FUUkRXVjZ5UTZRSkRoWFNfLVpQaGZZcmVWVkdUU3FLdDRxLVVpNkk5OTRocERMRzhNU3ZPZW9aNUt3aEVwcVdLQldBS2tnNTA4MnBKdw?oc=5"
+        },
+        {
           "outlet": "beervanablog.com",
           "critic": "",
           "verdict": "",
@@ -319,6 +333,13 @@
       "opened": "",
       "summary": "A new bakery and cafe opening in Northwest Portland.",
       "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFZGeGRub2RoRDdLeExoZnJzNFlobnNpNHpQNk9Scy03UlBuQXZEeVhBRXVSellhSTh5Sno4eFowTXNxMTNqM3RYZ1dWck94UFlmYjdtWC1NQl9EU2dQR0pSWmxaeTFXdXQteG5XcUo0RnIyRWh0WDBSY2lBQlVyRU5LMllUX1VyNkxUWVppN1RVbGFmdkQ5WGpVbmJGQmhY?oc=5"
+        },
         {
           "outlet": "Bridgetown Bites",
           "critic": "",

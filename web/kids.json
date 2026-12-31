@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -35,22 +35,6 @@
       "url": "https://winterwonderlandportland.com/?p=3411"
     },
     {
-      "title": "Christmas Festival of Lights at The Grotto",
-      "date": "2026-11-27",
-      "ends": "2026-12-30",
-      "where": "The Grotto, Northeast Portland",
-      "detail": "Paved walk through holiday lights, Nov. 27 to Dec. 30 (closed Christmas Day), 5 to 9:30 p.m. Online tickets $17.95 for 12 and up and $8.95 for ages 3 to 11; ages 2 and under free. The gate takes no cash.",
-      "url": "https://thegrotto.org/christmas-festival-of-lights"
-    },
-    {
-      "title": "Christmas on Franklin Street",
-      "date": "2026-11-28",
-      "ends": "2026-12-30",
-      "where": "Franklin Street, Vancouver WA",
-      "detail": "Free neighborhood lights and music, nightly 5 to 10 p.m. Nov. 28 to Dec. 30, per a Washington travel guide's 2026 listing; the guide says it keeps updating dates, so check before going.",
-      "url": "https://explorewashingtonstate.com/?p=156568"
-    },
-    {
       "title": "Decemberville",
       "date": "2026-11-28",
       "ends": "2026-12-31",
@@ -67,100 +51,12 @@
       "url": "https://pdxparent.com/portland-area-holiday-light-displays/"
     },
     {
-      "title": "Pop Outside to Portland Parks",
-      "date": "2026-12-19",
-      "ends": "2026-12-30",
-      "where": "Portland",
-      "detail": "Explore park ecology with pop-up signs at six parks across the city for free.",
-      "url": "https://pdxparent.com/event-single/pop-outside-to-portland-parks/2026-12-19/"
-    },
-    {
-      "title": "Winter Village at Orenco Station",
+      "title": "ZooLights Snow Globes",
       "date": "2026-12-30",
-      "ends": null,
-      "where": "Hillsboro",
-      "detail": "Outdoor ice-skating rink with seasonal cheer. No price given.",
-      "url": "https://pdxparent.com/series/winter-village-orenco-station/"
-    },
-    {
-      "title": "Mike Bennett’s Dead Media Holiday Special",
-      "date": "2026-12-30",
-      "ends": null,
-      "where": "Portland",
-      "detail": "VHS-themed holiday event with lights and cartoon characters. Free.",
-      "url": "https://pdxparent.com/series/mike-bennetts-holiday-pop-up/"
-    },
-    {
-      "title": "Elephants Delicatessen Holiday Pop-Up Market",
-      "date": "2026-12-30",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Holiday pop up market featuring ornaments and gifts. Free.",
-      "url": "https://pdxparent.com/series/elephants-delicatessen-holiday-pop-up-market/"
-    },
-    {
-      "title": "Finding Zen: A Free Portland Family Scavenger Hunt!",
-      "date": "2026-12-30",
-      "ends": null,
-      "where": "Portland",
-      "detail": "A fun, screen-free family scavenger hunt to find a mascot. Free.",
-      "url": "https://pdxparent.com/series/finding-zen-a-free-portland-family-scavenger-hunt/"
-    },
-    {
-      "title": "Blue Block Play @ SWPMA PLAY!",
-      "date": "2026-12-30",
-      "ends": "2026-12-30",
-      "where": "Portland",
-      "detail": "Active indoor playtime on soft mats for children ages 0-5. $1 – $10.",
-      "url": "https://pdxparent.com/series/blue-block-play-swpma-play-inside-the-multnomah-arts-ctr/"
-    },
-    {
-      "title": "Tummy Time Connection Circles",
-      "date": "2026-12-30",
-      "ends": "2026-12-30",
-      "where": "Portland",
-      "detail": "Postpartum connection and skill learning for new parents. No price given.",
-      "url": "https://pdxparent.com/series/tummy-time-connection-circles-sellwood-community-house/"
-    },
-    {
-      "title": "Bonjour Bebes",
-      "date": "2026-12-30",
-      "ends": "2026-12-30",
-      "where": "Portland",
-      "detail": "French for young children ages 0-36 months. $10 – $20.",
-      "url": "https://pdxparent.com/series/bonjour-bebes/"
-    },
-    {
-      "title": "Morning Music with Mr. Ben at The Heist",
-      "date": "2026-12-30",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Interactive family singalong for babies and toddlers. Free event.",
-      "url": "https://pdxparent.com/series/morning-music-with-mr-ben-at-the-heist/"
-    },
-    {
-      "title": "Weaving Time: NUNO at Portland Japanese Garden",
-      "date": "2026-12-30",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Exhibition of Japanese textile design with hands-on touch elements. Included with admission.",
-      "url": "https://pdxparent.com/series/weaving-time-nuno-textiles-of-tradition-and-transformation-at-portland-japanese-garden/"
-    },
-    {
-      "title": "ZooLights at the Oregon Zoo",
-      "date": "2026-12-30",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Wildlife-inspired holiday light displays at the zoo. Price $13-$35.",
-      "url": "https://pdxparent.com/series/zoolights-at-the-oregon-zoo-2/"
-    },
-    {
-      "title": "Cinderella",
-      "date": "2026-12-30",
-      "ends": null,
-      "where": "Portland",
-      "detail": "A fairytale stage production for children. Price: $30 – $40.",
-      "url": "https://pdxparent.com/series/cinderella/"
+      "ends": "2027-01-03",
+      "where": "Portland, OR",
+      "detail": "Add winter whimsy with a cozy private Snow Globe during ZooLights.",
+      "url": "https://www.oregonzoo.org/snow-globe"
     },
     {
       "title": "Noon Year's Eve Party at Multnomah County libraries",
@@ -177,6 +73,30 @@
       "where": "Portland",
       "detail": "Find hundreds of glowing vintage Santa Claus statues hidden at secret locations. Free.",
       "url": "https://pdxparent.com/event-single/santa-clones/2026-12-24/"
+    },
+    {
+      "title": "Makin’ and Droppin’ Stuff – Noon Year’s Eve at FLIP Hillsboro",
+      "date": "2026-12-31",
+      "ends": null,
+      "where": "Hillsboro",
+      "detail": "Children's museum with winter crafts, sled racing, and a noon balloon drop. Price is $10.",
+      "url": "https://pdxparent.com/event-single/makin-and-droppin-stuff-noon-years-eve-at-flip-hillsboro/"
+    },
+    {
+      "title": "Morning Music with Mr. Ben at ModHaus",
+      "date": "2026-12-31",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Interactive singalong for babies, toddlers, and preschoolers. Free event.",
+      "url": "https://pdxparent.com/event-single/morning-music-with-mr-ben-at-modhaus-2/2026-12-31/"
+    },
+    {
+      "title": "Dance Mode: Noon Years Eve Family Rave",
+      "date": "2026-12-31",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Family dance party with a countdown at noon. Price is $26.00.",
+      "url": "https://pdxparent.com/event-single/dance-mode-noon-years-eve-family-rave/"
     },
     {
       "title": "O-Shogatsu Family Studio at the Portland Japanese Garden",

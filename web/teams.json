@@ -1,15 +1,14 @@
 {
-  "updated": "2026-12-30",
-  "updated_at": "2026-12-30T12:17:47Z",
+  "updated": "2026-12-31",
+  "updated_at": "2026-12-31T08:29:54Z",
   "teams": {
     "blazers": {
-      "mood": "Relieved and energized",
-      "pulse": "Fans are celebrating a victory over Brooklyn after a four-game losing streak. The return of Damian Lillard restored confidence.",
+      "mood": "Growing optimism",
+      "pulse": "Fans feel revitalized after a win against the Nets. Damian Lillard's return has restored confidence in Rip City.",
       "storylines": [
-        "Damian Lillard returned with 24 points against Nets",
-        "Blazers defeated Brooklyn 132-118 to snap losing streak",
-        "Deni Avdija had a standout performance",
-        "Donovan Clingan dealt with a right ankle sprain"
+        "Blazers beat Brooklyn 132-118",
+        "Damian Lillard returned from injury layoff",
+        "Warriors traded for Anthony Davis"
       ],
       "sources": [
         {
@@ -36,11 +35,12 @@
     },
     "timbers": {
       "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing veteran talent and promoting youth players.",
+      "pulse": "Fans are focused on roster building and academy success. The club is securing talent for 2027.",
       "storylines": [
-        "Eric Miller re-signed for 2027 season",
-        "Timbers select three players in SuperDraft",
-        "James Pantemis signed to multi-year contract"
+        "Eric Miller re-signed for 2027",
+        "Three players selected in SuperDraft",
+        "James Pantemis signed to multi-year contract",
+        "Timbers2 lost in Western Conference Semifinals"
       ],
       "sources": [
         {
@@ -90,10 +90,12 @@
       ]
     },
     "ducks": {
-      "mood": "Triumphant and celebratory",
-      "pulse": "Fans are celebrating a dominant second-half victory over Houston. The team ended the season as a playoff-worthy squad.",
+      "mood": "Optimistic and celebratory",
+      "pulse": "Fans are celebrating a dominant Alamo Bowl victory over Houston. The team's late-season surge validated their playoff aspirations.",
       "storylines": [
-        "Defeated Houston 38-16 in Alamo Bowl"
+        "Defeated Houston 38-16 in the Alamo Bowl",
+        "Will honor Haloti Ngata with helmet decal",
+        "Iverson Hooks entered the transfer portal"
       ],
       "sources": [
         {
@@ -123,13 +125,11 @@
       ]
     },
     "niners": {
-      "mood": "frustrated and anxious",
-      "pulse": "Fans are reeling from a sloppy 20-9 loss to the Chiefs that ended their win streak. There is concern over offensive stagnation and defensive injuries.",
+      "mood": "Anxious but hopeful",
+      "pulse": "Fans are frustrated after a dispiriting loss to the Chiefs where the offense struggled. They aim to clinch the No. 1 seed against Philadelphia.",
       "storylines": [
-        "Lost 20-9 to Kansas City",
-        "Offense failed to score touchdowns in 17 drives",
-        "Can clinch No. 1 seed this week",
-        "Next game against Philadelphia Eagles"
+        "Offense failed to score touchdowns in last 17 drives",
+        "Seeking to seal NFC No. 1 seed"
       ],
       "sources": [
         {

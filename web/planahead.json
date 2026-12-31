@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "title": "Gracie Abrams with Del Water Gap, Moda Center (Jan 31 and Feb 1, 2027)",
@@ -306,6 +306,20 @@
       ]
     },
     {
+      "title": "Holy Fawn tickets go on sale",
+      "kind": "Tickets",
+      "action": "Buy Holy Fawn tickets",
+      "starts": "2027-01-08",
+      "by": null,
+      "why": "Mississippi Studios show #3",
+      "sources": [
+        {
+          "name": "Portland on-sale news",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcU55RmlnWkNpa1ZHQUNoSm5WNzJCcUU1dVFWUm5wZEl6REltV2NCNXJjMFNaX2drQUp0Z0lpQ0NXcjRVTTJDMnQtMlp5SXhibFFHQW40XzhMWEJlZGtNcS1GUm5pbGlKcVpwSkFFNHgxaUMwdmRkYUhxM0FKV0J6eWRrcnRDUWxWQTlGMmdGYnREakNpUmVMVjBOTTU?oc=5"
+        }
+      ]
+    },
+    {
       "title": "Trail Blazers vs. Lakers, Moda Center (Jan 13, 2027)",
       "kind": "Tickets",
       "action": "Buy through Ticketmaster or the Blazers' official game page; Ticketmaster lists seats from about $41 to $277 for the 7 p.m. tip.",
@@ -506,24 +520,6 @@
         {
           "name": "Travel Portland: Portland Dining Month",
           "url": "https://www.travelportland.com/dining-month"
-        }
-      ]
-    },
-    {
-      "title": "Ikon and Epic 2027-28 passes (watch for March launch)",
-      "kind": "Buy",
-      "action": "If you want a multi-resort pass next winter, watch for the 2027-28 Ikon and Epic launches around early March and compare launch prices.",
-      "starts": null,
-      "by": null,
-      "why": "2027-28 dates aren't announced yet; last year Vail announced Epic prices Mar 3, 2026 (adults from $1,089) and Ikon went on sale Mar 12, 2026 at $1,399 full or $949 Base.",
-      "sources": [
-        {
-          "name": "Vail Daily: Ikon Pass 2026-27 on sale, about 5% higher",
-          "url": "https://www.vaildaily.com/news/ikon-pass-2026-27-on-sale-higher-price/"
-        },
-        {
-          "name": "Sierra Sun: Epic Pass prices for 2026-27",
-          "url": "https://www.sierrasun.com/news/prices-for-the-epic-pass-hit-new-highs-for-2026-2027-season-despite-discount-for-next-generation"
         }
       ]
     }

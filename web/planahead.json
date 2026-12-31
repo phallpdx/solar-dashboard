@@ -306,16 +306,20 @@
       ]
     },
     {
-      "title": "Holy Fawn tickets go on sale",
+      "title": "Holy Fawn with Outlander and Ghostlike, Mississippi Studios (Mar 10, 2027)",
       "kind": "Tickets",
-      "action": "Buy Holy Fawn tickets",
+      "action": "Buy at the general on-sale Fri Jan 8 at 9 a.m. Pacific through the venue's official ticketing; the show is 21 and over.",
       "starts": "2027-01-08",
-      "by": null,
-      "why": "Mississippi Studios show #3",
+      "by": "2027-03-10",
+      "why": "Ticket News reports the Jan 8 public on-sale for the small-room show, which follows the band's third album Familiar Grief due Feb 26; Ticket News links a resale site, so buy from the venue instead.",
       "sources": [
         {
-          "name": "Portland on-sale news",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcU55RmlnWkNpa1ZHQUNoSm5WNzJCcUU1dVFWUm5wZEl6REltV2NCNXJjMFNaX2drQUp0Z0lpQ0NXcjRVTTJDMnQtMlp5SXhibFFHQW40XzhMWEJlZGtNcS1GUm5pbGlKcVpwSkFFNHgxaUMwdmRkYUhxM0FKV0J6eWRrcnRDUWxWQTlGMmdGYnREakNpUmVMVjBOTTU?oc=5"
+          "name": "Ticket News: Holy Fawn Portland tickets go on sale Jan. 8",
+          "url": "https://www.ticketnews.com/2026/12/holy-fawn-portland-mississippi-studios-march-10-2027-tickets/"
+        },
+        {
+          "name": "EventWorld: Holy Fawn, Mar 10, 2027",
+          "url": "https://www.eventworld.com/holy-fawn-portland-tickets-03-10-2027/event/636600"
         }
       ]
     },

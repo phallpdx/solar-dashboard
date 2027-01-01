@@ -1,35 +1,42 @@
 {
   "updated": "2027-01-01",
-  "updated_at": "2027-01-01T08:28:16Z",
+  "updated_at": "2027-01-01T10:23:41Z",
   "analysis": {
-    "headline": "Dow, S&P 500, and Nasdaq tumbled on the final trading day of 2026 due to surging oil and copper tariffs.",
-    "summary": "Stocks fell as oil prices surged and copper tariffs impacted Wall Street. Bitcoin was not mentioned in the text. China's non-manufacturing PMI showed contraction for a third straight month. US benchmark yields are projected to end the year at a 25-year peak.",
+    "headline": "Global markets are closed for the new year.",
+    "summary": "Stocks tumbled as oil surges and copper tariffs shook Wall Street. China's factory activity contracted for a third month. US benchmark yields are set to end at 25-year peaks.",
     "sources": [
+      {
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnl2WVBpSmNpTlBqRVhjRl9pZDdGZ25wWjJ4cWR1Rnc1Y0U3UjV2WjVobWNOQ3lqTHE3bnc4SGpjZjNpRGhHTWQxanBRU0pRcW9TeGxsdzlQYWlsWHp5Y2NReUtja2c2aWVlVWpCWWJQaGU4dWNTWW9janFzTXBqTTBiSlYzVng2R296NGZibkdSMWpQYzNFU3dwdVVpM1QtV003QzlGRQ?oc=5"
+      },
       {
         "name": "Google News: stock market",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5"
       },
       {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQWXFLVDBzNkRwS05ORThJMHZpVjBtRF9ZaWhQdmFiMXVvMEw5Q3JHSDJ0WXRCX3NvUGNkYjhzYnJoRjJ3NjRaV0tBMUhBMlVDYl8yZFQ1bVVuaVhRWjV2aTlJZGVFMm9OeTdtWFB1Nzg5SHZkanRQeTVjeWhpdS05NGNHZEI4ZWFsV05uRFNTbUd3dzlyaWpXVkswQ3hMT2ZOeUptV3dUTTZPNjZPVllKSnFoRmNnODhYcVpaVkpMSG5xd0ZjVFZMaC1lUlZUWGdsYjV6WF94Z0NJOXFELVRKRkRvaUlaUndHT1EwUnViaHVDYkxqV0F1S2x2aXp5MEZKSFpxeGNsSjFKbFJ2NE1wNTFiUFhaRUp0OGk1SzZ3Vm96VTJiSWc?oc=5"
+        "name": "CNBC Markets",
+        "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
       }
     ],
     "by": "local model",
     "session": "2026-12-31",
     "drivers": [
-      "Surging oil prices",
-      "Copper tariffs",
-      "China manufacturing contraction"
+      "Oil surges and copper tariffs",
+      "China's manufacturing contraction"
     ],
     "watch": []
   },
   "helium": {
-    "headline": "North American Helium is expanding through new facilities and fundraising.",
-    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million via SWFF. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
+    "headline": "North American Helium is expanding in Saskatchewan through new facilities and fundraising.",
+    "summary": "Canada's largest helium purification facility has opened near Stewart Valley. A $100 million liquefier may be built in Swift Current, with a processing plant restart eyed for 2027. The company raised over $5.5 million via SWFF. Global supply concerns grow due to Qatar expansion delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQWFNN09zMzdJSWZ3aFpGSkdyeEktb1VLLTZwY0FBMVAtaE45dHR4M0I3Y0dzVWptV2FoMHZqNWoxTzBIREkzemtBS1EwRV9kOTdPZTJEUVIzdEF1dzU0UldMOE54bnhWeEs4bHZIN0kyUmlPQkRQR2hNcG15ZVYyRTFrOF9VTUhjSVRWcHV4UlFDZ1lYamYwNHhzZWVsYjdLRVE2ZFBub0dWTmdMUjJlRGdEdWhDY0M1bzVieS0xTk8?oc=5"
+      },
+      {
+        "name": "Google News: North American Helium",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3IzRHJUbElUYnk0OFRmQ19TeHlaZzd1Sm5WSC1yTDEtR2JTdjRVcFN6eVFoWlZwNzNnRE42ZmUydkRhRVRFTHRCUXR0WDRpZE5PY194NDZkQ1JaZnFsUkVnWk9tNmJVeXZYMWpaWHgyM2Y5Tkd4NmVJWmFob1paX0N3VGM2QTk2U2hBRW1xaTl2dEZHU3Q5MnBIWkFxOThMbG1vRmJNUFhheW5OclpVek1lSG5ULTlNc2hr?oc=5"
       },
       {
         "name": "Google News: North American Helium",
@@ -57,6 +64,12 @@
         "source": "Google News: North American Helium"
       },
       {
+        "title": "Coloured Ties Acquires Saskatchewan Hydrogen and Helium Permits and Announces Board Changes",
+        "date": "2026-12-31",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUGVCM1NVaVdHSTVxcEdPc21FWjFQeGFhVnNvcTBES2stZ0VuRVNhcGhqcU1RT0lnek15YUd3LURwQmhXNlh1d0NSTlpTUmhYdXRYSlhOcXZlLTZjOUhZaGR3NXNGRGFyV2dRSHhqenZiQ2l5aVdHQ1RxUkVBS1N2Y05OR2tRYkZKNXVuNGtEVlNqNC1VU1VnUk9DNGZPQTM5dS1IZnVTdTNtb0s1RE9fS25Dbjl0cWVLNEw5Vk0ybHVwVXJ3YzVqOWZ6RjQ?oc=5",
+        "source": "Google News: helium market"
+      },
+      {
         "title": "Uranium, gold exploration drive Saskatchewan resource activity",
         "date": "2026-12-31",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYV9OdnZDRDVEZ0F6R29ueHpPTThzUDJxN0JZbVg0aXQ3cXEyQXd1eXl5NVJncEp0X1JfVk9HOWdmaVdmNHJRWHBrMGN0Nlp6WFFla2U2OUU0Q0ZXU2VlY1A1QTRSdEpkNF91T050RlZLMUt3Yy05SHpJanNyczl5MktNWmM4V1hRclI4bGUtckF3ZENQNXQySnFWNHR0UQ?oc=5",
@@ -73,18 +86,12 @@
         "date": "2026-12-29",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaTdCeHFrX2F5d0dzMVBmQm9HMUZWc0JMOU9oOWNkRFNFX1dMX1JhNERhUU1NSE96SWtYT25fY3ViUk5QMllhTndYUDdSZ2k2TFdnWFc2VUJLLWU0Mk52elpGWjdoUlBxQ1EtU1E2OVl0WUxxOXdkWl9iejJrX1pnTm04T1lleHg2Tlk2NWZiRHoxc0gwWFpIejhIdDJFYVpFOVE?oc=5",
         "source": "Google News: helium market"
-      },
-      {
-        "title": "Charbone Enters Exclusive Discussions for Saskatchewan Green Helium Partnership",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzlCZExOdXZacnVFSTgzUkRfVVJIcnhIeDRJNW1xb1NQRzF5SU1aa1FfZTVoUnVYd2RPYjRVY1RQMGxFbXZ1N01malJ0TnRUSDE4RllEbTZkRjFpTjZKSmFiQTFhZWdEandsV25wemRvRjJXSjJxYW9PRjJnVlU1NUVraXcweVJLak1ZTVI0S1RHak9UdUJYRmJjSFhFM053N3kwQmY0dE83QUtjaHQ5VmdvdjFSelZJNXdSRXFMRmZSbXVXNVozalU2VQ?oc=5",
-        "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "Portland home prices could stall and sales are expected to fall in 2027.",
-    "summary": "Home prices could stall or decline in 2027. Portland-area home sales may fall faster than almost anywhere in the US. Average US 30-year mortgage rates rose to 7.25%.",
+    "headline": "Portland home prices could stall and sales are expected to fall rapidly in 2027.",
+    "summary": "Home prices may stall or decline in 2027. Sales are expected to fall faster than almost anywhere in the US. Mortgage rates have risen, reaching 7.525%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -92,27 +99,31 @@
       },
       {
         "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUW9zWE01Q2VaOExCY2VrQ2l5SmYzOUo4R0M0V1g3bG95TnRScGFOZ3NPeVBRWUFOc19yRFFCLVZwamhXMnpFZjg3cVk1WV9kQ3NLT0tLV0c0QnBTdC1vaHF1T3lEd29JWS01dFcyMXNuaFJhNDhzeTYtajJnUmtPV056SUg1dVJ6Mnh2N2t2d2Y?oc=5"
-      },
-      {
-        "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93UThvRVJPdUV3TldPQmZtaE0yQk8wT1BJWTlrWTdhRTNGRHYwR0hOLW1uTXgwVnB0S3U1eTF2ME53R3NsYXdWTHo1akp2dkdibGpRM0pnMjJvMFN4NXBqVXB3Tk0tT1VQVVNjRi1YTDU0Z3pMTlNadw?oc=5"
       },
       {
         "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUW9zWE01Q2VaOExCY2VrQ2l5SmYzOUo4R0M0V1g3bG95TnRScGFOZ3NPeVBRWUFOc19yRFFCLVZwamhXMnpFZjg3cVk1WV9kQ3NLT0tLV0c0QnBTdC1vaHF1T3lEd29JWS01dFcyMXNuaFJhNDhzeTYtajJnUmtPV056SUg1dVJ6Mnh2N2t2d2Y?oc=5"
+      },
+      {
+        "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTR6Q2NwS0RZaUwzNV90d3FEY2ZTb3docE5IRXpoenlmQUZYd2VsR2xmbnZVM1I0Q1VWOXpjcHg4RTVvNzdUZTNfcl9DTDdhTHNjLWZGeWdKNzlScklfalNOa1BNVTNyMjVLdnhTSzF1TmhONzNDNGRWMG96NUk2d3YtTExXNnNneTYxNWhQU29rUXM4RG5Gb2ZIWU1ncG92S3JiVGRn?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHphWlFXdmEzOVBSSHhQdTNLcnFvLWc4cWprRFRqc3FUQzZEM2VxNUdObHhtQ3QxYXFvdzFZN1dfX25paFRsR0o0UGpuU0h2ZzJuaXFnQzRzR3lPaDM1Y3VTWi1NeDNsVF8wT3BRSVU4T0xBVjBNRTFmalBaQXpaclhOdFRxRU9GSnIyd2tHdGhPYi12ZFHSAZsBQVVfeXFMUFlvNkdXcG1PMjl5dXNOZ0xjM0VnOWVYUFhGX2hiQ2N5dnRXbFlfT1djbDdMaXRpd2NpVjNvd0s5TGFsV2ZFMjJ5TUpJTnhSemhReVk5TWNVeFJuSDZuSmM2b0M4VjdGajF0OG5adWdTTV9OOVJlTE5JcWlnTURZZVdVUUJRYTFmTHdQUm1DX0k3eWN4RkxrQ3F0ZEk?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Hc1JtVWU5NHIxb3pNT3BHOGVKNjV3ZDJqSGxfYVlaNlN6UV83RG4zbnRoTFp6b2w1UVZpZzI1TjBwaVFILWpBNW80NjBDU0ExTWQ4RGlCQkpfRFFxRWcyLUlvQ012RGp1MW1pZ0pJbmvSAXZBVV95cUxQS2tWOEVVbkNoTHRUeks2QW5lZUh6WnpDOFJXdkk3NGVfZzFhYWhwSGFsdnZsRXpXLTlhVkFxdm5nZjExRTBwMm9BclF5M19ERFZteXlGY1M1YWlWdVdpbFNQdWJpRXh0M2hQc0o3OXE1VEJhSThB?oc=5"
       }
     ],
     "by": "local model",
     "items": [
+      {
+        "title": "30-year average mortgage rate rises to 7.25% - Northwest Arkansas Democrat-Gazette",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVl9yS21sel9ia0xVZnFKSlctZFBCd3p1dTgzWTFmOTlpamdwcXJRMEFSTVhTNnYxRzd6eXRmaTdIM2hNOENfeEY0aHdfQ044cWZEdDVUWUs3a2FiSFZXbnBrR1NiVlR3SG01TEV1cVJTRWxBVGlLU0xKSVd0VGlsMmhPLUw5RmhEVmZsQk9LMA?oc=5",
+        "source": "Google News: Portland housing"
+      },
+      {
+        "title": "Compare Today's Mortgage Interest Rates",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYUhVU09pZkpOYUR0TEl5M0xtRHZMS082M0Z3LVZrWWJ1NWdTZUlYc25kY1l6N3JtSmliYm52OEdDSy1yUWh0MUtIcWo4Vk1aZWphWmZyTHNMc2pKTnN3TA?oc=5",
+        "source": "Google News: mortgage rates"
+      },
       {
         "title": "Mortgage rates today, Jan. 1, 2027",
         "date": "2027-01-01",
@@ -120,27 +131,15 @@
         "source": "Google News: mortgage rates"
       },
       {
+        "title": "Current refi mortgage rates report for Jan. 1, 2027",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5Z0IyQ2FMUzREN3o2Q1RhemR0RHdRMTRpTnJfbXRkRTkxTjF2ZDczQ0VQLWxoSFlGeEd2SXhBdlZNVElGSUR6OGNRQ1BFY1lKVTBiU3RLUjdNN1Nseno0b2pMV21wdTBfTnozRlZ4cEtSRG1WMVE?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
         "title": "Average US 30-year mortgage rate rises to highest level in 6 weeks",
         "date": "2027-01-01",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUpqVGkxYlUzMU1FeEdaVWlCR0NYYXk4VkhOMGtqc2o2YVFZY01vVTJXbWxaaTc1LUdfNHhCTVBlN1JtMDNadTVaSE9pdzZFVkpGTUlmN05LTTRlMGJsVk5yc29LMnk5TFVfY0RsRDFUenlrNDFxV001aTB0aUh4bkdnX05LYWtCUzBmUHd30gGTAUFVX3lxTFBJbUsyMGhqM3cwVHB1QWZOUEFHeXJlalNydVgxT1N1MXVrazEtUjcxOWpqZW16TTI2al9QVGRYUTloRGpMS3ZBTTFsY0xuUEZiXzJTZ0VUTDN5Ym1LYlh3UkpiczdoZGJqdENwWDF0dHdNaWliREV2dmxXTjJBQ0NmNENrTUFUbXVfcmVRNkRtSHY4cw?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "30-year average mortgage rate rises to 7.25% - The Arkansas Democrat-Gazette",
-        "date": "2027-01-01",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXJaejctd2NwcmdEMG5JRlhjRkF0WEhZTjRpUUxXUmxITGhhR29WbE4zSWpWM01RellWSmJaYmUzNlpuWDkzSmlYSEtPOVE5cW1mV2MzOS16UG1Ra2JQcF9FaF94TXZybUZUdXhTVFJvNjZJWE9ocUtTdkVxZUJSMXI3N2I1c3VWazFTckFkUkl1VmxMbnc?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
-        "date": "2027-01-01",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
-        "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "U.S. 30-year mortgage rate rises to 7.25%",
-        "date": "2027-01-01",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWE96VU8tRi1IdEV0WE5EdndfOHdUQ2FOVUZnVVkwNDQzT0xodW9zMC1NdENuTUMtWlBzbjJwbUd0VktocllXVng2aTFHTVhGcFYwRngxNHlMeGRLbVlONmlidFB3aTBsQ0JRMlU3SjROcFcwT1hHQm1BVEw2RGRLNlNyd1R6UQ?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
@@ -158,6 +157,13 @@
         "change": "highest in six weeks",
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHphWlFXdmEzOVBSSHhQdTNLcnFvLWc4cWprRFRqc3FUQzZEM2VxNUdObHhtQ3QxYXFvdzFZN1dfX25paFRsR0o0UGpuU0h2ZzJuaXFnQzRzR3lPaDM1Y3VTWi1NeDNsVF8wT3BRSVU4T0xBVjBNRTFmalBaQXpaclhOdFRxRU9GSnIyd2tHdGhPYi12ZFHSAZsBQVVfeXFMUFlvNkdXcG1PMjl5dXNOZ0xjM0VnOWVYUFhGX2hiQ2N5dnRXbFlfT1djbDdMaXRpd2NpVjNvd0s5TGFsV2ZFMjJ5TUpJTnhSemhReVk5TWNVeFJuSDZuSmM2b0M4VjdGajF0OG5adWdTTV9OOVJlTE5JcWlnTURZZVdVUUJRYTFmTHdQUm1DX0k3eWN4RkxrQ3F0ZEk?oc=5"
+      },
+      {
+        "label": "Mortgage rate (US, December)",
+        "value": "7.21%",
+        "change": null,
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDdXT0RQSnMxUjhtLUR2eUJFQU5iQ3pHOENvSUIyWjh6Ym1jUzJpd3VZblpfTU80Q1IyS0did04xSVJUUzV6WDZkbU1aWDFINWpGV2ZxTjVMTXZtLTNZcjNqdkFYWnF2aWJ5ZlRhVTlTdVhzb3FkNW5oaWpiU0NSV3BGOEZIblFneWphNFZGMWM?oc=5"
       }
     ]
   }

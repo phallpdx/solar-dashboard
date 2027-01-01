@@ -1,15 +1,14 @@
 {
   "updated": "2027-01-01",
-  "updated_at": "2027-01-01T08:25:43Z",
+  "updated_at": "2027-01-01T10:19:11Z",
   "teams": {
     "blazers": {
       "mood": "Restored optimism",
-      "pulse": "Fans feel optimistic after a victory against the Nets. Damian Lillard's return has restored confidence to Rip City.",
+      "pulse": "Fans feel optimistic after Damian Lillard's return and a victory over the Nets. This win snapped a four-game losing streak.",
       "storylines": [
-        "Damian Lillard scored 24 points in his return",
-        "Blazers defeated Brooklyn Nets 132-118",
-        "Warriors traded for Anthony Davis",
-        "Deni Avdija performed well in recent win"
+        "Damian Lillard returned from injury",
+        "Blazers beat Brooklyn Nets 132-118",
+        "Deni Avdija performed well"
       ],
       "sources": [
         {
@@ -62,13 +61,13 @@
       ]
     },
     "f1": {
-      "mood": "Reflective and anticipatory",
-      "pulse": "Fans are reviewing a memorable 2026 season during the winter break. Interest is shifting toward betting before February testing.",
+      "mood": "Anticipatory and reflective",
+      "pulse": "Fans are reflecting on an unforgettable 2026 season while looking toward 2027. Interest is high regarding upcoming predictions and driver movements.",
       "storylines": [
-        "Lando Norris appointed MBE for services to motorsport and charity",
-        "Red Bull ended 2026 as form team",
-        "Racing Bulls finished P5 in Teams' Championship",
-        "Team bosses voted on top drivers of 2026"
+        "Lawrence Barretto shares 5 bold 2027 predictions.",
+        "Sergio Perez evaluates his first season with Cadillac.",
+        "Lando Norris appointed MBE in New Year Honours list.",
+        "Red Bull ended 2026 as the form team."
       ],
       "sources": [
         {
@@ -90,12 +89,12 @@
       ]
     },
     "ducks": {
-      "mood": "Optimistic and celebratory",
-      "pulse": "Fans are celebrating a dominant Alamo Bowl victory over Houston. The team's late-season surge validated playoff expectations.",
+      "mood": "Triumphant and celebratory",
+      "pulse": "Fans are celebrating a dominant Alamo Bowl victory over Houston. The team's late-season surge validated national title expectations.",
       "storylines": [
-        "Ducks defeated Houston 38-16 in the Alamo Bowl",
-        "#29 Iverson Hooks entered the transfer portal",
-        "Haloti Ngata to be honored with helmet decal"
+        "Defeated Houston 38-16 in the Alamo Bowl",
+        "Honoring Haloti Ngata with helmet decal for bowl game",
+        "Iverson Hooks entering transfer portal"
       ],
       "sources": [
         {
@@ -126,12 +125,12 @@
     },
     "niners": {
       "mood": "Anxious but hopeful",
-      "pulse": "Fans face injury concerns for stars like McCaffrey and Samuel. They aim to clinch the NFC number one seed.",
+      "pulse": "Fans face injury concerns for stars like Samuel and Puni. Optimism remains as the team seeks the NFC number one seed.",
       "storylines": [
-        "Seeking NFC number one seed against Eagles",
-        "Christian McCaffrey missed practice with kidney issue",
-        "Deebo Samuel and Mike Evans unlikely to practice",
-        "Brock Purdy executing Shanahan's system at high level"
+        "Seeking No. 1 seed against Eagles",
+        "Christian McCaffrey misses practice with kidney issue",
+        "Multiple offensive stars on injury report",
+        "Brock Purdy executing Shanahan's system"
       ],
       "sources": [
         {

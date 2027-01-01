@@ -20,6 +20,10 @@
       {
         "name": "Google News: Business",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGM0dm9JOEZHcFJhTlJCVmdJdWRNSXR3WlVVWEUwdUxUOTgyaWJvR1pYcnhZWnFweExuUTd1NTRVM2x6aGphMmEzclp2T0c1R25aem1QMVQzS2pGdURoRUFWM0wxVmxkUVNFbzhYQ3JpaERkTkJvWjIwVDhXTXllU05IQ1dISlNiN0k0M2Q1a19vdw?oc=5"
+      },
+      {
+        "name": "Earnings Whispers: U.S. economic calendar, week of Jan 4, 2027",
+        "url": "https://www.earningswhispers.com/economic-calendar/20270104"
       }
     ],
     "by": "local model",
@@ -28,7 +32,12 @@
       "Surging oil prices and copper tariffs",
       "China's contracting factory activity"
     ],
-    "watch": []
+    "watch": [
+      "Tue Jan 5: ISM manufacturing index (December) and JOLTS job openings (November), 10 AM ET",
+      "Wed Jan 6: ADP private payrolls (December), 8:15 AM ET",
+      "Thu Jan 7: ISM services index (December), 10 AM ET; jobless claims and trade balance, 8:30 AM ET",
+      "Fri Jan 8: December jobs report, 8:30 AM ET; Michigan consumer sentiment (preliminary), 10 AM ET"
+    ]
   },
   "helium": {
     "headline": "North American Helium is expanding in Saskatchewan through new facilities and fundraising.",
@@ -112,6 +121,14 @@
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTR6Q2NwS0RZaUwzNV90d3FEY2ZTb3docE5IRXpoenlmQUZYd2VsR2xmbnZVM1I0Q1VWOXpjcHg4RTVvNzdUZTNfcl9DTDdhTHNjLWZGeWdKNzlScklfalNOa1BNVTNyMjVLdnhTSzF1TmhONzNDNGRWMG96NUk2d3YtTExXNnNneTYxNWhQU29rUXM4RG5Gb2ZIWU1ncG92S3JiVGRn?oc=5"
+      },
+      {
+        "name": "Cano Real Estate: Portland Metro market report (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "name": "Freddie Mac Primary Mortgage Market Survey",
+        "url": "https://www.freddiemac.com/pmms"
       }
     ],
     "by": "local model",
@@ -149,25 +166,46 @@
     ],
     "stats": [
       {
-        "label": "Mortgage rate (US, December)",
-        "value": "7.32%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1FrRUtVT01kZWxpMHF3SklfQjc5bWhjZlhaejNNT3pRWkZNcUVlZk15U3FRcVc5aXhFNGpNTmItOERMcWM2dHZoUnJYcVNFazRqd1U5Z05GWTdxQk9ZZ19hc3ltTFQyUkZZSzVWM1N2UjFMMk12WXVqZ095ckd4dW9jMTAxV1FXY2dkYkh3?oc=5"
+        "label": "Median sale price (Portland metro, November)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago, -3.7% vs October",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "Mortgage rate (US, December)",
+        "label": "Closed sales (Portland metro, November)",
+        "value": "1,228",
+        "change": "-19.2% vs a year ago",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Pending sales (Portland metro, November)",
+        "value": "1,210",
+        "change": "-25.7% vs a year ago",
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Inventory (Portland metro, November)",
+        "value": "5.3 months",
+        "change": null,
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Average days on market (Portland metro, November)",
+        "value": "76 days",
+        "change": null,
+        "source": "Cano Real Estate (RMLS data)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "30-year fixed mortgage rate (US, Dec 31)",
         "value": "7.25%",
-        "change": "highest in six weeks",
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHphWlFXdmEzOVBSSHhQdTNLcnFvLWc4cWprRFRqc3FUQzZEM2VxNUdObHhtQ3QxYXFvdzFZN1dfX25paFRsR0o0UGpuU0h2ZzJuaXFnQzRzR3lPaDM1Y3VTWi1NeDNsVF8wT3BRSVU4T0xBVjBNRTFmalBaQXpaclhOdFRxRU9GSnIyd2tHdGhPYi12ZFHSAZsBQVVfeXFMUFlvNkdXcG1PMjl5dXNOZ0xjM0VnOWVYUFhGX2hiQ2N5dnRXbFlfT1djbDdMaXRpd2NpVjNvd0s5TGFsV2ZFMjJ5TUpJTnhSemhReVk5TWNVeFJuSDZuSmM2b0M4VjdGajF0OG5adWdTTV9OOVJlTE5JcWlnTURZZVdVUUJRYTFmTHdQUm1DX0k3eWN4RkxrQ3F0ZEk?oc=5"
-      },
-      {
-        "label": "Mortgage rate (US, December)",
-        "value": "7.21%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSDdXT0RQSnMxUjhtLUR2eUJFQU5iQ3pHOENvSUIyWjh6Ym1jUzJpd3VZblpfTU80Q1IyS0did04xSVJUUzV6WDZkbU1aWDFINWpGV2ZxTjVMTXZtLTNZcjNqdkFYWnF2aWJ5ZlRhVTlTdVhzb3FkNW5oaWpiU0NSV3BGOEZIblFneWphNFZGMWM?oc=5"
+        "change": "up from 7.21% last week; 6.15% a year ago",
+        "source": "Freddie Mac PMMS",
+        "url": "https://www.freddiemac.com/pmms"
       }
     ]
   }

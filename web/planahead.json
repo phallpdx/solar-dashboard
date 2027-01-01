@@ -24,28 +24,6 @@
       ]
     },
     {
-      "title": "Lizzy McAlpine, Over Country Tour, Moda Center (Jul 15, 2027)",
-      "kind": "Tickets",
-      "action": "On sale now; buy face value through Live Nation or Ticketmaster for the Portland date rather than resale.",
-      "starts": "2026-10-02",
-      "by": "2027-07-15",
-      "why": "Live Nation's Moda Center listings show the Thursday, Jul 15 show at 7 p.m.; North American presales ran Sep 30 and general sale opened Oct 2, and arena demand for her last tour suggests buying before summer.",
-      "sources": [
-        {
-          "name": "Live Nation: Moda Center events",
-          "url": "https://www.livenation.com/venue/KovZpa6MXe/moda-center-events"
-        },
-        {
-          "name": "SeatGeek: Lizzy McAlpine Over Country Tour dates and presales",
-          "url": "https://seatgeek.com/blog/lizzy-mcalpine-announces-the-over-country-tour-dates-presales-tickets-and-openers"
-        },
-        {
-          "name": "RateYourSeats: Lizzy McAlpine 2027 tour schedule",
-          "url": "https://www.rateyourseats.com/tickets/lizzy-mcalpine"
-        }
-      ]
-    },
-    {
       "title": "ZooLights at the Oregon Zoo (Nov 20 to Jan 3)",
       "kind": "Tickets",
       "action": "Open now; buy dated tickets ahead. Prices range $13 to $35 by night, and Any Night tickets work Nov 20 to Dec 31.",
@@ -338,28 +316,6 @@
       ]
     },
     {
-      "title": "Sylvan Esso, Crystal Ballroom (Feb 22 and 23, 2027)",
-      "kind": "Tickets",
-      "action": "Tickets are on sale now; buy face value through the venue's ticketing for either night before the ballroom shows sell through.",
-      "starts": null,
-      "by": "2027-02-23",
-      "why": "Two Portland nights on the band's 2026-27 tour; the Portland on-sale date wasn't confirmed in the sources found.",
-      "sources": [
-        {
-          "name": "Stereoboard (Feb 22)",
-          "url": "https://www.stereoboard.com/sylvan-esso-tickets/portland/2027-02-22"
-        },
-        {
-          "name": "Stereoboard (Feb 23)",
-          "url": "https://www.stereoboard.com/sylvan-esso-tickets/portland/2027-02-23"
-        },
-        {
-          "name": "BrooklynVegan tour announcement",
-          "url": "https://www.brooklynvegan.com/sylvan-esso-share-hot-slob-announce-2026-2027-tour/"
-        }
-      ]
-    },
-    {
       "title": "Biamp Portland Jazz Festival (Mar 4 to 13, 2027)",
       "kind": "Tickets",
       "action": "Tickets for all shows are on sale now at pdxjazz.org; grab the headliners early, as two shows already carry low-ticket alerts.",
@@ -476,6 +432,78 @@
         {
           "name": "Travel Portland: Portland Dining Month",
           "url": "https://www.travelportland.com/dining-month"
+        }
+      ]
+    },
+    {
+      "title": "Langbaan tasting menu: February seats (book Jan 15 at noon)",
+      "kind": "Book",
+      "action": "Book on Tock at noon Pacific on Fri Jan 15, when all February dates open; March dates follow on Feb 15.",
+      "starts": "2027-01-15",
+      "by": null,
+      "why": "Langbaan releases each month's reservations at noon on the 15th of the month before, and its $145 tasting menu is prepaid.",
+      "sources": [
+        {
+          "name": "Langbaan: Reservations",
+          "url": "https://langbaanportland.com/reservations"
+        }
+      ]
+    },
+    {
+      "title": "Portland's Folk Festival, Crystal Ballroom (Jan 29 and 30, 2027)",
+      "kind": "Tickets",
+      "action": "Buy through the official Etix link on McMenamins' page while limited early bird tickets and 2-day passes last.",
+      "starts": null,
+      "by": "2027-01-29",
+      "why": "McMenamins lists an all-ages Saturday afternoon show with Shook Twins and about 30 artists across the festival, and says early bird tickets are limited.",
+      "sources": [
+        {
+          "name": "McMenamins: Portland's Folk Festival, Jan 30, 2027",
+          "url": "https://www.mcmenamins.com/events/276749-portlands-folk-festival"
+        },
+        {
+          "name": "McMenamins: Portland's Folk Festival, Jan 29, 2027",
+          "url": "https://www.mcmenamins.com/events/276751-portlands-folk-festival"
+        }
+      ]
+    },
+    {
+      "title": "Iron Maiden with Bullet for My Valentine, Moda Center (Apr 18, 2027)",
+      "kind": "Tickets",
+      "action": "On sale since Oct 23; buy face value through Live Nation or the Moda Center box office rather than resale.",
+      "starts": "2026-10-23",
+      "by": "2027-04-18",
+      "why": "The 6:30 p.m. Sunday show is on the final North American leg of the Run For Your Lives tour, with The Raven Age also opening.",
+      "sources": [
+        {
+          "name": "Live Nation: Iron Maiden Run For Your Lives 2027",
+          "url": "https://www.livenation.com/event/vvG1HZ_fUJy6d7/iron-maiden-run-for-your-lives-north-american-tour-2027"
+        },
+        {
+          "name": "Ticket News: Iron Maiden Portland tickets on sale at Moda Center",
+          "url": "https://www.ticketnews.com/2026/10/iron-maiden-portland-tickets-on-sale-at-moda-center/"
+        },
+        {
+          "name": "SeatGeek: Iron Maiden's final Run For Your Lives North American dates",
+          "url": "https://seatgeek.com/blog/iron-maidens-final-run-for-your-lives-north-american-tour-dates-for-2027-schedule-presales-tickets-and-openers"
+        }
+      ]
+    },
+    {
+      "title": "Ikon Pass 2027-28 launch (watch for March)",
+      "kind": "Buy",
+      "action": "Watch ikonpass.com for the 2027-28 on-sale announcement; current holders can opt into auto-renewal to lock the season's best price.",
+      "starts": null,
+      "by": null,
+      "why": "The 2026-27 Ikon Pass went on sale Mar 12, 2026 at $1,399, its lowest price of the season, and Ikon says auto-renewal claims the 27/28 pass at the best price; the 2027-28 date isn't announced.",
+      "sources": [
+        {
+          "name": "Alterra: 26/27 Ikon Pass goes on sale March 12",
+          "url": "https://www.alterramtn.co/en/news/2627-ikon-pass-goes-on-sale-march-12-with-new-benefits-new-offers-and-new-discounts"
+        },
+        {
+          "name": "Ikon Pass: What's new for 2026/2027",
+          "url": "https://lifted.ikonpass.com/whats-new-ikon-pass-2026-2027/"
         }
       ]
     }

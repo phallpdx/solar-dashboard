@@ -1,14 +1,15 @@
 {
   "updated": "2027-01-01",
-  "updated_at": "2027-01-01T10:19:11Z",
+  "updated_at": "2027-01-01T12:16:56Z",
   "teams": {
     "blazers": {
       "mood": "Restored optimism",
-      "pulse": "Fans feel optimistic after Damian Lillard's return and a victory over the Nets. This win snapped a four-game losing streak.",
+      "pulse": "Fans feel optimistic after a victory against the Nets. Damian Lillard's return has restored confidence to Rip City.",
       "storylines": [
-        "Damian Lillard returned from injury",
-        "Blazers beat Brooklyn Nets 132-118",
-        "Deni Avdija performed well"
+        "Damian Lillard scored 24 points in his return",
+        "Blazers defeated Brooklyn Nets 132-118",
+        "Warriors traded for Anthony Davis",
+        "Deni Avdija performed well in recent win"
       ],
       "sources": [
         {
@@ -62,11 +63,11 @@
     },
     "f1": {
       "mood": "Anticipatory and reflective",
-      "pulse": "Fans are reflecting on an unforgettable 2026 season while looking toward 2027. Interest is high regarding upcoming predictions and driver movements.",
+      "pulse": "Fans are reflecting on an unforgettable 2026 season while looking toward 2027. Interest is high regarding driver rankings and predictions.",
       "storylines": [
         "Lawrence Barretto shares 5 bold 2027 predictions.",
-        "Sergio Perez evaluates his first season with Cadillac.",
-        "Lando Norris appointed MBE in New Year Honours list.",
+        "Sergio Perez evaluates his return with Cadillac.",
+        "Lando Norris appointed MBE in New Year Honours.",
         "Red Bull ended 2026 as the form team."
       ],
       "sources": [
@@ -124,13 +125,13 @@
       ]
     },
     "niners": {
-      "mood": "Anxious but hopeful",
-      "pulse": "Fans face injury concerns for stars like Samuel and Puni. Optimism remains as the team seeks the NFC number one seed.",
+      "mood": "Anxious and hopeful",
+      "pulse": "Fans are worried about Christian McCaffrey's kidney issue. They face a crucial matchup against the Eagles.",
       "storylines": [
-        "Seeking No. 1 seed against Eagles",
-        "Christian McCaffrey misses practice with kidney issue",
-        "Multiple offensive stars on injury report",
-        "Brock Purdy executing Shanahan's system"
+        "Christian McCaffrey is dealing with a kidney issue.",
+        "Niners seek to clinch the number one seed vs. Eagles.",
+        "Deebo Samuel, Dominick Puni, and Mike Evans are injured.",
+        "Ten 49ers players made the Pro Bowl roster."
       ],
       "sources": [
         {

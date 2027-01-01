@@ -1,9 +1,9 @@
 {
   "updated": "2027-01-01",
-  "updated_at": "2027-01-01T10:23:41Z",
+  "updated_at": "2027-01-01T12:19:28Z",
   "analysis": {
-    "headline": "Global markets are closed for the new year.",
-    "summary": "Stocks tumbled as oil surges and copper tariffs shook Wall Street. China's factory activity contracted for a third month. US benchmark yields are set to end at 25-year peaks.",
+    "headline": "Global markets are closed for the New Year's Day holiday.",
+    "summary": "Bitcoin rose to 49,383.51 on January 01, 2027. Stocks tumbled in the final session of 2026 due to surging oil and copper tariffs. China's factory activity contracted for a third straight month. Australia faces growing recession fears as its economy falters.",
     "sources": [
       {
         "name": "Google News: Business",
@@ -11,24 +11,28 @@
       },
       {
         "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQWXFLVDBzNkRwS05ORThJMHZpVjBtRF9ZaWhQdmFiMXVvMEw5Q3JHSDJ0WXRCX3NvUGNkYjhzYnJoRjJ3NjRaV0tBMUhBMlVDYl8yZFQ1bVVuaVhRWjV2aTlJZGVFMm9OeTdtWFB1Nzg5SHZkanRQeTVjeWhpdS05NGNHZEI4ZWFsV05uRFNTbUd3dzlyaWpXVkswQ3hMT2ZOeUptV3dUTTZPNjZPVllKSnFoRmNnODhYcVpaVkpMSG5xd0ZjVFZMaC1lUlZUWGdsYjV6WF94Z0NJOXFELVRKRkRvaUlaUndHT1EwUnViaHVDYkxqV0F1S2x2aXp5MEZKSFpxeGNsSjFKbFJ2NE1wNTFiUFhaRUp0OGk1SzZ3Vm96VTJiSWc?oc=5"
       },
       {
         "name": "CNBC Markets",
         "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+      },
+      {
+        "name": "Google News: Business",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGM0dm9JOEZHcFJhTlJCVmdJdWRNSXR3WlVVWEUwdUxUOTgyaWJvR1pYcnhZWnFweExuUTd1NTRVM2x6aGphMmEzclp2T0c1R25aem1QMVQzS2pGdURoRUFWM0wxVmxkUVNFbzhYQ3JpaERkTkJvWjIwVDhXTXllU05IQ1dISlNiN0k0M2Q1a19vdw?oc=5"
       }
     ],
     "by": "local model",
     "session": "2026-12-31",
     "drivers": [
-      "Oil surges and copper tariffs",
-      "China's manufacturing contraction"
+      "Surging oil prices and copper tariffs",
+      "China's contracting factory activity"
     ],
     "watch": []
   },
   "helium": {
     "headline": "North American Helium is expanding in Saskatchewan through new facilities and fundraising.",
-    "summary": "Canada's largest helium purification facility has opened near Stewart Valley. A $100 million liquefier may be built in Swift Current, with a processing plant restart eyed for 2027. The company raised over $5.5 million via SWFF. Global supply concerns grow due to Qatar expansion delays.",
+    "summary": "Canada's largest helium purification facility opened near Stewart Valley. A $100 million liquefier may be built in Swift Current, with a processing plant restart eyed for 2027. The company raised over $5.5 million via SWFF. Global supply concerns grow due to Qatar expansion delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -91,7 +95,7 @@
   },
   "realestate": {
     "headline": "Portland home prices could stall and sales are expected to fall rapidly in 2027.",
-    "summary": "Home prices may stall or decline in 2027. Sales are expected to fall faster than almost anywhere in the US. Mortgage rates have risen, reaching 7.525%.",
+    "summary": "Home prices may stall or decline in 2027. Sales are expected to fall faster than almost anywhere else in the US. Mortgage rates have recently risen, reaching as high as 7.525%.",
     "sources": [
       {
         "name": "Google News: Portland housing",
@@ -131,15 +135,15 @@
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current refi mortgage rates report for Jan. 1, 2027",
+        "title": "Average US 30-year mortgage rate rises to highest level in 6 weeks",
         "date": "2027-01-01",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5Z0IyQ2FMUzREN3o2Q1RhemR0RHdRMTRpTnJfbXRkRTkxTjF2ZDczQ0VQLWxoSFlGeEd2SXhBdlZNVElGSUR6OGNRQ1BFY1lKVTBiU3RLUjdNN1Nseno0b2pMV21wdTBfTnozRlZ4cEtSRG1WMVE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmFfdXVSVWF4SnkyMmQ5Vko1QTlFWkxXXzVzdmJLLWNLMk51aHZ3bWhpWUZXRDI1ME13bnlVY3FRb2FjNVZYYUx0UW01TVNsNDMtdUlHZm15ZVJ4Ym1PNWpwb3I5Q2VMbm9HRm51ZWo2LWk2TzIwdUotUmdYQ2lHWGZQSTYwTHZTTlHSAY8BQVVfeXFMT011aXpobjlXRlBKb0FpbnNDRk04Tl9MeW11Y1AwSF9sNk1tbTZKWVdrTlVlNEhTUzBJVGlwMHdJcjZCTDhiM1E0OVVIcDRFN1hHb1BBcWZxa1lDbVBrMVVOQ1Atai1YRnVmYks5ZzZJQUU5aHlyTldXRlpRSk9SMmlDX3EzaVFReElfZ3d5MXc?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Average US 30-year mortgage rate rises to highest level in 6 weeks",
+        "title": "Current refi mortgage rates report for Jan. 1, 2027",
         "date": "2027-01-01",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUpqVGkxYlUzMU1FeEdaVWlCR0NYYXk4VkhOMGtqc2o2YVFZY01vVTJXbWxaaTc1LUdfNHhCTVBlN1JtMDNadTVaSE9pdzZFVkpGTUlmN05LTTRlMGJsVk5yc29LMnk5TFVfY0RsRDFUenlrNDFxV001aTB0aUh4bkdnX05LYWtCUzBmUHd30gGTAUFVX3lxTFBJbUsyMGhqM3cwVHB1QWZOUEFHeXJlalNydVgxT1N1MXVrazEtUjcxOWpqZW16TTI2al9QVGRYUTloRGpMS3ZBTTFsY0xuUEZiXzJTZ0VUTDN5Ym1LYlh3UkpiczdoZGJqdENwWDF0dHdNaWliREV2dmxXTjJBQ0NmNENrTUFUbXVfcmVRNkRtSHY4cw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5Z0IyQ2FMUzREN3o2Q1RhemR0RHdRMTRpTnJfbXRkRTkxTjF2ZDczQ0VQLWxoSFlGeEd2SXhBdlZNVElGSUR6OGNRQ1BFY1lKVTBiU3RLUjdNN1Nseno0b2pMV21wdTBfTnozRlZ4cEtSRG1WMVE?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],

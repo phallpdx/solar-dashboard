@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
-    {
-      "name": "Haystack Holidays",
-      "date": "2026-11-01",
-      "end": "2026-12-31",
-      "town": "Cannon Beach",
-      "summary": "Holiday events in Cannon Beach.",
-      "url": "https://www.cannonbeach.org/haystackholidays/"
-    },
-    {
-      "name": "Winter Whale Watch Week 2026",
-      "date": "2026-12-27",
-      "end": "2026-12-31",
-      "town": "Seaside",
-      "summary": "Volunteer-led whale watching during migration week, free.",
-      "url": "https://www.seasideor.com/event/winter-whale-watch-week-2026/"
-    },
     {
       "name": "Menagerie Gift Shop Spring Maker's Market",
       "date": "2026-12-28",
@@ -24,30 +8,6 @@
       "town": "Astoria",
       "summary": "Market with 22 vendors from 11 a.m. to 3 p.m. Free.",
       "url": "https://www.beachconnection.net/news/seaside_cbeach_asto_events.php"
-    },
-    {
-      "name": "THE BREWERS BALL",
-      "date": "2026-12-31",
-      "end": "2026-12-31",
-      "town": "Seaside",
-      "summary": "New Year's Eve celebration with a DJ and balloon drop at 8:00 pm.",
-      "url": "https://www.seasideor.com/event/the-brewers-ball/"
-    },
-    {
-      "name": "New Years Eve Parties",
-      "date": "2026-12-31",
-      "end": null,
-      "town": "Seaside",
-      "summary": "Various parties to ring in 2027.",
-      "url": "https://www.seasideor.com/event/new-years-eve-parties/"
-    },
-    {
-      "name": "Spend New Year's Eve with IT",
-      "date": "2026-12-31",
-      "end": null,
-      "town": "Astoria",
-      "summary": "New Year's Eve event with cast members from the original mini-series.",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjc3SDdJaHAtd085ZnR5U0xSbXF5OHVWaFNRRnYtaGJHZFV4Y1FKZV9UTDJFanRDTXZZQXRJdERGN3VlMm5BUjNfMVl1WXVUTlF3cXZGa3VXQjJyTE9xM0szYkJQMEsyNzJYYmFXbmNwUG5DU2NiNmFIbFlzMXp1TGhLYjlWQkM4Mm02bFhJcG5qOTliaHR2Y3Q4RVBMOHJX?oc=5"
     },
     {
       "name": "First Day Hike 2027 at Fort Stevens State Park",

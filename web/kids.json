@@ -1,23 +1,7 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
-    {
-      "title": "Seaside Aquarium holiday food drive admission",
-      "date": null,
-      "ends": "2027-01-01",
-      "where": "Seaside Aquarium, Seaside",
-      "detail": "Through New Year's Day, admission is two cans of non-expired food per person, donated to the South County Food Bank. Touch pools and seals are a hit with little kids.",
-      "url": "https://seasideaquarium.com/events"
-    },
-    {
-      "title": "Chipper's Preschool Skate at Oaks Park",
-      "date": null,
-      "ends": null,
-      "where": "Oaks Park Roller Rink, Sellwood, Portland",
-      "detail": "Tuesdays and Wednesdays, 10 to 11:30 a.m., the rink is reserved for kids 6 and under and their families; $13 per child, one adult skates free. Wednesday sessions add a sensory-friendly quiet space.",
-      "url": "https://www.oakspark.com/specials-roller-rink"
-    },
     {
       "title": "Pittock Mansion: Home for the Holidays",
       "date": "2026-11-16",
@@ -35,60 +19,12 @@
       "url": "https://oregonzoo.org/lights"
     },
     {
-      "title": "Winter Wonderland drive-through lights",
-      "date": "2026-11-27",
-      "ends": "2026-12-31",
-      "where": "Portland International Raceway, North Portland",
-      "detail": "Drive-through light show benefiting Sunshine Division, Nov. 27 to Dec. 31. Hours per the official site: 5 to 10 p.m. Monday to Thursday, 4:30 to 11 p.m. Friday to Sunday and Dec. 16 to 25. Easy with a toddler since you stay in the car.",
-      "url": "https://winterwonderlandportland.com/?p=3411"
-    },
-    {
-      "title": "Decemberville",
-      "date": "2026-11-28",
-      "ends": "2026-12-31",
-      "where": "Sellwood-Moreland, Portland",
-      "detail": "Free neighborhood celebration: more than 50 decorated storefronts, a holiday scavenger hunt and weekend markets, per Portland Living on the Cheap.",
-      "url": "https://portlandlivingonthecheap.com/decemberville/"
-    },
-    {
-      "title": "Peacock Lane holiday lights",
-      "date": "2026-12-15",
-      "ends": "2026-12-31",
-      "where": "Peacock Lane, Southeast Portland",
-      "detail": "Free block of decorated homes with a cocoa booth. PDX Parent lists 2026 dates as Dec. 15 to 31, 6 to 10 p.m.; the residents haven't been found confirming it, so check before going.",
-      "url": "https://pdxparent.com/portland-area-holiday-light-displays/"
-    },
-    {
-      "title": "Noon Year's Eve Party at Multnomah County libraries",
-      "date": "2026-12-31",
-      "ends": null,
-      "where": "Several Multnomah County library branches",
-      "detail": "Free late-morning parties for families with little ones 0 to 6, with music, crafts and a countdown at noon. In North Portland, Kenton Library's runs 10:30 a.m. to 12:30 p.m. per the library; Capitol Hill, Belmont, Hollywood and other branches also host one.",
-      "url": "https://multcolib.org/events-classes/noon-years-eve-party-2"
-    },
-    {
-      "title": "Makin’ and Droppin’ Stuff – Noon Year’s Eve at FLIP Hillsboro",
-      "date": "2026-12-31",
-      "ends": null,
-      "where": "Hillsboro",
-      "detail": "Children's museum with winter crafts, sled racing, and a noon balloon drop. Price is $10.",
-      "url": "https://pdxparent.com/event-single/makin-and-droppin-stuff-noon-years-eve-at-flip-hillsboro/"
-    },
-    {
-      "title": "Morning Music with Mr. Ben at ModHaus",
-      "date": "2026-12-31",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Interactive singalong for babies, toddlers, and preschoolers. Free event.",
-      "url": "https://pdxparent.com/event-single/morning-music-with-mr-ben-at-modhaus-2/2026-12-31/"
-    },
-    {
-      "title": "Dance Mode: Noon Years Eve Family Rave",
-      "date": "2026-12-31",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Family dance party with a countdown at noon. Price is $26.00.",
-      "url": "https://pdxparent.com/event-single/dance-mode-noon-years-eve-family-rave/"
+      "title": "Seaside Aquarium holiday food drive admission",
+      "date": null,
+      "ends": "2027-01-01",
+      "where": "Seaside Aquarium, Seaside",
+      "detail": "Through New Year's Day, admission is two cans of non-expired food per person, donated to the South County Food Bank. Touch pools and seals are a hit with little kids.",
+      "url": "https://seasideaquarium.com/events"
     },
     {
       "title": "O-Shogatsu Family Studio at the Portland Japanese Garden",
@@ -97,6 +33,78 @@
       "where": "Portland Japanese Garden, Washington Park",
       "detail": "Japanese New Year family activities: a New Year's decoration scavenger hunt and daruma origami, Jan. 1 to 9 (Jan. 1 is members-only). Included with garden admission.",
       "url": "https://japanesegarden.org/pjg-events/family-studio-in-celebration-of-o-shogatsu-festival/2027-01-01/"
+    },
+    {
+      "title": "OMSI On Ice",
+      "date": "2027-01-01",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Skate on a unique indoor synthetic ice rink. Price: $8 – $10.",
+      "url": "https://pdxparent.com/series/omsi-on-ice/"
+    },
+    {
+      "title": "Elephants Delicatessen Holiday Pop-Up Market",
+      "date": "2027-01-01",
+      "ends": null,
+      "where": "Portland",
+      "detail": "A holiday pop up market featuring ornaments and gifts. Free.",
+      "url": "https://pdxparent.com/series/elephants-delicatessen-holiday-pop-up-market/"
+    },
+    {
+      "title": "Weaving Time: NUNO – Textiles of Tradition and Transformation at Portland Japanese Garden",
+      "date": "2027-01-01",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Experience the artistry of NUNO through vibrant textile designs. Included with daily admission.",
+      "url": "https://pdxparent.com/series/weaving-time-nuno-textiles-of-tradition-and-transformation-at-portland-japanese-garden/"
+    },
+    {
+      "title": "New Year’s Day Prospector Party",
+      "date": "2027-01-01",
+      "ends": null,
+      "where": "Tigard",
+      "detail": "Try gold panning and watch prospecting demonstrations. Free.",
+      "url": "https://pdxparent.com/event-single/new-years-day-prospector-party/"
+    },
+    {
+      "title": "ZooZoo at Imago Theatre",
+      "date": "2027-01-01",
+      "ends": null,
+      "where": "Portland",
+      "detail": "A show featuring a figurine brought to life. Price: $19.50 – $37.50.",
+      "url": "https://pdxparent.com/series/zoozoo-2/"
+    },
+    {
+      "title": "Winter Animal Family Paint Night",
+      "date": "2027-01-01",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Create your own winter animal painting on a template. Price: $30.",
+      "url": "https://pdxparent.com/event-single/winter-animal-family-paint-night/"
+    },
+    {
+      "title": "Open Play at Laurelhurst Studio!",
+      "date": "2027-01-02",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Drop-in playtime for families in a dedicated room. Price: $10.",
+      "url": "https://pdxparent.com/series/open-play-at-laurelhurst-studio/"
+    },
+    {
+      "title": "Gift Making for Ages 3-6",
+      "date": "2027-01-02",
+      "ends": null,
+      "where": "North Portland",
+      "detail": "A parent-child workshop creating handmade gifts from natural materials. Free.",
+      "url": "https://pdxparent.com/series/gift-making-for-ages-3-6/"
+    },
+    {
+      "title": "Kids' Mornings at Oaks Park Roller Rink",
+      "date": "2027-01-02",
+      "ends": null,
+      "where": "Portland",
+      "detail": "Kid-centered skating session with music and games. Price: $13.",
+      "url": "https://pdxparent.com/series/kids-mornings-at-oaks-park-roller-rink/"
     },
     {
       "title": "Low Sensory Hours",
@@ -129,6 +137,14 @@
       "where": "Lan Su Chinese Garden, Old Town Portland",
       "detail": "Opening day Feb. 6 brings a zodiac animals ceremony with a mini horse; through the month there are lion dances, dwarf goat meet-and-greets, a New Year storytime and family crafts, free with admission. Evening lantern nights need separate tickets.",
       "url": "https://lansugarden.org/whats-on/cultural-programs/lunar-new-year-2027/"
+    },
+    {
+      "title": "Chipper's Preschool Skate at Oaks Park",
+      "date": null,
+      "ends": null,
+      "where": "Oaks Park Roller Rink, Sellwood, Portland",
+      "detail": "Tuesdays and Wednesdays, 10 to 11:30 a.m., the rink is reserved for kids 6 and under and their families; $13 per child, one adult skates free. Wednesday sessions add a sensory-friendly quiet space.",
+      "url": "https://www.oakspark.com/specials-roller-rink"
     }
   ]
 }

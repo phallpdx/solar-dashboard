@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "releases": [
+    {
+      "artist": "Grouper",
+      "title": "Surprise Album Of Engine Noise",
+      "type": "Album",
+      "local": true,
+      "genre": "Engine Noise",
+      "label": "",
+      "date": "",
+      "why": "Liz Harris releases a surprise engine noise album.",
+      "links": [
+        {
+          "name": "Music news",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLVZnbEdzMDk3NnNwQjJEV2kxQjBKMzIzaEVrcVRQazFhb0lVbXZkdHZOeE1DVkZCUUJNNGdGUWViUHlPZGs1VFZEREhyX3BZMzNtMEZGOGFuM3R5OWRyRHZoZzZvanZxZmFSNFpOWnpYRG9jVC01cWJKZkZtVE5leUdqV2RzdDhZSHEtX2dRZHdILVNiQUk3MmYtRUZ0bkZKVm9mSi1odVpsSDA?oc=5"
+        }
+      ]
+    },
     {
       "artist": "Dead Pioneers and Jeff Ament's Hardcore Punk Band P.E.S.T.",
       "title": "Charity Split EP",
@@ -366,22 +382,6 @@
         {
           "name": "Music news",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDAyRzNKcXBhNE5uQkRWVUpxWnhLN3dYLXBaX2hMbXpsSV92Rzc0TzQzdlI5SXlqNk1ZLXBqdWIybm0tQ1JDTmFzY2FxUzJzRmhvMXVZY2F0ck82Z1pkSEgtY042dkoyd1hYRlJKQnFJV3RkM0RNVThRcV9jb2Z2bVB3N0hJc04yMldFLWFSTlFxc1JobE1pS25nX1YyOGhENUpHdXV4RDJlTmJjUDlidkdoVHJXeVV3NnVpRTdfUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Nasalrod",
-      "title": "old FEAR song",
-      "type": "Single",
-      "local": true,
-      "genre": "prog-punk",
-      "label": "local prog-punkers teamed up with Jello Biafra to record an",
-      "date": "",
-      "why": "Local prog-punkers recorded a cover of an old FEAR song.",
-      "links": [
-        {
-          "name": "Willamette Week music",
-          "url": "https://www.wweek.com/music/2026/11/25/nasalrod-has-a-lotta-friends/"
         }
       ]
     }

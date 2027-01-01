@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -12,42 +12,6 @@
         {
           "name": "Oregon Zoo",
           "url": "https://www.oregonzoo.org/lights"
-        }
-      ]
-    },
-    {
-      "title": "Winter Wonderland holiday lights",
-      "date": "2026-11-27",
-      "ends": "2026-12-31",
-      "venue": "Portland International Raceway, North Portland",
-      "kind": "Holiday lights",
-      "why": "Sunshine Division's drive-through light show runs nightly on the raceway track (5 to 10 p.m. weekdays, 4:30 to 11 p.m. weekends and Dec. 16 to 25), backing up traffic on North Victory Boulevard and near the I-5 Delta Park exit.",
-      "sources": [
-        {
-          "name": "Winter Wonderland",
-          "url": "https://winterwonderlandportland.com/drive-the-lights/"
-        },
-        {
-          "name": "Travel Portland",
-          "url": "https://travelportland.com/event/806447"
-        }
-      ]
-    },
-    {
-      "title": "Peacock Lane holiday lights",
-      "date": "2026-12-15",
-      "ends": "2026-12-31",
-      "venue": "Peacock Lane, Southeast Portland (Sunnyside)",
-      "kind": "Holiday lights",
-      "why": "Free nightly 6 to 10 p.m. street of decorated homes; Dec. 15 and 16 are pedestrian-only nights, and the lane can close to cars any night when crowds get heavy, so expect SE Belmont and Stark backups.",
-      "sources": [
-        {
-          "name": "Peacock Lane FAQ",
-          "url": "https://www.peacocklane.org/faq"
-        },
-        {
-          "name": "Travel Portland",
-          "url": "https://www.travelportland.com/event/6914d58d72e9b80758eb9168/"
         }
       ]
     },

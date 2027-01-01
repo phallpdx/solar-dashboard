@@ -1,40 +1,31 @@
 {
-  "updated": "2026-12-31",
-  "updated_at": "2026-12-31T13:14:45Z",
+  "updated": "2027-01-01",
+  "updated_at": "2027-01-01T08:28:16Z",
   "analysis": {
-    "headline": "Stocks fell as Fed minutes reinforced fears of further rate hikes.",
-    "summary": "Major indices declined following news that the Fed may implement more rate hikes. Oil prices jumped on reports regarding Iran. Gold and Bitcoin saw mixed performance amid broader market volatility. Yields moved lower despite higher levels than early year.",
+    "headline": "Dow, S&P 500, and Nasdaq tumbled on the final trading day of 2026 due to surging oil and copper tariffs.",
+    "summary": "Stocks fell as oil prices surged and copper tariffs impacted Wall Street. Bitcoin was not mentioned in the text. China's non-manufacturing PMI showed contraction for a third straight month. US benchmark yields are projected to end the year at a 25-year peak.",
     "sources": [
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORlduajJVcFA0cGlSbUM0UzlKNFhuMDFhQTNsRWk1OVVKU25mdl80U1Z3RFlXOEVWVmdlczh1N0pwT2VxYXAycUd2NFBfOENCb1pfc3BlMUlkVld5UnB4UzdRX3JQdjZXY0s4TzVOeXlGMzNlMWNlVThyT19GandaU000bDNEbnN3aHV2OFNhOVhxWlQyLWNtcWdn?oc=5"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5"
       },
       {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE5vR2RMRUpjUUdyWUhIc1NfWWxKaE1BQjRGcmpUWG9WbzFmYkdHSy1DYTlZNzIxckZWZXBGSGU4c3RXS1hBd2tqQ0JlNjRpMTg2dVE5eldabVhKanBJRnNLXzc2dFZLSlFfd1p4Z2E2bVJEczljUlFXMDN2MFNvS1JIRHFIdDJVSXB4NmFmWUxud9IBlwFBVV95cUxPa0plZHBQOUsxeUNiQTVmSDhyc3NGSnlLUlp3eXZqWTJkeWQ3ZGdvY0ZnRG1vLVF1X2pRbHZvOWJURVBxTVhsanc1NzAzY1hfME5IWEF1c1ExOEVYUXJVd0VjbXF2dGRvNzdYVlR3cHhFaTFBaFlkWF9hZHlZLXNPVEdDMUtBclNMWnhXdUZqcUQ2YUFpcnJr?oc=5"
-      },
-      {
-        "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUFaeWkzNHh1cHlpOXFOb2RNMVJBU0xWRmpXeVlOY0FZdXVMQ2ZwYlJzc1lIMkhLZEFxR2tKNDFqZTlOYjRKR3htNXpmam4xenFqVHhjN3dnV2lTaHgwamN5UC1PQmpGTkVfRU4zNGlhMTNVQkh2WFJOOE1sTnpxQTRDdFZIVVE?oc=5"
-      },
-      {
-        "name": "AP via WRAL: Fed minutes dominate a holiday-shortened week (Dec 26)",
-        "url": "https://www.wral.com/news/ap/7e08a-federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight/"
+        "name": "Google News: stock market",
+        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQWXFLVDBzNkRwS05ORThJMHZpVjBtRF9ZaWhQdmFiMXVvMEw5Q3JHSDJ0WXRCX3NvUGNkYjhzYnJoRjJ3NjRaV0tBMUhBMlVDYl8yZFQ1bVVuaVhRWjV2aTlJZGVFMm9OeTdtWFB1Nzg5SHZkanRQeTVjeWhpdS05NGNHZEI4ZWFsV05uRFNTbUd3dzlyaWpXVkswQ3hMT2ZOeUptV3dUTTZPNjZPVllKSnFoRmNnODhYcVpaVkpMSG5xd0ZjVFZMaC1lUlZUWGdsYjV6WF94Z0NJOXFELVRKRkRvaUlaUndHT1EwUnViaHVDYkxqV0F1S2x2aXp5MEZKSFpxeGNsSjFKbFJ2NE1wNTFiUFhaRUp0OGk1SzZ3Vm96VTJiSWc?oc=5"
       }
     ],
     "by": "local model",
-    "session": "2026-12-30",
+    "session": "2026-12-31",
     "drivers": [
-      "Fed minutes suggesting potential 2027 rate hikes"
+      "Surging oil prices",
+      "Copper tariffs",
+      "China manufacturing contraction"
     ],
-    "watch": [
-      "Thursday, Dec 31: weekly jobless claims report, 8:30 a.m. ET (AP)",
-      "Friday, Jan 1: U.S. stock markets closed for New Year's Day (AP)"
-    ]
+    "watch": []
   },
   "helium": {
-    "headline": "North American Helium is expanding through new facilities and successful fundraising.",
-    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million via SWFF. A potential $100 million liquefier may be built in Swift Current. Global supply concerns grow due to Qatar expansion delays.",
+    "headline": "North American Helium is expanding through new facilities and fundraising.",
+    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. The company raised over $5.5 million via SWFF. A $100 million helium liquefier may be built in Swift Current. Global supply concerns grow as Qatar expansion faces delays.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -60,6 +51,12 @@
     "by": "local model",
     "items": [
       {
+        "title": "SCOL's 2026 No. 6: Canada's largest helium field opens, liquefier coming to Swift Current",
+        "date": "2026-12-31",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVnYxTjM3WVNUNUl6TjhVb1VUYldyQ25uNDNXTnhycXJNRHd6U0h2aW5jLXZxeHd1bVhNTkg2ek03dWcyZUwtY1lUaWZoOE5ZUkw5SjlJTVplT0x4ZHoxWXUyV3lOVGxaY3QzVFJyenB3VnV2S3dzT0FzZUdWYU9vWTFFbml5YUJmbFA0a0FZc1UzUmVDMU1kWlJodVZDUzRRb1NXM1ZmV0s0RjlkWEk4WjlKbk1fR1NFNl82UHpQSktra0ZrN3o4?oc=5",
+        "source": "Google News: North American Helium"
+      },
+      {
         "title": "Uranium, gold exploration drive Saskatchewan resource activity",
         "date": "2026-12-31",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYV9OdnZDRDVEZ0F6R29ueHpPTThzUDJxN0JZbVg0aXQ3cXEyQXd1eXl5NVJncEp0X1JfVk9HOWdmaVdmNHJRWHBrMGN0Nlp6WFFla2U2OUU0Q0ZXU2VlY1A1QTRSdEpkNF91T050RlZLMUt3Yy05SHpJanNyczl5MktNWmM4V1hRclI4bGUtckF3ZENQNXQySnFWNHR0UQ?oc=5",
@@ -82,111 +79,85 @@
         "date": "2026-12-29",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYzlCZExOdXZacnVFSTgzUkRfVVJIcnhIeDRJNW1xb1NQRzF5SU1aa1FfZTVoUnVYd2RPYjRVY1RQMGxFbXZ1N01malJ0TnRUSDE4RllEbTZkRjFpTjZKSmFiQTFhZWdEandsV25wemRvRjJXSjJxYW9PRjJnVlU1NUVraXcweVJLak1ZTVI0S1RHak9UdUJYRmJjSFhFM053N3kwQmY0dE83QUtjaHQ5VmdvdjFSelZJNXdSRXFMRmZSbXVXNVozalU2VQ?oc=5",
         "source": "Google News: helium market"
-      },
-      {
-        "title": "Charbone Corporation Enters Exclusive MOU Talks With Green Helium for Saskatchewan Helium Supply Partnership",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNlQycWNTRkNxOU5NWDJHbW9RV3ZPV0EtWFkyOUFRaGRKeFBXc2tTV1lsNkE3ZFNKZnVxSV9pVmNHY1ZMSllTWW5GcFRXdkx2a3V6cFBXaDZRZEhwQXU2LV81V1c2QW9kaG5rZ19hU0lnNWFBbDlWMzhhWGtWQ1R6ZHo1OG5icVVPZ2pva08yVHFCdmVfdEtSaTQyc21SeWdQOXpySG1uR3dwWllrdFlpdXQ2Z29iUWNnRXlQdW9Qcks2LXJteFcwa2w1V3ZzRmlCUHd1ZzBRekFTNGxhQWs0?oc=5",
-        "source": "Google News: helium market"
       }
     ]
   },
   "realestate": {
-    "headline": "Portland's housing market is transitioning with slowing sales and steady prices.",
-    "summary": "Median sale price was $545,000 in October 2026. Closed sales fell 21.5% while inventory rose to 4.3 months. Mortgage rates climbed to about 7.3%.",
+    "headline": "Portland home prices could stall and sales are expected to fall in 2027.",
+    "summary": "Home prices could stall or decline in 2027. Portland-area home sales may fall faster than almost anywhere in the US. Average US 30-year mortgage rates rose to 7.25%.",
     "sources": [
       {
-        "name": "Web search: Portland housing data",
-        "url": "https://hillshirerealtygroup.com/blog/portland-metro-housing-market-update-sales-slow-prices-hold-steady"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzhXV1JYdkdDZk9zblphSWF2cnhPckhfME11VmhhVk1mLTkwRWZCSzNfUmZleDFXQWRXOHNld3d6SWI2Q2lBRXFpTkdMcDV2VWk2VEptR2JKaU9qNF9IMXlIcG1WVFpfRkRYMmhzazA4S3JlcEJSQThQZTdTVVJTa256VHBHVmJpLWhGYm81ZDRsUQ?oc=5"
       },
       {
-        "name": "Web search: Portland housing data",
-        "url": "https://momentouspnw.com/blog/portland-oregon-housing-market-2026"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUW9zWE01Q2VaOExCY2VrQ2l5SmYzOUo4R0M0V1g3bG95TnRScGFOZ3NPeVBRWUFOc19yRFFCLVZwamhXMnpFZjg3cVk1WV9kQ3NLT0tLV0c0QnBTdC1vaHF1T3lEd29JWS01dFcyMXNuaFJhNDhzeTYtajJnUmtPV056SUg1dVJ6Mnh2N2t2d2Y?oc=5"
       },
       {
-        "name": "Cano Real Estate (RMLS data)",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93UThvRVJPdUV3TldPQmZtaE0yQk8wT1BJWTlrWTdhRTNGRHYwR0hOLW1uTXgwVnB0S3U1eTF2ME53R3NsYXdWTHo1akp2dkdibGpRM0pnMjJvMFN4NXBqVXB3Tk0tT1VQVVNjRi1YTDU0Z3pMTlNadw?oc=5"
       },
       {
-        "name": "Freddie Mac PMMS",
-        "url": "https://www.freddiemac.com/pmms"
+        "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTR6Q2NwS0RZaUwzNV90d3FEY2ZTb3docE5IRXpoenlmQUZYd2VsR2xmbnZVM1I0Q1VWOXpjcHg4RTVvNzdUZTNfcl9DTDdhTHNjLWZGeWdKNzlScklfalNOa1BNVTNyMjVLdnhTSzF1TmhONzNDNGRWMG96NUk2d3YtTExXNnNneTYxNWhQU29rUXM4RG5Gb2ZIWU1ncG92S3JiVGRn?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHphWlFXdmEzOVBSSHhQdTNLcnFvLWc4cWprRFRqc3FUQzZEM2VxNUdObHhtQ3QxYXFvdzFZN1dfX25paFRsR0o0UGpuU0h2ZzJuaXFnQzRzR3lPaDM1Y3VTWi1NeDNsVF8wT3BRSVU4T0xBVjBNRTFmalBaQXpaclhOdFRxRU9GSnIyd2tHdGhPYi12ZFHSAZsBQVVfeXFMUFlvNkdXcG1PMjl5dXNOZ0xjM0VnOWVYUFhGX2hiQ2N5dnRXbFlfT1djbDdMaXRpd2NpVjNvd0s5TGFsV2ZFMjJ5TUpJTnhSemhReVk5TWNVeFJuSDZuSmM2b0M4VjdGajF0OG5adWdTTV9OOVJlTE5JcWlnTURZZVdVUUJRYTFmTHdQUm1DX0k3eWN4RkxrQ3F0ZEk?oc=5"
+      },
+      {
+        "name": "Google News: mortgage rates",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Hc1JtVWU5NHIxb3pNT3BHOGVKNjV3ZDJqSGxfYVlaNlN6UV83RG4zbnRoTFp6b2w1UVZpZzI1TjBwaVFILWpBNW80NjBDU0ExTWQ4RGlCQkpfRFFxRWcyLUlvQ012RGp1MW1pZ0pJbmvSAXZBVV95cUxQS2tWOEVVbkNoTHRUeks2QW5lZUh6WnpDOFJXdkk3NGVfZzFhYWhwSGFsdnZsRXpXLTlhVkFxdm5nZjExRTBwMm9BclF5M19ERFZteXlGY1M1YWlWdVdpbFNQdWJpRXh0M2hQc0o3OXE1VEJhSThB?oc=5"
       }
     ],
     "by": "local model",
     "items": [
       {
-        "title": "The 2027 Housing Market Is Headed for a Slowdown. But 2 Major Forecasts Disagree on What Happens Next",
-        "date": "2026-12-31",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN281dEpqeUV6RXRKOU41bnRjbTE0bzVjbFVRSngzd2U2UkY0RnlxX3NiX3M4ZXJFWnhSNlZMXzhIa3FDOTQ5cTUtLWt6QXhTZ1ZDYjZCZnNob1RudUxidGdmelFCbHZpc1lZOHFfOFNWYmZCRFNCTFY1UFowRTNHQ2wyRGlySUJ3WXlXV2VTR252TGxUVW85a0VvaU5teTh2ckJrZ2ZvdHJ2ZXFvN25IN3k5SVI?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Portland’s tallest building sells to Las Vegas buyer for half its 2017 value",
-        "date": "2026-12-31",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa09zSTlJRUZEWWs0U0hJcXBxS2NfMDZBTC1ZU1pkYmg1RUpDUjVkQ0E3U0RjY05qaVlDWVRQQ2I5S1hheFZkN0FkWHBGOU16QnIwODhQaEZ1Y3I0ZThtaVlEcTlveEFmY2V5Wm1hSVctd2s2NUF1YnRYNkc0bUtMRkNaS2NkMERkck0yejJXTURUSTJmLW83aWdXbjFtUWZubUtOVVI1S1Rrd9IBvgFBVV95cUxNLWFMeTQwTHg1b3dmV3phVE9QcTlDSTJraHp3cE5PeHllMF9tLThDc00wUzV1bnllWVVoYmNkNl9MckdzWUVkZ01TbjRJXzR2dDdWMmQ3SjdSWkVrZnFrWDJ5R25QVEY5MEMyeVhXUEF0WUJfNzNYUjJpZWZXYkVIUlN5UzBXTjc2VklQWUx4VFNadXMtd3JkektzdU9lSUJMM0F5NzlVMW05WDVzV04tS0NEMGpsdU9peGJWNjBn?oc=5",
-        "source": "Google News: Portland housing"
-      },
-      {
-        "title": "Mortgage rates today, Dec. 31, 2026",
-        "date": "2026-12-31",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44ZmZ1bjB4Nm1EbkZiUk90b1hqUGNJZ1pwVVVZVjdDblZOZlFyclMxdVNyS0Q2N0tBME5Fa3hFSUpMeHRQU0M0VldaeWtDdTQ2WGhFdzFQRmFQZDc0Q1Fvd3JBMlB4RHBPOU1mVlpPYw?oc=5",
+        "title": "Mortgage rates today, Jan. 1, 2027",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VbVo2UnRvLW5HN25nbi1OU1B6aXZkcDZ6YzB6ODdkZFZSN3hOT0lwNTFReGZvMWF6MGlCRGZ0QmwtQ1FHYng1bFJrVUNjLWI4MkRRd0NWUDdKam0zZk43Y25aanVZVF9tbXc2QlJ6dw?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Mortgage Rates Today: December 31, 2026 – Rates Increase",
-        "date": "2026-12-31",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fU1ZQWUJtT0dzSWRyN2FKelpxZmhoejRnclFOdU9iOW9BNE94Z2ZRTFhIUm5BRHp4YzBkOFhxQzNZQ0k0S19CWlM5d2tvZVBidmRpT3RXci1yV1RvMUFEWDM5ZWdTVjZqMEJjcjNnUjFOdHc?oc=5",
+        "title": "Average US 30-year mortgage rate rises to highest level in 6 weeks",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUpqVGkxYlUzMU1FeEdaVWlCR0NYYXk4VkhOMGtqc2o2YVFZY01vVTJXbWxaaTc1LUdfNHhCTVBlN1JtMDNadTVaSE9pdzZFVkpGTUlmN05LTTRlMGJsVk5yc29LMnk5TFVfY0RsRDFUenlrNDFxV001aTB0aUh4bkdnX05LYWtCUzBmUHd30gGTAUFVX3lxTFBJbUsyMGhqM3cwVHB1QWZOUEFHeXJlalNydVgxT1N1MXVrazEtUjcxOWpqZW16TTI2al9QVGRYUTloRGpMS3ZBTTFsY0xuUEZiXzJTZ0VUTDN5Ym1LYlh3UkpiczdoZGJqdENwWDF0dHdNaWliREV2dmxXTjJBQ0NmNENrTUFUbXVfcmVRNkRtSHY4cw?oc=5",
         "source": "Google News: mortgage rates"
       },
       {
-        "title": "Current Virginia Mortgage And Refinance Rates",
-        "date": "2026-12-31",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xMndlMWxjMUt1ZXFaVms0dndmR1c2b0dNTEZxRGpXMVh6YjhpVGFXSFhsYmFMZWJGVmNPQUN1Q2lZMmp4S2J4UkdkTkFuNWpDODNKYWxERWVwSlJsRDB3Xy1HLWpUVEc2bkpNcWo0QjRBUQ?oc=5",
+        "title": "30-year average mortgage rate rises to 7.25% - The Arkansas Democrat-Gazette",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXJaejctd2NwcmdEMG5JRlhjRkF0WEhZTjRpUUxXUmxITGhhR29WbE4zSWpWM01RellWSmJaYmUzNlpuWDkzSmlYSEtPOVE5cW1mV2MzOS16UG1Ra2JQcF9FaF94TXZybUZUdXhTVFJvNjZJWE9ocUtTdkVxZUJSMXI3N2I1c3VWazFTckFkUkl1VmxMbnc?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "Today’s Refinance Mortgage Rates | Rates Chart",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fWlF1X1h3N25UOUQ2SXphbHpiZXlHb1l4eWdZOFhvT1FkTkNFNXVtc1pOVWhPRGNoYlJzcU1yZVp6NU83VUtoY3kzODItcDFIRWIta241QVFiNUc3dkdwOV9ydDlHWHhBWnBkeTlMQzlJM3YzY3c?oc=5",
+        "source": "Google News: mortgage rates"
+      },
+      {
+        "title": "U.S. 30-year mortgage rate rises to 7.25%",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWE96VU8tRi1IdEV0WE5EdndfOHdUQ2FOVUZnVVkwNDQzT0xodW9zMC1NdENuTUMtWlBzbjJwbUd0VktocllXVng2aTFHTVhGcFYwRngxNHlMeGRLbVlONmlidFB3aTBsQ0JRMlU3SjROcFcwT1hHQm1BVEw2RGRLNlNyd1R6UQ?oc=5",
         "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Median sale price (Portland metro, November)",
-        "value": "$525,000",
-        "change": "-1.9% vs a year ago",
-        "source": "Cano Real Estate (RMLS data)",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "label": "Average sale price (Portland metro, November)",
-        "value": "$590,800",
-        "change": "-1.5% vs a year ago",
-        "source": "Cano Real Estate (RMLS data)",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "label": "Closed sales (Portland metro, November)",
-        "value": "1,228",
-        "change": "-19.2% vs a year ago (1,520)",
-        "source": "Cano Real Estate (RMLS data)",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "label": "Months of inventory (Portland metro, November)",
-        "value": "5.3 months",
+        "label": "Mortgage rate (US, December)",
+        "value": "7.32%",
         "change": null,
-        "source": "Cano Real Estate (RMLS data)",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1FrRUtVT01kZWxpMHF3SklfQjc5bWhjZlhaejNNT3pRWkZNcUVlZk15U3FRcVc5aXhFNGpNTmItOERMcWM2dHZoUnJYcVNFazRqd1U5Z05GWTdxQk9ZZ19hc3ltTFQyUkZZSzVWM1N2UjFMMk12WXVqZ095ckd4dW9jMTAxV1FXY2dkYkh3?oc=5"
       },
       {
-        "label": "Average days on market (Portland metro, November)",
-        "value": "76 days",
-        "change": null,
-        "source": "Cano Real Estate (RMLS data)",
-        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
-      },
-      {
-        "label": "30-year fixed mortgage rate (US, week of Dec 24)",
-        "value": "7.21%",
-        "change": "up from 6.18% a year ago",
-        "source": "Freddie Mac PMMS",
-        "url": "https://www.freddiemac.com/pmms"
+        "label": "Mortgage rate (US, December)",
+        "value": "7.25%",
+        "change": "highest in six weeks",
+        "source": "news.google.com",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHphWlFXdmEzOVBSSHhQdTNLcnFvLWc4cWprRFRqc3FUQzZEM2VxNUdObHhtQ3QxYXFvdzFZN1dfX25paFRsR0o0UGpuU0h2ZzJuaXFnQzRzR3lPaDM1Y3VTWi1NeDNsVF8wT3BRSVU4T0xBVjBNRTFmalBaQXpaclhOdFRxRU9GSnIyd2tHdGhPYi12ZFHSAZsBQVVfeXFMUFlvNkdXcG1PMjl5dXNOZ0xjM0VnOWVYUFhGX2hiQ2N5dnRXbFlfT1djbDdMaXRpd2NpVjNvd0s5TGFsV2ZFMjJ5TUpJTnhSemhReVk5TWNVeFJuSDZuSmM2b0M4VjdGajF0OG5adWdTTV9OOVJlTE5JcWlnTURZZVdVUUJRYTFmTHdQUm1DX0k3eWN4RkxrQ3F0ZEk?oc=5"
       }
     ]
   }

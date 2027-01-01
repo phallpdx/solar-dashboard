@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "shows": [
-    {
-      "artist": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
-      "kind": "Local",
-      "date": "2026-12-31",
-      "time": "7:30 pm",
-      "venue": "Jack London Revue",
-      "price": null,
-      "what": "New Year's Eve event.",
-      "tickets": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/",
-      "sources": [
-        {
-          "name": "Jack London Revue",
-          "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/"
-        }
-      ]
-    },
     {
       "artist": "Greg Goebel Trio",
       "kind": "Local",
@@ -57,6 +41,22 @@
       "venue": "The 1905",
       "price": "$25",
       "what": "A singer-songwriter weaving soul, blues, and jazz influences.",
+      "tickets": "https://the1905.turntabletickets.com/",
+      "sources": [
+        {
+          "name": "The 1905 (Turntable Tickets)",
+          "url": "https://the1905.turntabletickets.com/"
+        }
+      ]
+    },
+    {
+      "artist": "Christopher Brown Quartet",
+      "kind": "Local",
+      "date": "2027-01-06",
+      "time": "06:30 pm",
+      "venue": "The 1905",
+      "price": "$30",
+      "what": "An acclaimed musician, composer, and educator performing with a quartet.",
       "tickets": "https://the1905.turntabletickets.com/",
       "sources": [
         {
@@ -206,6 +206,22 @@
         {
           "name": "Extra Chill event listing (late show)",
           "url": "https://events.extrachill.com/events/late-show-black-tie-white-noise-low-with-the-christopher-brown-quartet"
+        }
+      ]
+    },
+    {
+      "artist": "CHUCK ISRAELS JAZZ ORCH",
+      "kind": "Big band",
+      "date": "2027-01-30",
+      "time": "9:45 pm",
+      "venue": "Days of Bowie Presents",
+      "price": null,
+      "what": "A jazz orchestra performance.",
+      "tickets": "https://www.ticketweb.com/event/late-show-black-tiewhite-noise-jack-london-revue-tickets/14427334?pl=jacklondon&REFID=clientsitewp",
+      "sources": [
+        {
+          "name": "Jack London Revue",
+          "url": "https://www.ticketweb.com/event/late-show-black-tiewhite-noise-jack-london-revue-tickets/14427334?pl=jacklondon&REFID=clientsitewp"
         }
       ]
     },

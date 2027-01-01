@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
       "title": "Gracie Abrams with Del Water Gap, Moda Center (Jan 31 and Feb 1, 2027)",
@@ -42,28 +42,6 @@
         {
           "name": "RateYourSeats: Lizzy McAlpine 2027 tour schedule",
           "url": "https://www.rateyourseats.com/tickets/lizzy-mcalpine"
-        }
-      ]
-    },
-    {
-      "title": "Mt. Hood National Forest Christmas tree permit",
-      "kind": "Permit",
-      "action": "Buy this year's $5 permits on Recreation.gov (limit five per household) and print yours; digital copies aren't accepted.",
-      "starts": "2026-11-12",
-      "by": "2026-12-31",
-      "why": "A permit-tracking site reports the 2026 permits on sale now with cutting Nov 12 to Dec 31; the Forest Service's own page hadn't been updated for 2026 when checked, so confirm dates on Recreation.gov.",
-      "sources": [
-        {
-          "name": "More Than Just Parks permit tracker",
-          "url": "https://morethanjustparks.com/christmas-tree-permits/oregon/mt-hood-national-forest"
-        },
-        {
-          "name": "Recreation.gov",
-          "url": "https://www.recreation.gov/tree-permits/300259cb-ec55-11ea-8045-369699f3be2d"
-        },
-        {
-          "name": "Mt. Hood NF Christmas trees",
-          "url": "https://www.fs.usda.gov/r06/mthood/permits/christmas-trees"
         }
       ]
     },
@@ -254,32 +232,6 @@
         {
           "name": "Stumptown Footy: Thorns announce 2027 schedule",
           "url": "https://stumptown-footy.ghost.io/portland-thorns-announce-2027-nwsl-regular-season-schedule-robert-vilahamn-ptfc-baonpdx/"
-        }
-      ]
-    },
-    {
-      "title": "New Year's Eve prix fixe dinners (Dec 30 and 31)",
-      "kind": "Book",
-      "action": "Book now if you want a NYE dinner out; most special menus are prepaid reservations on Tock, OpenTable or Resy.",
-      "starts": null,
-      "by": "2026-12-31",
-      "why": "Portland roundups list prepaid prix fixe menus such as Mucca Osteria at $185 per person and Arden's four courses at $125 on both Dec 30 and 31; seatings are limited, so check each booking page for what's left.",
-      "sources": [
-        {
-          "name": "Bridgetown Bites: New Year's Eve 2026 in Portland",
-          "url": "https://bridgetownbites.com/2026/12/03/new-years-eve-2026-in-portland-eating-drinking-portland-oregon/"
-        },
-        {
-          "name": "Tock: Mucca Osteria New Year's Eve 2026",
-          "url": "https://www.exploretock.com/mucca-osteria-portland/experience/633894/new-years-eve-2026"
-        },
-        {
-          "name": "Portland Mercury: Where to go out for New Year's Eve dinner",
-          "url": "https://www.portlandmercury.com/food-and-drink/where-to-go-out-for-new-years-eve-dinner-in-portland/"
-        },
-        {
-          "name": "OpenTable: New Year's Eve in Greater Portland",
-          "url": "https://www.opentable.com/events/new-years-eve/region/greater-portland"
         }
       ]
     },

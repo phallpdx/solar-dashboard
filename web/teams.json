@@ -1,14 +1,15 @@
 {
-  "updated": "2026-12-31",
-  "updated_at": "2026-12-31T13:12:00Z",
+  "updated": "2027-01-01",
+  "updated_at": "2027-01-01T08:25:43Z",
   "teams": {
     "blazers": {
-      "mood": "Growing optimism",
-      "pulse": "Fans feel revitalized after a win against the Nets. Damian Lillard's return has restored confidence in Rip City.",
+      "mood": "Restored optimism",
+      "pulse": "Fans feel optimistic after a victory against the Nets. Damian Lillard's return has restored confidence to Rip City.",
       "storylines": [
-        "Blazers beat Brooklyn 132-118",
-        "Damian Lillard returned from injury layoff",
-        "Warriors traded for Anthony Davis"
+        "Damian Lillard scored 24 points in his return",
+        "Blazers defeated Brooklyn Nets 132-118",
+        "Warriors traded for Anthony Davis",
+        "Deni Avdija performed well in recent win"
       ],
       "sources": [
         {
@@ -34,12 +35,12 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic and developmental",
-      "pulse": "Fans are focused on roster building and academy success. The club is securing veterans and integrating young talent.",
+      "mood": "optimistic about youth",
+      "pulse": "Fans are focused on academy talent and roster building. The club is securing young players through contracts.",
       "storylines": [
-        "Eric Miller re-signed for 2027 season",
-        "Timbers select three players in SuperDraft",
-        "James Pantemis signed to multi-year contract"
+        "Sam Joseph signed to first-team contract",
+        "Eric Miller re-signed",
+        "Timbers select three players in 2027 SuperDraft"
       ],
       "sources": [
         {
@@ -62,7 +63,7 @@
     },
     "f1": {
       "mood": "Reflective and anticipatory",
-      "pulse": "Fans are reviewing a memorable 2026 season during the winter break. Interest is shifting toward betting and future driver lineups.",
+      "pulse": "Fans are reviewing a memorable 2026 season during the winter break. Interest is shifting toward betting before February testing.",
       "storylines": [
         "Lando Norris appointed MBE for services to motorsport and charity",
         "Red Bull ended 2026 as form team",
@@ -90,10 +91,11 @@
     },
     "ducks": {
       "mood": "Optimistic and celebratory",
-      "pulse": "Fans are celebrating a dominant Alamo Bowl victory over Houston. The team's late-season surge validated their playoff aspirations.",
+      "pulse": "Fans are celebrating a dominant Alamo Bowl victory over Houston. The team's late-season surge validated playoff expectations.",
       "storylines": [
-        "Defeated Houston 38-16 in the Alamo Bowl",
-        "Season's over after the bowl win, so no Ducks games to plan around until next fall"
+        "Ducks defeated Houston 38-16 in the Alamo Bowl",
+        "#29 Iverson Hooks entered the transfer portal",
+        "Haloti Ngata to be honored with helmet decal"
       ],
       "sources": [
         {
@@ -124,12 +126,12 @@
     },
     "niners": {
       "mood": "Anxious but hopeful",
-      "pulse": "Fans are reeling from a dispiriting loss to the Chiefs. They are focused on securing the No. 1 seed.",
+      "pulse": "Fans face injury concerns for stars like McCaffrey and Samuel. They aim to clinch the NFC number one seed.",
       "storylines": [
-        "Seeking NFC No. 1 seed against Eagles",
-        "Multiple key injuries including Puni, Evans, and Samuel",
-        "Ten players named to Pro Bowl roster",
-        "Next game: Sunday, Jan 3 vs Eagles at Levi's, 1:25 PM PT on FOX (flexed out of Sunday night)"
+        "Seeking NFC number one seed against Eagles",
+        "Christian McCaffrey missed practice with kidney issue",
+        "Deebo Samuel and Mike Evans unlikely to practice",
+        "Brock Purdy executing Shanahan's system at high level"
       ],
       "sources": [
         {

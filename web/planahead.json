@@ -484,6 +484,24 @@
           "url": "https://lifted.ikonpass.com/whats-new-ikon-pass-2026-2027/"
         }
       ]
+    },
+    {
+      "title": "Oregon State Parks coast campsites: summer 2027 window is open",
+      "kind": "Book",
+      "action": "Book early-July coast campsites now on stateparks.oregon.gov; each later date opens exactly six months ahead at 6 a.m.",
+      "starts": null,
+      "by": null,
+      "why": "Oregon State Parks takes reservations up to six months in advance with new sites coming online at 6 a.m. daily, and charges a $10 fee per site (waived for same-day bookings).",
+      "sources": [
+        {
+          "name": "Oregon State Parks: Make reservations",
+          "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=2"
+        },
+        {
+          "name": "OPB: Oregon State Parks tests same-day reservations at coast campgrounds",
+          "url": "https://www.opb.org/article/2023/07/06/oregon-state-parks-same-day-reservations-coast-campgrounds/"
+        }
+      ]
     }
   ]
 }

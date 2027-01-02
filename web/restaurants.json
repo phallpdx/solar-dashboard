@@ -2,6 +2,40 @@
   "updated": "2027-01-02",
   "restaurants": [
     {
+      "name": "Coquelico",
+      "neighborhood": "Downtown",
+      "cuisine": "French-inspired bistro",
+      "price": "",
+      "opened": "2025-10",
+      "summary": "A bright, joyful museum cafe serving crepes and sandwiches.",
+      "reviews": [
+        {
+          "outlet": "City Cast Portland",
+          "critic": "",
+          "verdict": "",
+          "date": "2027-01-02",
+          "url": "https://portland.citycast.fm/food-drink/portland-oregon-new-restaurants-bars-openings"
+        }
+      ]
+    },
+    {
+      "name": "Rae Alchemy",
+      "neighborhood": "Montavilla",
+      "cuisine": "Apothecary and Event Space",
+      "price": "",
+      "opened": "2026-12-30",
+      "summary": "Bringing an apothecary and event space to Montavilla.",
+      "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXpRZl8tMHJSQ1l6S1UxWktyRU56X1MzU01yVC1aYW00MHpZTW1DSGlDNVFlejJIU1owZlVOZnkzMzVDR0FZZ3RQR1ZaYjlyN0swWF95QzlQT2d3N1dQY2dIRzVtYnhicjVxSHJWMURvcWZwcUtpalBLeFAyTjQyVXdaUUdSYk9lRWhSaC1hMVVRWmlzRnkzNVVGc25hVkpPeGg0UV9yZw?oc=5"
+        }
+      ]
+    },
+    {
       "name": "The Astera",
       "neighborhood": "Portland",
       "cuisine": "",
@@ -428,40 +462,6 @@
           "verdict": "Takes over kitchen",
           "date": "2026-12-10",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1A5NFk5dlBUZExKTkt5dUJoaER2eEhIT21GQ01mMFRKMi1GMnhBMldVaUVuU3c4VlNzWXh2VkhqdFJ4RHZzODcwY0lET0R6ZzF0bnFWV1d3WXpYb2o3UTl0NzhiZkFhczRqQXBNTDVzNHpaWlBWQml0SjhBWGpBWkRVdF9xME45czdXaUw3Sk9hQ3otcGtLVGtnT2tVWG1DcktMaEZSVmFlUS1JWWd1LTVR?oc=5"
-        }
-      ]
-    },
-    {
-      "name": "Madrina Cocina Mexicana",
-      "neighborhood": "Downtown",
-      "cuisine": "Mexican",
-      "price": "",
-      "opened": "2025-08",
-      "summary": "A tribute to Latina women serving tacos and elote.",
-      "reviews": [
-        {
-          "outlet": "Web search: new Portland restaurants",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-19",
-          "url": "https://pdxtoday.6amcity.com/culture/new-coming-soon-restaurants-portland-or"
-        }
-      ]
-    },
-    {
-      "name": "Lil’ Barbecue",
-      "neighborhood": "Woodlawn",
-      "cuisine": "Texan Barbecue",
-      "price": "",
-      "opened": "2025-10",
-      "summary": "Michelin-starred smoked meats served in a bar setting.",
-      "reviews": [
-        {
-          "outlet": "Web search: new Portland restaurants",
-          "critic": "Alex Frane",
-          "verdict": "",
-          "date": "2026-12-19",
-          "url": "https://www.pdxmonthly.com/eat-and-drink/food-news/portland-restaurant-openings-october-2025"
         }
       ]
     }

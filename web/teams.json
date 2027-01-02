@@ -1,15 +1,14 @@
 {
   "updated": "2027-01-02",
-  "updated_at": "2027-01-02T10:18:10Z",
+  "updated_at": "2027-01-02T12:16:09Z",
   "teams": {
     "blazers": {
-      "mood": "Cautiously optimistic",
-      "pulse": "Fans feel optimistic after Damian Lillard's return and recent wins. However, turnover problems persist.",
+      "mood": "Optimistic but cautious",
+      "pulse": "Fans feel optimistic due to an improved record and Damian Lillard's return. However, high turnover rates plague performance.",
       "storylines": [
-        "Team is 18-15, sitting 9th in the West.",
-        "Ja Morant is doubtful for the Celtics game due to illness.",
-        "Damian Lillard's return has restored optimism.",
-        "High turnover rates remain a significant problem."
+        "Blazers face Celtics tonight after a previous overtime loss",
+        "Ja Morant is in doubt due to illness",
+        "Team sits 9th in the Western Conference with an 18-15 record"
       ],
       "sources": [
         {
@@ -39,9 +38,9 @@
       "pulse": "Fans are focused on academy talent and roster building. The club is securing young players through various contracts.",
       "storylines": [
         "Sam Joseph signed to first-team contract",
-        "Eric Miller re-signed defender",
-        "Timbers select three players in 2027 SuperDraft",
-        "T2 lost 1-0 in playoffs"
+        "Timbers select three players in 2027 MLS SuperDraft",
+        "Eric Miller re-signed by Timbers",
+        "T2 lost in MLS NEXT Pro playoffs"
       ],
       "sources": [
         {
@@ -63,13 +62,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and celebratory",
-      "pulse": "Fans are looking forward to the 2027 season after an unforgettable 2026 campaign. There is excitement regarding new faces and a fresh calendar.",
+      "mood": "Anticipatory and excited",
+      "pulse": "Fans look forward to the 2027 season with fresh faces and a new calendar. Discussion exists regarding betting strategies during winter break.",
       "storylines": [
         "Lando Norris appointed MBE in New Year Honours list",
-        "Perez evaluates return with Cadillac",
-        "Red Bull finished 2026 as form team",
-        "McLaren narrowly missed third in Teams' Championship"
+        "Perez evaluates return to F1 with Cadillac",
+        "Red Bull ended 2026 as form team",
+        "McLaren missed third place in Teams' Championship"
       ],
       "sources": [
         {
@@ -127,12 +126,12 @@
     },
     "niners": {
       "mood": "Anxious but hopeful",
-      "pulse": "Fans are concerned about Christian McCaffrey's kidney injury and its impact on Sunday. There is anticipation regarding clinching the NFC number one seed.",
+      "pulse": "Fans are concerned about Christian McCaffrey's kidney injury and its impact on Sunday. There is also anticipation regarding clinching the NFC number one seed.",
       "storylines": [
-        "Christian McCaffrey has a week-to-week kidney injury",
-        "Must win against Eagles to clinch No. 1 seed",
-        "Deebo Samuel is day-to-day with a shoulder injury",
-        "Upcoming game against Philadelphia Eagles"
+        "Christian McCaffrey's status for Sunday against Eagles is uncertain due to a kidney issue.",
+        "The 49ers need wins over Philadelphia and Arizona to clinch the No. 1 seed.",
+        "Deebo Samuel, Mike Evans, and Dominick Puni are dealing with injuries.",
+        "Las Vegas favors the 49ers by nearly 18 points against the Eagles."
       ],
       "sources": [
         {

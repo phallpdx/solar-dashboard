@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "note": "Toddler-friendly holiday outings in North Portland, Portland, Vancouver and nearby, soonest first. Several dates come from event guides rather than the organizers, so the detail says when to double-check.",
   "events": [
     {
@@ -19,68 +19,12 @@
       "url": "https://oregonzoo.org/lights"
     },
     {
-      "title": "Seaside Aquarium holiday food drive admission",
-      "date": null,
-      "ends": "2027-01-01",
-      "where": "Seaside Aquarium, Seaside",
-      "detail": "Through New Year's Day, admission is two cans of non-expired food per person, donated to the South County Food Bank. Touch pools and seals are a hit with little kids.",
-      "url": "https://seasideaquarium.com/events"
-    },
-    {
       "title": "O-Shogatsu Family Studio at the Portland Japanese Garden",
       "date": "2027-01-01",
       "ends": "2027-01-09",
       "where": "Portland Japanese Garden, Washington Park",
       "detail": "Japanese New Year family activities: a New Year's decoration scavenger hunt and daruma origami, Jan. 1 to 9 (Jan. 1 is members-only). Included with garden admission.",
       "url": "https://japanesegarden.org/pjg-events/family-studio-in-celebration-of-o-shogatsu-festival/2027-01-01/"
-    },
-    {
-      "title": "OMSI On Ice",
-      "date": "2027-01-01",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Skate on a unique indoor synthetic ice rink. Price: $8 – $10.",
-      "url": "https://pdxparent.com/series/omsi-on-ice/"
-    },
-    {
-      "title": "Elephants Delicatessen Holiday Pop-Up Market",
-      "date": "2027-01-01",
-      "ends": null,
-      "where": "Portland",
-      "detail": "A holiday pop up market featuring ornaments and gifts. Free.",
-      "url": "https://pdxparent.com/series/elephants-delicatessen-holiday-pop-up-market/"
-    },
-    {
-      "title": "Weaving Time: NUNO – Textiles of Tradition and Transformation at Portland Japanese Garden",
-      "date": "2027-01-01",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Experience the artistry of NUNO through vibrant textile designs. Included with daily admission.",
-      "url": "https://pdxparent.com/series/weaving-time-nuno-textiles-of-tradition-and-transformation-at-portland-japanese-garden/"
-    },
-    {
-      "title": "New Year’s Day Prospector Party",
-      "date": "2027-01-01",
-      "ends": null,
-      "where": "Tigard",
-      "detail": "Try gold panning and watch prospecting demonstrations. Free.",
-      "url": "https://pdxparent.com/event-single/new-years-day-prospector-party/"
-    },
-    {
-      "title": "ZooZoo at Imago Theatre",
-      "date": "2027-01-01",
-      "ends": null,
-      "where": "Portland",
-      "detail": "A show featuring a figurine brought to life. Price: $19.50 – $37.50.",
-      "url": "https://pdxparent.com/series/zoozoo-2/"
-    },
-    {
-      "title": "Winter Animal Family Paint Night",
-      "date": "2027-01-01",
-      "ends": null,
-      "where": "Portland",
-      "detail": "Create your own winter animal painting on a template. Price: $30.",
-      "url": "https://pdxparent.com/event-single/winter-animal-family-paint-night/"
     },
     {
       "title": "Open Play at Laurelhurst Studio!",
@@ -105,6 +49,22 @@
       "where": "Portland",
       "detail": "Kid-centered skating session with music and games. Price: $13.",
       "url": "https://pdxparent.com/series/kids-mornings-at-oaks-park-roller-rink/"
+    },
+    {
+      "title": "Winter Village at Orenco Station",
+      "date": "2027-01-02",
+      "ends": null,
+      "where": "Hillsboro",
+      "detail": "Enjoy seasonal cheer at an outdoor ice-skating rink. Price not specified.",
+      "url": "https://pdxparent.com/series/winter-village-orenco-station/"
+    },
+    {
+      "title": "Free Tree Drop Off at Topaz Farm",
+      "date": "2027-01-02",
+      "ends": "2027-01-03",
+      "where": "Sauvie Island",
+      "detail": "Drop off used Christmas trees to be turned into biochar for the farm. Free.",
+      "url": "https://pdxparent.com/series/free-tree-drop-off-at-topaz-farm/"
     },
     {
       "title": "Low Sensory Hours",

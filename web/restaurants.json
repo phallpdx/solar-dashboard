@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "restaurants": [
+    {
+      "name": "Canto do Brazil",
+      "neighborhood": "La Floridita",
+      "cuisine": "Brazilian",
+      "price": "",
+      "opened": "January 2027",
+      "summary": "A residency at La Floridita.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjJYQ21FMTBVb3lWbVFVMmFjT0J3N0JxdTJGYnNBMTR2VWY2V0xPQS1TMDZGSVQwMDFURHFNSGlFNDRpelBCYnFIU2dqX1Bnay01eEc4UHB6YmpuVXhnN29rWFNWYTRfek50SjJieS1nekhic2NQb0VneU11SlVnRGFLTlhOdGZwaTFlazdoR2FTMlZkVkZRMjhLUk1QQXJncEZZVkRDcWg4X1Iy?oc=5"
+        }
+      ]
+    },
     {
       "name": "Wuron",
       "neighborhood": "NE Alberta Street",
@@ -50,6 +67,13 @@
       "opened": "",
       "summary": "A new establishment opening in Portland.",
       "reviews": [
+        {
+          "outlet": "City Cast Portland",
+          "critic": "",
+          "verdict": "",
+          "date": "2027-01-02",
+          "url": "https://pdxtoday.6amcity.com/culture/new-coming-soon-restaurants-portland-or"
+        },
         {
           "outlet": "Portland Mercury",
           "critic": "",
@@ -431,23 +455,6 @@
           "verdict": "",
           "date": "2026-12-19",
           "url": "https://portland.citycast.fm/food-drink/portland-oregon-new-restaurants-bars-openings"
-        }
-      ]
-    },
-    {
-      "name": "Pip Mediterranean Bar + Kitchen",
-      "neighborhood": "Portland",
-      "cuisine": "Mediterranean",
-      "price": "",
-      "opened": "2026-12-10",
-      "summary": "New Mediterranean bar and kitchen.",
-      "reviews": [
-        {
-          "outlet": "Whatnow",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-10",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMl9RWVdqanRUN0JWZ0pydm9ublV4dzVNSnFRVGtnd2hQMUZBcWt0ZTBnbnFyWjRRTThrY2l5TnJwYVZUT2hhS3hfd3hwMlVWWWhvY2tzeUV2RHVKMldxOElRc2ZYVVE2UnZhVGp1a0ZXeDlRdmM4RF81MXR0OElzVGxmZWJISGpxY3c?oc=5"
         }
       ]
     }

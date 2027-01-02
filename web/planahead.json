@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
       "title": "Gracie Abrams with Del Water Gap, Moda Center (Jan 31 and Feb 1, 2027)",
@@ -20,6 +20,28 @@
         {
           "name": "EventWorld: Gracie Abrams, Jan 31, 2027",
           "url": "https://www.eventworld.com/gracie-abrams-portland-tickets-01-31-2027/event/429198"
+        }
+      ]
+    },
+    {
+      "title": "Iron Maiden with Bullet for My Valentine, Moda Center (Apr 18, 2027)",
+      "kind": "Tickets",
+      "action": "On sale since Oct 23; buy face value through Live Nation or the Moda Center box office rather than resale.",
+      "starts": "2026-10-23",
+      "by": "2027-04-18",
+      "why": "The 6:30 p.m. Sunday show is on the final North American leg of the Run For Your Lives tour, with The Raven Age also opening.",
+      "sources": [
+        {
+          "name": "Live Nation: Iron Maiden Run For Your Lives 2027",
+          "url": "https://www.livenation.com/event/vvG1HZ_fUJy6d7/iron-maiden-run-for-your-lives-north-american-tour-2027"
+        },
+        {
+          "name": "Ticket News: Iron Maiden Portland tickets on sale at Moda Center",
+          "url": "https://www.ticketnews.com/2026/10/iron-maiden-portland-tickets-on-sale-at-moda-center/"
+        },
+        {
+          "name": "SeatGeek: Iron Maiden's final Run For Your Lives North American dates",
+          "url": "https://seatgeek.com/blog/iron-maidens-final-run-for-your-lives-north-american-tour-dates-for-2027-schedule-presales-tickets-and-openers"
         }
       ]
     },
@@ -214,28 +236,6 @@
       ]
     },
     {
-      "title": "Summer 2027 Oregon coast campsites (Fort Stevens, Cape Lookout)",
-      "kind": "Book",
-      "action": "Book on the Oregon State Parks reservation site at 6 a.m. exactly six months before your arrival date; July arrivals start opening in early January.",
-      "starts": "2027-01-01",
-      "by": null,
-      "why": "Oregon State Parks takes reservations up to six months ahead with new dates released at 6 a.m. daily, and Axios reports prime spots like Cape Lookout and Fort Stevens often book out within minutes.",
-      "sources": [
-        {
-          "name": "Oregon State Parks: Reservations",
-          "url": "https://stateparks.oregon.gov/index.cfm?do=reserve.make"
-        },
-        {
-          "name": "Axios Portland: Oregon summer plans start now as permits book fast",
-          "url": "https://www.axios.com/local/portland/2026/02/11/plan-oregon-summer-camping-hiking-permits"
-        },
-        {
-          "name": "Portland Monthly: Oregon summer campsite reservations",
-          "url": "https://www.pdxmonthly.com/articles/oregon-summer-campsite-reservations"
-        }
-      ]
-    },
-    {
       "title": "Holy Fawn with Outlander and Ghostlike, Mississippi Studios (Mar 10, 2027)",
       "kind": "Tickets",
       "action": "Buy at the general on-sale Fri Jan 8 at 9 a.m. Pacific through the venue's official ticketing; the show is 21 and over.",
@@ -276,6 +276,20 @@
       ]
     },
     {
+      "title": "Langbaan tasting menu: February seats (book Jan 15 at noon)",
+      "kind": "Book",
+      "action": "Book on Tock at noon Pacific on Fri Jan 15, when all February dates open; March dates follow on Feb 15.",
+      "starts": "2027-01-15",
+      "by": null,
+      "why": "Langbaan releases each month's reservations at noon on the 15th of the month before, and its $145 tasting menu is prepaid.",
+      "sources": [
+        {
+          "name": "Langbaan: Reservations",
+          "url": "https://langbaanportland.com/reservations"
+        }
+      ]
+    },
+    {
       "title": "Hadestown, Keller Auditorium (Jan 26 to 31, 2027)",
       "kind": "Tickets",
       "action": "Check Broadway in Portland for face-value seats now; the Sunday Jan 31 start time differs between listings, so confirm before buying.",
@@ -294,6 +308,24 @@
         {
           "name": "SeatGeek: Hadestown Portland listings",
           "url": "https://seatgeek.com/hadestown-tickets/portland"
+        }
+      ]
+    },
+    {
+      "title": "Portland's Folk Festival, Crystal Ballroom (Jan 29 and 30, 2027)",
+      "kind": "Tickets",
+      "action": "Buy through the official Etix link on McMenamins' page while limited early bird tickets and 2-day passes last.",
+      "starts": null,
+      "by": "2027-01-29",
+      "why": "McMenamins lists an all-ages Saturday afternoon show with Shook Twins and about 30 artists across the festival, and says early bird tickets are limited.",
+      "sources": [
+        {
+          "name": "McMenamins: Portland's Folk Festival, Jan 30, 2027",
+          "url": "https://www.mcmenamins.com/events/276749-portlands-folk-festival"
+        },
+        {
+          "name": "McMenamins: Portland's Folk Festival, Jan 29, 2027",
+          "url": "https://www.mcmenamins.com/events/276751-portlands-folk-festival"
         }
       ]
     },
@@ -432,60 +464,6 @@
         {
           "name": "Travel Portland: Portland Dining Month",
           "url": "https://www.travelportland.com/dining-month"
-        }
-      ]
-    },
-    {
-      "title": "Langbaan tasting menu: February seats (book Jan 15 at noon)",
-      "kind": "Book",
-      "action": "Book on Tock at noon Pacific on Fri Jan 15, when all February dates open; March dates follow on Feb 15.",
-      "starts": "2027-01-15",
-      "by": null,
-      "why": "Langbaan releases each month's reservations at noon on the 15th of the month before, and its $145 tasting menu is prepaid.",
-      "sources": [
-        {
-          "name": "Langbaan: Reservations",
-          "url": "https://langbaanportland.com/reservations"
-        }
-      ]
-    },
-    {
-      "title": "Portland's Folk Festival, Crystal Ballroom (Jan 29 and 30, 2027)",
-      "kind": "Tickets",
-      "action": "Buy through the official Etix link on McMenamins' page while limited early bird tickets and 2-day passes last.",
-      "starts": null,
-      "by": "2027-01-29",
-      "why": "McMenamins lists an all-ages Saturday afternoon show with Shook Twins and about 30 artists across the festival, and says early bird tickets are limited.",
-      "sources": [
-        {
-          "name": "McMenamins: Portland's Folk Festival, Jan 30, 2027",
-          "url": "https://www.mcmenamins.com/events/276749-portlands-folk-festival"
-        },
-        {
-          "name": "McMenamins: Portland's Folk Festival, Jan 29, 2027",
-          "url": "https://www.mcmenamins.com/events/276751-portlands-folk-festival"
-        }
-      ]
-    },
-    {
-      "title": "Iron Maiden with Bullet for My Valentine, Moda Center (Apr 18, 2027)",
-      "kind": "Tickets",
-      "action": "On sale since Oct 23; buy face value through Live Nation or the Moda Center box office rather than resale.",
-      "starts": "2026-10-23",
-      "by": "2027-04-18",
-      "why": "The 6:30 p.m. Sunday show is on the final North American leg of the Run For Your Lives tour, with The Raven Age also opening.",
-      "sources": [
-        {
-          "name": "Live Nation: Iron Maiden Run For Your Lives 2027",
-          "url": "https://www.livenation.com/event/vvG1HZ_fUJy6d7/iron-maiden-run-for-your-lives-north-american-tour-2027"
-        },
-        {
-          "name": "Ticket News: Iron Maiden Portland tickets on sale at Moda Center",
-          "url": "https://www.ticketnews.com/2026/10/iron-maiden-portland-tickets-on-sale-at-moda-center/"
-        },
-        {
-          "name": "SeatGeek: Iron Maiden's final Run For Your Lives North American dates",
-          "url": "https://seatgeek.com/blog/iron-maidens-final-run-for-your-lives-north-american-tour-dates-for-2027-schedule-presales-tickets-and-openers"
         }
       ]
     },

@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-01",
-  "updated_at": "2027-01-01T12:16:56Z",
+  "updated": "2027-01-02",
+  "updated_at": "2027-01-02T08:24:01Z",
   "teams": {
     "blazers": {
-      "mood": "Restored optimism",
-      "pulse": "Fans feel optimistic after a victory against the Nets. Damian Lillard's return has restored confidence to Rip City.",
+      "mood": "Cautiously optimistic",
+      "pulse": "Fans feel optimistic after Damian Lillard's return and recent wins. However, high turnover rates remain a problem.",
       "storylines": [
-        "Damian Lillard scored 24 points in his return",
-        "Blazers defeated Brooklyn Nets 132-118",
-        "Warriors traded for Anthony Davis",
-        "Deni Avdija performed well in recent win"
+        "Team is 18-15 and 9th in Western Conference.",
+        "Ja Morant is doubtful for the Celtics game due to illness.",
+        "Damian Lillard's return has restored optimism.",
+        "High turnover rates remain a significant problem."
       ],
       "sources": [
         {
@@ -35,12 +35,13 @@
       ]
     },
     "timbers": {
-      "mood": "optimistic about youth",
-      "pulse": "Fans are focused on academy talent and roster building. The club is securing young players through contracts.",
+      "mood": "Optimistic about youth",
+      "pulse": "Fans are focused on academy talent and roster building. The club is signing young players to first-team contracts.",
       "storylines": [
-        "Sam Joseph signed to first-team contract",
+        "Sam Joseph signed through 2027-28 with options",
+        "Timbers select three players in SuperDraft",
         "Eric Miller re-signed",
-        "Timbers select three players in 2027 SuperDraft"
+        "T2 lost in playoffs"
       ],
       "sources": [
         {
@@ -62,13 +63,13 @@
       ]
     },
     "f1": {
-      "mood": "Anticipatory and reflective",
-      "pulse": "Fans are reflecting on an unforgettable 2026 season while looking toward 2027. Interest is high regarding driver rankings and predictions.",
+      "mood": "Anticipatory and celebratory",
+      "pulse": "Fans are looking forward to the 2027 season after an unforgettable 2026 campaign. There is excitement regarding new faces and a fresh calendar.",
       "storylines": [
-        "Lawrence Barretto shares 5 bold 2027 predictions.",
-        "Sergio Perez evaluates his return with Cadillac.",
-        "Lando Norris appointed MBE in New Year Honours.",
-        "Red Bull ended 2026 as the form team."
+        "Lando Norris appointed MBE in New Year Honours list",
+        "Perez evaluates successful return with Cadillac",
+        "Red Bull ended 2026 as form team",
+        "McLaren narrowly missed third in Teams' Championship"
       ],
       "sources": [
         {
@@ -90,12 +91,12 @@
       ]
     },
     "ducks": {
-      "mood": "Triumphant and celebratory",
-      "pulse": "Fans are celebrating a dominant Alamo Bowl victory over Houston. The team's late-season surge validated national title expectations.",
+      "mood": "Optimistic and celebratory",
+      "pulse": "Fans are celebrating a dominant Alamo Bowl victory over Houston. Women's basketball fans are reeling from a heavy loss to Ohio State.",
       "storylines": [
-        "Defeated Houston 38-16 in the Alamo Bowl",
-        "Honoring Haloti Ngata with helmet decal for bowl game",
-        "Iverson Hooks entering transfer portal"
+        "Ducks defeated Houston 38-16 in the Alamo Bowl",
+        "Iverson Hooks entered the transfer portal",
+        "Haloti Ngata will be honored with a helmet decal"
       ],
       "sources": [
         {
@@ -125,13 +126,12 @@
       ]
     },
     "niners": {
-      "mood": "Anxious and hopeful",
-      "pulse": "Fans are worried about Christian McCaffrey's kidney issue. They face a crucial matchup against the Eagles.",
+      "mood": "Anxious yet hopeful",
+      "pulse": "Fans are worried about Christian McCaffrey's kidney injury. They are also focused on clinching the NFC number one seed.",
       "storylines": [
-        "Christian McCaffrey is dealing with a kidney issue.",
-        "Niners seek to clinch the number one seed vs. Eagles.",
-        "Deebo Samuel, Dominick Puni, and Mike Evans are injured.",
-        "Ten 49ers players made the Pro Bowl roster."
+        "Christian McCaffrey likely out against Eagles due to kidney issue",
+        "Win over Eagles needed for NFC top seed",
+        "Deebo Samuel and Mike Evans missed practice due to injuries"
       ],
       "sources": [
         {

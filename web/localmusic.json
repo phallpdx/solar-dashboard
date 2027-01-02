@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "releases": [
+    {
+      "artist": "Fernando Band",
+      "title": "Do You Remember",
+      "type": "Single",
+      "local": true,
+      "genre": "",
+      "label": "",
+      "date": "",
+      "why": "A new single has been merged onto the artist's Spotify page.",
+      "links": [
+        {
+          "name": "Web search: Portland album releases",
+          "url": "https://www.facebook.com/FernandoMusic"
+        }
+      ]
+    },
     {
       "artist": "Dijon",
       "title": "Unfinished Bizness",
@@ -355,22 +371,6 @@
     },
     {
       "artist": "Loveletters",
-      "title": "Untitled Album",
-      "type": "Album",
-      "local": true,
-      "genre": "",
-      "label": "",
-      "date": "",
-      "why": "Review of album.",
-      "links": [
-        {
-          "name": "Music news",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDAyRzNKcXBhNE5uQkRWVUpxWnhLN3dYLXBaX2hMbXpsSV92Rzc0TzQzdlI5SXlqNk1ZLXBqdWIybm0tQ1JDTmFzY2FxUzJzRmhvMXVZY2F0ck82Z1pkSEgtY042dkoyd1hYRlJKQnFJV3RkM0RNVThRcV9jb2Z2bVB3N0hJc04yMldFLWFSTlFxc1JobE1pS25nX1YyOGhENUpHdXV4RDJlTmJjUDlidkdoVHJXeVV3NnVpRTdfUQ?oc=5"
-        }
-      ]
-    },
-    {
-      "artist": "Reiyo the Giant",
       "title": "Untitled Album",
       "type": "Album",
       "local": true,

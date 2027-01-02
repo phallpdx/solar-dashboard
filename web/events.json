@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "title": "ZooLights at the Oregon Zoo",
@@ -12,38 +12,6 @@
         {
           "name": "Oregon Zoo",
           "url": "https://www.oregonzoo.org/lights"
-        }
-      ]
-    },
-    {
-      "title": "New Year's Eve drone show downtown",
-      "date": "2026-12-31",
-      "ends": "2027-01-01",
-      "venue": "Pioneer Courthouse Square, downtown Portland",
-      "kind": "Festival",
-      "why": "Free city celebration, now in its third year, with a dance party from 8 p.m., a drone show at 9 p.m. and a second at the midnight countdown (weather permitting), so expect big downtown crowds and busy MAX trains late into the night.",
-      "sources": [
-        {
-          "name": "KGW",
-          "url": "https://www.kgw.com/article/entertainment/events/portland-welcome-2027-drone-show-new-years-eve-event/283-2d97e43a-a8df-4d80-b683-e741e744e769"
-        },
-        {
-          "name": "Yahoo News (KGW)",
-          "url": "https://www.yahoo.com/news/articles/forget-ball-drop-portland-welcome-004324611.html"
-        }
-      ]
-    },
-    {
-      "title": "Native American New Year's Eve Pow Wow",
-      "date": "2026-12-31",
-      "ends": "2027-01-01",
-      "venue": "Halls A and A1, Oregon Convention Center",
-      "kind": "Festival",
-      "why": "NARA Northwest's annual sober New Year's Eve powwow runs from 1 p.m. to midnight, a long-running Portland New Year's tradition that brings big crowds to the Lloyd District.",
-      "sources": [
-        {
-          "name": "Oregon Convention Center",
-          "url": "https://www.oregoncc.org/attend/events/2026/12/native-american-new-years-eve-pow-wow-2026"
         }
       ]
     },
@@ -298,6 +266,20 @@
         {
           "name": "Rose Quarter",
           "url": "https://www.rosequarter.com/calendar-events/elevation-worship-steven-furtick-feb-27-2027"
+        }
+      ]
+    },
+    {
+      "title": "Letterkenny Live",
+      "date": "2027-03-03",
+      "ends": null,
+      "venue": "Theater of the Clouds",
+      "kind": "Concert",
+      "why": "Comedy fans may increase traffic.",
+      "sources": [
+        {
+          "name": "Rose Quarter",
+          "url": "https://www.rosequarter.com/calendar-events/letterkenny-live-mar-3-2027"
         }
       ]
     }

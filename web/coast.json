@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "events": [
     {
       "name": "Menagerie Gift Shop Spring Maker's Market",
@@ -8,14 +8,6 @@
       "town": "Astoria",
       "summary": "Market with 22 vendors from 11 a.m. to 3 p.m. Free.",
       "url": "https://www.beachconnection.net/news/seaside_cbeach_asto_events.php"
-    },
-    {
-      "name": "First Day Hike 2027 at Fort Stevens State Park",
-      "date": "2027-01-01",
-      "end": "2027-01-01",
-      "town": "Seaside",
-      "summary": "Guided hike through natural beauty from 10:00 am to 11:00 am.",
-      "url": "https://www.seasideor.com/event/first-day-hike-2027-at-fort-steven-state-park/"
     },
     {
       "name": "Treasure the Beach: Community Beach Cleanup",
@@ -34,12 +26,28 @@
       "url": "https://www.seasideor.com/event/seaside-luminaria/"
     },
     {
+      "name": "Menagerie Gift Shop Spring Maker's Market",
+      "date": "2027-01-04",
+      "end": "2027-08-15",
+      "town": "Astoria",
+      "summary": "Free market with 22 vendors from 11 a.m. to 3 p.m.",
+      "url": "https://www.beachconnection.net/news/seaside_cbeach_asto_events.php"
+    },
+    {
       "name": "Museum Screening",
       "date": "2027-01-06",
       "end": null,
       "town": "Astoria",
       "summary": "Museum of the Moving Image screens 'The Odyssey'.",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHdaQ0piTFZ0X3lKSkt4bUFrcHN6WFV4N2M0dHhYOHB1VHRYaGhwQVM0d1FQNWxROTNOWjF4bFlRM2pXRDJ0YWJRdWN1eWY0MzlxV1cyalhzWGktS3V6NkNVUFZHVWJCSXBhazVQXzdsMVlhNDlaWmI2MmUwenZWZWRJR1ZUbFQ3ZnN2b1M0WUdCVWtwQ2JDdExjNF92MGFZd180eVdB?oc=5"
+    },
+    {
+      "name": "Seaside Farmers Market",
+      "date": "2027-01-06",
+      "end": null,
+      "town": "Seaside",
+      "summary": "Vendors offer produce and artisan products from 2–6 p.m.",
+      "url": "https://www.beachconnection.net/news/astcbnew_events.php"
     },
     {
       "name": "Emerald Cat Club Cat Show",
@@ -72,6 +80,30 @@
       "town": "Seaside",
       "summary": "Up-close look at reptiles and exotic animals from 10:00 am to 3:30 pm.",
       "url": "https://www.seasideor.com/event/show-me-reptile-show/"
+    },
+    {
+      "name": "First Saturday Art Walk",
+      "date": "2027-02-06",
+      "end": null,
+      "town": "Seaside",
+      "summary": "Free event from 5–7 p.m.",
+      "url": "https://www.beachconnection.net/news/seaside_cbeach_asto_events.php"
+    },
+    {
+      "name": "2nd Saturday Art Walk",
+      "date": "2027-02-13",
+      "end": null,
+      "town": "Astoria",
+      "summary": "Monthly tour of art and entertainment at 5 p.m.",
+      "url": "https://www.beachconnection.net/news/seaside_cbeach_asto_events.php"
+    },
+    {
+      "name": "In Their Footsteps Speaker Series",
+      "date": "2027-02-15",
+      "end": null,
+      "town": "Astoria",
+      "summary": "Speaker series at 1 p.m.",
+      "url": "https://www.beachconnection.net/news/astcbnew_events.php"
     }
   ]
 }

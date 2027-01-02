@@ -1,6 +1,6 @@
 {
   "updated": "2027-01-02",
-  "updated_at": "2027-01-02T12:19:06Z",
+  "updated_at": "2027-01-02T13:14:24Z",
   "analysis": {
     "headline": "Bitcoin fell slightly amid geopolitical tensions and attacks on Iran.",
     "summary": "Oil prices faced upward pressure due to renewed attacks on Iran. Bitcoin dropped 0.43% today. China's factory activity contracted for a third straight month. Markets face warnings heading into 2027.",
@@ -12,6 +12,10 @@
       {
         "name": "CNBC Markets",
         "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+      },
+      {
+        "name": "Schaeffer's Research via Finviz: The week ahead (Dec 31, 2026)",
+        "url": "https://finviz.com/news/437086/the-week-ahead-december-jobs-report-kicks-off-2027"
       }
     ],
     "by": "local model",
@@ -20,7 +24,12 @@
       "Renewed attacks on Iran",
       "China calls for strict AI controls"
     ],
-    "watch": []
+    "watch": [
+      "Tue Jan 5: ISM manufacturing index and JOLTS job openings",
+      "Wed Jan 6: ADP private payrolls; Fed's Mary Daly and Thomas Barkin speak",
+      "Thu Jan 7: ISM services, jobless claims and trade balance",
+      "Fri Jan 8: December jobs report (payrolls, unemployment, wages) and UMich consumer sentiment"
+    ]
   },
   "helium": {
     "headline": "North American Helium opens Canada's largest purification facility and raises over $5.5 million via SWFF.",
@@ -104,6 +113,10 @@
       {
         "name": "Google News: mortgage rates",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLTRlbDI1aF8tWjhlVm5EankwY1ZveHBqRDN6OWFHNVhvQkluNXRSR2gtcXBYVG5ZWHkwVC1VRzl2QVRISmliRGwyM1l3aWVuWU1aTHVSbDhLZzhVUUQ1U0VhWlM5VkR0SVQtYzNSTTlvcDg3YlBfX1RBc2FEaFRVbHM1WklEcW5OTko2dnpIR3NKUTZKVWJZZHJQZ0NxSzZFNHVOS2hIZw?oc=5"
+      },
+      {
+        "name": "Cano Real Estate: Portland Metro market report (RMLS data, November 2026)",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       }
     ],
     "by": "local model",
@@ -141,24 +154,52 @@
     ],
     "stats": [
       {
-        "label": "Mortgage rate (US, December 2026)",
-        "value": "7.505%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM1BmSF9SUnhrZGlKdzJtaEpONktZNi1HNWhpbjZnSXhlTTN0VzVFNlM1bUwzc1FhQmoyYXE1WFdkWmtYczJnVDMtQk85S0plNTVocndMRlRZVUItYzdtcWZ6Y0J1NEl1SXVTa212Vko1MGFIenhSZ3hpZmluTHk0QzlucFhoVXBaenVKT0JUVjk?oc=5"
+        "label": "Median sale price (Portland metro, November)",
+        "value": "$525,000",
+        "change": "-1.9% vs a year ago",
+        "source": "RMLS data via Cano Real Estate Portland Metro market report",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "Mortgage rate (US, December 2026)",
-        "value": "7.36%",
-        "change": null,
-        "source": "news.google.com",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLTRlbDI1aF8tWjhlVm5EankwY1ZveHBqRDN6OWFHNVhvQkluNXRSR2gtcXBYVG5ZWHkwVC1VRzl2QVRISmliRGwyM1l3aWVuWU1aTHVSbDhLZzhVUUQ1U0VhWlM5VkR0SVQtYzNSTTlvcDg3YlBfX1RBc2FEaFRVbHM1WklEcW5OTko2dnpIR3NKUTZKVWJZZHJQZ0NxSzZFNHVOS2hIZw?oc=5"
+        "label": "Closed sales (Portland metro, November)",
+        "value": "1,228",
+        "change": "-19.2% vs a year ago",
+        "source": "RMLS data via Cano Real Estate Portland Metro market report",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
       },
       {
-        "label": "Mortgage rate (US, December 2026)",
+        "label": "Pending sales (Portland metro, November)",
+        "value": "1,210",
+        "change": "-25.7% vs a year ago",
+        "source": "RMLS data via Cano Real Estate Portland Metro market report",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "New listings (Portland metro, November)",
+        "value": "1,233",
+        "change": "-14.2% vs a year ago",
+        "source": "RMLS data via Cano Real Estate Portland Metro market report",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Months of inventory (Portland metro, November)",
+        "value": "5.3",
+        "change": "+1.0 month vs October",
+        "source": "RMLS data via Cano Real Estate Portland Metro market report",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "Average days on market (Portland metro, November)",
+        "value": "76",
+        "change": null,
+        "source": "RMLS data via Cano Real Estate Portland Metro market report",
+        "url": "https://www.canorealestate.com/portland-metro-real-estate-market-report/"
+      },
+      {
+        "label": "30-year mortgage rate (US average, reported Jan 1)",
         "value": "7.25%",
         "change": "highest in six weeks",
-        "source": "news.google.com",
+        "source": "Northwest Arkansas Democrat-Gazette (via Google News)",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHphWlFXdmEzOVBSSHhQdTNLcnFvLWc4cWprRFRqc3FUQzZEM2VxNUdObHhtQ3QxYXFvdzFZN1dfX25paFRsR0o0UGpuU0h2ZzJuaXFnQzRzR3lPaDM1Y3VTWi1NeDNsVF8wT3BRSVU4T0xBVjBNRTFmalBaQXpaclhOdFRxRU9GSnIyd2tHdGhPYi12ZFHSAZsBQVVfeXFMUFlvNkdXcG1PMjl5dXNOZ0xjM0VnOWVYUFhGX2hiQ2N5dnRXbFlfT1djbDdMaXRpd2NpVjNvd0s5TGFsV2ZFMjJ5TUpJTnhSemhReVk5TWNVeFJuSDZuSmM2b0M4VjdGajF0OG5adWdTTV9OOVJlTE5JcWlnTURZZVdVUUJRYTFmTHdQUm1DX0k3eWN4RkxrQ3F0ZEk?oc=5"
       }
     ]

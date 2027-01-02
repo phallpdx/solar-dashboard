@@ -1,74 +1,67 @@
 {
   "updated": "2027-01-02",
-  "updated_at": "2027-01-02T12:16:09Z",
+  "updated_at": "2027-01-02T13:11:42Z",
   "teams": {
     "blazers": {
-      "mood": "Optimistic but cautious",
-      "pulse": "Fans feel optimistic due to an improved record and Damian Lillard's return. However, high turnover rates plague performance.",
+      "mood": "Cautiously hopeful",
+      "pulse": "Dame's back: Lillard dropped 24 in his return after missing 14 games over blood clot concerns, and Portland beat Brooklyn 132-118 behind Deni Avdija's 34. It snapped a rough patch (3-7 in the last 10), so fans want to see if the offense holds up against a red-hot Boston tonight.",
       "storylines": [
-        "Blazers face Celtics tonight after a previous overtime loss",
-        "Ja Morant is in doubt due to illness",
-        "Team sits 9th in the Western Conference with an 18-15 record"
+        "Beat the Nets 132-118 on Dec. 29; Avdija 34 pts, Lillard 24 in his return",
+        "Sitting 18-15, ninth in the West, but just 3-7 over the last 10 with turnovers (15.8 a game) a sore spot",
+        "Tonight (Sat) vs. Celtics at Moda, 7 PM PT; Boston is 26-8 and won the Dec. 24 meeting 107-104 in OT",
+        "Shaedon Sharpe (knee) and Vit Krejci (ankle) are out"
       ],
       "sources": [
         {
-          "name": "Legion Report",
-          "url": "https://legionreport.com/trail-blazers-vs-celtics-recap-december-23-2026/"
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/brooklyn-nets-portland-trail-blazers-2026122922/"
         },
         {
-          "name": "VAVEL",
-          "url": "https://www.vavel.com/en-us/nba/2026/12/23/1284959-celtics-vs-trail-blazers-live-score-nba.html"
+          "name": "FOX Sports",
+          "url": "https://www.foxsports.com/articles/nba/boston-puts-road-win-streak-on-the-line-against-portland"
         },
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/nba/game/_/gameId/401910162/trail-blazers-nets"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910145"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910130"
+          "name": "Blazer's Edge",
+          "url": "https://www.blazersedge.com/gameday-coverage/120470/portland-trail-blazers-boston-celtics-nba-preview-tv-injuries-time-jayson-tatum-damian-lillard-ja-morant-deni-avdija"
         }
       ]
     },
     "timbers": {
-      "mood": "optimistic about youth",
-      "pulse": "Fans are focused on academy talent and roster building. The club is securing young players through various contracts.",
+      "mood": "Optimistic",
+      "pulse": "The offseason is quiet but upbeat. After the first-round playoff sweep by FC Dallas, Stumptown Footy called the mood around the club an 'overwhelming feeling of optimism,' and the front office has been locking in its keeper and depth ahead of the short 2027 Sprint Season.",
       "storylines": [
-        "Sam Joseph signed to first-team contract",
-        "Timbers select three players in 2027 MLS SuperDraft",
-        "Eric Miller re-signed by Timbers",
-        "T2 lost in MLS NEXT Pro playoffs"
+        "James Pantemis extended through 2029-30 after starting all 36 of his 2026 MLS games",
+        "Eric Miller re-signed through the Sprint Season with a 2027-28 club option",
+        "SuperDraft picks: Braden Seel (No. 16, Dayton), Alex Waggoner (No. 46, UP) and keeper Jack Moxom (No. 76, Pitt)",
+        "2026 ended 7th in the West after a four-game win streak, then a first-round exit"
       ],
       "sources": [
-        {
-          "name": "OurSports Central",
-          "url": "https://www.oursportscentral.com/services/releases/timbers-re-sign-defender-eric-miller/n-6431234"
-        },
         {
           "name": "KATU",
           "url": "https://katu.com/sports/timbers/timbers-goalkeeper-set-to-return-ahead-of-2027-sprint-season-on-new-multi-year-contract-james-pantemis-mls-season"
         },
         {
-          "name": "MLSsoccer.com",
-          "url": "https://www.mlssoccer.com/news/portland-timbers-re-sign-goalkeeper-james-pantemis"
+          "name": "OurSports Central",
+          "url": "https://www.oursportscentral.com/services/releases/timbers-re-sign-defender-eric-miller/n-6431234"
         },
         {
-          "name": "KPTV",
-          "url": "https://www.kptv.com/2026/12/16/jimmy-kelly-an-original-portland-timber-dies-72/"
+          "name": "OurSports Central",
+          "url": "https://www.oursportscentral.com/services/releases/timbers-select-three-players-in-2027-mls-superdraft/n-6431148"
+        },
+        {
+          "name": "Stumptown Footy",
+          "url": "https://stumptown-footy.ghost.io/portland-timbers-2026-exit-interviews-info-reaction/"
         }
       ]
     },
     "f1": {
-      "mood": "Anticipatory and excited",
-      "pulse": "Fans look forward to the 2027 season with fresh faces and a new calendar. Discussion exists regarding betting strategies during winter break.",
+      "mood": "Winter break buzz",
+      "pulse": "It's the off-season, so talk is all about 2027. Kimi Antonelli and Mercedes have the trophies, but Red Bull's late surge (five wins in the last eight races) has fans expecting a real multi-team fight, and there's plenty of chatter about the new rules.",
       "storylines": [
-        "Lando Norris appointed MBE in New Year Honours list",
-        "Perez evaluates return to F1 with Cadillac",
-        "Red Bull ended 2026 as form team",
-        "McLaren missed third place in Teams' Championship"
+        "Antonelli, 20, collected his title as F1's youngest champion; Verstappen 2nd, Russell 3rd, Mercedes took the constructors'",
+        "Verstappen has publicly set his sights on the 2027 title after Red Bull's late revival",
+        "Record 10 Sprints in 2027, starting with the opener in Bahrain in mid-March",
+        "Races get shorter: minimum distance drops from 305 km to 290 km (except Monaco)"
       ],
       "sources": [
         {
@@ -76,87 +69,68 @@
           "url": "https://www.skysports.com/f1/news/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned"
         },
         {
-          "name": "Sofascore",
-          "url": "https://www.sofascore.com/news/f1-2026-season-review-antonelli-makes-history-as-mercedes-returns-to-the-top"
+          "name": "Particle",
+          "url": "https://particle.news/story/verstappen-targets-2027-title-as-team-polls-and-red-bulls-late-revival-reshape-offseason"
         },
         {
-          "name": "Crash.net",
-          "url": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season"
-        },
-        {
-          "name": "Motorsport Week",
-          "url": "https://www.motorsportweek.com/2026/12/19/kimi-antonelli-italy-homecoming-celebrations/"
+          "name": "RacingNews365",
+          "url": "https://racingnews365.com/everything-that-is-changing-in-f1-for-the-2027-season"
         }
       ]
     },
     "ducks": {
-      "mood": "Optimistic and celebratory",
-      "pulse": "Fans are celebrating a dominant Alamo Bowl victory over Houston. Women's basketball fans are reeling from a heavy loss to Ohio State.",
+      "mood": "Content, portal-watching",
+      "pulse": "The season ended on a high with a 38-16 Alamo Bowl win over No. 18 Houston, giving Oregon a 9-4 finish after missing the Playoff. Now fans are nervously watching the transfer portal as departures jump ahead of its Jan. 4 opening.",
       "storylines": [
-        "Ducks defeated Houston 38-16 in the Alamo Bowl",
-        "Iverson Hooks entered the transfer portal",
-        "Haloti Ngata will be honored with a helmet decal"
+        "Beat Houston 38-16 on Dec. 29; Raiola threw for 292, Jeremiah McClellan had 128 receiving yards",
+        "Expected portal departures rose from 5 to 15, including QB Dylan Raiola and safety Aaron Flowers",
+        "Big question: will leading receiver Dakorien Moore (72 catches, 10 TDs) return?",
+        "Next game: Sat, Aug. 28 vs. Coastal Carolina at Autzen (2027 opener); kickoff time and TV not announced yet"
       ],
       "sources": [
         {
-          "name": "GoDucks",
-          "url": "https://goducks.com/news/2026/12/6/football-ducks-to-face-houston-in-valero-alamo-bowl"
+          "name": "Yahoo Sports (Register-Guard)",
+          "url": "https://sports.yahoo.com/college-football/articles/oregon-overcomes-adversity-soars-past-081226444.html"
         },
         {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/oregon-football-set-face-houston-191402472.html"
+          "name": "On SI",
+          "url": "https://www.si.com/college/oregon/football/oregon-ducks-transfer-portal-count-shifts-big-ten-dakorien-moore-one-question-looms"
         },
         {
-          "name": "Central Oregon Daily",
-          "url": "https://www.centraloregondaily.com/sports/oregon_ducks/dante-moore-wont-play-dylan-raiola-to-start-for-oregon-in-alamo-bowl/article_e8bdd409-c63c-515e-b7c8-b4b2fdcfdf3a.html"
+          "name": "On3",
+          "url": "https://on3.com/teams/oregon-ducks/news/podcast-oregon-defeats-houston-in-alamo-bowl-dylan-raiola-will-transfer"
         },
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50784427/qb-dante-moore-returning-oregon-ducks-2027-season"
-        },
-        {
-          "name": "Sports Illustrated",
-          "url": "https://www.si.com/college/oregon/football/oregon-ducks-houston-cougars-how-watch-alamo-bowl-preview-tv-channel-betting-odds"
-        },
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/gametracker/NCAAF_20261229_HOU@OREG/"
+          "name": "FBSchedules",
+          "url": "https://fbschedules.com/oregon-adjusts-2027-non-conference-football-schedule/"
         }
       ]
     },
     "niners": {
-      "mood": "Anxious but hopeful",
-      "pulse": "Fans are concerned about Christian McCaffrey's kidney injury and its impact on Sunday. There is also anticipation regarding clinching the NFC number one seed.",
+      "mood": "Anxious",
+      "pulse": "The 20-9 loss at Kansas City snapped a seven-game win streak, and now Christian McCaffrey is out with a kidney issue. The 49ers still control the No. 1 seed, but fans are nervous heading into Sunday with a banged-up offense.",
       "storylines": [
-        "Christian McCaffrey's status for Sunday against Eagles is uncertain due to a kidney issue.",
-        "The 49ers need wins over Philadelphia and Arizona to clinch the No. 1 seed.",
-        "Deebo Samuel, Mike Evans, and Dominick Puni are dealing with injuries.",
-        "Las Vegas favors the 49ers by nearly 18 points against the Eagles."
+        "Lost 20-9 to the Chiefs, ending a seven-game winning streak",
+        "McCaffrey (kidney, week to week), Mike Evans (Achilles) and Deebo Samuel (shoulder) are out",
+        "Win out vs. the Eagles and Cardinals to clinch the NFC's No. 1 seed; SF is a 16.5-point favorite Sunday",
+        "Next game: Sun, Jan. 3 vs. Eagles at Levi's, 1:25 PM PT on FOX"
       ],
       "sources": [
         {
-          "name": "Sactown Sports",
-          "url": "https://sactownsports.com/nfl/san-francisco-49ers/49ers-chargers-week-15-31-21-win"
+          "name": "ABC7 San Francisco",
+          "url": "https://abc7news.com/post/49ers-pursue-nfcs-no-1-seed-eagles-play-string-losing-season/20214181/"
         },
         {
-          "name": "NBC Sports Bay Area",
-          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-los-angeles-chargers/1988729/"
+          "name": "Philadelphia Eagles",
+          "url": "https://www.philadelphiaeagles.com/news/nfl-moves-eagles-at-49ers-kickoff-to-425pm-2026-week-17"
+        },
+        {
+          "name": "49ers Webzone",
+          "url": "https://www.49erswebzone.com/articles/206727-49ers-eagles-injury-report-mccaffrey/"
         },
         {
           "name": "ESPN",
-          "url": "https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs"
-        },
-        {
-          "name": "AFC West",
-          "url": "https://afcwest.co/scores/2026-12-27-49ers-chiefs"
-        },
-        {
-          "name": "SFGate",
-          "url": "https://www.sfgate.com/49ers/article/49ers-flexed-out-week-17-22593488.php"
-        },
-        {
-          "name": "Eagles.com",
-          "url": "https://www.philadelphiaeagles.com/news/nfl-moves-eagles-at-49ers-kickoff-to-425pm-2026-week-17"
+          "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles"
         }
       ]
     }

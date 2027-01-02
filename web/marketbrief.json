@@ -1,29 +1,30 @@
 {
   "updated": "2027-01-02",
-  "updated_at": "2027-01-02T10:20:41Z",
+  "updated_at": "2027-01-02T12:19:06Z",
   "analysis": {
-    "headline": "Bitcoin and oil moved amid U.S. and Israel strikes on Iran.",
-    "summary": "Bitcoin fell as U.S. and Israel launched new strikes against Iran. Oil jumped in offshore trading following the same attacks. Bitcoin started 2027 in the red after a brutal year. Markets are monitoring potential impacts of Middle East conflict.",
+    "headline": "Bitcoin fell slightly amid geopolitical tensions and attacks on Iran.",
+    "summary": "Oil prices faced upward pressure due to renewed attacks on Iran. Bitcoin dropped 0.43% today. China's factory activity contracted for a third straight month. Markets face warnings heading into 2027.",
     "sources": [
       {
         "name": "Google News: Business",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5"
       },
       {
-        "name": "Google News: stock market",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUpqaXBYeDRtSTdqNDBCVFhXU1luSllBVUZzZk9jcFR3dVlYSU1GVHZ0b1lGNHRMX0JRSnNFZ3ZKS2x2LUxKMTBSRmtNNHFsTmhuR2JFSUZtZXRfQm9WSGlPLUFCT0ZpdnRaQkVoQ2R4NFk5QnZIMGgtQkF5Rzg4RmNNVjFyRzlDVmFCd1JtTEtibmRZZnlhcjBlcVRUV2VhRmpDekg0Y2R6V2IycGVkVGdNSk9hb0NIbzR1U1c0d3o5VGJNSVg1NUhLcVdleTRqdzZqMXlHcVVQYkxlZG1ScQ?oc=5"
+        "name": "CNBC Markets",
+        "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
       }
     ],
     "by": "local model",
     "session": "2026-12-31",
     "drivers": [
-      "U.S. and Israel strikes on Iran"
+      "Renewed attacks on Iran",
+      "China calls for strict AI controls"
     ],
     "watch": []
   },
   "helium": {
-    "headline": "North American Helium is expanding in Saskatchewan through new facilities and fundraising.",
-    "summary": "Canada's largest helium purification facility has opened near Stewart Valley. A $100 million liquefier may be built in Swift Current, with a processing plant restart eyed for 2027. The company raised over $5.5 million via SWFF. Global supply concerns grow due to Qatar expansion delays.",
+    "headline": "North American Helium opens Canada's largest purification facility and raises over $5.5 million via SWFF.",
+    "summary": "Canada's largest helium purification facility has opened in southwest Saskatchewan. A processing plant restart is eyed for 2027, while a $100 million liquefier is possible in Swift Current. The company raised over $5.5 million via SWFF. Global supply concerns grow due to Qatar expansion delays and tightening supply.",
     "sources": [
       {
         "name": "Google News: North American Helium",
@@ -85,28 +86,20 @@
     ]
   },
   "realestate": {
-    "headline": "The 2027 housing market is headed for a slowdown.",
-    "summary": "Portland home prices could stall in 2027 and sales are expected to fall rapidly next year. Mortgage rates have risen above 7%.",
+    "headline": "The Portland housing market faces a slowdown with potential price stalls and falling sales.",
+    "summary": "Portland home prices could stall in 2027. Home sales are expected to fall faster than almost anywhere in the US next year. Mortgage rates rose to 7.36% on December 31, 2026.",
     "sources": [
-      {
-        "name": "Google News: Portland housing",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN281dEpqeUV6RXRKOU41bnRjbTE0bzVjbFVRSngzd2U2UkY0RnlxX3NiX3M4ZXJFWnhSNlZMXzhIa3FDOTQ5cTUtLWt6QXhTZ1ZDYjZCZnNob1RudUxidGdmelFCbHZpc1lZOHFfOFNWYmZCRFNCTFY1UFowRTNHQ2wyRGlySUJ3WXlXV2VTR252TGxUVW85a0VvaU5teTh2ckJrZ2ZvdHJ2ZXFvN25IN3k5SVI?oc=5"
-      },
       {
         "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzhXV1JYdkdDZk9zblphSWF2cnhPckhfME11VmhhVk1mLTkwRWZCSzNfUmZleDFXQWRXOHNld3d6SWI2Q2lBRXFpTkdMcDV2VWk2VEptR2JKaU9qNF9IMXlIcG1WVFpfRkRYMmhzazA4S3JlcEJSQThQZTdTVVJTa256VHBHVmJpLWhGYm81ZDRsUQ?oc=5"
       },
       {
         "name": "Google News: Portland housing",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU3I1dzdyU25FTHJYWEVJSnRWTm1mZWtYVUlPVmJxTjBab0loUUFXdEZUWlVEWDlLQWFMR2RDeGlIRFl1T1BFWmJ5SlY0dUVkbkNUbTlwbW5ZZDVmLTNVQjNfRFNheGpnaU14R3BOOFI1eldoel9sLTFxN0UtZnVjcWIxRGV0RVc1N1lIYmFJbTgxQdIBlwFBVV95cUxQSjZ6cmsyVGlFSl9RRnEtejRWT1Y1UnF4bXZ2aGlpbjRXNVVBbEd6enBzSnB3Qm9rYTJidVlyRG9TWmhmemJQTWtLNXUxUGREc0JEcGhnbkRwLUJhMy1fTlpXQW9qR1Vha2FScXo3dmM5b3duSnRIM0lYOUtOQ3ZIdWdjU3ZydkRwcEc3by1kODAyYTlLY3B3?oc=5"
+      },
+      {
+        "name": "Google News: Portland housing",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTR6Q2NwS0RZaUwzNV90d3FEY2ZTb3docE5IRXpoenlmQUZYd2VsR2xmbnZVM1I0Q1VWOXpjcHg4RTVvNzdUZTNfcl9DTDdhTHNjLWZGeWdKNzlScklfalNOa1BNVTNyMjVLdnhTSzF1TmhONzNDNGRWMG96NUk2d3YtTExXNnNneTYxNWhQU29rUXM4RG5Gb2ZIWU1ncG92S3JiVGRn?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMmFqekpUYWhma2FyWjl5X2YyOWo4THh4dHM4SjNpQTVXMl8yeVM4SnU1UkRsRC1lR3dUVTNzOUEtR01TOE1hdktFdThVREZvXzJ5dV84TERkZTNwUlVkZ2tTMkdLdXRoQ2trUVVqVlNsMm4wejdyM1Nya2pQUzJEUGpqTmxEV18xTDdEMzg0ZjlJV1ZKNzBpREZ0WkkzeERDTlI0OGk1cEJ6c0tZOGg2amtJemxYeHBIUk9qVFRWbE1XdUZMZ3l4Qzd1b3ZhX2hrZ0d5RnU1bmRqSTMzcVBPMDZoY2NvR0NRSVFBOQ?oc=5"
-      },
-      {
-        "name": "Google News: mortgage rates",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM1BmSF9SUnhrZGlKdzJtaEpONktZNi1HNWhpbjZnSXhlTTN0VzVFNlM1bUwzc1FhQmoyYXE1WFdkWmtYczJnVDMtQk85S0plNTVocndMRlRZVUItYzdtcWZ6Y0J1NEl1SXVTa212Vko1MGFIenhSZ3hpZmluTHk0QzlucFhoVXBaenVKT0JUVjk?oc=5"
       },
       {
         "name": "Google News: mortgage rates",
@@ -115,6 +108,12 @@
     ],
     "by": "local model",
     "items": [
+      {
+        "title": "Mortgage and refinance interest rates today, Saturday, January 2, 2027: 30-year rates still well over 7%",
+        "date": "2027-01-02",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUFlpMWc1aURhdjg5ODFQc3FXNEhidHdFUUt6aHllanAxNWVVZmFPUllTNUxObVJIYm9sSFUtTWxaaHdZMEd6b25URkdnMDd4N2lCU09oenJhN29tLUpzOFBsWU0zVl80aHVmWEhvbkxaUURqNl9vYVYyRlBPZUdLMGVySFJ4SXJPalBIeHpmeXZCZDBxbzlKOTlhaU5vMWtHcUZYNGk4ZC1BbXFMdWd2bmpnbHpvc0kxYTd5akFpSGVoNGprUnNiRUJsMlZWX3hfUVpLLWs1eERSZnZBYmk4dlJRME02OTd2N3NvQmJWaEliNDY5QVdVYUIwUU9KQUdNUFhEV2FB?oc=5",
+        "source": "Google News: mortgage rates"
+      },
       {
         "title": "Today’s Refinance Mortgage Rates | Rates Chart",
         "date": "2027-01-02",
@@ -138,31 +137,25 @@
         "date": "2027-01-01",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM3E2VHhWUFF1R3RwS3hxZTZNSV9yYzMzNVZqRGc4YTgyVVhwUWJ4SXVUYnNMY0Z6cVc0eFJTZ3BRcHdFWTg4SmpDU0F6RzhHZ1lpRXhjWjg2ZG1QVV9HQndzNWV6M2JRR3JlNXRPTms3TDVvcS1VUjNrUUFON0o5ME84dHpfZTI1UUZ3cW93?oc=5",
         "source": "Google News: mortgage rates"
-      },
-      {
-        "title": "Current refi mortgage rates report for Jan. 1, 2027",
-        "date": "2027-01-01",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5Z0IyQ2FMUzREN3o2Q1RhemR0RHdRMTRpTnJfbXRkRTkxTjF2ZDczQ0VQLWxoSFlGeEd2SXhBdlZNVElGSUR6OGNRQ1BFY1lKVTBiU3RLUjdNN1Nseno0b2pMV21wdTBfTnozRlZ4cEtSRG1WMVE?oc=5",
-        "source": "Google News: mortgage rates"
       }
     ],
     "stats": [
       {
-        "label": "Mortgage rate (US, December)",
+        "label": "Mortgage rate (US, December 2026)",
         "value": "7.505%",
         "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM1BmSF9SUnhrZGlKdzJtaEpONktZNi1HNWhpbjZnSXhlTTN0VzVFNlM1bUwzc1FhQmoyYXE1WFdkWmtYczJnVDMtQk85S0plNTVocndMRlRZVUItYzdtcWZ6Y0J1NEl1SXVTa212Vko1MGFIenhSZ3hpZmluTHk0QzlucFhoVXBaenVKT0JUVjk?oc=5"
       },
       {
-        "label": "Mortgage rate (US, December)",
+        "label": "Mortgage rate (US, December 2026)",
         "value": "7.36%",
         "change": null,
         "source": "news.google.com",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLTRlbDI1aF8tWjhlVm5EankwY1ZveHBqRDN6OWFHNVhvQkluNXRSR2gtcXBYVG5ZWHkwVC1VRzl2QVRISmliRGwyM1l3aWVuWU1aTHVSbDhLZzhVUUQ1U0VhWlM5VkR0SVQtYzNSTTlvcDg3YlBfX1RBc2FEaFRVbHM1WklEcW5OTko2dnpIR3NKUTZKVWJZZHJQZ0NxSzZFNHVOS2hIZw?oc=5"
       },
       {
-        "label": "Mortgage rate (US, December)",
+        "label": "Mortgage rate (US, December 2026)",
         "value": "7.25%",
         "change": "highest in six weeks",
         "source": "news.google.com",

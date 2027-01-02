@@ -1,12 +1,12 @@
 {
   "updated": "2027-01-02",
-  "updated_at": "2027-01-02T08:24:01Z",
+  "updated_at": "2027-01-02T10:18:10Z",
   "teams": {
     "blazers": {
       "mood": "Cautiously optimistic",
-      "pulse": "Fans feel optimistic after Damian Lillard's return and recent wins. However, high turnover rates remain a problem.",
+      "pulse": "Fans feel optimistic after Damian Lillard's return and recent wins. However, turnover problems persist.",
       "storylines": [
-        "Team is 18-15 and 9th in Western Conference.",
+        "Team is 18-15, sitting 9th in the West.",
         "Ja Morant is doubtful for the Celtics game due to illness.",
         "Damian Lillard's return has restored optimism.",
         "High turnover rates remain a significant problem."
@@ -35,13 +35,13 @@
       ]
     },
     "timbers": {
-      "mood": "Optimistic about youth",
-      "pulse": "Fans are focused on academy talent and roster building. The club is signing young players to first-team contracts.",
+      "mood": "optimistic about youth",
+      "pulse": "Fans are focused on academy talent and roster building. The club is securing young players through various contracts.",
       "storylines": [
-        "Sam Joseph signed through 2027-28 with options",
-        "Timbers select three players in SuperDraft",
-        "Eric Miller re-signed",
-        "T2 lost in playoffs"
+        "Sam Joseph signed to first-team contract",
+        "Eric Miller re-signed defender",
+        "Timbers select three players in 2027 SuperDraft",
+        "T2 lost 1-0 in playoffs"
       ],
       "sources": [
         {
@@ -67,8 +67,8 @@
       "pulse": "Fans are looking forward to the 2027 season after an unforgettable 2026 campaign. There is excitement regarding new faces and a fresh calendar.",
       "storylines": [
         "Lando Norris appointed MBE in New Year Honours list",
-        "Perez evaluates successful return with Cadillac",
-        "Red Bull ended 2026 as form team",
+        "Perez evaluates return with Cadillac",
+        "Red Bull finished 2026 as form team",
         "McLaren narrowly missed third in Teams' Championship"
       ],
       "sources": [
@@ -126,12 +126,13 @@
       ]
     },
     "niners": {
-      "mood": "Anxious yet hopeful",
-      "pulse": "Fans are worried about Christian McCaffrey's kidney injury. They are also focused on clinching the NFC number one seed.",
+      "mood": "Anxious but hopeful",
+      "pulse": "Fans are concerned about Christian McCaffrey's kidney injury and its impact on Sunday. There is anticipation regarding clinching the NFC number one seed.",
       "storylines": [
-        "Christian McCaffrey likely out against Eagles due to kidney issue",
-        "Win over Eagles needed for NFC top seed",
-        "Deebo Samuel and Mike Evans missed practice due to injuries"
+        "Christian McCaffrey has a week-to-week kidney injury",
+        "Must win against Eagles to clinch No. 1 seed",
+        "Deebo Samuel is day-to-day with a shoulder injury",
+        "Upcoming game against Philadelphia Eagles"
       ],
       "sources": [
         {

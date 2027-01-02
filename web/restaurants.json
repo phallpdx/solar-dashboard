@@ -2,6 +2,23 @@
   "updated": "2027-01-02",
   "restaurants": [
     {
+      "name": "The Astera",
+      "neighborhood": "Portland",
+      "cuisine": "",
+      "price": "",
+      "opened": "2027",
+      "summary": "Launching an à la carte menu in 2027.",
+      "reviews": [
+        {
+          "outlet": "Bridgetown Bites",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVVBxMmNhSVMzd2JjRlN3Mk9EQmVBdUpaTGZxdVJLZ3F2NHRKeGV1Q3lIV2ROLVJFOVMwOE5sR2dybTJBMTRPQ0ZOTnlOSUIxemlqU1NNRVlPQUw1ZWxUZld6RjVLbEM4eVpwWkt5dE1nMFQwV2NrNGlxSzJiNmptdUVxRnI4OFJYSjNQdWhxb01ZZTJBSFRmdWVoVy15aVNteUJBZQ?oc=5"
+        }
+      ]
+    },
+    {
       "name": "Canto do Brazil",
       "neighborhood": "La Floridita",
       "cuisine": "Brazilian",
@@ -142,6 +159,13 @@
       "opened": "",
       "summary": "Opening their first storefront in The Zipper.",
       "reviews": [
+        {
+          "outlet": "Whatnow",
+          "critic": "",
+          "verdict": "",
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNekRRRGpnb2N5NGFfWElTcGszejNpdl9NVGNOMEVteE1pck51MGFJdkpUZ1ZFNFdNR1RUdF9tN3psTzZkM29Hd1o0blFvSFBfMDNUWlZVdW85eFAwaXNBOWVoYmFOZjBBVHZKR0NEUFk1cGFRakxZd3R0U2VrQXpHT3AtRWtYM0NzR1NTbUlJTWs5VktRMl9pNlp5TmtCNGozUnc4ejNEMVRkQ1Q0eFl6U3g4UXdDbTA1N0MzQ2dfR3d5VTV0TmlUbnpVU1FES0JaeDIwdVY4X3ladkpHN1E?oc=5"
+        },
         {
           "outlet": "Bridgetown Bites",
           "critic": "",
@@ -438,23 +462,6 @@
           "verdict": "",
           "date": "2026-12-19",
           "url": "https://www.pdxmonthly.com/eat-and-drink/food-news/portland-restaurant-openings-october-2025"
-        }
-      ]
-    },
-    {
-      "name": "Coquelico",
-      "neighborhood": "Downtown",
-      "cuisine": "French-inspired bistro",
-      "price": "",
-      "opened": "2025-10",
-      "summary": "A bright museum cafe serving crepes, sandwiches, and cake.",
-      "reviews": [
-        {
-          "outlet": "Web search: new Portland restaurants",
-          "critic": "",
-          "verdict": "",
-          "date": "2026-12-19",
-          "url": "https://portland.citycast.fm/food-drink/portland-oregon-new-restaurants-bars-openings"
         }
       ]
     }

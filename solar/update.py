@@ -22,7 +22,7 @@ import time
 import traceback
 from zoneinfo import ZoneInfo
 
-from . import alerts, almanac, ambient, aps, archives, birds, civics, coastsafety, culture, daily, fishing, garden, grid, health, live, markets, mycal, nature, news, outings, outside, pge, places, poems, pollen, portland, records, releases, river, roads, science, ships, ski, sky, sports, sunpower, surf, world
+from . import alerts, almanac, ambient, aps, archives, birds, civics, coastsafety, culture, daily, fishing, garden, grid, health, live, markets, mycal, nature, news, outings, outside, pge, places, poems, pollen, portland, records, releases, river, roads, science, season, ships, ski, sky, sports, sunpower, surf, world
 
 DATA_DIR = os.environ.get("DATA_DIR", "data")
 BUDGET = int(os.environ.get("APS_MONTHLY_BUDGET", "850"))
@@ -1139,7 +1139,8 @@ def fetch_releases(state, now_utc):
         _refresh(store, "upcoming_movies", lambda: releases.upcoming_movies(env("TMDB_API_KEY")), 12, now_utc, errors)
         today = now_utc.astimezone(LOCAL).date()
         failed = store.get("kids_failed_at")  # after a failure, wait a few hours before asking TMDB again
-        if ((store.get("kids_movie") or {}).get("date_picked") != today.isoformat()
+        if (((store.get("kids_movie") or {}).get("date_picked") != today.isoformat()
+             or (not season.in_season(today) and season.is_christmas(store.get("kids_movie"))))
                 and not (failed and (now_utc - dt.datetime.fromisoformat(failed)).total_seconds() < 3 * 3600)):
             history = store.setdefault("kids_history", [])  # every movie ever picked, so none comes back
             try:

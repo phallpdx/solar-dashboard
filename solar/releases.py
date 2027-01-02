@@ -238,8 +238,8 @@ def kid_themes(day):
         (dt.date(y, 10, 17), dt.date(y, 10, 31), "Halloween is coming", ["halloween", "witch", "ghost", "monster"]),
         (_nth_weekday(y, 11, 3, 4) - dt.timedelta(days=7), _nth_weekday(y, 11, 3, 4), "Thanksgiving week",
          ["thanksgiving", "family dinner", "gratitude"]),
-        (dt.date(y, 12, 1), dt.date(y, 12, 26), "Christmas season", ["christmas", "santa claus", "snowman"]),
-        (dt.date(y, 12, 27), dt.date(y, 12, 31), "the new year is coming", ["new year's eve", "winter"]),
+        (dt.date(y, 12, 1), dt.date(y, 12, 25), "Christmas season", ["christmas", "santa claus", "snowman"]),
+        (dt.date(y, 12, 26), dt.date(y, 12, 31), "the new year is coming", ["new year's eve", "winter"]),
         (dt.date(y, 1, 1), dt.date(y, 1, 2), "a brand new year", ["new year's eve", "winter"]),
         (dt.date(y, 2, 7), dt.date(y, 2, 14), "Valentine's Day is coming", ["valentine's day", "friendship", "love"]),
         (dt.date(y, 3, 14), dt.date(y, 3, 17), "St. Patrick's Day", ["ireland", "leprechaun"]),
@@ -255,6 +255,20 @@ def kid_themes(day):
                                    "summer": ["summer", "beach", "camping"], "fall": ["autumn", "harvest", "forest"]}[season]))
     out.append(("a family favorite", []))
     return out
+
+
+def _christmas_out_of_season(m, key, day):
+    """A Christmas movie after December 25 (until November): by its title, its summary or TMDB's keywords."""
+    from . import season
+    if season.in_season(day):
+        return False
+    if season.is_christmas(f"{m.get('title') or ''} {m.get('overview') or ''}"):
+        return True
+    try:
+        words = [k.get("name") or "" for k in _tmdb(f"/movie/{m['id']}/keywords", key).get("keywords") or []]
+    except Exception:  # noqa: BLE001  (no keywords to go on: the title and summary decide)
+        return False
+    return season.is_christmas(" ".join(words))
 
 
 def kids_movie(key, history, day=None):
@@ -278,7 +292,7 @@ def kids_movie(key, history, day=None):
             params["with_keywords"] = "|".join(keyword_ids)
         for page in range(1, 6):
             for m in _discover(key, ids, page=page, **params):
-                if m["id"] in used:
+                if m["id"] in used or _christmas_out_of_season(m, key, day):
                     continue
                 services = _where(m["id"], key, ids)
                 if services:
@@ -368,7 +382,7 @@ def classic_movie(key, history, day=None, skip=()):
         for page in range(1, 6):
             found = _discover(key, ids, page=page, **params)
             for m in found:
-                if m["id"] in used:
+                if m["id"] in used or _christmas_out_of_season(m, key, day):
                     continue
                 services = _where(m["id"], key, ids)
                 if not services:

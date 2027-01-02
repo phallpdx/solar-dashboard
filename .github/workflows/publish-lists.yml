@@ -42,6 +42,7 @@ jobs:
               if python3 -m json.tool "/tmp/$f.json" > /dev/null && ! cmp -s "/tmp/$f.json" "$path"; then
                 cp "/tmp/$f.json" "$path"
                 python3 -m solar.portland "$path"  # Portland, Oregon only: drop anything about Portland, Maine
+                python3 -m solar.season "$path"  # no Christmas picks after Dec 25 (until November)
                 changed="$changed $f"
               fi
             fi

@@ -40,7 +40,7 @@ from html.parser import HTMLParser
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, REPO)
-from solar import portland  # noqa: E402  Portland, Maine filter shared with the dashboard
+from solar import portland, season  # noqa: E402  Portland, Maine filter shared with the dashboard
 CONFIG = json.load(open(os.path.join(HERE, "sources.json"), encoding="utf-8"))
 LLM = CONFIG["lmstudio"]
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) solar-dashboard-local/1.0"
@@ -1887,6 +1887,7 @@ def main():
             log(f"  {MODEL_ERRORS[0] - errors_before} model error(s), so this list counts as failed tonight")
             failed.append(name)
         data = portland.scrub(data)  # Portland, Oregon only: drop anything about Portland, Maine
+        data = season.scrub(data, dt.date.today())  # no Christmas picks after Dec 25 (until November)
         if dump(data) != before:
             data["updated"] = TODAY.isoformat()
             changed[f"web/{name}.json"] = dump(data)

@@ -63,7 +63,7 @@ def day_tags(today, day=None, moon_lit=None, elections=(), thai=()):
         tags["sunday"] = 2
     if m == 10 and d >= 18:
         tags["halloween"] = 4
-    if m == 12 and d <= 26:
+    if m == 12 and d <= 25:
         tags["xmas"] = 4
     if m == 11 and 18 <= d <= 28:
         tags["thanks"] = 3
@@ -96,6 +96,9 @@ def choose(pool, tags, last, today, salt, boost=None, spare=()):
     def fresh(r):
         when = last.get(key(r["artist"], r["album"]))
         return not when or (today - dt.date.fromisoformat(when)).days > REPEAT_AFTER_DAYS
+    if not tags.get("xmas"):  # no Christmas records once Christmas is over
+        pool = [r for r in pool if "xmas" not in r["tags"]]
+        spare = [r for r in spare if "xmas" not in r["tags"]]
     eligible = [r for r in pool if fresh(r)] or [r for r in spare if fresh(r)]
     if not eligible:
         everything = list(pool) + list(spare)

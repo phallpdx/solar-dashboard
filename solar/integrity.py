@@ -22,6 +22,8 @@ Rules
              data that is days old carries its date ("as_of") so pages can say so
   civics     procedural votes on the same bill fold into the final vote, each joined to its
              outcome; election-season guides drop once the election is past
+  christmas  after December 25 (until November), Christmas picks drop from every list: movies,
+             discs, records, lights, markets, gift sets (solar/season.py)
 """
 
 import datetime as dt
@@ -558,6 +560,35 @@ def tidy(feeds):
             x["time"] = _clock(x["time"])
 
 
+# Dashboard parts that recommend things, and list files the rules above don't read but the page shows.
+PICKS = ["albums", "album_birthdays", "streaming", "top_shows", "top_movies", "upcoming_movies", "outings", "picks",
+         "records", "books"]
+OTHER_LISTS = ["restaurants", "liquor", "localmusic", "teams"]
+
+
+def christmas(d, feeds, now):
+    """No Christmas picks once Christmas is over."""
+    from . import season
+    today = _today(now)
+    if season.in_season(today):
+        return
+    for name, data in feeds.items():
+        clean = season.scrub(data, today)
+        if clean != data:
+            log(f"{name}: Christmas picks dropped")
+            feeds[name] = clean
+    for k in PICKS:
+        if d.get(k) is not None:
+            clean = season.scrub(d[k], today)
+            if clean != d[k]:
+                log(f"{k}: Christmas picks dropped")
+                d[k] = clean
+    for k in ("kids_movie", "classic_movie"):
+        if d.get(k) and season.is_christmas(d[k]):
+            log(f"{k}: {d[k].get('title')} is a Christmas movie; not shown")
+            d[k] = None
+
+
 FEEDS = ["planahead", "kids", "events", "jazz", "concerts", "bluray", "foodfinds", "skioutlook", "coast", "marketbrief"]
 
 
@@ -576,6 +607,7 @@ def apply(d, feeds, now=None):
     events(d, feeds)
     news(d, now)
     civics(d, now)
+    christmas(d, feeds, now)
     d.setdefault("integrity", {})["checked_at"] = now.isoformat()
     return d
 
@@ -594,7 +626,23 @@ def main(site):
             except ValueError as e:
                 log(f"{name}.json unreadable ({e}); left alone")
     now = os.environ.get("INTEGRITY_NOW")
-    apply(d, feeds, dt.datetime.fromisoformat(now) if now else None)
+    now = dt.datetime.fromisoformat(now) if now else None
+    apply(d, feeds, now)
+    others = {}
+    for name in OTHER_LISTS:
+        p = os.path.join(site, name + ".json")
+        if os.path.exists(p):
+            try:
+                with open(p) as f:
+                    others[name] = json.load(f)
+            except ValueError:
+                continue
+    before = json.dumps(others, sort_keys=True)
+    christmas({}, others, now or dt.datetime.now(dt.timezone.utc))
+    if json.dumps(others, sort_keys=True) != before:
+        for name, data in others.items():
+            with open(os.path.join(site, name + ".json"), "w") as f:
+                json.dump(data, f, indent=1, ensure_ascii=False)
     with open(path, "w") as f:
         json.dump(d, f, separators=(",", ":"))
     for name, data in feeds.items():
